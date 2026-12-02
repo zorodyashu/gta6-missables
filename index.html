@@ -31,6 +31,15 @@
             <label class="toggle"><input type="checkbox" id="show-soft"> Show NOTE items (don't expire)</label>
             <label class="toggle"><input type="checkbox" id="show-unverified"> Show unverified items</label>
             <button type="button" class="btn btn-ghost" id="reset-progress">Reset all progress</button>
+            <div class="backup" id="backup">
+              <p class="backup-help">Progress is saved in this browser only. To move it to another device or browser, copy a backup code here and paste it there.</p>
+              <div class="backup-actions">
+                <button type="button" class="btn btn-ghost" id="backup-copy">Copy backup code</button>
+                <button type="button" class="btn btn-ghost" id="backup-restore">Restore from code</button>
+              </div>
+              <textarea id="backup-code" rows="3" spellcheck="false" autocomplete="off" aria-label="Backup code" placeholder="Paste a backup code here, then tap Restore from code again." hidden></textarea>
+              <p class="backup-status" id="backup-status" role="status"></p>
+            </div>
           </div>
         </details>
       </div>

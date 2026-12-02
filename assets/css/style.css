@@ -94,6 +94,19 @@ h2, h3 { line-height: 1.25; }
 .toggle { display: flex; align-items: center; gap: 8px; min-height: var(--tap); cursor: pointer; }
 .toggle input { width: 20px; height: 20px; accent-color: var(--accent); }
 
+.backup { grid-column: 1 / -1; border-top: 1px solid var(--border); padding-top: 10px; display: grid; gap: 8px; }
+.backup-help { margin: 0; color: var(--muted); font-size: 0.85rem; }
+.backup-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.backup-actions .btn { color: var(--accent); }
+.backup textarea {
+  width: 100%; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 10px;
+  padding: 8px 10px; font: 0.8rem/1.4 ui-monospace, SFMono-Regular, Consolas, monospace; word-break: break-all; resize: vertical;
+}
+.backup textarea[hidden] { display: none; }
+.backup-status { margin: 0; font-size: 0.85rem; color: var(--ok); min-height: 1em; }
+.backup-status:empty { display: none; }
+.backup-status.bad { color: #ffbdbf; }
+
 select, input[type="search"] {
   min-height: var(--tap); background: var(--surface); color: var(--text);
   border: 1px solid var(--border); border-radius: 10px; padding: 0 12px; font: inherit;

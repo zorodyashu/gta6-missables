@@ -84,6 +84,8 @@ Above your spoiler level, a card shows a short **clue** instead of its name ("Ar
 
 In your browser's local storage, on that device. It survives reloading the page and restarting the browser. It **isn't** shared between devices or between browsers, and clearing the browser's site data (or using a private window) wipes it.
 
+**Moving progress to another device:** open **Settings → Copy backup code** on the device that has your progress, and send the code to yourself (a note, a text, an email). On the other device, open **Settings → Restore from code**, paste it, and tap **Restore from code** again. That replaces the progress there with the backup: checked missions, checked items, and recorded choices. Display settings (spoiler level, filters) aren't included. Making a code now and then is also a good backup in case the browser's data gets cleared.
+
 ---
 
 ## Folder structure
@@ -188,9 +190,9 @@ Apps must ignore fields they don't know and fall back to `other` for unknown enu
 | **3. GitHub** | Repo created, pushed, and GitHub Pages enabled ✅ |
 | **4. Research** | All 5 chapters researched into the vault: 123 missions, 74 missables, 73 decisions ✅ |
 | **5. Content** | Verify the single-source entries (21 missables and 33 decisions are still `verified: false`) |
-| **6. Polish** | Progress export and import (between devices), playtesting fixes |
+| **6. Polish** | Progress backup codes (between devices) ✅. Playtesting fixes |
 
-Saved progress lives in the browser it was made in (`localStorage`, key `gta6-missables:v2`). Opening `index.html` from disk and opening the GitHub Pages URL count as different browsers.
+Saved progress lives in the browser it was made in (`localStorage`, key `gta6-missables:v2`). Opening `index.html` from disk and opening the GitHub Pages URL count as different browsers. Use a backup code to move progress between them.
 
 ---
 

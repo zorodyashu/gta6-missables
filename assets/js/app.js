@@ -678,5 +678,95 @@
     save(); render();
   });
 
+  // ---------- Progress backup (move progress between devices) ----------
+  // A code is "GTA6M1:" or "GTA6M1z:" (gzip) followed by URL-safe base64 of
+  // { v: 1, m: [mission ids], i: [item ids], c: { decision id: choice id } }.
+  // Only progress travels; display settings stay with each device.
+  const toB64 = (bytes) => {
+    let s = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  };
+  const fromB64 = (text) => {
+    const s = atob(text.replace(/-/g, "+").replace(/_/g, "/"));
+    return Uint8Array.from(s, (ch) => ch.charCodeAt(0));
+  };
+  const pipe = async (bytes, stream) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
+
+  async function makeBackupCode() {
+    const payload = { v: 1, m: Object.keys(state.missionsDone), i: Object.keys(state.itemsDone), c: { ...state.choices } };
+    let bytes = new TextEncoder().encode(JSON.stringify(payload));
+    let tag = "";
+    if (window.CompressionStream) {
+      try { bytes = await pipe(bytes, new CompressionStream("gzip")); tag = "z"; } catch (e) { /* send it uncompressed */ }
+    }
+    return { code: `GTA6M1${tag}:${toB64(bytes)}`, payload };
+  }
+
+  async function readBackupCode(raw) {
+    const match = /^GTA6M1(z?):([A-Za-z0-9_-]+)$/.exec(String(raw || "").replace(/\s+/g, ""));
+    if (!match) throw new Error("That doesn't look like a backup code. It should start with GTA6M1.");
+    let bytes;
+    try { bytes = fromB64(match[2]); } catch (e) { throw new Error("The code is damaged. Copy it again in one piece."); }
+    if (match[1]) {
+      if (!window.DecompressionStream) throw new Error("This browser is too old to read the code. Try a current Chrome, Safari, Edge or Firefox.");
+      try { bytes = await pipe(bytes, new DecompressionStream("gzip")); } catch (e) { throw new Error("The code is damaged. Copy it again in one piece."); }
+    }
+    let p;
+    try { p = JSON.parse(new TextDecoder().decode(bytes)); } catch (e) { throw new Error("The code is damaged. Copy it again in one piece."); }
+    if (!p || p.v !== 1 || !Array.isArray(p.m) || !Array.isArray(p.i) || !p.c || typeof p.c !== "object") {
+      throw new Error("This code was made by a different version of the guide and can't be read.");
+    }
+    const ids = (arr) => arr.filter((x) => typeof x === "string" && x.length < 200);
+    const choices = Object.fromEntries(Object.entries(p.c).filter(([k, v]) => typeof k === "string" && typeof v === "string"));
+    return { m: ids(p.m), i: ids(p.i), c: choices };
+  }
+
+  const backupBox = document.getElementById("backup-code");
+  const backupStatus = document.getElementById("backup-status");
+  const setBackupStatus = (text, bad) => { backupStatus.textContent = text; backupStatus.classList.toggle("bad", !!bad); };
+  const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+  document.getElementById("backup-copy").addEventListener("click", async () => {
+    try {
+      const { code, payload } = await makeBackupCode();
+      backupBox.hidden = false;
+      backupBox.value = code;
+      backupBox.select();
+      const summary = `${plural(payload.m.length, "mission")}, ${plural(payload.i.length, "item")}, ${plural(Object.keys(payload.c).length, "choice")}`;
+      let copied = false;
+      try { await navigator.clipboard.writeText(code); copied = true; } catch (e) { /* no clipboard access (file:// or permissions) */ }
+      setBackupStatus(copied
+        ? `Copied (${summary}). Paste it into the guide on your other device.`
+        : `Code ready (${summary}). Copy it from the box above.`);
+    } catch (e) {
+      setBackupStatus("Couldn't make a backup code in this browser.", true);
+    }
+  });
+
+  document.getElementById("backup-restore").addEventListener("click", async () => {
+    if (backupBox.hidden || !backupBox.value.trim()) {
+      backupBox.hidden = false;
+      backupBox.value = "";
+      backupBox.focus();
+      setBackupStatus("Paste your backup code in the box, then tap Restore from code again.");
+      return;
+    }
+    let p;
+    try { p = await readBackupCode(backupBox.value); } catch (e) { setBackupStatus(e.message, true); return; }
+    const summary = `${plural(p.m.length, "mission")}, ${plural(p.i.length, "item")}, ${plural(Object.keys(p.c).length, "choice")}`;
+    if (!confirm(`Replace the progress in this browser with the backup (${summary})? What's saved here now will be overwritten.`)) return;
+    state = {
+      ...state,
+      missionsDone: Object.fromEntries(p.m.map((id) => [id, true])),
+      itemsDone: Object.fromEntries(p.i.map((id) => [id, true])),
+      choices: p.c
+    };
+    save(); render();
+    backupBox.value = "";
+    backupBox.hidden = true;
+    setBackupStatus(`Restored ${summary}.`);
+  });
+
   render();
 })();
