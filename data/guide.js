@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-02T15:28:04",
+    "generated":  "2026-12-02T18:49:13",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -2954,6 +2954,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-32-hustler",
                           "name":  "Vintage hot rod from the antique story",
+                          "clue":  "A classic car",
                           "kind":  "vehicle",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -2991,6 +2992,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-andys-jacket",
                           "name":  "Andy\u0027s jacket",
+                          "clue":  "A jacket",
                           "kind":  "clothing",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -3210,6 +3212,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-bobby-ambrose-watch",
                           "name":  "Collector\u0027s wristwatch",
+                          "clue":  "A wristwatch",
                           "kind":  "clothing",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -3318,6 +3321,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-call-halifax-back",
                           "name":  "Follow up on the antique deal",
+                          "clue":  "A phone call",
                           "kind":  "character",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -3462,6 +3466,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-collect-felipes-gift",
                           "name":  "Collect Felipe\u0027s Gift",
+                          "clue":  "A gift",
                           "kind":  "vehicle",
                           "tracking":  "lookout",
                           "severity":  "permanent",
@@ -3502,6 +3507,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-company-property-all-crates",
                           "name":  "Keep every crate on the truck",
+                          "clue":  "The cargo",
                           "kind":  "other",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -4073,6 +4079,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-halifax-storage-container-loot",
                           "name":  "Antique chase: storage container loot",
+                          "clue":  "Container loot",
                           "kind":  "economy",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -4146,6 +4153,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-hidden-charges-all-three-towers",
                           "name":  "Plant all three charges",
+                          "clue":  "Every charge",
                           "kind":  "other",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -4748,6 +4756,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-perfect-heist-bonus",
                           "name":  "Perfect run on the bank job",
+                          "clue":  "A perfect run",
                           "kind":  "economy",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -4853,6 +4862,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-pocket-cash-before-sunset",
                           "name":  "Carry Pocket Cash",
+                          "clue":  "Pocket cash",
                           "kind":  "economy",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -5192,6 +5202,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-tomas-photo",
                           "name":  "Photo by the front door",
+                          "clue":  "A photo",
                           "kind":  "other",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -5411,6 +5422,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-vc-baby-timed-drive-bonus",
                           "name":  "VC Baby: timed drive bonus",
+                          "clue":  "Drive bonus",
                           "kind":  "other",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -5680,6 +5692,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-a-test-of-nerve",
                           "name":  "A Test of Nerve",
+                          "clue":  "A test",
                           "mission":  "m-starting-from-zero",
                           "chapter":  "ch04",
                           "protagonist":  "any",
@@ -5884,6 +5897,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-car-wash-standoff",
                           "name":  "Car wash standoff",
+                          "clue":  "The car wash",
                           "mission":  "m-girls-trip",
                           "chapter":  "ch02",
                           "protagonist":  "lucia",
@@ -5940,6 +5954,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-coming-home-bathroom-offer",
                           "name":  "An offer in the bathroom",
+                          "clue":  "The bathroom",
                           "mission":  "m-coming-home",
                           "chapter":  "ch01",
                           "protagonist":  "jason",
@@ -6261,6 +6276,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-cut-deal-standoff",
                           "name":  "Talk your way out of a bad deal",
+                          "clue":  "The buyers",
                           "mission":  "m-dealers-choice",
                           "chapter":  "ch03",
                           "protagonist":  "jason",
@@ -6316,6 +6332,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-cut-or-pure",
                           "name":  "Which batch to sell",
+                          "clue":  "The batch",
                           "mission":  "m-dealers-choice",
                           "chapter":  "ch03",
                           "protagonist":  "jason",
@@ -6374,6 +6391,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-day-release-club-offer",
                           "name":  "An offer at the club",
+                          "clue":  "The club",
                           "mission":  "m-day-release",
                           "chapter":  "ch01",
                           "protagonist":  "any",
@@ -6638,6 +6656,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-delights-stage-help",
                           "name":  "Help with the stage show?",
+                          "clue":  "The stage show",
                           "mission":  "m-afternoon-delight",
                           "chapter":  "ch02",
                           "protagonist":  "jason",
@@ -6694,6 +6713,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-dobbs-and-the-shark",
                           "name":  "Trouble on the swim back",
+                          "clue":  "The swim back",
                           "mission":  "m-island-dreams",
                           "chapter":  "ch01",
                           "protagonist":  "jason",
@@ -6797,6 +6817,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-eddies-pitch",
                           "name":  "Eddie\u0027s Pitch",
+                          "clue":  "Eddie",
                           "mission":  "m-attend-eddie-acostas-party",
                           "chapter":  "ch04",
                           "protagonist":  "any",
@@ -6865,6 +6886,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-felipes-fate",
                           "name":  "Felipe\u0027s Fate",
+                          "clue":  "Felipe",
                           "mission":  "m-bad-driver",
                           "chapter":  "ch04",
                           "protagonist":  "any",
@@ -6982,6 +7004,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-finale-exit-prompt",
                           "name":  "Finale: exit prompt",
+                          "clue":  "The last prompt",
                           "mission":  "m-the-end-of-the-road",
                           "chapter":  "ch05",
                           "protagonist":  "jason",
@@ -7036,6 +7059,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-finale-roadblock-choice",
                           "name":  "Finale: roadblock choice",
+                          "clue":  "The roadblock",
                           "mission":  "m-the-end-of-the-road",
                           "chapter":  "ch05",
                           "protagonist":  "jason",
@@ -7094,6 +7118,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-finale-standoff",
                           "name":  "Finale: the standoff prompt",
+                          "clue":  "The standoff",
                           "mission":  "m-protective-custody",
                           "chapter":  "ch05",
                           "protagonist":  "any",
@@ -7153,6 +7178,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-finale-tower-choice",
                           "name":  "Finale: tower choice",
+                          "clue":  "The tower",
                           "mission":  "m-the-end-of-the-road",
                           "chapter":  "ch05",
                           "protagonist":  "lucia",
@@ -7310,6 +7336,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-give-halifax-the-statue",
                           "name":  "Take the collector\u0027s offer?",
+                          "clue":  "The antique store",
                           "mission":  "m-dubious-provenance",
                           "chapter":  "ch03",
                           "protagonist":  "any",
@@ -7368,6 +7395,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-handling-the-driver",
                           "name":  "Handling the Driver",
+                          "clue":  "The driver",
                           "mission":  "m-vcia-takedown",
                           "chapter":  "ch04",
                           "protagonist":  "jason",
@@ -7476,6 +7504,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-help-mattia",
                           "name":  "Help Mattia",
+                          "clue":  "Mattia",
                           "mission":  "m-vc-baby",
                           "chapter":  "ch05",
                           "protagonist":  "any",
@@ -7533,6 +7562,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-hidden-charges-split-charges",
                           "name":  "Plant the charges solo or as a pair",
+                          "clue":  "The charges",
                           "mission":  "m-hidden-charges",
                           "chapter":  "ch03",
                           "protagonist":  "any",
@@ -7586,6 +7616,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-home-sweet-home-escape",
                           "name":  "Getting away",
+                          "clue":  "The escape",
                           "mission":  "m-home-sweet-home",
                           "chapter":  "ch01",
                           "protagonist":  "lucia",
@@ -7861,6 +7892,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-kyle-buddy-ending",
                           "name":  "Whose side at the barn?",
+                          "clue":  "Kyle",
                           "mission":  "m-buddy",
                           "chapter":  "ch02",
                           "protagonist":  "any",
@@ -7918,6 +7950,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-kyle-chemicals-payment",
                           "name":  "Pay for the van?",
+                          "clue":  "The van",
                           "mission":  "m-collect-chemicals-for-kyle",
                           "chapter":  "ch02",
                           "protagonist":  "any",
@@ -8025,6 +8058,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-lex-takedown-timing",
                           "name":  "When to deal with the inside man",
+                          "clue":  "Lex",
                           "mission":  "m-the-cartel-heist",
                           "chapter":  "ch03",
                           "protagonist":  "any",
@@ -8182,6 +8216,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-missing-tourists-warehouse",
                           "name":  "Go in alone or together?",
+                          "clue":  "The warehouse",
                           "mission":  "m-gellhorns-missing-tourists",
                           "chapter":  "ch02",
                           "protagonist":  "any",
@@ -8233,6 +8268,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-monty-fate",
                           "name":  "What to do with the prisoner",
+                          "clue":  "Monty",
                           "mission":  "m-the-missing-link",
                           "chapter":  "ch03",
                           "protagonist":  "jason",
@@ -8286,6 +8322,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-nates-offer",
                           "name":  "Nate\u0027s Offer",
+                          "clue":  "Nate",
                           "mission":  "m-making-gainz",
                           "chapter":  "ch04",
                           "protagonist":  "lucia",
@@ -8342,6 +8379,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-necklace-collateral",
                           "name":  "Hand over the necklace?",
+                          "clue":  "The necklace",
                           "mission":  "m-whats-in-the-bag",
                           "chapter":  "ch02",
                           "protagonist":  "lucia",
@@ -8700,6 +8738,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-safe-word-pool-scene",
                           "name":  "Join in or walk away",
+                          "clue":  "The pool",
                           "mission":  "m-safe-word",
                           "chapter":  "ch03",
                           "protagonist":  "jason",
@@ -8752,6 +8791,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-save-or-leave-yago",
                           "name":  "Help at the crash?",
+                          "clue":  "Yago",
                           "mission":  "m-brother-to-brother",
                           "chapter":  "ch03",
                           "protagonist":  "jason",
@@ -8856,6 +8896,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-shayna-and-raph",
                           "name":  "Shayna and Raph",
+                          "clue":  "Shayna and Raph",
                           "mission":  "m-this-is-a-free-call-from",
                           "chapter":  "ch04",
                           "protagonist":  "lucia",
@@ -8911,6 +8952,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-shaynas-buyers",
                           "name":  "Shayna\u0027s Buyers",
+                          "clue":  "The visitors",
                           "mission":  "m-this-is-a-free-call-from",
                           "chapter":  "ch04",
                           "protagonist":  "lucia",
@@ -8980,6 +9022,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-shoot-or-spare-halifax",
                           "name":  "The collector\u0027s fate",
+                          "clue":  "Halifax",
                           "mission":  "m-dubious-provenance",
                           "chapter":  "ch03",
                           "protagonist":  "any",
@@ -9079,6 +9122,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-spare-arnold",
                           "name":  "Arnold\u0027s fate",
+                          "clue":  "Arnold",
                           "mission":  "m-hey-arnold",
                           "chapter":  "ch01",
                           "protagonist":  "jason",
@@ -9238,6 +9282,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-tell-lucia-about-brian",
                           "name":  "Sharing some news with Lucia",
+                          "clue":  "The kitchen",
                           "mission":  "m-swamped",
                           "chapter":  "ch01",
                           "protagonist":  "jason",
@@ -9293,6 +9338,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-throw-money-to-the-dancers",
                           "name":  "Make it rain?",
+                          "clue":  "Club cash",
                           "mission":  "m-welcome-to-vice-city",
                           "chapter":  "ch03",
                           "protagonist":  "jason",
@@ -9344,6 +9390,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "d-trust-halifax",
                           "name":  "Trust the collector?",
+                          "clue":  "The motel",
                           "mission":  "m-dubious-provenance",
                           "chapter":  "ch03",
                           "protagonist":  "any",
