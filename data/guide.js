@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-02T18:49:13",
+    "generated":  "2026-12-02T18:49:32",
     "chapters":  [
                      {
                          "id":  "ch01",
