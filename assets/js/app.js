@@ -73,7 +73,7 @@
   // ---------- State ----------
   const defaults = {
     missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {},
-    tab: "todo", spoiler: "minimal", showSoft: false, showUnverified: false, kind: "all", search: ""
+    tab: "todo", spoiler: "minimal", showSoft: false, showUnverified: false, kind: "all", search: "", showDone: false
   };
   let state = load();
   const revealed = new Set(); // ids revealed this session only
@@ -108,7 +108,45 @@
     return el;
   }
   const chip = (text, cls) => h("span", { class: "chip " + (cls || "") }, text);
-  const layer = (label, ...content) => h("details", { class: "layer" }, h("summary", {}, label), ...content);
+
+  // Line icons (24x24, stroked in currentColor).
+  const ICONS = {
+    details: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',
+    timing: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+    sources: '<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
+    hint: '<path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/>',
+    choice: '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
+    outcomes: '<path d="M16 3h5v5M8 3H3v5"/><path d="M12 22v-8.3a4 4 0 0 0-1.2-2.9L3 3M21 3l-6 6"/>',
+    warning: '<path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>',
+    eye: '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>'
+  };
+  function icon(name) {
+    const s = h("span", { class: "icon", "aria-hidden": "true" });
+    s.innerHTML = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[name] || ""}</svg>`;
+    return s;
+  }
+
+  // A row of icon buttons; each opens its own panel below (one at a time per card).
+  // Open panels are remembered across re-renders by card key, so recording a choice doesn't close it.
+  const openPanels = new Map(); // card key -> panel key
+  function panels(cardKey, defs) {
+    defs = defs.filter(Boolean);
+    if (!defs.length) return null;
+    const body = h("div", { class: "panel" });
+    const buttons = defs.map((d) => h("button", {
+      type: "button", class: "icon-btn", title: d.label, "aria-label": d.label,
+      onclick: () => { openPanels.get(cardKey) === d.key ? openPanels.delete(cardKey) : openPanels.set(cardKey, d.key); sync(); }
+    }, icon(d.icon)));
+    function sync() {
+      const cur = openPanels.get(cardKey);
+      const def = defs.find((d) => d.key === cur);
+      buttons.forEach((b, i) => { const on = defs[i].key === cur; b.classList.toggle("active", on); b.setAttribute("aria-expanded", on ? "true" : "false"); });
+      body.hidden = !def;
+      body.replaceChildren(...(def ? [h("div", { class: "panel-title" }, def.label), ...[def.content()].flat(Infinity).filter(Boolean)] : []));
+    }
+    sync();
+    return [h("div", { class: "panel-bar" }, buttons), body];
+  }
 
   // ---------- Position rules ----------
   let doneAnc = new Set(); // missions implied done because a later mission is checked (recomputed each render)
@@ -149,8 +187,8 @@
   function describe(text) {
     return String(text || "").replace(/\b(?:ms|m|d)-[a-z0-9]+(?:-[a-z0-9]+)*(?:\.[a-z])?/g, (id) => {
       if (missionById.has(id)) return missionLabel(id);
-      if (itemById.has(id)) return isRedacted(itemById.get(id)) ? "a hidden item" : itemById.get(id).name;
-      if (decisionById.has(id)) return decisionById.get(id).name;
+      if (itemById.has(id)) return itemTitle(itemById.get(id));
+      if (decisionById.has(id)) return decisionTitle(decisionById.get(id));
       return id;
     });
   }
@@ -183,10 +221,10 @@
   function status(item) {
     if (state.itemsDone[item.id]) return { s: "done" };
     const lock = (lockedBy.get(item.id) || []).find(({ d, c }) => state.choices[d.id] === c.id);
-    if (lock) return { s: "missed", reason: `Your choice in "${lock.d.name}" (${lock.c.label}) locked it.` };
+    if (lock) return { s: "missed", reason: `Your choice in "${decisionTitle(lock.d)}" (${lock.c.label}) locked it.` };
     const gate = unlockedBy.get(item.id);
     if (gate && state.choices[gate.d.id] && state.choices[gate.d.id] !== gate.c.id) {
-      return { s: "missed", reason: `Only unlocked by picking "${gate.c.label}" in "${gate.d.name}".` };
+      return { s: "missed", reason: `Only unlocked by picking "${gate.c.label}" in "${decisionTitle(gate.d)}".` };
     }
     if (closed(item)) {
       const p = item.closes;
@@ -210,7 +248,7 @@
     if (state.kind !== "all" && item.kind !== state.kind) return false;
     const q = state.search.trim().toLowerCase();
     if (!q) return true;
-    const text = isRedacted(item) ? "" : [item.name, item.hint, item.trigger_hint, item.what].join(" ");
+    const text = isRedacted(item) ? itemTitle(item) : [item.name, item.hint, item.trigger_hint, item.what].join(" ");
     return text.toLowerCase().includes(q);
   }
   function closingPos(item) {
@@ -271,12 +309,11 @@
       inMission(item) ? chip("During a mission", "") : null,
       chip(KIND_LABEL[item.kind] || item.kind),
       PROTAGONIST_LABEL[item.protagonist] ? chip(PROTAGONIST_LABEL[item.protagonist]) : null,
-      item.verified === false ? chip("Unverified", "chip-unverified") : null,
-      red ? h("button", { type: "button", class: "reveal-btn", onclick: () => { revealed.add(item.id); render(); } }, "Reveal") : null
+      item.verified === false ? chip("Unverified", "chip-unverified") : null
     ];
 
     let lead = null;
-    if (red) lead = h("p", { class: "lead muted" }, "Hidden at your spoiler level. Tap Reveal, or raise it in Settings.");
+    if (red) lead = h("p", { class: "lead muted" }, "Name and hint hidden at your spoiler level.");
     else if (item.tracking === "lookout" && (item.trigger_hint || item.response)) {
       lead = h("p", { class: "lead" }, item.trigger_hint ? h("span", { class: "trigger" }, describe(item.trigger_hint) + " ") : null,
         item.response ? h("strong", {}, describe(item.response)) : null);
@@ -287,32 +324,46 @@
 
     return h("li", { class: `card item ${sev}${done ? " done" : ""}${red ? " redacted" : ""}` },
       h("label", { class: "check", for: checkId },
-        h("input", { type: "checkbox", id: checkId, checked: done, "aria-label": red ? "Mark hidden item done" : "Mark done: " + item.name,
+        h("input", { type: "checkbox", id: checkId, checked: done, "aria-label": "Mark done: " + itemTitle(item),
           onchange: (e) => setItem(item.id, e.target.checked) })),
       h("div", { class: "card-body" },
-        h("div", { class: "card-title" }, h("span", { class: "name" }, red ? "Hidden item" : item.name)),
+        h("div", { class: "card-title" }, h("span", { class: "name" }, itemTitle(item)),
+          red ? revealBtn(item.id) : null),
         h("div", { class: "chips" }, flags),
         opts.reason || (st.s === "missed" && st.reason) ? h("p", { class: "reason" }, opts.reason || st.reason) : null,
         lead,
-        red ? null : [
-          layer("Details",
+        panels(item.id + (opts.suffix || ""), [
+          { key: "details", icon: "details", label: "Details", content: () => [
             item.what ? h("p", {}, describe(item.what)) : null,
             item.how ? h("p", {}, h("strong", {}, "How: "), describe(item.how)) : null,
             h("dl", {},
               item.location ? [h("dt", {}, "Where"), h("dd", {}, describe(item.location))] : null,
-              requires.length ? [h("dt", {}, "Needs first"), h("dd", {}, requires.map((r) => r.name).join(", "))] : null,
+              requires.length ? [h("dt", {}, "Needs first"), h("dd", {}, requires.map(itemTitle).join(", "))] : null,
               item.reward ? [h("dt", {}, "Reward"), h("dd", {}, describe(item.reward))] : null,
-              item.notes ? [h("dt", {}, "Notes"), h("dd", {}, describe(item.notes))] : null)),
-          layer("Timing",
-            h("dl", {},
-              h("dt", {}, "Opens"), h("dd", {}, pointText(item.opens, "open")),
-              h("dt", {}, "Closes"), h("dd", {}, pointText(item.closes, "close")),
-              unlockedBy.has(item.id) ? [h("dt", {}, "Needs"), h("dd", {}, `Choice "${unlockedBy.get(item.id).c.label}" in "${unlockedBy.get(item.id).d.name}"`)] : null)),
-          sourcesLayer(item.sources)
-        ]
+              item.notes ? [h("dt", {}, "Notes"), h("dd", {}, describe(item.notes))] : null)] },
+          { key: "timing", icon: "timing", label: "Timing", content: () => h("dl", {},
+            h("dt", {}, "Opens"), h("dd", {}, pointText(item.opens, "open")),
+            h("dt", {}, "Closes"), h("dd", {}, pointText(item.closes, "close")),
+            unlockedBy.has(item.id) ? [h("dt", {}, "Needs"), h("dd", {}, `Choice "${unlockedBy.get(item.id).c.label}" in "${decisionTitle(unlockedBy.get(item.id).d)}"`)] : null) },
+          sourcesPanel(item.sources)
+        ])
       )
     );
   }
+
+  // Spoiler level hides names and hints, never the detail panels (those are already behind a tap).
+  // A hidden name is replaced by its clue, a short spoiler-safe label, so you can still tell entries apart.
+  function itemTitle(item) {
+    if (!isRedacted(item)) return item.name;
+    return item.clue || `A hidden ${(KIND_LABEL[item.kind] || "item").toLowerCase()}`;
+  }
+  function decisionTitle(d) {
+    if (!isRedacted(d)) return d.name;
+    if (d.clue) return d.clue;
+    return d.mission ? `A choice in ${missionLabel(d.mission)}` : "A free-roam choice";
+  }
+  const revealBtn = (id) => h("button", { type: "button", class: "reveal-btn", title: "Show the real name", "aria-label": "Show the real name",
+    onclick: () => { revealed.add(id); render(); } }, icon("eye"), "Reveal");
 
   function pointText(p, kind) {
     p = p || {};
@@ -325,10 +376,10 @@
     return (kind === "open" ? "From the start" : "Never closes") + note;
   }
 
-  function sourcesLayer(sources) {
+  function sourcesPanel(sources) {
     if (!sources || !sources.length) return null;
-    return layer("Sources", h("ol", { class: "sources" }, sources.map((s) =>
-      /^https?:\/\//.test(s) ? h("li", {}, h("a", { href: s, target: "_blank", rel: "noopener noreferrer" }, s)) : h("li", {}, s))));
+    return { key: "sources", icon: "sources", label: `Sources (${sources.length})`, content: () => h("ol", { class: "sources" }, sources.map((s) =>
+      /^https?:\/\//.test(s) ? h("li", {}, h("a", { href: s, target: "_blank", rel: "noopener noreferrer" }, s)) : h("li", {}, s))) };
   }
 
   function decisionCard(d, opts = {}) {
@@ -337,9 +388,9 @@
     const pickedChoice = (d.choices || []).find((c) => c.id === picked);
     const name = "dc-" + d.id + (opts.suffix || "");
 
-    return h("li", { class: `card decision imp-${d.impact}${picked ? " done" : ""}` },
+    return h("li", { class: `card decision imp-${d.impact}${picked ? " done" : ""}${red ? " redacted" : ""}` },
       h("div", { class: "card-body" },
-        h("div", { class: "card-title" }, h("span", { class: "name" }, red ? "Hidden decision" : d.name)),
+        h("div", { class: "card-title" }, h("span", { class: "name" }, decisionTitle(d)), red ? revealBtn(d.id) : null),
         h("div", { class: "chips" },
           chip(IMPACT_LABEL[d.impact] || d.impact, "chip-impact imp-" + d.impact),
           d.timed ? chip("⏱ TIMED", "flag flag-must") : null,
@@ -348,23 +399,22 @@
           d.mission && opts.showMission ? chip(missionLabel(d.mission)) : null,
           !d.mission ? chip("Free roam") : null,
           PROTAGONIST_LABEL[d.protagonist] ? chip(PROTAGONIST_LABEL[d.protagonist]) : null,
-          d.verified === false ? chip("Unverified", "chip-unverified") : null,
-          red ? h("button", { type: "button", class: "reveal-btn", onclick: () => { revealed.add(d.id); render(); } }, "Reveal") : null),
+          d.verified === false ? chip("Unverified", "chip-unverified") : null),
         h("p", { class: "lead" }, h("span", { class: "muted" }, "When: "), describe(d.moment),
           d.trigger_hint && !red ? [h("br"), h("span", { class: "trigger" }, describe(d.trigger_hint))] : null),
         opts.prompt ? h("p", { class: "reason" }, opts.prompt) : null,
-        picked && !red ? h("p", { class: "picked" }, "You picked: ", h("strong", {}, pickedChoice ? pickedChoice.label : picked),
+        picked ? h("p", { class: "picked" }, "You picked: ", h("strong", {}, pickedChoice ? pickedChoice.label : picked),
           " ", h("button", { type: "button", class: "link-btn", onclick: () => setChoice(d.id, null) }, "Clear")) : null,
-        red ? null : [
-          d.hint ? layer("Hint", h("p", {}, describe(d.hint))) : null,
-          layer("The choice",
+        panels(d.id + (opts.suffix || ""), [
+          d.hint ? { key: "hint", icon: "hint", label: "Hint", content: () => h("p", {}, describe(d.hint)) } : null,
+          { key: "choice", icon: "choice", label: "The choice: record what you picked", content: () => [
             d.situation ? h("p", {}, describe(d.situation)) : null,
             h("fieldset", { class: "choices" },
-              h("legend", {}, "Record what you picked"),
+              h("legend", { class: "sr-only" }, "Record what you picked"),
               (d.choices || []).map((c) => h("label", { class: "choice" },
                 h("input", { type: "radio", name, value: c.id, checked: picked === c.id, onchange: () => setChoice(d.id, c.id) }),
-                h("span", {}, c.label))))),
-          layer("Outcomes" + (d.recommended || d.recommendation ? " & recommendation" : ""),
+                h("span", {}, c.label))))] },
+          { key: "outcomes", icon: "outcomes", label: "Outcomes" + (d.recommended || d.recommendation ? " & recommendation" : ""), content: () => [
             (d.choices || []).map((c) => h("div", { class: "outcome" + (c.id === d.recommended ? " recommended" : "") },
               h("strong", {}, c.label, c.id === d.recommended ? " ★ recommended" : ""),
               c.outcome ? h("p", {}, describe(c.outcome)) : null,
@@ -373,9 +423,9 @@
               (c.locks || []).length ? h("p", { class: "loss" }, "Locks: " + c.locks.map(describe).join(", ")) : null,
               (c.unlocks || []).length ? h("p", { class: "gain" }, "Unlocks: " + c.unlocks.map(describe).join(", ")) : null)),
             d.recommendation ? h("p", { class: "muted" }, describe(d.recommendation)) : null,
-            d.consequence_at ? h("p", { class: "muted" }, `The effect shows up at ${missionLabel(d.consequence_at)}.`) : null),
-          sourcesLayer(d.sources)
-        ]
+            d.consequence_at ? h("p", { class: "muted" }, `The effect shows up at ${missionLabel(d.consequence_at)}.`) : null] },
+          sourcesPanel(d.sources)
+        ])
       )
     );
   }
@@ -398,11 +448,13 @@
       const during = openItems.filter((i) => inMission(i) && i.opens.mission === m.id && i.tracking !== "lookout");
       const beforeStart = openItems.filter((i) => !inMission(i) && i.tracking !== "lookout" && i.closes && i.closes.mission === m.id && i.closes.when !== "complete");
       const beforeEnd = openItems.filter((i) => !inMission(i) && i.tracking !== "lookout" && i.closes && i.closes.mission === m.id && i.closes.when === "complete");
-      const decs = decisions.filter((d) => d.mission === m.id && decisionState(d) === "ahead");
       [...during, ...beforeStart, ...beforeEnd].forEach((i) => used.add(i.id));
-      return { m, during, beforeStart, beforeEnd, decs };
-    }).filter((g) => g.during.length || g.beforeStart.length || g.beforeEnd.length || g.decs.length || g.m.point_of_no_return);
+      return { m, during, beforeStart, beforeEnd };
+    });
+    const toDoCount = new Map(groups.map((g) => [g.m.id, g.during.length + g.beforeStart.length + g.beforeEnd.length]));
+    const itemGroups = groups.filter((g) => toDoCount.get(g.m.id) || g.m.point_of_no_return);
     const later = openItems.filter((i) => i.tracking !== "lookout" && !used.has(i.id)).sort(byClosing);
+    const doneItems = missables.filter((i) => state.itemsDone[i.id] && isShown(i)).sort(byClosing);
 
     const endings = chapters.filter((ch) => ch.transition && chapterReached(ch)).filter((ch) => {
       const end = chapterEnd(ch);
@@ -410,29 +462,59 @@
     });
 
     const nothingChecked = !Object.keys(state.missionsDone).length;
-    const empty = !lookouts.length && !freeDecisions.length && !groups.length && !later.length && !unrecorded.length && !endings.length;
+    const empty = !lookouts.length && !freeDecisions.length && !itemGroups.length && !later.length && !unrecorded.length && !endings.length;
 
     return [
       h("div", { class: "toolbar" },
         h("input", { type: "search", id: "search", placeholder: "Search items…", value: state.search,
           oninput: (e) => { state.search = e.target.value; save(); render(); } })),
-      nothingChecked ? h("p", { class: "notice" }, "Check off missions in the Missions tab as you finish them. This list updates to match.") : null,
+      nothingChecked ? h("p", { class: "notice" }, "Check off missions under Up next (or in the Missions tab) as you finish them. Everything below updates to match.") : null,
+      avail.length ? section("▶ Up next", "check off as you finish", "sec-upnext",
+        h("ul", { class: "upnext" }, avail.map((m) => upNextRow(m, toDoCount.get(m.id) || 0)))) : null,
       endings.map((ch) => h("div", { class: "notice notice-must" },
         h("strong", {}, `MUST DO before ${chapterLabel(ch.id)} ends: `), describe(ch.transition))),
       lookouts.length || freeDecisions.length ? section("👀 Keep an eye out", "can happen any time now", "sec-lookout",
         h("ul", { class: "cards" }, lookouts.map((i) => itemCard(i, { suffix: "-lo" })), freeDecisions.map((d) => decisionCard(d, { suffix: "-fr" })))) : null,
-      groups.length ? section("⚠️ Before your next missions", "only these close soon", "sec-next",
-        groups.map((g) => missionGroup(g))) : null,
+      itemGroups.length ? section("⚠️ Before your next missions", "only these close soon", "sec-next",
+        itemGroups.map((g) => missionGroup(g))) : null,
       unrecorded.length ? section("📝 Record your choices", "you've played these", "",
         h("ul", { class: "cards" }, unrecorded.map((d) => decisionCard(d, { showMission: true, suffix: "-un",
-          prompt: "Already played this? Open \"The choice\" and record what you picked, so the guide can update." })))) : null,
+          prompt: "Already played this? Tap the checkbox icon and record what you picked, so the guide can update." })))) : null,
       later.length ? section("Open, closes later", `${later.length}`, "sec-later",
         h("ul", { class: "cards" }, later.map((i) => itemCard(i, { suffix: "-lt" })))) : null,
-      empty && !nothingChecked ? h("p", { class: "empty" }, "Nothing open right now with these filters. 🎉") : null
+      empty && !nothingChecked ? h("p", { class: "empty" }, "Nothing open right now with these filters. 🎉") : null,
+      doneItems.length ? h("details", { class: "done-section", open: state.showDone,
+        ontoggle: (e) => { state.showDone = e.target.open; save(); } },
+        h("summary", {}, `✓ Checked off`, h("span", { class: "section-sub" }, `${doneItems.length}`)),
+        h("ul", { class: "cards" }, doneItems.map((i) => itemCard(i, { suffix: "-dn" })))) : null
     ];
   }
 
-  function missionGroup({ m, during, beforeStart, beforeEnd, decs }) {
+  // One row per mission you can play next: check it off here, and open it to see and record its decisions.
+  const openUpNext = new Set();
+  function upNextRow(m, toDo) {
+    const decs = decisions.filter((d) => d.mission === m.id && ["ahead", "made"].includes(decisionState(d)));
+    const made = decs.filter((d) => state.choices[d.id]).length;
+    const id = "un-" + m.id;
+    const head = h("div", { class: "upnext-head" },
+      h("input", { type: "checkbox", id, checked: mDone(m.id), "aria-label": "Mark done: " + m.name,
+        onchange: (e) => setMission(m.id, e.target.checked) }),
+      h("label", { for: id, class: "mission-name" }, m.name),
+      h("span", { class: "chips" },
+        m.kind === "side" ? chip("Side") : chip("Story"),
+        m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
+        PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null,
+        toDo ? chip(`${toDo} to do`, "chip-hard") : null));
+    if (!decs.length) return h("li", { class: "upnext-row" }, head);
+    return h("li", { class: "upnext-row" }, head,
+      h("details", { class: "upnext-decs", open: openUpNext.has(m.id),
+        ontoggle: (e) => { e.target.open ? openUpNext.add(m.id) : openUpNext.delete(m.id); } },
+        h("summary", {}, `${decs.length} decision${decs.length === 1 ? "" : "s"} in this mission`,
+          h("span", { class: "section-sub" }, `${made}/${decs.length} recorded`)),
+        h("ul", { class: "cards" }, decs.map((d) => decisionCard(d, { suffix: "-up" })))));
+  }
+
+  function missionGroup({ m, during, beforeStart, beforeEnd }) {
     const remaining = beforeStart.length + during.length + beforeEnd.length;
     const save1 = during.length || m.point_of_no_return;
     return h("div", { class: "group" + (m.point_of_no_return ? " is-pnr" : "") },
@@ -445,11 +527,11 @@
         h("span", { class: "group-count" }, remaining ? `${remaining} to do` : "")),
       save1 ? h("p", { class: "advice" }, "💾 Make a manual save before you start this one",
         during.length ? ": it has one-time pickups." : ".") : null,
-      m.point_of_no_return && m.pnr_note ? h("div", { class: "pad" }, layer("What changes at this point of no return", h("p", {}, describe(m.pnr_note)))) : null,
+      m.point_of_no_return && m.pnr_note ? h("div", { class: "pad" }, panels("pnr-" + m.id, [
+        { key: "pnr", icon: "warning", label: "What changes at this point of no return", content: () => h("p", {}, describe(m.pnr_note)) }])) : null,
       beforeStart.length ? [h("h3", {}, "Do before starting it"), h("ul", { class: "cards" }, beforeStart.map((i) => itemCard(i, { suffix: "-bs" })))] : null,
       during.length ? [h("h3", {}, "During the mission"), h("ul", { class: "cards" }, during.map((i) => itemCard(i, { suffix: "-du" })))] : null,
-      beforeEnd.length ? [h("h3", {}, "Do before finishing it"), h("ul", { class: "cards" }, beforeEnd.map((i) => itemCard(i, { suffix: "-be" })))] : null,
-      decs.length ? [h("h3", {}, "Decisions in this mission"), h("ul", { class: "cards" }, decs.map((d) => decisionCard(d, { suffix: "-g" })))] : null
+      beforeEnd.length ? [h("h3", {}, "Do before finishing it"), h("ul", { class: "cards" }, beforeEnd.map((i) => itemCard(i, { suffix: "-be" })))] : null
     );
   }
 
@@ -520,7 +602,7 @@
       const made = list.filter((d) => state.choices[d.id]).length;
       out.push(section(chapterLabel(ch.id), `${made}/${list.length} recorded`, "",
         h("ul", { class: "cards" }, list.map((d) => decisionCard(d, { showMission: true, suffix: "-all",
-          prompt: decisionState(d) === "unrecorded" ? "You've played this. Record what you picked." : null })))));
+          prompt: decisionState(d) === "unrecorded" ? "You've played this. Tap the checkbox icon to record what you picked." : null })))));
     });
     if (!any) out.push(h("p", { class: "empty" }, "No decisions unlocked yet."));
     return out;

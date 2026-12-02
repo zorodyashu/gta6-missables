@@ -39,9 +39,11 @@ This guide is built around **where you are**, meaning the missions you've checke
 1. **Open the site** on a phone, tablet, or second monitor: **https://zorodyashu.github.io/gta6-missables/** (or `index.html` locally).
 2. **Missions tab:** check off each mission as you finish it. Missions are grouped by chapter (collapsed), and new ones appear as their prerequisites are checked. Only missions that matter get a checkbox. The rest are listed for orientation.
 3. **To Do tab:** your main screen.
+   - **▶ Up next:** the missions you can play now. Check them off right here. Tap "N decisions in this mission" to see its decisions and record what you pick.
    - **👀 Keep an eye out:** things that can happen at any moment now, each with "if this happens… do this", and any time limit.
-   - **⚠️ Before your next missions:** a card for each mission you can play next, showing what to do before starting it, what to grab during it, its decisions, and a save reminder when it has one-time pickups or is a point of no return.
+   - **⚠️ Before your next missions:** a card for each upcoming mission that has items, showing what to do before starting it, what to grab during it, what to do before finishing it, and a save reminder when it has one-time pickups or is a point of no return.
    - **Open, closes later:** everything else that's available, soonest-closing first.
+   - **✓ Checked off:** collapsed at the bottom. Tap to see the items you've already done.
    - A **MUST DO** banner when a chapter is about to end and something resets.
 4. **Decisions tab:** every decision you've unlocked. Record what you picked, and the guide updates which items you can still get.
 5. **Missed tab:** anything whose window closed, or that a choice locked, with the reason.
@@ -58,13 +60,29 @@ This guide is built around **where you are**, meaning the missions you've checke
 
 ### Layered reveal
 
-Each card shows the name, its flags, and a spoiler-safe hint. Everything else is a separate tap: **Details** (what and how), **Timing** (which missions open and close it), **Sources**. Decisions go **When** → **Hint** → **The choice** → **Outcomes & recommendation**. Items above your spoiler level show as "Hidden" with a Reveal button, so you still know something's there.
+Each card shows the name, its flags, and a spoiler-safe hint. Everything else sits behind a row of small icons, and each icon opens one panel:
+
+| Icon | Panel |
+|------|-------|
+| ⓘ | **Details:** what it is, how to get it, where, reward |
+| 🕒 | **Timing:** which missions open and close it |
+| 🔗 | **Sources** |
+| 💡 | **Hint** (decisions) |
+| ☑ | **The choice:** record what you picked (decisions) |
+| ⑂ | **Outcomes & recommendation** (decisions) |
+| ⚠ | **What changes at this point of no return** (missions) |
+
+Above your spoiler level, a card shows a short **clue** instead of its name ("Arnold" rather than the full title), and its hint is hidden. The icons still work, so you can always record a choice. Tap **Reveal** to see the real name.
 
 | Spoiler level | Effect |
 |---------------|--------|
-| **Minimal** (default) | Hides items and decisions marked Standard or Full. Locked missions and chapters stay hidden. |
-| **Standard** | Shows Standard items and decisions |
-| **Full** | Shows everything, including missions you haven't unlocked. For a second playthrough. |
+| **Minimal** (default) | Clues instead of names for entries marked Standard or Full. Locked missions and chapters stay hidden. |
+| **Standard** | Real names for Standard entries |
+| **Full** | Real names for everything, and shows missions you haven't unlocked. For a second playthrough. |
+
+### Where progress is saved
+
+In your browser's local storage, on that device. It survives reloading the page and restarting the browser. It **isn't** shared between devices or between browsers, and clearing the browser's site data (or using a private window) wipes it.
 
 ---
 
@@ -79,7 +97,8 @@ gta6-missables/
 │   ├── js/app.js          # All logic: position, windows, flags, missed, rendering, localStorage
 │   └── img/               # Small icons only. No game screenshots.
 ├── tools/
-│   └── export-vault.ps1   # Vault → data/guide.json + guide.js, with validation
+│   ├── export-vault.ps1   # Vault → data/guide.json + guide.js, with validation
+│   └── publish.ps1        # Export, commit data/, push, and mark the vault changelog
 └── data/
     ├── guide.json         # Exported from the vault (schema v1)
     └── guide.js           # The same data as window.GUIDE_DATA, so it works from file://
@@ -124,16 +143,15 @@ If `-VaultProject` isn't given, the script uses the `GTA6_VAULT_PROJECT` environ
 
 ### Publishing
 
-GitHub Pages serves `main` from the repo root. To publish new data, export, then commit and push:
+GitHub Pages serves `main` from the repo root. To publish new data:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File tools\export-vault.ps1
-git add data
-git commit -m "Update guide data"
-git push
+powershell -ExecutionPolicy Bypass -File tools\publish.ps1 -Message "Verify Ch03 decisions"
 ```
 
-The live site updates a minute or two after the push.
+It runs the export (and stops on errors), commits only `data/`, pushes, and then marks every `pending` row in the vault's **GTA 6 Changelog** note as `✅ <date> <commit>`. The live site updates a minute or two after the push.
+
+Every data change gets a row in that changelog (added / removed / adjusted, with `pending`), so it's always clear what has been verified and what's live.
 
 ### In short
 

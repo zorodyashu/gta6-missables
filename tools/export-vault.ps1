@@ -260,7 +260,7 @@ foreach ($n in $notes) {
       [void]$missions.Add((Compress-Record $rec))
     }
     "gta-missable" {
-      $rec = [ordered]@{ id = $id; name = $name; kind = (Get-Text $fm["kind"]); tracking = (Get-Text $fm["tracking"])
+      $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); kind = (Get-Text $fm["kind"]); tracking = (Get-Text $fm["tracking"])
         severity = (Get-Text $fm["severity"]); protagonist = (Get-Text $fm["protagonist"])
         opens = (New-Point $fm "opens"); closes = (New-Point $fm "closes")
         hint = (Get-Text $fm["hint"]); trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"])
@@ -291,7 +291,7 @@ foreach ($n in $notes) {
             unlocks = (Get-IdList $row["unlocks"]); locks = (Get-IdList $row["locks"]) })))
         }
       }
-      $rec = [ordered]@{ id = $id; name = $name; mission = (Get-Id $fm["mission"]); chapter = (Get-Id $fm["chapter"])
+      $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); mission = (Get-Id $fm["mission"]); chapter = (Get-Id $fm["chapter"])
         protagonist = (Get-Text $fm["protagonist"]); moment = (Get-Text $fm["moment"]); hint = (Get-Text $fm["hint"])
         trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"]); time_limit = (Get-Text $fm["time_limit"])
         kind = (Get-Text $fm["kind"]); timed = (Get-Bool $fm["timed"]); impact = (Get-Text $fm["impact"]); affects = (Get-List $fm["affects"])
