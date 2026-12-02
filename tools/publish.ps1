@@ -38,6 +38,15 @@ if ($LASTEXITCODE) { Write-Error "Export failed. Nothing published."; exit 1 }
 # 2. Commit and push data/
 Push-Location $repo
 try {
+  # If the data changed, bump its ?v= tag in index.html so browsers don't keep a cached copy.
+  git diff --quiet -- data
+  if ($LASTEXITCODE -ne 0) {
+    $indexPath = Join-Path $repo "index.html"
+    $html = [IO.File]::ReadAllText($indexPath)
+    $html = [regex]::Replace($html, 'data/guide\.js\?v=[^"]*', ('data/guide.js?v=' + (Get-Date -Format 'yyyyMMddHHmm')))
+    [IO.File]::WriteAllText($indexPath, $html, (New-Object System.Text.UTF8Encoding $false))
+    git add index.html
+  }
   git add data
   git diff --cached --quiet
   if ($LASTEXITCODE -ne 0) {
