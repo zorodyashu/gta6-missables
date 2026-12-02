@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.tmp
+.vscode/
+
+# Local vault path for tools/export-vault.ps1
+tools/vault-path.local

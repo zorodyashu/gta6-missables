@@ -1,0 +1,408 @@
+<#
+.SYNOPSIS
+  Exports the GTA 6 guide data from the Obsidian vault into data/guide.json and data/guide.js.
+
+.DESCRIPTION
+  The vault is the source of truth (see the vault note "GTA 6 Data Spec"). This script reads every
+  chapter, mission, missable and decision note under the project's Chapters folder, checks ids and
+  references, and writes one flat schema-v1 document for the site.
+
+  Stops without writing on errors (duplicate ids, broken references) unless -Force is given.
+  Warnings (missing fields, unknown enum values) are printed but don't block.
+
+.EXAMPLE
+  powershell -ExecutionPolicy Bypass -File tools\export-vault.ps1
+.EXAMPLE
+  powershell -ExecutionPolicy Bypass -File tools\export-vault.ps1 -CheckOnly
+#>
+[CmdletBinding()]
+param(
+  [string]$VaultProject,
+  [string]$OutDir,
+  [switch]$CheckOnly,
+  [switch]$Force
+)
+
+$ErrorActionPreference = "Stop"
+$here = if ($PSScriptRoot) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
+if (-not $OutDir) { $OutDir = Join-Path (Split-Path $here -Parent) "data" }
+# Vault folder: -VaultProject, else $env:GTA6_VAULT_PROJECT, else the first line of tools\vault-path.local
+# (git-ignored, so the local path never ends up in the public repo).
+if (-not $VaultProject) { $VaultProject = $env:GTA6_VAULT_PROJECT }
+if (-not $VaultProject) {
+  $localFile = Join-Path $here "vault-path.local"
+  if (Test-Path $localFile) { $VaultProject = (Get-Content $localFile -Encoding UTF8 -TotalCount 1).Trim() }
+}
+if (-not $VaultProject) {
+  Write-Error "No vault folder. Pass -VaultProject, set GTA6_VAULT_PROJECT, or put the path in tools\vault-path.local."
+  exit 1
+}
+$script:Errors = New-Object System.Collections.ArrayList
+$script:Warnings = New-Object System.Collections.ArrayList
+function Add-Err($msg) { [void]$script:Errors.Add($msg) }
+function Add-Warn($msg) { [void]$script:Warnings.Add($msg) }
+
+# ---------------------------------------------------------------- parsing
+
+function ConvertFrom-Scalar([string]$raw) {
+  $v = $raw.Trim()
+  if ($v -eq "" -or $v -eq "null" -or $v -eq "~") { return $null }
+  if ($v.Length -ge 2 -and $v.StartsWith('"') -and $v.EndsWith('"')) {
+    return $v.Substring(1, $v.Length - 2).Replace('\"', '"').Replace('\\', '\')
+  }
+  if ($v.Length -ge 2 -and $v.StartsWith("'") -and $v.EndsWith("'")) {
+    return $v.Substring(1, $v.Length - 2).Replace("''", "'")
+  }
+  if ($v -ceq "true") { return $true }
+  if ($v -ceq "false") { return $false }
+  if ($v -match '^-?\d+$') { return [int]$v }
+  if ($v -match '^-?\d+\.\d+$') { return [double]::Parse($v, [Globalization.CultureInfo]::InvariantCulture) }
+  return $v
+}
+
+function ConvertFrom-Value([string]$raw) {
+  $v = $raw.Trim()
+  if ($v.StartsWith("[") -and $v.EndsWith("]")) {
+    $inner = $v.Substring(1, $v.Length - 2).Trim()
+    $list = New-Object System.Collections.ArrayList
+    if ($inner -ne "") {
+      foreach ($part in ($inner -split ',')) {
+        $item = ConvertFrom-Scalar $part
+        if ($null -ne $item -and "$item" -ne "") { [void]$list.Add($item) }
+      }
+    }
+    return , $list
+  }
+  return ConvertFrom-Scalar $v
+}
+
+function Remove-Code([string]$text) {
+  # Drop fenced code blocks (Dataview queries) and HTML comments.
+  $t = [regex]::Replace($text, '(?ms)^```.*?^```[ \t]*$', '')
+  $t = [regex]::Replace($t, '(?s)<!--.*?-->', '')
+  return $t.Trim()
+}
+
+function Read-Note([string]$path) {
+  $text = [IO.File]::ReadAllText($path, [Text.Encoding]::UTF8) -replace "`r`n", "`n"
+  if ($text.Length -gt 0 -and $text[0] -eq [char]0xFEFF) { $text = $text.Substring(1) }
+  $m = [regex]::Match($text, '^---\n(.*?)\n---[ \t]*(?:\n(.*))?$', 'Singleline')
+  if (-not $m.Success) { return $null }
+
+  $fm = @{}
+  $lastKey = $null
+  foreach ($line in ($m.Groups[1].Value -split "`n")) {
+    if ($line -match '^\s*$' -or $line -match '^\s*#') { continue }
+    if ($line -match '^\s*-\s*(.*)$' -and $lastKey) {
+      if (-not ($fm[$lastKey] -is [System.Collections.IList])) { $fm[$lastKey] = New-Object System.Collections.ArrayList }
+      $item = ConvertFrom-Scalar $Matches[1]
+      if ($null -ne $item) { [void]$fm[$lastKey].Add($item) }
+      continue
+    }
+    if ($line -match '^([A-Za-z_][\w-]*)\s*:\s*(.*)$') {
+      $lastKey = $Matches[1]
+      $fm[$lastKey] = ConvertFrom-Value $Matches[2]
+    }
+  }
+
+  $body = $m.Groups[2].Value
+  $sections = @{}
+  $h1 = $null
+  $current = $null
+  $buf = New-Object System.Text.StringBuilder
+  $inFence = $false
+  foreach ($line in ($body -split "`n")) {
+    if ($line -match '^```') { $inFence = -not $inFence }
+    if (-not $inFence -and $line -match '^#\s+(.+?)\s*$' -and -not $h1) { $h1 = $Matches[1]; continue }
+    if (-not $inFence -and $line -match '^##\s+(.+?)\s*$') {
+      if ($current) { $sections[$current] = Remove-Code $buf.ToString() }
+      $current = $Matches[1].ToLowerInvariant(); [void]$buf.Clear(); continue
+    }
+    if ($current) { [void]$buf.AppendLine($line) }
+  }
+  if ($current) { $sections[$current] = Remove-Code $buf.ToString() }
+
+  return @{ Path = $path; Fm = $fm; Sections = $sections; H1 = $h1 }
+}
+
+# ---------------------------------------------------------------- helpers
+
+function Get-Id($v) {
+  if ($null -eq $v) { return $null }
+  $s = "$v".Trim()
+  $s = $s -replace '^\[\[', '' -replace '\]\]$', ''
+  $s = ($s -split '\|')[0].Trim()
+  if ($s -eq "") { return $null }
+  return $s
+}
+function Get-IdList($v) {
+  $out = New-Object System.Collections.ArrayList
+  if ($null -eq $v) { return , $out }
+  $items = if ($v -is [System.Collections.IList]) { $v } else { @("$v" -split ',') }
+  foreach ($i in $items) { $id = Get-Id $i; if ($id) { [void]$out.Add($id) } }
+  return , $out
+}
+function Get-Text($v) {
+  if ($null -eq $v) { return $null }
+  $s = "$v".Trim()
+  if ($s -eq "") { return $null }
+  return $s
+}
+function Get-Section($note, [string]$name) { return Get-Text $note.Sections[$name.ToLowerInvariant()] }
+function Get-List($v) {
+  $out = New-Object System.Collections.ArrayList
+  if ($null -eq $v) { return , $out }
+  if ($v -is [System.Collections.IList]) { foreach ($i in $v) { if ("$i".Trim()) { [void]$out.Add("$i".Trim()) } } }
+  elseif ("$v".Trim()) { [void]$out.Add("$v".Trim()) }
+  return , $out
+}
+function Get-Bool($v, [bool]$default = $false) { if ($v -is [bool]) { return $v }; if ("$v" -eq "true") { return $true }; if ("$v" -eq "false") { return $false }; return $default }
+
+# Drop null / empty-string values so the JSON stays tidy (false, 0 and [] are kept).
+function Compress-Record($rec) {
+  $out = [ordered]@{}
+  foreach ($k in $rec.Keys) {
+    $v = $rec[$k]
+    if ($null -eq $v) { continue }
+    if ($v -is [string] -and $v -eq "") { continue }
+    $out[$k] = $v
+  }
+  return $out
+}
+
+function New-Point($fm, [string]$prefix) {
+  $p = [ordered]@{
+    mission = Get-Id $fm["${prefix}_mission"]
+    when    = Get-Text $fm["${prefix}_when"]
+    chapter = Get-Id $fm["${prefix}_chapter"]
+    note    = Get-Text $fm["${prefix}_note"]
+  }
+  if ($p.mission -and -not $p.when) { $p.when = "start" }
+  return Compress-Record $p
+}
+
+$Enums = @{
+  spoiler     = @("minimal", "standard", "full")
+  missionKind = @("story", "side", "other")
+  protagonist = @("any", "jason", "lucia", "each")
+  replayable  = @("yes", "no", "unknown")
+  itemKind    = @("weapon", "vehicle", "clothing", "side-mission", "character", "collectible", "property", "purchase", "upgrade", "activity", "random-event", "trophy", "world-state", "economy", "other")
+  tracking    = @("checklist", "lookout")
+  severity    = @("permanent", "hard", "soft")
+  trigger     = @("phone-call", "text", "invitation", "encounter", "world-event", "pickup", "other")
+  completion  = @("trophy", "100-percent", "none", "unknown")
+  when        = @("start", "complete")
+  decisionKind = @("dialogue", "action", "approach", "crew", "target", "other")
+  impact      = @("none", "cosmetic", "minor", "major", "critical")
+  affects     = @("story", "ending", "character", "relationship", "money", "missables", "world", "trophies", "gameplay", "nothing")
+  reversible  = @("no", "replay", "reload", "unknown")
+}
+function Test-Enum($rec, [string]$field, [string]$enum, [string]$where) {
+  $v = $rec[$field]
+  if ($null -eq $v) { return }
+  $vals = if ($v -is [System.Collections.IList]) { $v } else { @($v) }
+  foreach ($x in $vals) { if ($Enums[$enum] -notcontains "$x") { Add-Warn "$where`: $field '$x' isn't a known value ($($Enums[$enum] -join ', '))" } }
+}
+function Test-Required($rec, [string[]]$fields, [string]$where) {
+  foreach ($f in $fields) {
+    $v = $rec[$f]
+    if ($null -eq $v -or ($v -is [string] -and $v -eq "")) { Add-Warn "$where`: missing $f" }
+  }
+}
+
+# ---------------------------------------------------------------- read the vault
+
+$chaptersDir = Join-Path $VaultProject "Chapters"
+if (-not (Test-Path $chaptersDir)) { throw "Chapters folder not found: $chaptersDir" }
+
+$notes = Get-ChildItem -Path $chaptersDir -Recurse -Filter *.md | ForEach-Object { Read-Note $_.FullName } | Where-Object { $_ }
+
+$chapters = New-Object System.Collections.ArrayList
+$missions = New-Object System.Collections.ArrayList
+$missables = New-Object System.Collections.ArrayList
+$decisions = New-Object System.Collections.ArrayList
+$where = @{}   # id -> file, for messages
+$allIds = @{}
+
+foreach ($n in $notes) {
+  $fm = $n.Fm
+  $type = "$($fm['type'])"
+  if ($type -notin @("gta-chapter", "gta-mission", "gta-missable", "gta-decision")) { continue }
+  if (Get-Bool $fm["retired"]) { continue }
+  $id = Get-Id $fm["id"]
+  $file = [IO.Path]::GetFileNameWithoutExtension($n.Path)
+  $rel = $n.Path.Substring($VaultProject.Length).TrimStart('\')
+  if (-not $id -or $id -cmatch 'NN|-$') { Add-Err "$rel`: id is missing or still a template placeholder"; continue }
+  if ($allIds.ContainsKey($id)) { Add-Err "Duplicate id '$id' in $rel and $($where[$id])"; continue }
+  $allIds[$id] = $type; $where[$id] = $rel
+  if ($type -ne "gta-chapter" -and $file -ne $id) { Add-Warn "$rel`: file name doesn't match id '$id'" }
+
+  $name = Get-Text $fm["name"]; if (-not $name) { $name = Get-Text $n.H1 }
+  $common = [ordered]@{ spoiler = (Get-Text $fm["spoiler"]); verified = (Get-Bool $fm["verified"]); sources = (Get-List $fm["sources"]) }
+  $notes_ = Get-Section $n "Notes"
+
+  switch ($type) {
+    "gta-chapter" {
+      $rec = [ordered]@{ id = $id; name = $name; order = $fm["order"]
+        summary = (Get-Section $n "Summary"); intro = (Get-Section $n "Intro"); transition = (Get-Section $n "Transition"); notes = $notes_ }
+      foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
+      [void]$chapters.Add((Compress-Record $rec))
+    }
+    "gta-mission" {
+      $rec = [ordered]@{ id = $id; name = $name; chapter = (Get-Id $fm["chapter"]); order = $fm["order"]
+        kind = (Get-Text $fm["kind"]); requires = (Get-IdList $fm["requires"]); protagonist = (Get-Text $fm["protagonist"])
+        point_of_no_return = (Get-Bool $fm["point_of_no_return"]); pnr_note = (Get-Section $n "Point of No Return")
+        replayable = (Get-Text $fm["replayable"]); summary = (Get-Section $n "Summary"); notes = $notes_ }
+      $op = New-Point $fm "opens"; $cl = New-Point $fm "closes"
+      if ($op.Count) { $rec.opens = $op }
+      if ($cl.Count) { $rec.closes = $cl }
+      foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
+      [void]$missions.Add((Compress-Record $rec))
+    }
+    "gta-missable" {
+      $rec = [ordered]@{ id = $id; name = $name; kind = (Get-Text $fm["kind"]); tracking = (Get-Text $fm["tracking"])
+        severity = (Get-Text $fm["severity"]); protagonist = (Get-Text $fm["protagonist"])
+        opens = (New-Point $fm "opens"); closes = (New-Point $fm "closes")
+        hint = (Get-Text $fm["hint"]); trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"])
+        response = (Get-Text $fm["response"]); time_limit = (Get-Text $fm["time_limit"]); completion = (Get-Text $fm["completion"])
+        location = (Get-Text $fm["location"]); requires = (Get-IdList $fm["requires"]); reward = (Get-Text $fm["reward"])
+        what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
+      foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
+      [void]$missables.Add((Compress-Record $rec))
+    }
+    "gta-decision" {
+      $choices = New-Object System.Collections.ArrayList
+      $table = $n.Sections["choices"]
+      if ($table) {
+        $headers = $null
+        foreach ($line in ($table -split "`n")) {
+          $t = $line.Trim()
+          if (-not $t.StartsWith("|")) { continue }
+          $cells = @($t.Trim('|').Split('|') | ForEach-Object { $_.Trim() })
+          if (-not $headers) { $headers = @($cells | ForEach-Object { $_.ToLowerInvariant() }); continue }
+          if ($cells[0] -match '^:?-{3,}') { continue }
+          $row = @{}
+          for ($i = 0; $i -lt $headers.Count; $i++) { $row[$headers[$i]] = if ($i -lt $cells.Count) { $cells[$i] } else { "" } }
+          $cid = Get-Id $row["id"]
+          if (-not $cid -or $cid -match '^d-\.' ) { continue }
+          [void]$choices.Add((Compress-Record ([ordered]@{
+            id = $cid; label = (Get-Text $row["label"]); outcome = (Get-Text $row["outcome"])
+            gains = (Get-Text $row["gains"]); loses = (Get-Text $row["loses"])
+            unlocks = (Get-IdList $row["unlocks"]); locks = (Get-IdList $row["locks"]) })))
+        }
+      }
+      $rec = [ordered]@{ id = $id; name = $name; mission = (Get-Id $fm["mission"]); chapter = (Get-Id $fm["chapter"])
+        protagonist = (Get-Text $fm["protagonist"]); moment = (Get-Text $fm["moment"]); hint = (Get-Text $fm["hint"])
+        trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"]); time_limit = (Get-Text $fm["time_limit"])
+        kind = (Get-Text $fm["kind"]); timed = (Get-Bool $fm["timed"]); impact = (Get-Text $fm["impact"]); affects = (Get-List $fm["affects"])
+        consequence_at = (Get-Id $fm["consequence_at"]); reversible = (Get-Text $fm["reversible"])
+        situation = (Get-Section $n "Situation"); choices = $choices; recommended = (Get-Id $fm["recommended"])
+        recommendation = (Get-Section $n "Recommendation"); notes = $notes_ }
+      foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
+      [void]$decisions.Add((Compress-Record $rec))
+    }
+  }
+}
+
+# ---------------------------------------------------------------- validate
+
+$chapterIds = @{}; foreach ($c in $chapters) { $chapterIds[$c.id] = $c }
+$missionIds = @{}; foreach ($m in $missions) { $missionIds[$m.id] = $m }
+$itemIds = @{}; foreach ($i in $missables) { $itemIds[$i.id] = $i }
+
+foreach ($c in $chapters) {
+  $w = "chapter $($c.id)"
+  Test-Required $c @("name", "order", "spoiler") $w
+  Test-Enum $c "spoiler" "spoiler" $w
+}
+
+foreach ($m in $missions) {
+  $w = "mission $($m.id)"
+  Test-Required $m @("name", "chapter", "order", "kind", "protagonist", "spoiler") $w
+  Test-Enum $m "kind" "missionKind" $w; Test-Enum $m "protagonist" "protagonist" $w
+  Test-Enum $m "replayable" "replayable" $w; Test-Enum $m "spoiler" "spoiler" $w
+  if ($m.chapter -and -not $chapterIds.ContainsKey($m.chapter)) { Add-Err "$w`: chapter '$($m.chapter)' doesn't exist" }
+  foreach ($r in $m.requires) { if (-not $missionIds.ContainsKey($r)) { Add-Err "$w`: requires unknown mission '$r'" } }
+  if ($m.sources.Count -eq 0) { Add-Warn "$w`: no sources" }
+}
+
+function Resolve-Point($p, [string]$w, [string]$label) {
+  if (-not $p -or -not $p.Contains("mission")) { if ($p -and $p.Contains("chapter") -and -not $chapterIds.ContainsKey($p.chapter)) { Add-Err "$w`: $label chapter '$($p.chapter)' doesn't exist" }; return }
+  $mid = $p.mission
+  if (-not $missionIds.ContainsKey($mid)) { Add-Err "$w`: $label mission '$mid' doesn't exist"; return }
+  $real = $missionIds[$mid].chapter
+  if ($p.Contains("chapter") -and $p.chapter -ne $real) { Add-Warn "$w`: $label chapter '$($p.chapter)' doesn't match $mid's chapter '$real' (using '$real')" }
+  $p.chapter = $real
+  Test-Enum $p "when" "when" "$w ($label)"
+}
+
+foreach ($i in $missables) {
+  $w = "missable $($i.id)"
+  Test-Required $i @("name", "kind", "tracking", "severity", "protagonist", "what", "how", "spoiler") $w
+  Test-Enum $i "kind" "itemKind" $w; Test-Enum $i "tracking" "tracking" $w; Test-Enum $i "severity" "severity" $w
+  Test-Enum $i "protagonist" "protagonist" $w; Test-Enum $i "trigger" "trigger" $w; Test-Enum $i "completion" "completion" $w
+  Test-Enum $i "spoiler" "spoiler" $w
+  Resolve-Point $i.opens $w "opens"
+  Resolve-Point $i.closes $w "closes"
+  foreach ($r in $i.requires) { if (-not $itemIds.ContainsKey($r)) { Add-Err "$w`: requires unknown missable '$r'" } }
+  if ($i.tracking -eq "lookout" -and -not $i.response) { Add-Warn "$w`: lookout without a response" }
+  if ($i.sources.Count -eq 0) { Add-Warn "$w`: no sources" }
+}
+
+foreach ($d in $decisions) {
+  $w = "decision $($d.id)"
+  Test-Required $d @("name", "chapter", "protagonist", "moment", "kind", "impact", "reversible", "situation", "spoiler") $w
+  Test-Enum $d "kind" "decisionKind" $w; Test-Enum $d "impact" "impact" $w; Test-Enum $d "affects" "affects" $w
+  Test-Enum $d "reversible" "reversible" $w; Test-Enum $d "protagonist" "protagonist" $w; Test-Enum $d "trigger" "trigger" $w
+  Test-Enum $d "spoiler" "spoiler" $w
+  if ($d.mission) {
+    if (-not $missionIds.ContainsKey($d.mission)) { Add-Err "$w`: mission '$($d.mission)' doesn't exist" }
+    elseif ($d.chapter -ne $missionIds[$d.mission].chapter) { Add-Warn "$w`: chapter doesn't match its mission's chapter (using the mission's)"; $d.chapter = $missionIds[$d.mission].chapter }
+  }
+  if ($d.chapter -and -not $chapterIds.ContainsKey($d.chapter)) { Add-Err "$w`: chapter '$($d.chapter)' doesn't exist" }
+  if ($d.consequence_at -and -not $missionIds.ContainsKey($d.consequence_at)) { Add-Err "$w`: consequence_at mission '$($d.consequence_at)' doesn't exist" }
+  if ($d.choices.Count -lt 2) { Add-Warn "$w`: fewer than two choices" }
+  $choiceIds = @($d.choices | ForEach-Object { $_.id })
+  foreach ($c in $d.choices) {
+    if (-not $c.id.StartsWith("$($d.id).")) { Add-Warn "$w`: choice id '$($c.id)' should start with '$($d.id).'" }
+    foreach ($x in @($c.unlocks) + @($c.locks)) { if ($x -and -not $itemIds.ContainsKey($x)) { Add-Err "$w`: choice $($c.id) points at unknown missable '$x'" } }
+  }
+  if ($d.recommended -and $choiceIds -notcontains $d.recommended) { Add-Err "$w`: recommended '$($d.recommended)' isn't one of its choices" }
+  if ($d.sources.Count -eq 0) { Add-Warn "$w`: no sources" }
+}
+
+# ---------------------------------------------------------------- report + write
+
+$chapters = @($chapters | Sort-Object { [int]$_.order })
+$chOrder = @{}; foreach ($c in $chapters) { $chOrder[$c.id] = [int]$c.order }
+$missions = @($missions | Sort-Object { $chOrder[$_.chapter] }, { [int]$_.order })
+$missables = @($missables | Sort-Object { $_.id })
+$decisions = @($decisions | Sort-Object { $_.id })
+
+Write-Host ("Read {0} chapters, {1} missions, {2} missables, {3} decisions" -f $chapters.Count, $missions.Count, $missables.Count, $decisions.Count)
+Write-Host ("  verified: {0}/{1} missables, {2}/{3} decisions" -f @($missables | Where-Object { $_.verified }).Count, $missables.Count, @($decisions | Where-Object { $_.verified }).Count, $decisions.Count)
+if ($script:Warnings.Count) { Write-Host "`nWarnings ($($script:Warnings.Count)):" -ForegroundColor Yellow; $script:Warnings | ForEach-Object { Write-Host "  - $_" -ForegroundColor Yellow } }
+if ($script:Errors.Count) { Write-Host "`nErrors ($($script:Errors.Count)):" -ForegroundColor Red; $script:Errors | ForEach-Object { Write-Host "  - $_" -ForegroundColor Red } }
+
+if ($CheckOnly) { Write-Host "`nCheck only. Nothing written."; exit ([int]($script:Errors.Count -gt 0)) }
+if ($script:Errors.Count -and -not $Force) { Write-Host "`nNot written: fix the errors above, or rerun with -Force." -ForegroundColor Red; exit 1 }
+
+$doc = [ordered]@{
+  schema_version = 1
+  generated      = (Get-Date).ToString("yyyy-MM-ddTHH:mm:ss")
+  chapters       = $chapters
+  missions       = $missions
+  missables      = $missables
+  decisions      = $decisions
+}
+$json = ConvertTo-Json -InputObject $doc -Depth 12
+# PowerShell 5.1 escapes some characters as \u00XX; that's valid JSON, so leave it.
+
+if (-not (Test-Path $OutDir)) { New-Item -ItemType Directory -Path $OutDir | Out-Null }
+$utf8 = New-Object System.Text.UTF8Encoding($false)
+[IO.File]::WriteAllText((Join-Path $OutDir "guide.json"), $json, $utf8)
+$js = "// GENERATED by tools/export-vault.ps1 from the Obsidian vault. Don't edit by hand.`n" +
+      "// Schema v1, see the vault note `"GTA 6 Data Spec`".`n" +
+      "window.GUIDE_DATA = $json;`n"
+[IO.File]::WriteAllText((Join-Path $OutDir "guide.js"), $js, $utf8)
+Write-Host "`nWrote $(Join-Path $OutDir 'guide.json') and guide.js" -ForegroundColor Green

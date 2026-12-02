@@ -1,0 +1,600 @@
+/* GTA 6 Missables Guide: reads window.GUIDE_DATA (schema v1, see the vault note "GTA 6 Data Spec").
+ * The player's position is the set of missions they've checked, not a chapter. Everything else is
+ * worked out from that: what's open, what closes next, what to watch for, and what was missed.
+ * No build step and no fetch(), so it works from file:// and from GitHub Pages.
+ */
+(() => {
+  "use strict";
+
+  const STORE_KEY = "gta6-missables:v2";
+  const D = window.GUIDE_DATA || { chapters: [], missions: [], missables: [], decisions: [] };
+
+  const SPOILER_RANK = { minimal: 0, standard: 1, full: 2 };
+  const KIND_LABEL = {
+    weapon: "Weapon", vehicle: "Vehicle", clothing: "Clothing", "side-mission": "Side mission",
+    character: "Character", collectible: "Collectible", property: "Property", purchase: "Purchase",
+    upgrade: "Upgrade", activity: "Activity", "random-event": "Random event", trophy: "Trophy",
+    "world-state": "World state", economy: "Money", other: "Other"
+  };
+  const IMPACT_LABEL = { none: "No lasting effect", cosmetic: "Cosmetic", minor: "Minor", major: "Major", critical: "Critical" };
+  const COMPLETION_LABEL = { trophy: "🏆 Trophy", "100-percent": "100%" };
+  const PROTAGONIST_LABEL = { jason: "Jason", lucia: "Lucia", each: "As each" };
+  const TABS = [["todo", "To Do"], ["missions", "Missions"], ["decisions", "Decisions"], ["missed", "Missed"]];
+
+  // ---------- Index the data ----------
+  const live = (arr) => (arr || []).filter((x) => !x.retired);
+  const chapters = live(D.chapters).sort((a, b) => a.order - b.order);
+  const chapterById = new Map(chapters.map((c) => [c.id, c]));
+  const chOrder = (id) => (chapterById.get(id) || { order: 999 }).order;
+  const missions = live(D.missions).sort((a, b) => chOrder(a.chapter) - chOrder(b.chapter) || a.order - b.order);
+  const missionById = new Map(missions.map((m) => [m.id, m]));
+  const missables = live(D.missables);
+  const itemById = new Map(missables.map((i) => [i.id, i]));
+  const decisions = live(D.decisions);
+  const decisionById = new Map(decisions.map((d) => [d.id, d]));
+  const posOf = (m) => (m ? chOrder(m.chapter) * 10000 + (m.order || 0) : Infinity);
+
+  // Choice effects, stored on choices; the reverse links are worked out here.
+  const unlockedBy = new Map(); // missable id -> { d, c }
+  const lockedBy = new Map(); // missable id -> [{ d, c }]
+  decisions.forEach((d) => (d.choices || []).forEach((c) => {
+    (c.unlocks || []).forEach((id) => unlockedBy.set(id, { d, c }));
+    (c.locks || []).forEach((id) => { if (!lockedBy.has(id)) lockedBy.set(id, []); lockedBy.get(id).push({ d, c }); });
+  }));
+
+  // Tracked missions: something opens or closes there, it has a decision, or it's a point of no return.
+  const referenced = new Set();
+  missables.forEach((i) => [i.opens, i.closes].forEach((p) => p && p.mission && referenced.add(p.mission)));
+  decisions.forEach((d) => d.mission && referenced.add(d.mission));
+  missions.forEach((m) => m.point_of_no_return && referenced.add(m.id));
+  const isTracked = (m) => referenced.has(m.id);
+
+  // Effective prerequisites: untracked missions are skipped over (their own prerequisites stand in).
+  const effReqCache = new Map();
+  function effReq(m) {
+    if (effReqCache.has(m.id)) return effReqCache.get(m.id);
+    effReqCache.set(m.id, []); // guards against cycles in bad data
+    const out = new Set();
+    for (const rid of m.requires || []) {
+      const r = missionById.get(rid);
+      if (!r) continue;
+      if (isTracked(r)) out.add(r.id); else effReq(r).forEach((x) => out.add(x));
+    }
+    const arr = [...out];
+    effReqCache.set(m.id, arr);
+    return arr;
+  }
+  function ancestors(id, acc = new Set()) {
+    const m = missionById.get(id);
+    (m && m.requires || []).forEach((r) => { if (!acc.has(r)) { acc.add(r); ancestors(r, acc); } });
+    return acc;
+  }
+
+  // ---------- State ----------
+  const defaults = {
+    missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {},
+    tab: "todo", spoiler: "minimal", showSoft: false, showUnverified: false, kind: "all", search: ""
+  };
+  let state = load();
+  const revealed = new Set(); // ids revealed this session only
+
+  function load() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
+      const out = { ...defaults, ...s };
+      ["missionsDone", "itemsDone", "choices", "openChapters"].forEach((k) => { out[k] = { ...(s[k] || {}) }; });
+      return out;
+    } catch (e) {
+      return { ...defaults, missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {} };
+    }
+  }
+  function save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* storage blocked */ }
+  }
+
+  // ---------- DOM helper ----------
+  function h(tag, attrs, ...children) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === "class") el.className = v;
+      else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? "" : v);
+    }
+    for (const c of children.flat(Infinity)) {
+      if (c == null || c === false) continue;
+      el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+    }
+    return el;
+  }
+  const chip = (text, cls) => h("span", { class: "chip " + (cls || "") }, text);
+  const layer = (label, ...content) => h("details", { class: "layer" }, h("summary", {}, label), ...content);
+
+  // ---------- Position rules ----------
+  let doneAnc = new Set(); // missions implied done because a later mission is checked (recomputed each render)
+  const mDone = (id) => !!state.missionsDone[id];
+
+  function chapterEnd(ch) {
+    const ms = missions.filter((m) => m.chapter === ch.id);
+    const pnrs = ms.filter((m) => m.point_of_no_return);
+    return pnrs[pnrs.length - 1] || [...ms].reverse().find((m) => m.kind === "story") || ms[ms.length - 1];
+  }
+  function chapterReached(ch) {
+    const idx = chapters.indexOf(ch);
+    if (idx <= 0) return true;
+    if (missions.some((m) => m.chapter === ch.id && mDone(m.id))) return true;
+    const end = chapterEnd(chapters[idx - 1]);
+    return end ? mDone(end.id) : false;
+  }
+  function missionAvailable(m) {
+    if (mDone(m.id) || doneAnc.has(m.id)) return false;
+    const ch = chapterById.get(m.chapter);
+    if (ch && !chapterReached(ch)) return false;
+    return effReq(m).every(mDone);
+  }
+  const missionVisible = (m) => mDone(m.id) || doneAnc.has(m.id) || missionAvailable(m) || state.spoiler === "full";
+  const chapterVisible = (ch) => chapterReached(ch) || state.spoiler === "full";
+
+  function missionLabel(id) {
+    const m = missionById.get(id);
+    if (!m) return id;
+    return missionVisible(m) ? m.name : "a later mission";
+  }
+  function chapterLabel(id) {
+    const ch = chapterById.get(id);
+    if (!ch) return id;
+    return chapterVisible(ch) ? ch.name : `Chapter ${ch.order}`;
+  }
+  // Swap any ids in free text for readable (and spoiler-safe) names.
+  function describe(text) {
+    return String(text || "").replace(/\b(?:ms|m|d)-[a-z0-9]+(?:-[a-z0-9]+)*(?:\.[a-z])?/g, (id) => {
+      if (missionById.has(id)) return missionLabel(id);
+      if (itemById.has(id)) return isRedacted(itemById.get(id)) ? "a hidden item" : itemById.get(id).name;
+      if (decisionById.has(id)) return decisionById.get(id).name;
+      return id;
+    });
+  }
+
+  // ---------- Missable rules ----------
+  function opened(item) {
+    const p = item.opens || {};
+    if (p.mission) {
+      const m = missionById.get(p.mission);
+      if (!m) return false;
+      const done = mDone(m.id) || doneAnc.has(m.id);
+      return p.when === "start" ? done || missionAvailable(m) : done;
+    }
+    if (p.chapter) { const ch = chapterById.get(p.chapter); return ch ? chapterReached(ch) : false; }
+    return true;
+  }
+  function closed(item) {
+    const p = item.closes || {};
+    if (p.mission) return mDone(p.mission) || doneAnc.has(p.mission);
+    if (p.chapter) {
+      const idx = chapters.findIndex((c) => c.id === p.chapter);
+      return idx >= 0 && chapters[idx + 1] ? chapterReached(chapters[idx + 1]) : false;
+    }
+    return false;
+  }
+  const expires = (item) => item.severity !== "soft" && !!(item.closes && (item.closes.mission || item.closes.chapter));
+  const inMission = (item) => item.opens && item.closes && item.opens.mission && item.opens.mission === item.closes.mission;
+
+  // { s: open | upcoming | done | missed | waiting, reason }
+  function status(item) {
+    if (state.itemsDone[item.id]) return { s: "done" };
+    const lock = (lockedBy.get(item.id) || []).find(({ d, c }) => state.choices[d.id] === c.id);
+    if (lock) return { s: "missed", reason: `Your choice in "${lock.d.name}" (${lock.c.label}) locked it.` };
+    const gate = unlockedBy.get(item.id);
+    if (gate && state.choices[gate.d.id] && state.choices[gate.d.id] !== gate.c.id) {
+      return { s: "missed", reason: `Only unlocked by picking "${gate.c.label}" in "${gate.d.name}".` };
+    }
+    if (closed(item)) {
+      const p = item.closes;
+      const reason = p.mission
+        ? `Closed when you ${p.when === "complete" ? "finished" : "started"} ${missionLabel(p.mission)}.`
+        : `Closed at the end of ${chapterLabel(p.chapter)}.`;
+      return { s: "missed", reason };
+    }
+    if (gate && !state.choices[gate.d.id]) return { s: "waiting" };
+    return opened(item) ? { s: "open" } : { s: "upcoming" };
+  }
+
+  const isRedacted = (x) => (SPOILER_RANK[x.spoiler] || 0) > SPOILER_RANK[state.spoiler] && !revealed.has(x.id);
+  function passesBaseFilters(item) {
+    if (item.severity === "soft" && !state.showSoft) return false;
+    if (item.verified === false && !state.showUnverified) return false;
+    return true;
+  }
+  function isShown(item) {
+    if (!passesBaseFilters(item)) return false;
+    if (state.kind !== "all" && item.kind !== state.kind) return false;
+    const q = state.search.trim().toLowerCase();
+    if (!q) return true;
+    const text = isRedacted(item) ? "" : [item.name, item.hint, item.trigger_hint, item.what].join(" ");
+    return text.toLowerCase().includes(q);
+  }
+  function closingPos(item) {
+    const p = item.closes || {};
+    if (p.mission && missionById.has(p.mission)) return posOf(missionById.get(p.mission)) + (p.when === "complete" ? 0.5 : 0);
+    if (p.chapter) return chOrder(p.chapter) * 10000 + 9999;
+    return Infinity;
+  }
+  const byClosing = (a, b) => closingPos(a) - closingPos(b);
+
+  // ---------- Decision rules ----------
+  function decisionState(d) {
+    if (d.verified === false && !state.showUnverified) return "hidden";
+    if (state.choices[d.id]) return "made";
+    if (d.mission) {
+      const m = missionById.get(d.mission);
+      if (!m) return "hidden";
+      if (mDone(m.id) || doneAnc.has(m.id)) return "unrecorded";
+      return missionAvailable(m) ? "ahead" : (missionVisible(m) ? "later" : "hidden");
+    }
+    const ch = chapterById.get(d.chapter);
+    return ch && chapterReached(ch) ? "ahead" : "hidden";
+  }
+
+  // ---------- Actions ----------
+  function setMission(id, done) {
+    if (done) {
+      state.missionsDone[id] = true;
+      ancestors(id).forEach((a) => { const m = missionById.get(a); if (m && isTracked(m)) state.missionsDone[a] = true; });
+    } else {
+      delete state.missionsDone[id];
+    }
+    save(); render();
+  }
+  function setItem(id, done) {
+    if (done) state.itemsDone[id] = true; else delete state.itemsDone[id];
+    save(); render();
+  }
+  function setChoice(decisionId, choiceId) {
+    if (choiceId) state.choices[decisionId] = choiceId; else delete state.choices[decisionId];
+    save(); render();
+  }
+
+  // ---------- Cards ----------
+  function itemCard(item, opts = {}) {
+    const done = !!state.itemsDone[item.id];
+    const red = isRedacted(item);
+    const st = opts.status || status(item);
+    const checkId = "it-" + item.id + (opts.suffix || "");
+
+    const flags = [
+      item.tracking === "lookout" ? chip("LOOK OUT", "flag flag-lookout") : null,
+      expires(item) ? chip("MUST DO", "flag flag-must") : null,
+      !expires(item) && item.tracking !== "lookout" ? chip("NOTE", "flag flag-note") : null,
+      item.time_limit && !red ? chip("⏱ " + item.time_limit, "chip-time") : null,
+      COMPLETION_LABEL[item.completion] ? chip(COMPLETION_LABEL[item.completion], "chip-completion") : null,
+      item.severity === "hard" ? chip("Hard to get later", "chip-hard") : null,
+      inMission(item) ? chip("During a mission", "") : null,
+      chip(KIND_LABEL[item.kind] || item.kind),
+      PROTAGONIST_LABEL[item.protagonist] ? chip(PROTAGONIST_LABEL[item.protagonist]) : null,
+      item.verified === false ? chip("Unverified", "chip-unverified") : null,
+      red ? h("button", { type: "button", class: "reveal-btn", onclick: () => { revealed.add(item.id); render(); } }, "Reveal") : null
+    ];
+
+    let lead = null;
+    if (red) lead = h("p", { class: "lead muted" }, "Hidden at your spoiler level. Tap Reveal, or raise it in Settings.");
+    else if (item.tracking === "lookout" && (item.trigger_hint || item.response)) {
+      lead = h("p", { class: "lead" }, item.trigger_hint ? h("span", { class: "trigger" }, describe(item.trigger_hint) + " ") : null,
+        item.response ? h("strong", {}, describe(item.response)) : null);
+    } else if (item.hint) lead = h("p", { class: "lead" }, describe(item.hint));
+
+    const requires = (item.requires || []).map((id) => itemById.get(id)).filter(Boolean);
+    const sev = ["permanent", "hard"].includes(item.severity) ? "sev-" + item.severity : "sev-soft";
+
+    return h("li", { class: `card item ${sev}${done ? " done" : ""}${red ? " redacted" : ""}` },
+      h("label", { class: "check", for: checkId },
+        h("input", { type: "checkbox", id: checkId, checked: done, "aria-label": red ? "Mark hidden item done" : "Mark done: " + item.name,
+          onchange: (e) => setItem(item.id, e.target.checked) })),
+      h("div", { class: "card-body" },
+        h("div", { class: "card-title" }, h("span", { class: "name" }, red ? "Hidden item" : item.name)),
+        h("div", { class: "chips" }, flags),
+        opts.reason || (st.s === "missed" && st.reason) ? h("p", { class: "reason" }, opts.reason || st.reason) : null,
+        lead,
+        red ? null : [
+          layer("Details",
+            item.what ? h("p", {}, describe(item.what)) : null,
+            item.how ? h("p", {}, h("strong", {}, "How: "), describe(item.how)) : null,
+            h("dl", {},
+              item.location ? [h("dt", {}, "Where"), h("dd", {}, describe(item.location))] : null,
+              requires.length ? [h("dt", {}, "Needs first"), h("dd", {}, requires.map((r) => r.name).join(", "))] : null,
+              item.reward ? [h("dt", {}, "Reward"), h("dd", {}, describe(item.reward))] : null,
+              item.notes ? [h("dt", {}, "Notes"), h("dd", {}, describe(item.notes))] : null)),
+          layer("Timing",
+            h("dl", {},
+              h("dt", {}, "Opens"), h("dd", {}, pointText(item.opens, "open")),
+              h("dt", {}, "Closes"), h("dd", {}, pointText(item.closes, "close")),
+              unlockedBy.has(item.id) ? [h("dt", {}, "Needs"), h("dd", {}, `Choice "${unlockedBy.get(item.id).c.label}" in "${unlockedBy.get(item.id).d.name}"`)] : null)),
+          sourcesLayer(item.sources)
+        ]
+      )
+    );
+  }
+
+  function pointText(p, kind) {
+    p = p || {};
+    const note = p.note ? ` (${describe(p.note)})` : "";
+    if (p.mission) {
+      const verb = p.when === "complete" ? (kind === "open" ? "After you finish" : "When you finish") : "When you start";
+      return `${verb} ${missionLabel(p.mission)}${note}`;
+    }
+    if (p.chapter) return (kind === "open" ? `During ${chapterLabel(p.chapter)}` : `By the end of ${chapterLabel(p.chapter)}`) + note;
+    return (kind === "open" ? "From the start" : "Never closes") + note;
+  }
+
+  function sourcesLayer(sources) {
+    if (!sources || !sources.length) return null;
+    return layer("Sources", h("ol", { class: "sources" }, sources.map((s) =>
+      /^https?:\/\//.test(s) ? h("li", {}, h("a", { href: s, target: "_blank", rel: "noopener noreferrer" }, s)) : h("li", {}, s))));
+  }
+
+  function decisionCard(d, opts = {}) {
+    const red = isRedacted(d);
+    const picked = state.choices[d.id];
+    const pickedChoice = (d.choices || []).find((c) => c.id === picked);
+    const name = "dc-" + d.id + (opts.suffix || "");
+
+    return h("li", { class: `card decision imp-${d.impact}${picked ? " done" : ""}` },
+      h("div", { class: "card-body" },
+        h("div", { class: "card-title" }, h("span", { class: "name" }, red ? "Hidden decision" : d.name)),
+        h("div", { class: "chips" },
+          chip(IMPACT_LABEL[d.impact] || d.impact, "chip-impact imp-" + d.impact),
+          d.timed ? chip("⏱ TIMED", "flag flag-must") : null,
+          d.reversible === "no" ? chip("Can't undo", "chip-hard") : null,
+          d.time_limit && !red ? chip("⏱ " + d.time_limit, "chip-time") : null,
+          d.mission && opts.showMission ? chip(missionLabel(d.mission)) : null,
+          !d.mission ? chip("Free roam") : null,
+          PROTAGONIST_LABEL[d.protagonist] ? chip(PROTAGONIST_LABEL[d.protagonist]) : null,
+          d.verified === false ? chip("Unverified", "chip-unverified") : null,
+          red ? h("button", { type: "button", class: "reveal-btn", onclick: () => { revealed.add(d.id); render(); } }, "Reveal") : null),
+        h("p", { class: "lead" }, h("span", { class: "muted" }, "When: "), describe(d.moment),
+          d.trigger_hint && !red ? [h("br"), h("span", { class: "trigger" }, describe(d.trigger_hint))] : null),
+        opts.prompt ? h("p", { class: "reason" }, opts.prompt) : null,
+        picked && !red ? h("p", { class: "picked" }, "You picked: ", h("strong", {}, pickedChoice ? pickedChoice.label : picked),
+          " ", h("button", { type: "button", class: "link-btn", onclick: () => setChoice(d.id, null) }, "Clear")) : null,
+        red ? null : [
+          d.hint ? layer("Hint", h("p", {}, describe(d.hint))) : null,
+          layer("The choice",
+            d.situation ? h("p", {}, describe(d.situation)) : null,
+            h("fieldset", { class: "choices" },
+              h("legend", {}, "Record what you picked"),
+              (d.choices || []).map((c) => h("label", { class: "choice" },
+                h("input", { type: "radio", name, value: c.id, checked: picked === c.id, onchange: () => setChoice(d.id, c.id) }),
+                h("span", {}, c.label))))),
+          layer("Outcomes" + (d.recommended || d.recommendation ? " & recommendation" : ""),
+            (d.choices || []).map((c) => h("div", { class: "outcome" + (c.id === d.recommended ? " recommended" : "") },
+              h("strong", {}, c.label, c.id === d.recommended ? " ★ recommended" : ""),
+              c.outcome ? h("p", {}, describe(c.outcome)) : null,
+              c.gains ? h("p", { class: "gain" }, "+ " + describe(c.gains)) : null,
+              c.loses ? h("p", { class: "loss" }, "− " + describe(c.loses)) : null,
+              (c.locks || []).length ? h("p", { class: "loss" }, "Locks: " + c.locks.map(describe).join(", ")) : null,
+              (c.unlocks || []).length ? h("p", { class: "gain" }, "Unlocks: " + c.unlocks.map(describe).join(", ")) : null)),
+            d.recommendation ? h("p", { class: "muted" }, describe(d.recommendation)) : null,
+            d.consequence_at ? h("p", { class: "muted" }, `The effect shows up at ${missionLabel(d.consequence_at)}.`) : null),
+          sourcesLayer(d.sources)
+        ]
+      )
+    );
+  }
+
+  // ---------- Views ----------
+  function section(title, sub, cls, ...content) {
+    return h("section", { class: "section " + (cls || "") },
+      h("h2", {}, title, sub ? h("span", { class: "section-sub" }, sub) : null), ...content);
+  }
+
+  function renderTodo() {
+    const openItems = missables.filter((i) => status(i).s === "open" && isShown(i));
+    const lookouts = openItems.filter((i) => i.tracking === "lookout").sort(byClosing);
+    const freeDecisions = decisions.filter((d) => !d.mission && decisionState(d) === "ahead");
+    const unrecorded = decisions.filter((d) => decisionState(d) === "unrecorded");
+
+    const avail = missions.filter((m) => isTracked(m) && missionAvailable(m)).sort((a, b) => posOf(a) - posOf(b));
+    const used = new Set();
+    const groups = avail.map((m) => {
+      const during = openItems.filter((i) => inMission(i) && i.opens.mission === m.id && i.tracking !== "lookout");
+      const beforeStart = openItems.filter((i) => !inMission(i) && i.tracking !== "lookout" && i.closes && i.closes.mission === m.id && i.closes.when !== "complete");
+      const beforeEnd = openItems.filter((i) => !inMission(i) && i.tracking !== "lookout" && i.closes && i.closes.mission === m.id && i.closes.when === "complete");
+      const decs = decisions.filter((d) => d.mission === m.id && decisionState(d) === "ahead");
+      [...during, ...beforeStart, ...beforeEnd].forEach((i) => used.add(i.id));
+      return { m, during, beforeStart, beforeEnd, decs };
+    }).filter((g) => g.during.length || g.beforeStart.length || g.beforeEnd.length || g.decs.length || g.m.point_of_no_return);
+    const later = openItems.filter((i) => i.tracking !== "lookout" && !used.has(i.id)).sort(byClosing);
+
+    const endings = chapters.filter((ch) => ch.transition && chapterReached(ch)).filter((ch) => {
+      const end = chapterEnd(ch);
+      return end && missionAvailable(end);
+    });
+
+    const nothingChecked = !Object.keys(state.missionsDone).length;
+    const empty = !lookouts.length && !freeDecisions.length && !groups.length && !later.length && !unrecorded.length && !endings.length;
+
+    return [
+      h("div", { class: "toolbar" },
+        h("input", { type: "search", id: "search", placeholder: "Search items…", value: state.search,
+          oninput: (e) => { state.search = e.target.value; save(); render(); } })),
+      nothingChecked ? h("p", { class: "notice" }, "Check off missions in the Missions tab as you finish them. This list updates to match.") : null,
+      endings.map((ch) => h("div", { class: "notice notice-must" },
+        h("strong", {}, `MUST DO before ${chapterLabel(ch.id)} ends: `), describe(ch.transition))),
+      lookouts.length || freeDecisions.length ? section("👀 Keep an eye out", "can happen any time now", "sec-lookout",
+        h("ul", { class: "cards" }, lookouts.map((i) => itemCard(i, { suffix: "-lo" })), freeDecisions.map((d) => decisionCard(d, { suffix: "-fr" })))) : null,
+      groups.length ? section("⚠️ Before your next missions", "only these close soon", "sec-next",
+        groups.map((g) => missionGroup(g))) : null,
+      unrecorded.length ? section("📝 Record your choices", "you've played these", "",
+        h("ul", { class: "cards" }, unrecorded.map((d) => decisionCard(d, { showMission: true, suffix: "-un",
+          prompt: "Already played this? Open \"The choice\" and record what you picked, so the guide can update." })))) : null,
+      later.length ? section("Open, closes later", `${later.length}`, "sec-later",
+        h("ul", { class: "cards" }, later.map((i) => itemCard(i, { suffix: "-lt" })))) : null,
+      empty && !nothingChecked ? h("p", { class: "empty" }, "Nothing open right now with these filters. 🎉") : null
+    ];
+  }
+
+  function missionGroup({ m, during, beforeStart, beforeEnd, decs }) {
+    const remaining = beforeStart.length + during.length + beforeEnd.length;
+    const save1 = during.length || m.point_of_no_return;
+    return h("div", { class: "group" + (m.point_of_no_return ? " is-pnr" : "") },
+      h("div", { class: "group-head" },
+        h("div", {}, h("div", { class: "group-title" }, m.name),
+          h("div", { class: "chips" },
+            m.kind === "side" ? chip("Side") : chip("Story"),
+            m.point_of_no_return ? chip("⛔ Point of no return", "flag flag-must") : null,
+            PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null)),
+        h("span", { class: "group-count" }, remaining ? `${remaining} to do` : "")),
+      save1 ? h("p", { class: "advice" }, "💾 Make a manual save before you start this one",
+        during.length ? ": it has one-time pickups." : ".") : null,
+      m.point_of_no_return && m.pnr_note ? h("div", { class: "pad" }, layer("What changes at this point of no return", h("p", {}, describe(m.pnr_note)))) : null,
+      beforeStart.length ? [h("h3", {}, "Do before starting it"), h("ul", { class: "cards" }, beforeStart.map((i) => itemCard(i, { suffix: "-bs" })))] : null,
+      during.length ? [h("h3", {}, "During the mission"), h("ul", { class: "cards" }, during.map((i) => itemCard(i, { suffix: "-du" })))] : null,
+      beforeEnd.length ? [h("h3", {}, "Do before finishing it"), h("ul", { class: "cards" }, beforeEnd.map((i) => itemCard(i, { suffix: "-be" })))] : null,
+      decs.length ? [h("h3", {}, "Decisions in this mission"), h("ul", { class: "cards" }, decs.map((d) => decisionCard(d, { suffix: "-g" })))] : null
+    );
+  }
+
+  function renderMissions() {
+    return [
+      h("p", { class: "notice" }, "Check missions off as you finish them. Missions with no checkbox don't affect anything. Later missions appear as you unlock them."),
+      chapters.map((ch) => {
+        const reached = chapterReached(ch);
+        const ms = missions.filter((m) => m.chapter === ch.id);
+        const tracked = ms.filter(isTracked);
+        const doneCount = tracked.filter((m) => mDone(m.id)).length;
+        const visible = ms.filter(missionVisible);
+        const hidden = ms.length - visible.length;
+        const saved = state.openChapters[ch.id];
+        const open = saved != null ? saved : reached && doneCount < tracked.length;
+        return h("details", { class: "chapter", open, ontoggle: (e) => { state.openChapters[ch.id] = e.target.open; save(); } },
+          h("summary", {},
+            h("span", { class: "chapter-name" }, chapterVisible(ch) ? ch.name : `Chapter ${ch.order}`),
+            h("span", { class: "chapter-count" }, reached ? `${doneCount}/${tracked.length}` : "🔒 Locked")),
+          chapterVisible(ch) ? [
+            ch.intro ? h("p", { class: "chapter-intro" }, describe(ch.intro)) : null,
+            h("ul", { class: "missions" }, visible.map(missionRow)),
+            hidden ? h("p", { class: "muted pad" }, hidden === 1 ? "1 more mission appears as you progress." : `${hidden} more missions appear as you progress.`) : null,
+            reached ? h("div", { class: "chapter-actions" },
+              h("button", { type: "button", class: "btn btn-ghost", onclick: () => {
+                if (!confirm(`Mark every mission in ${ch.name} as done? Items that close at those missions will count as missed if they aren't checked.`)) return;
+                tracked.forEach((m) => { state.missionsDone[m.id] = true; ancestors(m.id).forEach((a) => { const am = missionById.get(a); if (am && isTracked(am)) state.missionsDone[a] = true; }); });
+                save(); render();
+              } }, "Mark all done"),
+              doneCount ? h("button", { type: "button", class: "btn btn-ghost", onclick: () => {
+                tracked.forEach((m) => delete state.missionsDone[m.id]); save(); render();
+              } }, "Clear chapter") : null) : null
+          ] : h("p", { class: "muted pad" }, "Finish the previous chapter to unlock.")
+        );
+      })
+    ];
+  }
+
+  function missionRow(m) {
+    const tracked = isTracked(m);
+    const done = mDone(m.id) || doneAnc.has(m.id);
+    const avail = missionAvailable(m);
+    const closesHere = missables.filter((i) => i.closes && i.closes.mission === m.id && passesBaseFilters(i)).length;
+    const decs = decisions.filter((d) => d.mission === m.id).length;
+    const id = "mi-" + m.id;
+    return h("li", { class: `mission${done ? " done" : ""}${tracked ? "" : " untracked"}${avail && tracked ? " available" : ""}` },
+      tracked
+        ? h("input", { type: "checkbox", id, checked: mDone(m.id), onchange: (e) => setMission(m.id, e.target.checked) })
+        : h("span", { class: "dot", "aria-hidden": "true" }, "•"),
+      h("label", { for: tracked ? id : null, class: "mission-name" }, m.name),
+      h("span", { class: "chips" },
+        m.kind === "side" ? chip("Side") : null,
+        avail && tracked ? chip("Up next", "chip-next") : null,
+        m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
+        closesHere ? chip(`${closesHere} close here`) : null,
+        decs ? chip(`${decs} decision${decs === 1 ? "" : "s"}`) : null)
+    );
+  }
+
+  function renderDecisions() {
+    const out = [h("p", { class: "notice" }, "Every decision you can see so far, including the ones that don't matter. Record what you picked, and the guide updates which items you can still get.")];
+    let any = false;
+    chapters.filter(chapterVisible).forEach((ch) => {
+      const list = decisions.filter((d) => d.chapter === ch.id && decisionState(d) !== "hidden")
+        .sort((a, b) => posOf(missionById.get(a.mission)) - posOf(missionById.get(b.mission)));
+      if (!list.length) return;
+      any = true;
+      const made = list.filter((d) => state.choices[d.id]).length;
+      out.push(section(chapterLabel(ch.id), `${made}/${list.length} recorded`, "",
+        h("ul", { class: "cards" }, list.map((d) => decisionCard(d, { showMission: true, suffix: "-all",
+          prompt: decisionState(d) === "unrecorded" ? "You've played this. Record what you picked." : null })))));
+    });
+    if (!any) out.push(h("p", { class: "empty" }, "No decisions unlocked yet."));
+    return out;
+  }
+
+  function renderMissed() {
+    const missed = missables.map((i) => ({ i, st: status(i) })).filter(({ i, st }) => st.s === "missed" && isShown(i))
+      .sort((a, b) => byClosing(a.i, b.i));
+    return [
+      h("p", { class: "notice" }, "Items whose window has closed, or that a choice locked. Got one after all? Check it off."),
+      missed.length
+        ? h("ul", { class: "cards" }, missed.map(({ i, st }) => itemCard(i, { status: st, suffix: "-ms" })))
+        : h("p", { class: "empty" }, "Nothing missed so far. 👌")
+    ];
+  }
+
+  // ---------- Shell ----------
+  const app = document.getElementById("app");
+  const tabsEl = document.getElementById("tabs");
+  const kindSelect = document.getElementById("kind-select");
+
+  function renderTabs() {
+    const openMust = missables.filter((i) => status(i).s === "open" && passesBaseFilters(i) && expires(i)).length;
+    const missedCount = missables.filter((i) => status(i).s === "missed" && passesBaseFilters(i)).length;
+    const unrecorded = decisions.filter((d) => decisionState(d) === "unrecorded").length;
+    const counts = { todo: openMust, decisions: unrecorded, missed: missedCount };
+    tabsEl.replaceChildren(...TABS.map(([id, label]) =>
+      h("button", { type: "button", role: "tab", class: "tab" + (state.tab === id ? " active" : ""), "aria-selected": state.tab === id ? "true" : "false",
+        onclick: () => { state.tab = id; save(); render(); window.scrollTo(0, 0); } },
+        label, counts[id] ? h("span", { class: "tab-count" + (id === "missed" ? " tab-count-bad" : "") }, counts[id]) : null)));
+  }
+
+  function renderSettings() {
+    document.querySelectorAll('input[name="spoiler"]').forEach((r) => { r.checked = r.value === state.spoiler; });
+    document.getElementById("show-soft").checked = state.showSoft;
+    document.getElementById("show-unverified").checked = state.showUnverified;
+    if (!kindSelect.options.length) {
+      kindSelect.append(h("option", { value: "all" }, "All kinds"), ...Object.entries(KIND_LABEL).map(([v, l]) => h("option", { value: v }, l)));
+    }
+    kindSelect.value = state.kind;
+  }
+
+  function render() {
+    doneAnc = new Set();
+    Object.keys(state.missionsDone).forEach((id) => ancestors(id, doneAnc));
+
+    const focusId = document.activeElement && document.activeElement.id;
+    const caret = focusId === "search" ? document.activeElement.selectionStart : null;
+
+    renderTabs();
+    renderSettings();
+    const view = { todo: renderTodo, missions: renderMissions, decisions: renderDecisions, missed: renderMissed }[state.tab] || renderTodo;
+    app.replaceChildren(...[
+      D.sample ? h("p", { class: "notice notice-sample" }, "Sample data: placeholder entries to test the layout. Not real GTA 6 content.") : null,
+      view()
+    ].flat(Infinity).filter(Boolean));
+
+    if (focusId) {
+      const el = document.getElementById(focusId);
+      if (el) { el.focus(); if (caret != null && el.setSelectionRange) el.setSelectionRange(caret, caret); }
+    }
+  }
+
+  // ---------- Settings events ----------
+  document.querySelectorAll('input[name="spoiler"]').forEach((r) =>
+    r.addEventListener("change", () => { state.spoiler = r.value; save(); render(); }));
+  kindSelect.addEventListener("change", () => { state.kind = kindSelect.value; save(); render(); });
+  document.getElementById("show-soft").addEventListener("change", (e) => { state.showSoft = e.target.checked; save(); render(); });
+  document.getElementById("show-unverified").addEventListener("change", (e) => { state.showUnverified = e.target.checked; save(); render(); });
+  document.getElementById("reset-progress").addEventListener("click", () => {
+    if (!confirm("Clear all checked missions, items and recorded choices? This can't be undone.")) return;
+    state = { ...state, missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {} };
+    save(); render();
+  });
+
+  render();
+})();

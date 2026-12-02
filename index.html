@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1115">
+  <title>GTA 6 Missables Guide</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <span class="brand-title">GTA 6 Missables</span>
+          <span class="brand-sub">Check off missions. See what's closing, what to watch for, and what you missed.</span>
+        </div>
+        <details class="settings" id="settings">
+          <summary aria-label="Settings">Settings</summary>
+          <div class="settings-body">
+            <fieldset class="segmented" id="spoiler-control">
+              <legend>Spoiler level</legend>
+              <label><input type="radio" name="spoiler" value="minimal"><span>Minimal</span></label>
+              <label><input type="radio" name="spoiler" value="standard"><span>Standard</span></label>
+              <label><input type="radio" name="spoiler" value="full"><span>Full</span></label>
+            </fieldset>
+            <label class="field">
+              <span>Kind</span>
+              <select id="kind-select"></select>
+            </label>
+            <label class="toggle"><input type="checkbox" id="show-soft"> Show NOTE items (don't expire)</label>
+            <label class="toggle"><input type="checkbox" id="show-unverified"> Show unverified items</label>
+            <button type="button" class="btn btn-ghost" id="reset-progress">Reset all progress</button>
+          </div>
+        </details>
+      </div>
+      <nav class="tabs" id="tabs" role="tablist" aria-label="Sections"></nav>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <noscript><p class="notice">This guide needs JavaScript turned on.</p></noscript>
+  </main>
+
+  <footer class="container footer">
+    Fan-made reference. Not affiliated with Rockstar Games. Progress is saved in this browser only.
+  </footer>
+
+  <!-- All guide data, exported from the vault (schema v1). -->
+  <script src="data/guide.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
