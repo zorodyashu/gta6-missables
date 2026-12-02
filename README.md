@@ -36,7 +36,7 @@ This guide is built around **where you are**, meaning the missions you've checke
 
 ## How to use it while playing
 
-1. **Open the site** on a phone, tablet, or second monitor (the GitHub Pages URL once it's live, or `index.html` locally).
+1. **Open the site** on a phone, tablet, or second monitor: **https://zorodyashu.github.io/gta6-missables/** (or `index.html` locally).
 2. **Missions tab:** check off each mission as you finish it. Missions are grouped by chapter (collapsed), and new ones appear as their prerequisites are checked. Only missions that matter get a checkbox. The rest are listed for orientation.
 3. **To Do tab:** your main screen.
    - **👀 Keep an eye out:** things that can happen at any moment now, each with "if this happens… do this", and any time limit.
@@ -122,6 +122,19 @@ If `-VaultProject` isn't given, the script uses the `GTA6_VAULT_PROJECT` environ
 - **Warnings** (missing fields, unknown values, a chapter that doesn't match its mission) are printed, and the export continues.
 - **The note format it expects** is defined in the vault Data Spec, under "Note Format (Export Contract)".
 
+### Publishing
+
+GitHub Pages serves `main` from the repo root. To publish new data, export, then commit and push:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\export-vault.ps1
+git add data
+git commit -m "Update guide data"
+git push
+```
+
+The live site updates a minute or two after the push.
+
 ### In short
 
 | Entity | What it is | Id |
@@ -154,7 +167,7 @@ Apps must ignore fields they don't know and fall back to `other` for unknown enu
 | **1. Shell** | First site shell ✅ |
 | **1b. Schema v1 app** | Missions as your position, tabs (To Do / Missions / Decisions / Missed), flags, layered reveal, choice tracking ✅ |
 | **2. Export** | `tools/export-vault.ps1`: vault notes → `data/guide.json` + `guide.js`, with validation ✅ |
-| **3. GitHub** | Create the repo, push, enable GitHub Pages |
+| **3. GitHub** | Repo created, pushed, and GitHub Pages enabled ✅ |
 | **4. Research** | All 5 chapters researched into the vault: 123 missions, 74 missables, 73 decisions ✅ |
 | **5. Content** | Verify the single-source entries (21 missables and 33 decisions are still `verified: false`) |
 | **6. Polish** | Progress export and import (between devices), playtesting fixes |
