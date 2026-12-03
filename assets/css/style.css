@@ -34,46 +34,72 @@ h2, h3 { line-height: 1.25; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Top bar ---------- */
+/* Minimal: title on the left, Install (when offered) and Settings on the right. The top padding
+ * clears the status bar / notch when installed to the home screen. */
 .topbar {
   position: sticky; top: 0; z-index: 10;
   background: rgba(20, 22, 27, 0.96); backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
+  padding-top: env(safe-area-inset-top);
 }
-.topbar:has(.settings[open]) { position: static; }
-.topbar-inner { max-width: 760px; margin: 0 auto; padding: 10px 16px 0; }
-.brand-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
-.brand { display: flex; flex-direction: column; min-width: 0; flex: 1 1 260px; }
+.topbar-inner { max-width: 760px; margin: 0 auto; padding: 0 16px 0 max(16px, env(safe-area-inset-left)); }
+.brand-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-height: 48px; }
 .brand-title {
-  font-weight: 800; font-size: 1.15rem; letter-spacing: 0.02em;
+  flex: 1; margin: 0; font-weight: 800; font-size: 1.05rem; letter-spacing: 0.02em;
   background: linear-gradient(90deg, #ff7aa8, #ffb35c);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.brand-sub { color: var(--muted); font-size: 0.8rem; }
-
-.tabs { display: flex; gap: 2px; margin-top: 8px; overflow-x: auto; }
-.tab {
-  flex: 1 0 auto; min-height: var(--tap); padding: 0 12px;
-  background: none; border: 0; border-bottom: 3px solid transparent;
-  color: var(--muted); font: inherit; font-weight: 600; cursor: pointer;
-  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+.install-btn {
+  min-height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--accent);
+  background: transparent; color: var(--accent); font: inherit; font-size: 0.82rem; font-weight: 700; cursor: pointer;
 }
-.tab.active { color: var(--text); border-bottom-color: var(--accent); }
+.install-btn[hidden] { display: none; }
+.install-help[hidden] { display: none; }
+.install-help { grid-column: 1 / -1; }
+
+/* ---------- Bottom nav ---------- */
+.bottomnav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  background: rgba(20, 22, 27, 0.97); backdrop-filter: blur(10px);
+  border-top: 1px solid var(--border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.tabs { display: flex; max-width: 760px; margin: 0 auto; }
+.tab {
+  position: relative; flex: 1 1 0; min-width: 0; min-height: 58px; padding: 6px 2px 5px;
+  background: none; border: 0; color: var(--faint); font: inherit; font-size: 0.72rem; font-weight: 600; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  -webkit-tap-highlight-color: transparent;
+}
+.tab-icon { position: relative; display: block; width: 24px; height: 24px; }
+.tab-icon svg { width: 24px; height: 24px; display: block; }
+.tab.active { color: var(--accent); }
+.tab.active::before { content: ""; position: absolute; top: 0; left: 28%; right: 28%; height: 3px; border-radius: 0 0 3px 3px; background: var(--accent); }
 .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .tab-count {
-  font-size: 0.7rem; min-width: 18px; padding: 0 5px; border-radius: 999px;
-  background: var(--surface-2); color: var(--text); line-height: 18px;
+  position: absolute; top: -5px; left: 15px; font-size: 0.66rem; font-weight: 700; min-width: 18px; padding: 0 5px;
+  border-radius: 999px; background: var(--surface-2); color: var(--text); line-height: 17px; text-align: center;
+  border: 1.5px solid var(--bg);
 }
-.tab-count-bad { background: rgba(239, 90, 95, 0.22); color: #ffc4c6; }
+.tab-count-bad { background: #b8383d; color: #fff; }
 
 /* ---------- Settings ---------- */
 .settings { flex: 0 0 auto; }
 .settings > summary {
-  cursor: pointer; color: var(--muted); font-size: 0.85rem; list-style: none;
-  display: inline-flex; align-items: center; gap: 6px; min-height: 36px;
+  cursor: pointer; color: var(--muted); list-style: none; border-radius: 10px;
+  display: inline-flex; align-items: center; justify-content: center; width: var(--tap); height: var(--tap); margin-right: -10px;
 }
 .settings > summary::-webkit-details-marker { display: none; }
-.settings > summary::before { content: "⚙"; }
-.settings[open] { flex-basis: 100%; }
+.settings > summary::before { content: "⚙"; font-size: 1.35rem; line-height: 1; }
+.settings > summary:focus-visible { outline: 2px solid var(--accent); }
+.settings[open] > summary { color: var(--accent); }
+/* Open: the panel drops down as a sheet under the header, scrolling on its own if it's tall. */
+.settings[open] > .settings-body {
+  position: absolute; left: 0; right: 0; top: 100%;
+  max-height: calc(100dvh - 140px); overflow-y: auto; overscroll-behavior: contain;
+  background: var(--bg); border-bottom: 1px solid var(--border); box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+  padding: 12px max(16px, calc((100vw - 760px) / 2 + 16px)) 16px;
+}
 .settings-body {
   display: grid; gap: 12px; padding: 6px 0 10px; align-items: center;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -289,8 +315,5 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .group-head .mission-summary { margin: 2px 0 4px; }
 .chapter-actions { display: flex; gap: 8px; flex-wrap: wrap; padding: 6px 14px 14px; }
 
-.footer { color: var(--faint); font-size: 0.75rem; padding-bottom: 32px; text-align: center; }
-
-@media (max-width: 420px) {
-  .tab { padding: 0 6px; font-size: 0.92rem; gap: 4px; }
-}
+/* Leaves room under the page for the fixed bottom nav (58px plus the home-indicator inset). */
+.footer { color: var(--faint); font-size: 0.75rem; padding-bottom: calc(80px + env(safe-area-inset-bottom)); text-align: center; }

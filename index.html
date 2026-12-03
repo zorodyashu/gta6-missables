@@ -4,19 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#14161b">
-  <title>GTA 6 Missables Guide</title>
-  <link rel="stylesheet" href="assets/css/style.css?v=4">
+  <meta name="description" content="Track GTA 6 missables, decisions and missions as you play.">
+  <title>GTA 6 Tracker</title>
+  <!-- Installable app (PWA): manifest, icons, and iOS home-screen settings. -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GTA 6 Tracker">
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand-row">
-        <div class="brand">
-          <span class="brand-title">GTA 6 Missables</span>
-          <span class="brand-sub">Check off missions. See what's closing, what to watch for, and what you missed.</span>
-        </div>
+        <h1 class="brand-title">GTA 6 Tracker</h1>
+        <button type="button" class="install-btn" id="install-btn" hidden>Install</button>
         <details class="settings" id="settings">
-          <summary aria-label="Settings">Settings</summary>
+          <summary aria-label="Settings" title="Settings"></summary>
           <div class="settings-body">
             <fieldset class="segmented" id="spoiler-control">
               <legend>Spoiler level</legend>
@@ -30,9 +37,12 @@
             </label>
             <label class="toggle"><input type="checkbox" id="show-soft"> Show NOTE items (don't expire)</label>
             <label class="toggle"><input type="checkbox" id="show-unverified"> Show unverified items</label>
+            <div class="install-help" id="install-help" hidden>
+              <p class="backup-help" id="install-text"></p>
+            </div>
             <button type="button" class="btn btn-ghost" id="reset-progress">Reset all progress</button>
             <div class="backup" id="backup">
-              <p class="backup-help">Progress is saved in this browser only. Use a backup code in Settings to move it. To move it to another device or browser, copy a backup code here and paste it there.</p>
+              <p class="backup-help">Progress is saved in this browser only. To move it to another device or browser, copy a backup code here and paste it there.</p>
               <div class="backup-actions">
                 <button type="button" class="btn btn-ghost" id="backup-copy">Copy backup code</button>
                 <button type="button" class="btn btn-ghost" id="backup-restore">Restore from code</button>
@@ -43,9 +53,13 @@
           </div>
         </details>
       </div>
-      <nav class="tabs" id="tabs" role="tablist" aria-label="Sections"></nav>
     </div>
   </header>
+
+  <!-- Section tabs live in a bottom bar, within thumb reach on phones. -->
+  <nav class="bottomnav" aria-label="Sections">
+    <div class="tabs" id="tabs" role="tablist"></div>
+  </nav>
 
   <main id="app" class="container">
     <noscript><p class="notice">This guide needs JavaScript turned on.</p></noscript>
@@ -58,6 +72,6 @@
   <!-- All guide data, exported from the vault (schema v1). The ?v= tags make browsers fetch fresh copies after an update:
        bump the css/js ones when you change those files; tools/publish.ps1 updates the data one. -->
   <script src="data/guide.js?v=202612021922"></script>
-  <script src="assets/js/app.js?v=4"></script>
+  <script src="assets/js/app.js?v=5"></script>
 </body>
 </html>

@@ -20,6 +20,14 @@
   const COMPLETION_LABEL = { trophy: "🏆 Trophy", "100-percent": "100%" };
   const PROTAGONIST_LABEL = { jason: "Jason", lucia: "Lucia", each: "As each" };
   const TABS = [["todo", "To Do"], ["missions", "Missions"], ["decisions", "Decisions"], ["missed", "Missed"]];
+  // Bottom-nav icons (24px line icons, currentColor).
+  const svg = (body) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+  const TAB_ICONS = {
+    todo: svg('<path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1.5 1.5L7.5 5M3.5 12l1.5 1.5L7.5 11M3.5 18l1.5 1.5L7.5 17"/>'),
+    missions: svg('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
+    decisions: svg('<path d="M12 21v-7"/><path d="M12 14 6 8M12 14l6-6"/><path d="M6 3v5h5M18 3v5h-5"/>'),
+    missed: svg('<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/>'),
+  };
 
   // ---------- Index the data ----------
   const live = (arr) => (arr || []).filter((x) => !x.retired);
@@ -654,10 +662,14 @@
     const missedCount = missables.filter((i) => status(i).s === "missed" && passesBaseFilters(i)).length;
     const unrecorded = decisions.filter((d) => decisionState(d) === "unrecorded").length;
     const counts = { todo: openMust, decisions: unrecorded, missed: missedCount };
-    tabsEl.replaceChildren(...TABS.map(([id, label]) =>
-      h("button", { type: "button", role: "tab", class: "tab" + (state.tab === id ? " active" : ""), "aria-selected": state.tab === id ? "true" : "false",
+    tabsEl.replaceChildren(...TABS.map(([id, label]) => {
+      const icon = h("span", { class: "tab-icon" });
+      icon.innerHTML = TAB_ICONS[id];
+      if (counts[id]) icon.append(h("span", { class: "tab-count" + (id === "missed" ? " tab-count-bad" : "") }, counts[id]));
+      return h("button", { type: "button", role: "tab", class: "tab" + (state.tab === id ? " active" : ""), "aria-selected": state.tab === id ? "true" : "false",
         onclick: () => { state.tab = id; save(); render(); window.scrollTo(0, 0); } },
-        label, counts[id] ? h("span", { class: "tab-count" + (id === "missed" ? " tab-count-bad" : "") }, counts[id]) : null)));
+        icon, h("span", { class: "tab-label" }, label));
+    }));
   }
 
   function renderSettings() {
@@ -792,6 +804,42 @@
     backupBox.hidden = true;
     setBackupStatus(`Restored ${summary}.`);
   });
+
+  // Close the Settings sheet when you tap outside it.
+  const settingsEl = document.getElementById("settings");
+  document.addEventListener("click", (e) => { if (settingsEl.open && !settingsEl.contains(e.target)) settingsEl.open = false; });
+
+  // ---------- Install as an app (PWA) ----------
+  // Chrome/Edge/Android fire beforeinstallprompt when the site can be installed: show an Install button.
+  // iPhone/iPad Safari never does, so Settings explains Share → Add to Home Screen instead.
+  const installBtn = document.getElementById("install-btn");
+  const installHelp = document.getElementById("install-help");
+  const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  let installEvent = null;
+  if (!standalone && isIOS) {
+    document.getElementById("install-text").textContent = "Install as an app: tap the Share button in Safari, then Add to Home Screen. It opens full screen and works offline.";
+    installHelp.hidden = false;
+  }
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    installEvent = e;
+    installBtn.hidden = false;
+  });
+  installBtn.addEventListener("click", async () => {
+    if (!installEvent) return;
+    installEvent.prompt();
+    await installEvent.userChoice.catch(() => null);
+    installEvent = null;
+    installBtn.hidden = true;
+  });
+  window.addEventListener("appinstalled", () => { installBtn.hidden = true; });
+
+  // The service worker keeps a copy of the site so the installed app opens offline. It fetches fresh
+  // files first whenever there's a connection, so updates still arrive as before.
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => { /* offline support is optional */ }); });
+  }
 
   render();
 })();

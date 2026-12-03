@@ -36,7 +36,8 @@ This guide is built around **where you are**, meaning the missions you've checke
 
 ## How to use it while playing
 
-1. **Open the site** on a phone, tablet, or second monitor: **https://zorodyashu.github.io/gta6-missables/** (or `index.html` locally).
+1. **Open the site** on a phone, tablet, or second monitor: **https://zorodyashu.github.io/gta6-missables/** (or `index.html` locally). The four tabs sit in a bar at the bottom of the screen. Settings is the ⚙ at top right.
+   - **Install it as an app** (optional). On Android or desktop Chrome/Edge, tap **Install** in the header (or Install app in the browser menu). On iPhone or iPad, tap Share in Safari, then **Add to Home Screen**. It then opens full screen from its own icon and works offline. Progress in the installed app is separate from the browser's on iPhone, so move it with a backup code.
 2. **Missions tab:** check off each mission as you finish it. Missions are grouped by chapter (collapsed), and new ones appear as their prerequisites are checked. Only missions that matter get a checkbox. The rest are listed for orientation.
 3. **To Do tab:** your main screen.
    - **▶ Up next:** the missions you can play now. Check them off right here. Tap "N decisions in this mission" to see its decisions and record what you pick.
@@ -94,10 +95,12 @@ In your browser's local storage, on that device. It survives reloading the page 
 gta6-missables/
 ├── README.md              # This file
 ├── index.html             # The site, a single page
+├── manifest.webmanifest   # Makes it installable (name, icons, full-screen display)
+├── sw.js                  # Service worker: network-first, keeps a copy so the installed app works offline
 ├── assets/
 │   ├── css/style.css      # Mobile-first, dark theme
-│   ├── js/app.js          # All logic: position, windows, flags, missed, rendering, localStorage
-│   └── img/               # Small icons only. No game screenshots.
+│   ├── js/app.js          # All logic: position, windows, flags, missed, rendering, localStorage, install button
+│   └── img/               # App icons (icon.svg, PNGs at 180/192/512, maskable 512). No game screenshots.
 ├── tools/
 │   ├── export-vault.ps1   # Vault → data/guide.json + guide.js, with validation
 │   └── publish.ps1        # Export, commit data/, push, and mark the vault changelog
