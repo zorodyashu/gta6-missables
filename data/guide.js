@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-02T18:49:32",
+    "generated":  "2026-12-02T19:05:43",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -125,7 +125,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "The opening mission, played as Lucia.",
+                         "summary":  "Lucia sits down with a prison counselor to talk about her arrest and her chances of early release.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -148,7 +148,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason\u0027s first mission in the Keys.",
+                         "summary":  "A smuggling run with Cal and Donnie goes sideways, and Jason has to head into Kingfishers territory in Pelican Valley.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -171,7 +171,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason picks up an extra gun.",
+                         "summary":  "Jason visits Ammu-Nation to pick up a new longarm.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -194,7 +194,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A rent-collection errand for Brian.",
+                         "summary":  "Jason collects Brian\u0027s rent from a Keys gift shop that\u0027s hiding more than souvenirs.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -217,7 +217,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason gets his car repaired.",
+                         "summary":  "Jason takes his battered Ganado to Joey at Coastal Auto Care for repairs.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -240,7 +240,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason goes to see Cal.",
+                         "summary":  "Jason and Cal go to the Hamlet police impound to recover a payment owed to Brian, stashed in an impounded car.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -263,7 +263,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A second rent-collection errand, this time from Mandy.",
+                         "summary":  "Jason collects rent from Brian\u0027s tenant Mandy and ends up doing repairs around her place.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -286,7 +286,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason meets up with Brian.",
+                         "summary":  "Brian\u0027s broker Arnold has stopped answering, so Jason and Cal track him down.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -309,7 +309,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason takes on work for Kenton.",
+                         "summary":  "Jason leads a bachelor party on a shipwreck dive for Kenton, with some treasure hunting on the side.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -332,7 +332,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason meets Cal.",
+                         "summary":  "Jason and Cal rearrange the furniture to get the house ready for Lucia.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -355,7 +355,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason is there when Lucia gets out of prison.",
+                         "summary":  "Jason picks Lucia up from Hamlet Correctional and takes her out with friends to celebrate her release.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -378,7 +378,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason deals with a drop Donnie left behind.",
+                         "summary":  "Jason follows the signal from a package Donnie lost on a botched delivery, out near a fishing spot.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -401,7 +401,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason opens a BuckMe bank account, which brings checking and Family Savings.",
+                         "summary":  "Jason and Lucia try to open a bank account at Fleeca and end up signing up with the BuckMe app instead.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -424,7 +424,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Another job with Brian.",
+                         "summary":  "Brian has a new job at the marina, and Jason brings Lucia along on a smuggling run in Brian\u0027s seaplane.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -447,7 +447,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Put cash into BuckMe checking at an ATM.",
+                         "summary":  "Deposit cash into your BuckMe checking account at any ATM.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -469,7 +469,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Move money into BuckMe Family Savings toward the next savings goal.",
+                         "summary":  "Move money into BuckMe Family Savings to reach the next goal and unlock its perks.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -491,7 +491,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia meet Mattia and Kat.",
+                         "summary":  "Kat and Mattia take Jason and Lucia out for a day of partying, from the Rusty Anchor to a yacht party and a nightclub, and Mattia pitches a job.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -514,7 +514,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason joins Donnie on a job.",
+                         "summary":  "Brian sends Jason and Donnie on a job that starts in Southwind, flying a smuggler plane into Leonida.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -537,7 +537,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia settle in at home, and Jason teaches Lucia to shoot.",
+                         "summary":  "Jason and Lucia work on their new home, and Jason gives Lucia a shooting lesson.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -558,7 +558,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason meets Brian for another job.",
+                         "summary":  "Jason meets Brian at the marina before heading out to a sit-down with the Kingfishers.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -581,7 +581,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason heads out to Donnie\u0027s trailer.",
+                         "summary":  "Brian sends Jason to clear out Donnie\u0027s trailer in Key Lento.",
                          "spoiler":  "standard",
                          "verified":  true,
                          "sources":  [
@@ -605,7 +605,8 @@ window.GUIDE_DATA = {
                          "point_of_no_return":  true,
                          "pnr_note":  "Pocket cash you\u0027re carrying when this mission starts is lost, so bank or spend it first. Make a separate manual save before starting it, since story missions can\u0027t be replayed.",
                          "replayable":  "no",
-                         "summary":  "Jason has a talk with Lucia. It\u0027s the last mission before the run to the end of the chapter.",
+                         "summary":  "Jason and Lucia take Cal out fishing to lift his spirits.",
+                         "notes":  "- It\u0027s the last mission before the run to the end of the chapter. (Moved from the summary on 2026-12-02.)",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -632,7 +633,7 @@ window.GUIDE_DATA = {
                          "point_of_no_return":  true,
                          "pnr_note":  "Starting it locks you into the last three missions of Chapter 1, and free roam doesn\u0027t come back until Chapter 2. Pocket cash, the BuckMe checking balance, the floor stash in Jason\u0027s house, the Key Lento house, and personal vehicles (including Ultimate Edition cars) are all lost. Family Savings, weapons, clothing, and the Jason and Lucia relationship level carry over.",
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia take a job offered by Mattia.",
+                         "summary":  "Jason and Lucia take Mattia\u0027s job, posing as Mattia and Kat to collect a bag from a locker at the Grassrivers Visitor Center.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -659,7 +660,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia leads this mission in the chapter\u0027s closing run.",
+                         "summary":  "Lucia goes back to Jason\u0027s house to grab his things and the stash before they leave town.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -682,7 +683,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "The final mission of Chapter 1.",
+                         "summary":  "Lucia heads to Vice City Hospital for Jason and has to fight her way back out.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -705,7 +706,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Chapter 2 opens with Lucia in the lead.",
+                         "summary":  "Jason and Lucia wake up in a Port Gellhorn motel room and finally look inside the bag.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -728,7 +729,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia moves an ambulance.",
+                         "summary":  "Lucia has to ditch the ambulance from the hospital escape before the cops find it, and catches a gang trying to steal it.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -751,7 +752,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia checks on Jason at the motel while he recovers.",
+                         "summary":  "Keep checking in on Jason at the motel until he\u0027s back on his feet.",
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
@@ -773,7 +774,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia asks the motel manager what the room costs.",
+                         "summary":  "Lucia asks at the motel front desk how much is owed on the room.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -795,6 +796,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
+                         "summary":  "Lucia picks up supplies at the Alpha convenience store near the motel.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -817,7 +819,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia goes looking for painkillers.",
+                         "summary":  "Lucia asks around for painkillers for Jason, which leads her to Vicki, a dancer at Delights Cabaret.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -840,7 +842,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia brings a vehicle to Moses.",
+                         "summary":  "Vicki points Lucia to a mechanic named Moses, and she brings a low-key car to his shop.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -863,7 +865,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia gets a new hairstyle at a salon.",
+                         "summary":  "Lucia gets a new hairstyle at the Pearl House Hair Salon.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -884,7 +886,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia buys new clothes.",
+                         "summary":  "Lucia buys new clothes, at any shop or cheap at Bargain World.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -905,7 +907,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia waits for a call about a painkiller source for Jason.",
+                         "summary":  "Lucia waits for Dunk to call with a lead on painkillers for Jason.",
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
@@ -927,7 +929,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia steals a vehicle for Moses.",
+                         "summary":  "Moses pays Lucia to take back an \u002782 Canis Crawler from clients who didn\u0027t pay for it.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -950,7 +952,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia pays off an overdue motel bill to get her necklace back.",
+                         "summary":  "Lucia pays off the $900 motel bill to get back the necklace Linda is holding as collateral.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -972,7 +974,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia goes after more painkillers.",
+                         "summary":  "Lucia goes to Dunk\u0027s trailer and joins his plan to get stronger painkillers for Jason.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -995,7 +997,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia checks in on Jason.",
+                         "summary":  "Lucia checks on a recovering Jason, and the two end up holding up a waffle restaurant.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1018,7 +1020,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia are back together. Switching between them unlocks here.",
+                         "summary":  "After a string of stick-ups, Jason and Lucia plan their next move over coffee, and switching between them unlocks here.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1041,7 +1043,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Save up at least $15,000 while a place in Vice City is arranged.",
+                         "summary":  "Make at least $15,000 while Dre\u0027Quan sorts out a place to stay in Vice City.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1064,7 +1066,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia rob Vicki\u0027s boss.",
+                         "summary":  "Vicki helps Jason and Lucia rob her boss at Delights Cabaret on ladies\u0027 night.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1088,7 +1090,7 @@ window.GUIDE_DATA = {
                          "point_of_no_return":  true,
                          "pnr_note":  "Starting it ends Chapter 2. The Starlet Motel stops being your home, and anything left there can no longer be reached. It needs the other Chapter 2 missions done and $15,000 on hand. No money reset is reported here.",
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia leave the motel for Vice City.",
+                         "summary":  "Jason and Lucia pack up and leave the motel to meet Dre\u0027Quan in Vice City.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1113,8 +1115,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A pilot-wanted flyer at the motel leads to a crop-dusting job for a farmer named Kyle. It\u0027s the first of his Strangers \u0026 Freaks jobs.",
-                         "notes":  "Pays $400 and adds Kyle to your contacts.",
+                         "summary":  "A pilot-wanted flyer at the motel leads to a crop-dusting job for a farmer named Kyle.",
+                         "notes":  "- It\u0027s the first of Kyle\u0027s Strangers \u0026 Freaks jobs. (Moved from the summary on 2026-12-02.)\r\n\r\nPays $400 and adds Kyle to your contacts.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1159,8 +1161,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "The last of Kyle\u0027s jobs. Authorities have surrounded his barn, and how it ends is up to you. It completes Kyle\u0027s strand for the Strangers \u0026 Freaks trophy either way.",
-                         "notes":  "The text that starts it can take several in-game weeks to arrive, so it often shows up in Chapter 3.",
+                         "summary":  "The last of Kyle\u0027s jobs: the authorities have his barn surrounded, and how it ends is up to you.",
+                         "notes":  "- It completes Kyle\u0027s strand for the Strangers \u0026 Freaks trophy either way. (Moved from the summary on 2026-12-02.)\r\n\r\nThe text that starts it can take several in-game weeks to arrive, so it often shows up in Chapter 3.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1183,8 +1185,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Missing-person posters around Port Gellhorn start an investigation through a tip line. It\u0027s a Strangers \u0026 Freaks strand that counts toward the trophy.",
-                         "notes":  "The motel reception posters are the easiest start, but other starts exist, so moving out doesn\u0027t lock it.",
+                         "summary":  "Missing-person posters around Port Gellhorn start an investigation through a tip line.",
+                         "notes":  "- It\u0027s a Strangers \u0026 Freaks strand that counts toward the trophy. (Moved from the summary on 2026-12-02.)\r\n\r\nThe motel reception posters are the easiest start, but other starts exist, so moving out doesn\u0027t lock it.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1205,7 +1207,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Chapter 3 opens in Vice City.",
+                         "summary":  "Jason and Lucia arrive in Vice City and meet Dre\u0027Quan at Jack of Hearts, who gets them a place to stay through his boss, Boobie.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1228,7 +1230,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason goes to see Dre\u0027Quan.",
+                         "summary":  "Boobie calls in a favor for the apartment and sends Jason on a drug deal, with Dre\u0027Quan as backup.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1251,7 +1253,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia meet Brian and Lori.",
+                         "summary":  "Jason and Lucia go on a double date with Brian and Lori Heder.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1274,7 +1276,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A visit to an antique store.",
+                         "summary":  "Jason and Lucia take the statue to an antique store in Capri to find out what it really is.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1297,7 +1299,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia catches up with Mia.",
+                         "summary":  "Lucia catches up with her mom Mia\u0027s new real estate business, and ends up taking an excavator to an M7 gang house.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1320,7 +1322,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason goes to see Tyrone about some work.",
+                         "summary":  "Jason asks Boobie\u0027s contact Tyrone for work, which puts him onto a drug called Kitty Litter.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1341,7 +1343,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A Jason job that follows the meeting with Tyrone.",
+                         "summary":  "Jason tracks down a man named Charles to find out where Kitty Litter is coming from.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1385,7 +1387,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia steals a car for Raul.",
+                         "summary":  "Lucia steals a car out of a chop shop in Salton and drives it to a fence in Balsero.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1429,7 +1431,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia catch a Real Dimez performance.",
+                         "summary":  "Jason, Lucia, and Dre\u0027Quan go see the Real Dimez headline a show at Jack of Hearts.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1452,7 +1454,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason talks with Boobie.",
+                         "summary":  "Jason drives Boobie around Vice City on his collections and meets Yasmani, a Little Cuba businessman who buys stolen goods.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1475,7 +1477,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A run of jewelry store robberies, with the haul sold to Yasmani.",
+                         "summary":  "Rob a run of jewelry stores around Vice City and sell the haul to Yasmani.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1497,8 +1499,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "unknown",
-                         "summary":  "The last job in Yago\u0027s street-racing questline. Jason drives Yago to a deal in Little Cuba, it goes wrong, and it ends in a chase.",
-                         "notes":  "Only reachable if you completed the timed race in ms-race-against-yago. It counts toward the Strangers \u0026 Freaks trophy. Afterward you can keep Yago\u0027s Elegy.",
+                         "summary":  "The last job in Yago\u0027s street-racing questline: Jason drives Yago to a deal in Little Cuba.",
+                         "notes":  "- The deal goes wrong and it ends in a chase. (Moved from the summary on 2026-12-02.)\r\n\r\nOnly reachable if you completed the timed race in ms-race-against-yago. It counts toward the Strangers \u0026 Freaks trophy. Afterward you can keep Yago\u0027s Elegy.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1519,7 +1521,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A meeting with Raul.",
+                         "summary":  "Jason and Lucia meet Raul for the first time, fresh off a bank job, and help him lose the police.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1542,6 +1544,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
+                         "summary":  "Jason and Lucia chase some very strange burglars out of their apartment, then move the bag into a storage unit.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1564,7 +1567,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia meets Raul.",
+                         "summary":  "Lucia tails a Guardia Brothers gang member for Raul while Jason meets Karim, and it ends on a boat on the Vice River.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1587,7 +1590,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia meet Raul\u0027s crew.",
+                         "summary":  "Jason and Lucia meet Raul\u0027s crew at his base in Stockyard and hit a small bank as practice for something bigger.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1610,8 +1613,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "unknown",
-                         "summary":  "Billy\u0027s first real job. A jewelry store robbery in a mall that pays $12,000. It can only be started while playing solo.",
-                         "notes":  "Billy\u0027s text comes after his earlier job (ms-twist-wrist-smash-grab, Chapter 2) and can take a long time to arrive. The meet is behind the Malibu in Ocean Beach.",
+                         "summary":  "Billy\u0027s first real job: a jewelry store robbery inside a mall.",
+                         "notes":  "- It pays $12,000, and it can only be started while playing solo. (Moved from the summary on 2026-12-02.)\r\n\r\nBilly\u0027s text comes after his earlier job (ms-twist-wrist-smash-grab, Chapter 2) and can take a long time to arrive. The meet is behind the Malibu in Ocean Beach.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1634,7 +1637,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Steal a Zorrusso for Randy.",
+                         "summary":  "Jason and Lucia use a key cloner to steal a high-end Zorrusso from an Ocean Beach apartment building for Randy.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1657,7 +1660,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Case the bank. The first Cartel Heist setup.",
+                         "summary":  "Jason and Lucia case Sinfrontera National Bank as Raul\u0027s big heist gets going.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1680,7 +1683,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Cartel Heist setup: bring in a security specialist.",
+                         "summary":  "Cartel Heist setup: Jason and Lucia grab the bank\u0027s security expert from her guards and bring her to Raul.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1703,7 +1706,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Help Raul build the crew and prep for the bank job.",
+                         "summary":  "Help Raul assemble his crew and work through the prep for the bank job.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1724,7 +1727,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason meets Dre\u0027Quan.",
+                         "summary":  "Jason poses as a fan to help Dre\u0027Quan steal rival rapper DWNPLY\u0027s car from the Eris store.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1747,7 +1750,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Cartel Heist setup with Brian.",
+                         "summary":  "Cartel Heist setup: Jason and Lucia help Brian unload a weapons shipment from Pilot Pete for the heist.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1770,7 +1773,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Cartel Heist setup: Lucia meets Andrea.",
+                         "summary":  "Cartel Heist setup: Lucia meets Andrea, and the hunt for a cartel enforcer leads them to a cockfight in Watson Bay.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1793,7 +1796,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Cartel Heist setup: steal a practice safe.",
+                         "summary":  "Cartel Heist setup: steal a practice copy of the bank\u0027s safe from a pornographer\u0027s mansion and drag it across Vice City.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1816,7 +1819,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia shoots a music video.",
+                         "summary":  "Lucia helps film the Real Dimez music video for \"Cooties.\"",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1839,7 +1842,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Lucia meets Mia.",
+                         "summary":  "Lucia meets up with Mia again and has another run-in with the M7 gang, this time with its boss, Terro.",
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
@@ -1862,7 +1865,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Cartel Heist setup: prep the explosives at the planning room.",
+                         "summary":  "Cartel Heist setup: Jason and Lucia plant explosives on Vice City cell towers to cut the bank\u0027s communications before the heist.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1885,7 +1888,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A stop back at the apartment before the heist.",
+                         "summary":  "Boobie sends Jason and Lucia to pick up cocaine from the San4San gang in Rockridge.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1909,7 +1912,7 @@ window.GUIDE_DATA = {
                          "point_of_no_return":  true,
                          "pnr_note":  "FinalBoss names this as Chapter 3\u0027s point of no return. It ends the chapter, and the story moves to a new base in Ocean Beach. Finish open Chapter 3 jobs and make a separate save before starting it.",
                          "replayable":  "no",
-                         "summary":  "The chapter\u0027s big bank job.",
+                         "summary":  "Raul\u0027s crew hits Sinfrontera National Bank.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1934,7 +1937,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Chapter 4 opens with a move into a hotel suite in Ocean Beach.",
+                         "summary":  "Jason and Lucia move into a suite at the Y Hotel in Ocean Beach, courtesy of Valentina.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1957,7 +1960,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A Lucia mission set in her past.",
+                         "summary":  "Lucia thinks back to her last morning with Tomas before her arrest.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -1980,7 +1983,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A Jason activity at the hotel pool.",
+                         "summary":  "A lazy day at the hotel pool.",
                          "notes":  "Recorded as `kind: other` and kept off the main story chain, so no story mission requires it. Promote it to `story` and wire it into `requires` once its gate is confirmed.",
                          "spoiler":  "minimal",
                          "verified":  false,
@@ -2003,8 +2006,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "An optional party invitation from a man you meet at the hotel. Go to Heathcliff Heights alone, as either protagonist.",
-                         "notes":  "It\u0027s a one-off and doesn\u0027t count toward the Strangers \u0026 Freaks trophy.",
+                         "summary":  "A man you meet at the hotel invites you to his party in Heathcliff Heights.",
+                         "notes":  "- Optional. Go alone, as either protagonist. (Moved from the summary on 2026-12-02.)\r\n\r\nIt\u0027s a one-off and doesn\u0027t count toward the Strangers \u0026 Freaks trophy.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2027,8 +2030,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason\u0027s first job for Pilot Pete this chapter. Search Pete\u0027s hangar, fly his plane on a drop run, and bring it back. It pays $12,000 and starts a run of delivery jobs.",
-                         "notes":  "The questline counts toward the Strangers \u0026 Freaks trophy and isn\u0027t missable itself. Only the weapon in the hangar is at risk (ms-petes-kz-59).",
+                         "summary":  "Jason\u0027s first job for Pilot Pete: search his hangar, then fly his plane on a drop run and bring it back.",
+                         "notes":  "- It pays $12,000 and starts a run of delivery jobs. (Moved from the summary on 2026-12-02.)\r\n\r\nThe questline counts toward the Strangers \u0026 Freaks trophy and isn\u0027t missable itself. Only the weapon in the hangar is at risk (ms-petes-kz-59).",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2050,7 +2053,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Talk to the hotel concierge about vehicles.",
+                         "summary":  "Jason and Lucia pick up high-end cars from Status Auto Imports, courtesy of Valentina.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2073,7 +2076,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia meet Abe Gonzalez.",
+                         "summary":  "Jason and Lucia meet lawyer Abe Gonzalez, who offers to help with their legal trouble in exchange for a favor.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2096,8 +2099,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A Lucia-only, time-limited job. Shayna, a friend just out of prison, needs a ride from near Hamlet, and the trip turns into a tense visit to her boyfriend\u0027s house in Southside.",
-                         "notes":  "The request reaches Lucia\u0027s phone while she\u0027s near Hamlet. When the hourglass marker appears, go there before taking other jobs, because it can expire. It doesn\u0027t count toward the Strangers \u0026 Freaks trophy or 100% completion.",
+                         "summary":  "Lucia gives Shayna, a friend just out of prison, a ride from near Hamlet, and it turns into a tense visit to her boyfriend\u0027s house in Southside.",
+                         "notes":  "- Lucia-only and time-limited. (Moved from the summary on 2026-12-02.)\r\n\r\nThe request reaches Lucia\u0027s phone while she\u0027s near Hamlet. When the hourglass marker appears, go there before taking other jobs, because it can expire. It doesn\u0027t count toward the Strangers \u0026 Freaks trophy or 100% completion.",
                          "opens":  {
                                        "mission":  "m-lawyer-up",
                                        "when":  "complete",
@@ -2135,7 +2138,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Pay Abe\u0027s fee.",
+                         "summary":  "Pay Abe his fee.",
                          "notes":  "Recorded as `kind: other` and kept off the main story chain, so no story mission requires it. Promote it to `story` and wire it into `requires` once its gate is confirmed.",
                          "spoiler":  "minimal",
                          "verified":  false,
@@ -2157,7 +2160,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Bring Raul the hard drive.",
+                         "summary":  "Jason and Lucia bring Raul the hard drive and scout Ajax Gym for his next job.",
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
@@ -2179,7 +2182,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Work personal security at a party.",
+                         "summary":  "Jason and Lucia work personal security for telenovela star Andres de Leon at the Megamundo HQ opening party.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2202,8 +2205,8 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "An optional job from Andrea: track down a former crew member at a bar in Millport and deal with him. It\u0027s gone for good once Power Play starts.",
-                         "notes":  "Either protagonist can take it. It isn\u0027t needed for 100% completion, but both of its possible rewards are lost if you skip it.",
+                         "summary":  "Andrea asks you to track down Felipe, a former crew member, at a bar in Millport and deal with him.",
+                         "notes":  "- Optional. It\u0027s gone for good once Power Play starts. (Moved from the summary on 2026-12-02.)\r\n\r\nEither protagonist can take it. It isn\u0027t needed for 100% completion, but both of its possible rewards are lost if you skip it.",
                          "opens":  {
                                        "mission":  "m-party-hard",
                                        "when":  "complete",
@@ -2238,7 +2241,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Shoot a promo.",
+                         "summary":  "Jason, Lucia, and Dre\u0027Quan shoot a promo for the Real Dimez on a skyscraper helipad.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2261,7 +2264,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A short optional pickup. A few in-game days after the promo shoot, Dre\u0027Quan tells you where he\u0027s left a race bike for you.",
+                         "summary":  "A few in-game days after the promo shoot, Dre\u0027Quan tells you where he\u0027s left a race bike for you.",
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
@@ -2281,7 +2284,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: Lucia hears Raul\u0027s plan.",
+                         "summary":  "VCIA Takedown setup: Lucia hears Raul\u0027s plan and starts training at Ajax Gym to get close to Nate, one of Kordell\u0027s crew.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2304,7 +2307,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: Lucia works out.",
+                         "summary":  "VCIA Takedown setup: Lucia keeps working out at the gym.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2326,7 +2329,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: Jason cases the airport.",
+                         "summary":  "VCIA Takedown setup: Jason goes undercover as an airport baggage handler to case the place.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2349,7 +2352,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason meets Dre\u0027Quan.",
+                         "summary":  "Jason and Dre\u0027Quan meet club owner Royce Jones, who has a blackmail problem.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2372,7 +2375,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: another Lucia workout.",
+                         "summary":  "VCIA Takedown setup: Lucia helps Cisco confront a porn director who owes him money.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2395,7 +2398,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: Lucia spends time with Nate.",
+                         "summary":  "VCIA Takedown setup: Lucia helps Nate sell gear on Ocean Beach to earn his trust.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2418,7 +2421,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: deal with Raina.",
+                         "summary":  "VCIA Takedown setup: Jason hires Raina as a dominatrix while Lucia snaps compromising photos.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2441,7 +2444,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason works security for Andres.",
+                         "summary":  "Jason works security for Andres at The Vault nightclub.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2464,7 +2467,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason meets Dre\u0027Quan.",
+                         "summary":  "Jason and Dre\u0027Quan break into Dante Fresh\u0027s mansion to steal his blackmail material on Royce.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2487,7 +2490,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia handle a rescue.",
+                         "summary":  "Jason and Lucia go to rescue Andres\u0027s son Rafa from a cement factory.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2510,7 +2513,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: Lucia helps Kordell\u0027s crew.",
+                         "summary":  "VCIA Takedown setup: Lucia helps Kordell\u0027s crew on a job and gathers intel on their plan.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2533,7 +2536,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: Jason spies on some bodybuilders.",
+                         "summary":  "VCIA Takedown setup: Jason tails the bodybuilders with a spy drone to find a way into the airport.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2556,7 +2559,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: Jason helps Andrea.",
+                         "summary":  "VCIA Takedown setup: Jason hacks the TSA building\u0027s network so Lucia can get through airport security undercover.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2579,7 +2582,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: Lucia meets Kordell.",
+                         "summary":  "VCIA Takedown setup: Lucia meets Kordell at an underground fight club and has to prove herself.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2602,7 +2605,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "VCIA Takedown setup: steal a catering truck.",
+                         "summary":  "VCIA Takedown setup: Jason and Lucia steal an airport catering truck.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2625,7 +2628,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Help out with a launch party.",
+                         "summary":  "Jason and Lucia help set up the Real Dimez\u0027s headline set at VYB\u0027s launch party.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2648,7 +2651,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "The chapter\u0027s airport heist.",
+                         "summary":  "The airport heist at Vice City International goes ahead.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2671,7 +2674,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Wait for Raul\u0027s word on the hard drive after the heist.",
+                         "summary":  "Jason and Lucia wait to hear from Raul about the hard drive after the heist.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2694,7 +2697,7 @@ window.GUIDE_DATA = {
                          "point_of_no_return":  true,
                          "pnr_note":  "Picking up the front desk message starts the run to the end of Chapter 4, and free roam pauses until Chapter 5. Finish suite extras and any time-limited pickups before collecting it.",
                          "replayable":  "no",
-                         "summary":  "It starts with a message at the Y Hotel front desk.",
+                         "summary":  "A message left at the Y Hotel front desk sends Jason and Lucia looking for answers.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2719,7 +2722,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "The final mission of Chapter 4.",
+                         "summary":  "With their accounts frozen, Jason and Lucia collect the hard drive and the statue and follow a lead from Mattia.",
                          "spoiler":  "standard",
                          "verified":  true,
                          "sources":  [
@@ -2742,7 +2745,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Chapter 5 opens.",
+                         "summary":  "Jason and Lucia boost a new ride, a helicopter from the Mile Zero Air Station, as a new job gets going.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2764,6 +2767,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
+                         "summary":  "A new plan comes together, and Jason and Lucia are offered a way out of their legal trouble.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2785,7 +2789,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Jason and Lucia meet Vinny.",
+                         "summary":  "Jason and Lucia meet Vinny and steal the Coast Guard\u0027s drug-sniffing dog to hunt for contraband.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2807,7 +2811,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "A talk with Mattia.",
+                         "summary":  "Mattia calls Jason and Lucia for help when Kat goes into labor.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2829,6 +2833,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
+                         "summary":  "Jason and Lucia go after a valuable shipment held by the Coast Guard.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2850,7 +2855,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "no",
-                         "summary":  "Negotiate a deal with Abe.",
+                         "summary":  "Jason and Lucia negotiate a deal with Abe.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2873,7 +2878,7 @@ window.GUIDE_DATA = {
                          "point_of_no_return":  true,
                          "pnr_note":  "GTABase marks this as Chapter 5\u0027s point of no return. It settles the hard drive deal, and the ending turns on choices made in the missions after it. Keep a separate manual save from before it.",
                          "replayable":  "no",
-                         "summary":  "Settle the hard drive deal.",
+                         "summary":  "Jason and Lucia tie up loose ends before the hard drive deal with Abe goes through.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2917,7 +2922,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "yes",
-                         "summary":  "A meeting with Abe.",
+                         "summary":  "Jason and Lucia go to meet Abe about their deal.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -2939,7 +2944,7 @@ window.GUIDE_DATA = {
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "yes",
-                         "summary":  "The final story mission.",
+                         "summary":  "The final story mission: one last push for the hard drive.",
                          "spoiler":  "standard",
                          "verified":  true,
                          "sources":  [
