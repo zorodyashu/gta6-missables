@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-03T08:16:27",
+    "generated":  "2026-12-03T11:00:35",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -648,6 +648,48 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/",
                                          "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
                                          "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606"
+                                     ]
+                     },
+                     {
+                         "id":  "m-retest-freddies-defenses",
+                         "name":  "Retest Freddie\u0027s Defenses",
+                         "chapter":  "ch01",
+                         "order":  236,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A survivalist whose compound you broke into wants you to test his security again.",
+                         "notes":  "- Also called: Freddie\u0027s compound, the prepper, the hurricane mission.\r\n- Starts after you break into Freddie\u0027s compound north of Lake Leonida once (any time), then wait a few in-game days for his text.\r\n- Counts toward Strangers \u0026 Freaks (Freddie is one of the 8 strands; see [[GTA 6 Coverage Ledger]]).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                     ]
+                     },
+                     {
+                         "id":  "m-the-final-flush",
+                         "name":  "The Final Flush",
+                         "chapter":  "ch01",
+                         "order":  237,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A strange poster in a public restroom leads to a late-night meeting with a doctor who has theories about the sewers.",
+                         "notes":  "- Also called: Dr Merle, Stop Don\u0027t Flush, the QR code poster, No Flushers, the sewer mission.\r\n- Start: scan the QR code on a \"Stop, Don\u0027t Flush!\" poster in a public restroom (Corsair Key, Watson Bay, or the Nine1Nine club in Salton) with the WAiNK app and reply \"TRUTH\". The meeting is at Frank\u0027s Waffles in Tequesta, at night only.\r\n- Gives a permanent max Stamina increase, but only to the protagonist who does it. GTABase suggests Lucia.\r\n- Counts toward Strangers \u0026 Freaks (Dr Merle is one of the 8 strands). ms-no-flusher-garage covers the graffiti garage tied to the same group.\r\n- At the plant gate you can Defuse or Lie to the workers; no lasting difference is reported.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/the-final-flush",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
                                      ]
                      },
                      {
@@ -1650,6 +1692,28 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-climbing-the-cellerichain",
+                         "name":  "Climbing the Cellerichain",
+                         "chapter":  "ch03",
+                         "order":  177,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-car-service"
+                                      ],
+                         "protagonist":  "lucia",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Lucia\u0027s friend Andy, now selling for a lifestyle company, asks her to run a few deliveries.",
+                         "notes":  "- Also called: Andy\u0027s first mission, Cellerica, the MLM mission.\r\n- First of Andy\u0027s five missions (Lucia only). The strand ends with Puff Puff Pass and the Road to Rehabilitation trophy, which doesn\u0027t count toward Strangers \u0026 Freaks.\r\n- Rewards: Pure Manifestick and a Cellerica Cap.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/",
+                                         "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+                                     ]
+                     },
+                     {
                          "id":  "m-capri-cops",
                          "name":  "Capri Cops (By Invitation Only)",
                          "chapter":  "ch03",
@@ -1688,6 +1752,27 @@ window.GUIDE_DATA = {
                          "verified":  false,
                          "sources":  [
                                          "https://www.gtabase.com/gta-6/weapons/brainwasher-1992",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                     ]
+                     },
+                     {
+                         "id":  "m-twin-flames",
+                         "name":  "Twin Flames",
+                         "chapter":  "ch03",
+                         "order":  178,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "An activist from the Dodos Rising protest group recruits you to shut down a fracking site.",
+                         "notes":  "- Also called: the fracking mission, Tyler\u0027s mission, Dodos Rising part 3, the protesters.\r\n- The Dodos Rising strand starts at the protest by the freeway south of the Vice City airport (GameSpot calls it \"Check out the protest\"). Bring Out the Chimp and Sisters of the Sea come first, in either order; Dodo, Rise! follows.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/twin-flames",
                                          "https://www.gtabase.com/gta-6/strangers-missions/"
                                      ]
                      },
@@ -2081,7 +2166,8 @@ window.GUIDE_DATA = {
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/",
                                          "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
-                                         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+                                         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+                                         "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
                                      ]
                      },
                      {
@@ -3542,6 +3628,37 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-cold-war-556",
+                          "name":  "Cold War 556",
+                          "clue":  "A rifle in a bunker",
+                          "kind":  "weapon",
+                          "tracking":  "checklist",
+                          "severity":  "hard",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch03",
+                                        "note":  "End of President Russo\u0027s Bunkers (Jose Bermudez at the Friends of Freedom memorial, Downtown)"
+                                    },
+                          "closes":  {
+                                         "note":  "Disputed: Rosenberry Rooms says it can\u0027t be got again if you leave without it. GTABase only says don\u0027t forget it"
+                                     },
+                          "hint":  "At the end of a conspiracy hunt, search the back of the last room before you leave.",
+                          "completion":  "unknown",
+                          "location":  "IAA black site vehicle bay, leaning on a wooden crate at the back",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Cold War 556 (unique assault rifle). The same strand also gives Russo\u0027s 1922 and the Ridgway tank",
+                          "what":  "A unique assault rifle at the very end of President Russo\u0027s Bunkers. One guide says it\u0027s gone for good if you leave without it.",
+                          "how":  "Follow Jose\u0027s trail to the IAA black site. When you open the vehicle bay, pick up the rifle leaning on the wooden crate at the back before you leave.",
+                          "notes":  "- Also called: the Russo bunkers rifle, the IAA rifle, the Cold War rifle.\r\n- Russo\u0027s 1922 (from the bunker safe) and the Ridgway tank (it respawns in the bunker and can\u0027t be garaged) come from the same strand and aren\u0027t reported as missable.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
+                                      ]
+                      },
+                      {
                           "id":  "ms-collect-felipes-gift",
                           "name":  "Collect Felipe\u0027s Gift",
                           "clue":  "A gift",
@@ -3655,6 +3772,37 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
                                           "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-dacitycoin-sale",
+                          "name":  "The Audacity: sell your DacityCoin before the jump",
+                          "clue":  "A crypto payout",
+                          "kind":  "economy",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch03",
+                                        "note":  "During The Audacity, the last mission of Papa Audacity\u0027s stunt strand"
+                                    },
+                          "closes":  {
+                                         "note":  "Lost at the final jump in The Audacity if you haven\u0027t sold"
+                                     },
+                          "hint":  "When a party hands you a token, cash it out before you do anything reckless.",
+                          "completion":  "none",
+                          "location":  "Neo Paloma Apartments, Tequesta (top of the ramp)",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "About $25,000",
+                          "what":  "The payout for Papa Audacity\u0027s stunt strand comes as DacityCoin. Sell it before the final jump in The Audacity, or it\u0027s worth nothing and the strand pays you nothing.",
+                          "how":  "At the top of the ramp, open the sell option and cash out all 5,000 DCTY before you get on the bike. Selling earlier, in the elevator, pays about $3,000 less.",
+                          "notes":  "- Also called: DacityCoin, DCTY, the AudaCity crypto, Papa Audacity\u0027s final mission.\r\n- It\u0027s the only cash the strand pays. The other reward is the AudaCity Sandking from Quit Your Job, Sell Your House.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/the-audacity"
                                       ]
                       },
                       {
@@ -5214,7 +5362,8 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
-                                          "https://finalboss.io/gta-6-missables"
+                                          "https://finalboss.io/gta-6-missables",
+                                          "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
                                       ]
                       },
                       {
@@ -5296,7 +5445,8 @@ window.GUIDE_DATA = {
                                           "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
                                           "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
                                           "https://techwiser.com/gta-6-chapter-2-before-you-finish/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
                                       ]
                       },
                       {
@@ -6171,6 +6321,59 @@ window.GUIDE_DATA = {
                                           "https://www.gtaboom.com/gta-6-girls-trip-walkthrough-a927",
                                           "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
                                           "https://www.videogameschronicle.com/guide/gta-6-girls-trip-mission-walkthrough/"
+                                      ]
+                      },
+                      {
+                          "id":  "d-cellerichain-package",
+                          "name":  "Hand the package to the man at the door?",
+                          "clue":  "A delivery",
+                          "mission":  "m-climbing-the-cellerichain",
+                          "chapter":  "ch03",
+                          "protagonist":  "lucia",
+                          "moment":  "At the last delivery address",
+                          "hint":  "Check who you\u0027re handing things to.",
+                          "kind":  "dialogue",
+                          "timed":  false,
+                          "impact":  "none",
+                          "affects":  [
+                                          "nothing"
+                                      ],
+                          "reversible":  "unknown",
+                          "situation":  "At the last drop-off, a man says he\u0027s the homeowner and asks for the package.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-cellerichain-package.a",
+                                              "label":  "Give it to him",
+                                              "outcome":  "He runs off with it, and you have to chase him down to get it back.",
+                                              "gains":  "Nothing",
+                                              "loses":  "Time",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-cellerichain-package.b",
+                                              "label":  "Refuse",
+                                              "outcome":  "He walks away and the delivery carries on.",
+                                              "gains":  "The quicker finish",
+                                              "loses":  "Nothing reported",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          }
+                                      ],
+                          "recommended":  "d-cellerichain-package.b",
+                          "recommendation":  "Refuse. It\u0027s quicker, and neither option is reported to change the reward.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain"
                                       ]
                       },
                       {
@@ -7454,6 +7657,58 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "d-final-flush-chamber",
+                          "name":  "Who goes into the chamber",
+                          "clue":  "The chamber",
+                          "mission":  "m-the-final-flush",
+                          "chapter":  "ch01",
+                          "protagonist":  "any",
+                          "moment":  "At the very end, in the chamber",
+                          "hint":  "Either way works out the same.",
+                          "kind":  "action",
+                          "timed":  false,
+                          "impact":  "none",
+                          "affects":  [
+                                          "nothing"
+                                      ],
+                          "reversible":  "unknown",
+                          "situation":  "At the end you can flush Dr Merle, or step into the chamber yourself.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-final-flush-chamber.a",
+                                              "label":  "Flush Dr Merle",
+                                              "outcome":  "You get a one-star wanted level and the Stamina boost.",
+                                              "gains":  "Max Stamina increase",
+                                              "loses":  "Nothing reported",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-final-flush-chamber.b",
+                                              "label":  "Step in yourself",
+                                              "outcome":  "You get a one-star wanted level and the Stamina boost.",
+                                              "gains":  "Max Stamina increase",
+                                              "loses":  "Nothing reported",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          }
+                                      ],
+                          "recommendation":  "Personal preference. Both lead to the same reward.",
+                          "spoiler":  "standard",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/the-final-flush"
+                                      ]
+                      },
+                      {
                           "id":  "d-find-charles-lead",
                           "name":  "How to find the missing man",
                           "mission":  "m-here-kitty-kitty",
@@ -7553,6 +7808,60 @@ window.GUIDE_DATA = {
                           "verified":  false,
                           "sources":  [
                                           "https://www.powerpyx.com/gta-6-pool-day-walkthrough/"
+                                      ]
+                      },
+                      {
+                          "id":  "d-freddie-hurricane",
+                          "name":  "Stay or leave when the storm warning comes",
+                          "clue":  "A storm warning",
+                          "mission":  "m-retest-freddies-defenses",
+                          "chapter":  "ch01",
+                          "protagonist":  "any",
+                          "moment":  "At the end of the tour",
+                          "hint":  "Someone at home is expecting you back.",
+                          "kind":  "dialogue",
+                          "timed":  false,
+                          "impact":  "minor",
+                          "affects":  [
+                                          "relationship"
+                                      ],
+                          "reversible":  "unknown",
+                          "situation":  "A hurricane warning comes in at the end of Freddie\u0027s tour. You can ride it out in his compound or head out into it.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-freddie-hurricane.a",
+                                              "label":  "Stay",
+                                              "outcome":  "You wait out the storm in the compound. Your partner calls afterwards, annoyed.",
+                                              "gains":  "Nothing extra",
+                                              "loses":  "Some relationship with your partner",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-freddie-hurricane.b",
+                                              "label":  "Leave",
+                                              "outcome":  "You head out and see the hurricane straight away.",
+                                              "gains":  "Keeps your partner happy",
+                                              "loses":  "Nothing reported",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          }
+                                      ],
+                          "recommended":  "d-freddie-hurricane.b",
+                          "recommendation":  "Leave. Freddie pays either way, and staying costs relationship with your partner.",
+                          "notes":  "The mission completes and pays $5,000 whichever you pick.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses"
                                       ]
                       },
                       {
@@ -9722,6 +10031,58 @@ window.GUIDE_DATA = {
                                           "https://www.gtabase.com/gta-6/missions/dubious-provenance",
                                           "https://www.powerpyx.com/?p=369784",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                      ]
+                      },
+                      {
+                          "id":  "d-twin-flames-steve",
+                          "name":  "Help the trapped worker or follow Tyler",
+                          "clue":  "The fracking site",
+                          "mission":  "m-twin-flames",
+                          "chapter":  "ch03",
+                          "protagonist":  "any",
+                          "moment":  "Near the end, after the drill comes down",
+                          "kind":  "action",
+                          "timed":  false,
+                          "impact":  "major",
+                          "affects":  [
+                                          "character"
+                                      ],
+                          "reversible":  "unknown",
+                          "situation":  "The drill has pinned a worker named Steve. You can carry him to safety, or leave him and follow Tyler out.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-twin-flames-steve.a",
+                                              "label":  "Help Steve",
+                                              "outcome":  "You carry Steve to Tyler. Steve lives, and Tyler catches fire and dies.",
+                                              "gains":  "Steve survives",
+                                              "loses":  "Tyler",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-twin-flames-steve.b",
+                                              "label":  "Follow Tyler",
+                                              "outcome":  "You leave Steve. Steve dies.",
+                                              "gains":  "Tyler survives",
+                                              "loses":  "Steve",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          }
+                                      ],
+                          "recommendation":  "Personal preference. No source names a reward or a later effect for either choice.",
+                          "notes":  "The next Dodos mission, Dodo, Rise!, comes from someone else in the group either way, per GTABase.",
+                          "spoiler":  "full",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/twin-flames"
                                       ]
                       },
                       {
