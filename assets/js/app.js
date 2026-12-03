@@ -77,6 +77,7 @@
   };
   let state = load();
   const revealed = new Set(); // ids revealed this session only
+  const shownSummaries = new Set(); // mission summaries un-blurred this session only
 
   function load() {
     try {
@@ -238,6 +239,27 @@
   }
 
   const isRedacted = (x) => (SPOILER_RANK[x.spoiler] || 0) > SPOILER_RANK[state.spoiler] && !revealed.has(x.id);
+  // One-line reminder of what a mission was, under its name. Left out above your spoiler level until you've
+  // played it. On missions you haven't checked off it's blurred, like a spoiler tag, until you click or tap it.
+  function missionSummary(m) {
+    if (!m.summary) return null;
+    const played = mDone(m.id) || doneAnc.has(m.id);
+    if (!played && isRedacted(m)) return null;
+    const text = describe(m.summary);
+    if (played) return h("p", { class: "mission-summary" }, text);
+    const shown = shownSummaries.has(m.id);
+    const label = (on) => on ? "Hide summary" : `Show what happens in ${m.name}`;
+    return h("button", { type: "button", class: "mission-summary summary-toggle" + (shown ? "" : " is-hidden"),
+      "aria-expanded": shown ? "true" : "false", "aria-label": shown ? null : label(false), title: label(shown),
+      onclick: (e) => {
+        const b = e.currentTarget, on = b.classList.toggle("is-hidden") === false;
+        on ? shownSummaries.add(m.id) : shownSummaries.delete(m.id);
+        b.setAttribute("aria-expanded", on ? "true" : "false");
+        b.title = label(on);
+        on ? b.removeAttribute("aria-label") : b.setAttribute("aria-label", label(false));
+      } },
+      h("span", { class: "summary-text" }, text));
+  }
   function passesBaseFilters(item) {
     if (item.severity === "soft" && !state.showSoft) return false;
     if (item.verified === false && !state.showUnverified) return false;
@@ -500,6 +522,7 @@
       h("input", { type: "checkbox", id, checked: mDone(m.id), "aria-label": "Mark done: " + m.name,
         onchange: (e) => setMission(m.id, e.target.checked) }),
       h("label", { for: id, class: "mission-name" }, m.name),
+      missionSummary(m),
       h("span", { class: "chips" },
         m.kind === "side" ? chip("Side") : chip("Story"),
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
@@ -520,6 +543,7 @@
     return h("div", { class: "group" + (m.point_of_no_return ? " is-pnr" : "") },
       h("div", { class: "group-head" },
         h("div", {}, h("div", { class: "group-title" }, m.name),
+          missionSummary(m),
           h("div", { class: "chips" },
             m.kind === "side" ? chip("Side") : chip("Story"),
             m.point_of_no_return ? chip("⛔ Point of no return", "flag flag-must") : null,
@@ -582,6 +606,7 @@
         ? h("input", { type: "checkbox", id, checked: mDone(m.id), onchange: (e) => setMission(m.id, e.target.checked) })
         : h("span", { class: "dot", "aria-hidden": "true" }, "•"),
       h("label", { for: tracked ? id : null, class: "mission-name" }, m.name),
+      missionSummary(m),
       h("span", { class: "chips" },
         m.kind === "side" ? chip("Side") : null,
         avail && tracked ? chip("Up next", "chip-next") : null,

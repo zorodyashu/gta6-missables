@@ -270,6 +270,23 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .mission.done .mission-name { color: var(--faint); text-decoration: line-through; }
 .mission.available .mission-name { color: var(--accent); }
 .mission .chips { grid-column: 2; margin: 2px 0 0; }
+.mission-summary { grid-column: 2; margin: 2px 0 0; color: var(--muted); font-size: 0.85rem; line-height: 1.35; }
+/* Spoiler-tag summary on missions not yet checked off: blurred until clicked or tapped. */
+.summary-toggle {
+  min-width: 9.5em;
+  position: relative; justify-self: start; display: block; padding: 2px 6px; margin-left: -6px; border: 0; border-radius: 6px;
+  background: transparent; font: inherit; font-size: 0.85rem; text-align: left; color: var(--muted); cursor: pointer;
+}
+.summary-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.summary-toggle .summary-text { transition: filter 0.15s ease; }
+.summary-toggle.is-hidden { background: var(--surface-2); }
+.summary-toggle.is-hidden .summary-text { filter: blur(5px); user-select: none; }
+.summary-toggle.is-hidden::after {
+  content: "👁 Show summary"; white-space: nowrap; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  color: var(--text); font-size: 0.78rem; font-weight: 600; pointer-events: none;
+}
+.mission.done .mission-summary { color: var(--faint); }
+.group-head .mission-summary { margin: 2px 0 4px; }
 .chapter-actions { display: flex; gap: 8px; flex-wrap: wrap; padding: 6px 14px 14px; }
 
 .footer { color: var(--faint); font-size: 0.75rem; padding-bottom: 32px; text-align: center; }
