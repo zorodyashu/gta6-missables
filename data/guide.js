@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-02T23:24:36",
+    "generated":  "2026-12-03T08:16:27",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -271,7 +271,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://game-checklists.com/gta6/guides/missables/"
                                      ]
                      },
                      {
@@ -386,7 +387,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://game-checklists.com/gta6/guides/missables/"
                                      ]
                      },
                      {
@@ -3021,6 +3023,41 @@ window.GUIDE_DATA = {
                  ],
     "missables":  [
                       {
+                          "id":  "ms-1010-cheetah-garage",
+                          "name":  "1010 Cheetah prize garage",
+                          "clue":  "A phone post",
+                          "kind":  "vehicle",
+                          "tracking":  "lookout",
+                          "severity":  "hard",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch03",
+                                        "note":  "Chapter 3, in Vice City"
+                                    },
+                          "closes":  {
+                                         "note":  "One guide says the phone post offering it expires after a while. No other source mentions a deadline"
+                                     },
+                          "hint":  "Keep an eye on the social feed on your phone. Some posts are offers.",
+                          "trigger":  "other",
+                          "trigger_hint":  "If a post on your phone offers a free garage...",
+                          "response":  "Claim it straight away. The offer may not stay up.",
+                          "completion":  "unknown",
+                          "location":  "Prize garage in Vice City (keypad code 1010)",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A free garage and the Grotti 1010 Cheetah",
+                          "what":  "A free garage with a Grotti 1010 Cheetah inside, offered through the phone. One guide says the offer expires if you don\u0027t act on it.",
+                          "how":  "During Chapter 3, check your phone\u0027s social posts. When the free-garage offer turns up, claim it. meowdb describes the route as photographing five secret \"1010\" marks around Vice City and sending them through WhatUp!, then opening the prize garage with keypad code 1010.",
+                          "notes":  "- Also called: the 1010 garage, the Snapmatic garage, the Artist 1010 Cheetah, the \"1010\" marks.\r\n- Not the same car as the \u002795 Grotti Cheetah that comes with the Ultimate Edition.\r\n- The Artist 1010 livery is sold at Vice Vinyl (meowdb).",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://meowdb.com/gta6/vehicles/grotti-cheetah"
+                                      ]
+                      },
+                      {
                           "id":  "ms-32-hustler",
                           "name":  "Vintage hot rod from the antique story",
                           "clue":  "A classic car",
@@ -3093,7 +3130,8 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-home-sweet-home-mission-walkthrough/",
-                                          "https://www.videogameschronicle.com/guide/gta-6-home-sweet-home-mission-walkthrough/"
+                                          "https://www.videogameschronicle.com/guide/gta-6-home-sweet-home-mission-walkthrough/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -3136,7 +3174,8 @@ window.GUIDE_DATA = {
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://finalboss.io/gta-6-missables",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-1/"
+                                          "https://ksgamingmedia.com/gta6/guides/chapter-1/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -3371,7 +3410,8 @@ window.GUIDE_DATA = {
                           "closes":  {
                                          "mission":  "m-checking-out",
                                          "when":  "start",
-                                         "chapter":  "ch02"
+                                         "chapter":  "ch02",
+                                         "note":  "Disputed: players report finding Bryson Powers elsewhere after Chapter 2"
                                      },
                           "hint":  "Laundry day at the motel is worth it.",
                           "completion":  "none",
@@ -3386,7 +3426,8 @@ window.GUIDE_DATA = {
                           "verified":  false,
                           "sources":  [
                                           "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                          "https://ksgamingmedia.com/gta6/chapters/2/"
+                                          "https://ksgamingmedia.com/gta6/chapters/2/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -3425,7 +3466,8 @@ window.GUIDE_DATA = {
                                           "https://www.gtabase.com/gta-6/missions/dubious-provenance",
                                           "https://www.powerpyx.com/?p=369784",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-3-choices/"
+                                          "https://ksgamingmedia.com/gta6/guides/chapter-3-choices/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -3715,7 +3757,8 @@ window.GUIDE_DATA = {
                                           "https://beebom.com/gta-6-chapter-2-missables-items/",
                                           "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
                                           "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
-                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -3893,7 +3936,8 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
-                                          "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+                                          "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -3967,7 +4011,8 @@ window.GUIDE_DATA = {
                           "verified":  true,
                           "sources":  [
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
-                                          "https://techwiser.com/gta-6-chapter-2-before-you-finish/"
+                                          "https://techwiser.com/gta-6-chapter-2-before-you-finish/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -4126,8 +4171,10 @@ window.GUIDE_DATA = {
                                         "chapter":  "ch01"
                                     },
                           "closes":  {
+                                         "mission":  "m-tourist-trap",
+                                         "when":  "start",
                                          "chapter":  "ch01",
-                                         "note":  "Listed as Chapter 1 content; no source names the exact cutoff"
+                                         "note":  "Players report the drops can\u0027t be collected after Chapter 1. Sell before Clear Skies if you want Donnie\u0027s price"
                                      },
                           "hint":  "Some packages went missing north of town. Search the marked areas.",
                           "completion":  "unknown",
@@ -4144,7 +4191,8 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
-                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -4287,9 +4335,10 @@ window.GUIDE_DATA = {
                           "how":  "While you\u0027re at Coastal Auto Care during that mission, open the Pro Builds menu and apply the Retro build.",
                           "notes":  "Low value: personal vehicles and their mods are lost when Chapter 1 ends, so this only matters for looks during the chapter.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -4572,10 +4621,46 @@ window.GUIDE_DATA = {
                           "how":  "Get taken to Hyde Island: either take a boat from the docks on the Moreau River south of the island, or help a woman load a couch into a pickup in Vice City. Survive the hunt, take down the hunter, and pick up his rifle. Grab the duffel bag in the boathouse before you leave.",
                           "notes":  "- Also called: the Hyde Island hunt, Manhunt, the most dangerous game mission, the hunter\u0027s rifle.\r\n- After the speech you have about ten seconds to reach the tent with the pistol.\r\n- The collar explodes if you try to leave the island early. If the hunter kills you, you lose some cash, wake at a safehouse, and can go back to try again.",
                           "spoiler":  "standard",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island",
-                                          "https://www.gtabase.com/gta-6/strangers-missions/"
+                                          "https://www.gtabase.com/gta-6/strangers-missions/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-key-lento-yard-sale",
+                          "name":  "Key Lento yard sale (Gator Howling Moon T-shirt)",
+                          "clue":  "Balloons and signs",
+                          "kind":  "clothing",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch01",
+                                        "note":  "A little way into the chapter; players see it around the time of Shirley\u0027s rum errand"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-tourist-trap",
+                                         "when":  "start",
+                                         "chapter":  "ch01",
+                                         "note":  "The sale is gone after Chapter 1"
+                                     },
+                          "hint":  "Follow the balloons and hand-painted signs near home.",
+                          "completion":  "none",
+                          "location":  "Shelley\u0027s house near Jason\u0027s place, across from Shirley\u0027s, Key Lento",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Gator Howling Moon T-shirt, purple sunglasses, light blue secondhand sneakers",
+                          "what":  "A yard sale in Key Lento that only runs during Chapter 1. It sells a novelty Gator Howling Moon T-shirt plus purple sunglasses and secondhand sneakers, and the seller\u0027s pet alligator Gary is there too.",
+                          "how":  "Once you\u0027re a little way into the chapter, follow the balloons and signs to the house across from Shirley\u0027s and buy the shirt (and the other pieces if you want them). There\u0027s no quest marker.",
+                          "notes":  "- Also called: the Gator shirt, the howling moon shirt, Gary the Gator, Shelley\u0027s yard sale.\r\n- Gary may snap at you depending on how you greet him.\r\n- Other yard sales in the game come back and sell different novelty shirts. Only this Key Lento one is lost (game-checklists).",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://vulkk.com/2026/11/24/how-to-get-the-gator-howling-moon-t-shirt-and-meet-gary-the-gator-in-gta-6/"
                                       ]
                       },
                       {
@@ -4723,6 +4808,41 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough",
                                           "https://finalboss.io/gta-6-missables"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-parrot-stash",
+                          "name":  "Parrot stash behind the liquor store",
+                          "clue":  "A talking bird",
+                          "kind":  "economy",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "jason",
+                          "opens":  {
+                                        "chapter":  "ch01",
+                                        "note":  "Early Chapter 1 free roam. Shirley\u0027s rum errand points you to it"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-tourist-trap",
+                                         "when":  "start",
+                                         "chapter":  "ch01",
+                                         "note":  "Claimed by players, not confirmed: access is lost after Chapter 1. Carried cash is wiped at Tourist Trap either way"
+                                     },
+                          "hint":  "If you hear strange noises behind a shop, find a way round the back.",
+                          "completion":  "none",
+                          "location":  "Fenced yard behind Three Sheets Liquor, Key Lento",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A little over $2,000 (vent by the generator, a small safe inside, loose cash)",
+                          "what":  "A hidden cash stash in the yard behind Three Sheets Liquor. A red macaw there points you to it. Players report you can\u0027t get to it after Chapter 1.",
+                          "how":  "Take the alley beside Three Sheets Liquor to the broken chain-link fence and climb into the back lot. Deal with the armed men, talk to the parrot, then take the cash from the vent by the generator and from the small safe inside. Bank it in Family Savings, since carried cash is lost at the end of the chapter.",
+                          "notes":  "- Also called: the parrot money, Strange Noises, the Exotic Animals Front cash, the macaw stash.\r\n- See ms-shirleys-rum: asking the clerk about the bird noises marks the spot.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d"
                                       ]
                       },
                       {
@@ -4967,7 +5087,8 @@ window.GUIDE_DATA = {
                           "closes":  {
                                          "mission":  "m-swamped",
                                          "when":  "start",
-                                         "chapter":  "ch01"
+                                         "chapter":  "ch01",
+                                         "note":  "Some players report it can still start after Swamped, up to Tourist Trap. Swamped is the cautious cutoff"
                                      },
                           "hint":  "Take a friend up on an offer of drinks.",
                           "trigger":  "text",
@@ -4986,7 +5107,8 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
-                                          "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+                                          "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -5173,7 +5295,8 @@ window.GUIDE_DATA = {
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
                                           "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
                                           "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
-                                          "https://techwiser.com/gta-6-chapter-2-before-you-finish/"
+                                          "https://techwiser.com/gta-6-chapter-2-before-you-finish/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
                                       ]
                       },
                       {
@@ -5338,7 +5461,7 @@ window.GUIDE_DATA = {
                                          "mission":  "m-the-cartel-heist",
                                          "when":  "start",
                                          "chapter":  "ch03",
-                                         "note":  "Leaving the apartment at the chapter\u0027s end"
+                                         "note":  "Leaving the apartment at the chapter\u0027s end. Disputed: one guide reports a second copy in a house in Capri"
                                      },
                           "hint":  "Look at the table in front of the TV in your new home.",
                           "completion":  "unknown",
@@ -5354,7 +5477,43 @@ window.GUIDE_DATA = {
                           "verified":  true,
                           "sources":  [
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
-                                          "https://finalboss.io/gta-6-missables"
+                                          "https://finalboss.io/gta-6-missables",
+                                          "https://game-checklists.com/gta6/guides/missables/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-typhoon-squalo",
+                          "name":  "Typhoon Squalo and its weapons crate (Ultimate Edition)",
+                          "clue":  "A docked boat",
+                          "kind":  "vehicle",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch04",
+                                        "note":  "Ultimate Edition only. Docked from Chapter 4"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-sunset",
+                                         "when":  "start",
+                                         "chapter":  "ch04",
+                                         "note":  "Reported to appear only during Chapter 4. Sunset is the chapter\u0027s point of no return"
+                                     },
+                          "hint":  "If you own the bigger edition, check the beach docks before the chapter wraps up.",
+                          "completion":  "none",
+                          "location":  "Docked at Washington Beach, near Atlantic Ave",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "The Shitzu Typhoon Squalo (pink and blue livery) and a crate of explosive weapons on board",
+                          "what":  "The Ultimate Edition\u0027s speedboat, docked at Washington Beach with a crate of explosive weapons aboard. Guides say it only appears during Chapter 4.",
+                          "how":  "Before you check in at the Y Hotel front desk (Sunset), go to the Washington Beach dock, take the crate, and take the boat somewhere you can keep it.",
+                          "notes":  "- Also called: the Shitzu Squalo, the Ultimate Edition boat, the Typhoon boat.\r\n- Ultimate Edition only. Standard Edition players can ignore it.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://timesaver.gg/tools/gta-6/cars/shitzu-squalo"
                                       ]
                       },
                       {
@@ -5470,7 +5629,44 @@ window.GUIDE_DATA = {
                                           "https://finalboss.io/gta-6-missables",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-2/",
                                           "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
-                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+                                          "https://game-checklists.com/gta6/guides/missables/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-vicki-dance",
+                          "name":  "Vicki\u0027s dance at Delights",
+                          "clue":  "A show at the club",
+                          "kind":  "activity",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-girls-trip",
+                                        "when":  "complete",
+                                        "chapter":  "ch02"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-afternoon-delight",
+                                         "when":  "start",
+                                         "chapter":  "ch02",
+                                         "note":  "Afternoon Delight ends it for sure. One guide says it\u0027s lost if you do other jobs first, so go straight back after Girls\u0027 Trip"
+                                     },
+                          "hint":  "After meeting someone new at the club, head back there before anything else.",
+                          "completion":  "none",
+                          "location":  "Delights Cabaret, Port Gellhorn",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A one-off stage performance (no item or trophy reported)",
+                          "what":  "A one-off dance by Vicki at Delights Cabaret, only on while she still works at the club. It\u0027s a stage show, not a private dance.",
+                          "how":  "Drive back to Delights right after Girls\u0027 Trip. If she\u0027s behind the bar, wait inside until it\u0027s her turn, then stand near the stage to watch. You can throw money during the show.",
+                          "notes":  "- Also called: Vicki\u0027s special dance, Vicki\u0027s private dance, Vicki\u0027s show.\r\n- Seeing the club objective isn\u0027t the same as seeing her show.",
+                          "spoiler":  "standard",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://www.vidaextra.com/guias-y-trucos/gta-6-como-conseguir-baile-especial-vicki-evitar-perderlo"
                                       ]
                       },
                       {
