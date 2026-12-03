@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-02T22:55:50",
+    "generated":  "2026-12-02T23:24:36",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -3649,6 +3649,38 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-defeat-satan",
+                          "name":  "Defeat Satan (Circles of Hell)",
+                          "clue":  "A late-night metal party",
+                          "kind":  "upgrade",
+                          "tracking":  "checklist",
+                          "severity":  "hard",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch02",
+                                        "note":  "From Chapter 2 on, late at night"
+                                    },
+                          "closes":  {
+                                         "note":  "The shotgun must be picked up by the throne before you leave. Provoking the metalheads reportedly ruins the encounter"
+                                     },
+                          "hint":  "A house in north Port Gellhorn throws loud parties after midnight. Go alone, and be polite about the music.",
+                          "completion":  "unknown",
+                          "location":  "The \"Welcome to the Hellhole\" house in north Port Gellhorn, near the water tower and Draper Bay",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A permanent max Health boost, the Hellspawn Comshot 12 (unique shotgun), the Circles of Hell top, and a tattoo design",
+                          "what":  "A secret encounter at a metalheads\u0027 garage party. It ends in a boss fight, and it rewards a permanent health boost, a unique shotgun, a top and a tattoo.",
+                          "how":  "From Chapter 2, go alone to the house with \"Welcome to the Hellhole\" painted on it, late at night. If the garage is open with red light and music inside, the party\u0027s on. Talk to Dave and Beelzebub and give friendly answers about their music. Provoking them or throwing things ruins it. Ride with them to their camp and look into the fire. In the fight, only shoot Satan while his health bar is red. **After the fight, pick up the Hellspawn Comshot 12 beside the throne.** The one you fight with doesn\u0027t carry over.",
+                          "notes":  "- Also called: the Satan mission, the hellhole party, the metal party.\r\n- If you die, sit on the throne at the camp to retry without going back to the garage.\r\n- If the garage is shut, a random event nearby may be blocking it. Leave, or sleep until the next night.",
+                          "spoiler":  "standard",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+                                          "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/"
+                                      ]
+                      },
+                      {
                           "id":  "ms-delights-pool-game",
                           "name":  "Pool game at Delights",
                           "clue":  "A pool table",
@@ -4208,19 +4240,23 @@ window.GUIDE_DATA = {
                           "response":  "Drive straight up and choose Offer Ride right away. Lose the cops at the parking garage, drive the van to the hideout, and take the gun, not the cash.",
                           "time_limit":  "Seconds. If you wait or drive off, the police shoot him.",
                           "completion":  "unknown",
-                          "location":  "Miramar Drive, Crosstown (also reported in Bayside, east of Jack of Hearts)",
+                          "location":  "Miramar Drive, Crosstown (also reported in Bayside, east of Jack of Hearts, and on Santiago Ave in Rockridge)",
                           "requires":  [
 
                                        ],
                           "reward":  "Furry DW-9, a unique SMG",
                           "what":  "A unique SMG, the reward for helping Chase (No Paws Clause). The encounter is random, and it can fail in seconds, and at the end you choose between the gun and cash.",
                           "how":  "Drive around Crosstown between about 9 PM and 4 AM. When you see police surrounding a man in a fox costume, pull up and choose Offer Ride immediately. That gives you three stars. Follow his directions to a parking garage to lose them, then drive the group\u0027s van to their hideout on Starfish Island without drawing police. At the end, take the gun (d-no-paws-clause-reward).",
-                          "notes":  "- Also called: the furry gun, the furry mission\u0027s gun.\r\n- If it doesn\u0027t show up, keep checking on other nights.\r\n- Like other unique variants, it can\u0027t be modified.",
+                          "notes":  "- Also called: the furry gun, the furry mission\u0027s gun.\r\n- If it doesn\u0027t show up, keep checking on other nights.\r\n- If the police get him first, it\u0027s gone. One guide also found it on Santiago Ave in Rockridge. If the van\u0027s diversion stalls, Retry Checkpoint fixes it.\r\n- Like other unique variants, it can\u0027t be modified.",
                           "spoiler":  "minimal",
                           "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
-                                          "https://www.gtabase.com/gta-6/weapons/furry-dw-9"
+                                          "https://www.gtabase.com/gta-6/weapons/furry-dw-9",
+                                          "https://www.gfinityesports.com/article/gta-6-how-to-find-the-furry-side-mission-location-rewards",
+                                          "https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/",
+                                          "https://gta6.house/library/activities/no-paws-clause",
+                                          "https://rarethief.com/gta-vi-furry-mission-no-paws-clause-guide/"
                                       ]
                       },
                       {
@@ -4291,6 +4327,38 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/chapters/3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-gold-blammer",
+                          "name":  "Steal the Gold Blammer",
+                          "clue":  "A fence\u0027s tip",
+                          "kind":  "side-mission",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch03",
+                                        "note":  "After at least one of Yasmani\u0027s payday loan jobs, ask him for a new tip"
+                                    },
+                          "closes":  {
+                                         "chapter":  "ch04",
+                                         "note":  "Yasmani may skip it if you finish That\u0027s Where the Money Is… first"
+                                     },
+                          "hint":  "Do the fence\u0027s smaller jobs in the order he gives them.",
+                          "completion":  "none",
+                          "location":  "One of four Rockridge shops; Yasmani\u0027s shop in Little Cuba",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "$15,000 when you sell the necklace to Yasmani",
+                          "what":  "One of Yasmani\u0027s tips: a gold necklace hidden in a Rockridge shop, worth $15,000 to him. If you jump ahead to his bank job, he may never offer it.",
+                          "how":  "After at least one payday loan job, ask Yasmani for a new tip at his Little Cuba shop. Search the four shops he names (Vice City Gun \u0026 Pawn, Dorado Pawn, Emilio\u0027s Auto Center, La Madre Cafeteria) for the necklace, then sell it to him. Police attention makes it harder but doesn\u0027t fail it.",
+                          "notes":  "- Also called: the Gold Blammer necklace, Yasmani\u0027s necklace job.\r\n- The necklace can be in a different shop on each playthrough, or after a reload.\r\n- Do it before That\u0027s Where the Money Is… (Chapter 4).",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
                                       ]
                       },
                       {
@@ -4476,6 +4544,38 @@ window.GUIDE_DATA = {
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
                                           "https://beebom.com/gta-6-choices-consequences/",
                                           "https://finalboss.io/gta-6-missables"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-island-poacher-ff-50",
+                          "name":  "Island Poacher FF-50",
+                          "clue":  "An island hunt",
+                          "kind":  "weapon",
+                          "tracking":  "checklist",
+                          "severity":  "hard",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch02",
+                                        "note":  "From Chapter 2 on"
+                                    },
+                          "closes":  {
+                                         "note":  "Lost if you leave the island without taking it from the hunter"
+                                     },
+                          "hint":  "If you end up somewhere you didn\u0027t plan to be, search everyone before you go home.",
+                          "completion":  "unknown",
+                          "location":  "Hyde Island, north Lummox County",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Island Poacher FF-50 (unique sniper rifle), plus a duffel bag of cash in the boathouse (about $15,000)",
+                          "what":  "A unique sniper rifle carried by the hunter in the secret Hyde Island manhunt. It drops when you beat him, and it\u0027s gone if you leave the island without it.",
+                          "how":  "Get taken to Hyde Island: either take a boat from the docks on the Moreau River south of the island, or help a woman load a couch into a pickup in Vice City. Survive the hunt, take down the hunter, and pick up his rifle. Grab the duffel bag in the boathouse before you leave.",
+                          "notes":  "- Also called: the Hyde Island hunt, Manhunt, the most dangerous game mission, the hunter\u0027s rifle.\r\n- After the speech you have about ten seconds to reach the tent with the pistol.\r\n- The collar explodes if you try to leave the island early. If the hunter kills you, you lose some cash, wake at a safehouse, and can go back to try again.",
+                          "spoiler":  "standard",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island",
+                                          "https://www.gtabase.com/gta-6/strangers-missions/"
                                       ]
                       },
                       {
@@ -8149,12 +8249,12 @@ window.GUIDE_DATA = {
                           "chapter":  "ch02",
                           "protagonist":  "any",
                           "moment":  "Late in the investigation, when you return to a building you searched earlier.",
-                          "hint":  "Only the route changes. The reward is the same.",
+                          "hint":  "Going in together cuts the case short.",
                           "kind":  "approach",
                           "timed":  false,
-                          "impact":  "none",
+                          "impact":  "minor",
                           "affects":  [
-                                          "nothing"
+                                          "relationship"
                                       ],
                           "reversible":  "no",
                           "situation":  "Near the end of the missing tourists case, you go back to the warehouse, either solo or with your partner. That changes how the case plays out.",
@@ -8163,7 +8263,7 @@ window.GUIDE_DATA = {
                                               "id":  "d-missing-tourists-warehouse.a",
                                               "label":  "Go alone",
                                               "outcome":  "The case runs longer, and part of it is played as the other partner.",
-                                              "gains":  "More of the story",
+                                              "gains":  "More of the story, and a relationship boost",
                                               "loses":  "Time",
                                               "unlocks":  [
 
@@ -8177,7 +8277,7 @@ window.GUIDE_DATA = {
                                               "label":  "Go together",
                                               "outcome":  "It ends sooner. You\u0027re both ambushed, and a rescue wraps up the case.",
                                               "gains":  "A quicker finish",
-                                              "loses":  "Some of the content",
+                                              "loses":  "The rest of the case and the relationship boost",
                                               "unlocks":  [
 
                                                           ],
@@ -8186,10 +8286,11 @@ window.GUIDE_DATA = {
                                                         ]
                                           }
                                       ],
-                          "recommendation":  "No lasting difference. The reward is the same either way. Go alone if you want to see more of the case.",
+                          "recommendation":  "Go alone. Going together ends the mission straight away, and the relationship boost only comes from the solo route.",
                           "spoiler":  "standard",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/missing-person",
                                           "https://holdtoreset.com/gta-6-gellhorns-missing-tourists-guide/"
                                       ]
                       },
