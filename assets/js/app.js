@@ -690,6 +690,12 @@
   function render() {
     doneAnc = new Set();
     Object.keys(state.missionsDone).forEach((id) => ancestors(id, doneAnc));
+    // Once a later chapter is reached, an earlier chapter's story missions can't still be open:
+    // they were played (or missed). Side missions stay as they are, since many carry over.
+    let lastReached = 0;
+    chapters.forEach((ch, i) => { if (chapterReached(ch)) lastReached = i; });
+    const passed = new Set(chapters.slice(0, lastReached).map((ch) => ch.id));
+    missions.forEach((m) => { if (passed.has(m.chapter) && m.kind === "story" && !mDone(m.id)) doneAnc.add(m.id); });
 
     const focusId = document.activeElement && document.activeElement.id;
 
