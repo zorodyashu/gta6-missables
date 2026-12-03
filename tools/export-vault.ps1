@@ -223,12 +223,26 @@ $missables = New-Object System.Collections.ArrayList
 $decisions = New-Object System.Collections.ArrayList
 $where = @{}   # id -> file, for messages
 $allIds = @{}
+# Missables marked `tracker: false` stay in the vault but are left out of the export:
+# they're recorded for reference, not missable, so the tracker never shows them.
+# References to them from decisions and other missables are dropped quietly.
+$hiddenIds = @{}
+foreach ($n in $notes) {
+  if ("$($n.Fm['type'])" -eq "gta-missable" -and "$($n.Fm['tracker'])" -eq "false") { $hid = Get-Id $n.Fm["id"]; if ($hid) { $hiddenIds[$hid] = $true } }
+}
+function Remove-Hidden($list) {
+  $out = New-Object System.Collections.ArrayList
+  foreach ($x in $list) { if (-not $hiddenIds.ContainsKey($x)) { [void]$out.Add($x) } }
+  return , $out
+}
+
 
 foreach ($n in $notes) {
   $fm = $n.Fm
   $type = "$($fm['type'])"
   if ($type -notin @("gta-chapter", "gta-mission", "gta-missable", "gta-decision")) { continue }
   if (Get-Bool $fm["retired"]) { continue }
+  if ($type -eq "gta-missable" -and $hiddenIds.ContainsKey((Get-Id $fm["id"]))) { continue }
   $id = Get-Id $fm["id"]
   $file = [IO.Path]::GetFileNameWithoutExtension($n.Path)
   $rel = $n.Path.Substring($VaultProject.Length).TrimStart('\')
@@ -265,7 +279,7 @@ foreach ($n in $notes) {
         opens = (New-Point $fm "opens"); closes = (New-Point $fm "closes")
         hint = (Get-Text $fm["hint"]); trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"])
         response = (Get-Text $fm["response"]); time_limit = (Get-Text $fm["time_limit"]); completion = (Get-Text $fm["completion"])
-        location = (Get-Text $fm["location"]); requires = (Get-IdList $fm["requires"]); reward = (Get-Text $fm["reward"])
+        location = (Get-Text $fm["location"]); requires = (Remove-Hidden (Get-IdList $fm["requires"])); reward = (Get-Text $fm["reward"])
         what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
       foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
       [void]$missables.Add((Compress-Record $rec))
@@ -288,7 +302,7 @@ foreach ($n in $notes) {
           [void]$choices.Add((Compress-Record ([ordered]@{
             id = $cid; label = (Get-Text $row["label"]); outcome = (Get-Text $row["outcome"])
             gains = (Get-Text $row["gains"]); loses = (Get-Text $row["loses"])
-            unlocks = (Get-IdList $row["unlocks"]); locks = (Get-IdList $row["locks"]) })))
+            unlocks = (Remove-Hidden (Get-IdList $row["unlocks"])); locks = (Remove-Hidden (Get-IdList $row["locks"])) })))
         }
       }
       $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); mission = (Get-Id $fm["mission"]); chapter = (Get-Id $fm["chapter"])
@@ -380,6 +394,7 @@ $missables = @($missables | Sort-Object { $_.id })
 $decisions = @($decisions | Sort-Object { $_.id })
 
 Write-Host ("Read {0} chapters, {1} missions, {2} missables, {3} decisions" -f $chapters.Count, $missions.Count, $missables.Count, $decisions.Count)
+if ($hiddenIds.Count) { Write-Host ("  left out: {0} missables marked tracker: false (vault only)" -f $hiddenIds.Count) }
 Write-Host ("  verified: {0}/{1} missables, {2}/{3} decisions" -f @($missables | Where-Object { $_.verified }).Count, $missables.Count, @($decisions | Where-Object { $_.verified }).Count, $decisions.Count)
 if ($script:Warnings.Count) { Write-Host "`nWarnings ($($script:Warnings.Count)):" -ForegroundColor Yellow; $script:Warnings | ForEach-Object { Write-Host "  - $_" -ForegroundColor Yellow } }
 if ($script:Errors.Count) { Write-Host "`nErrors ($($script:Errors.Count)):" -ForegroundColor Red; $script:Errors | ForEach-Object { Write-Host "  - $_" -ForegroundColor Red } }
