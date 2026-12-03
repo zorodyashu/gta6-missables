@@ -226,6 +226,54 @@
   const expires = (item) => item.severity !== "soft" && !!(item.closes && (item.closes.mission || item.closes.chapter));
   const inMission = (item) => item.opens && item.closes && item.opens.mission && item.opens.mission === item.closes.mission;
 
+  // What can take an open item away right now, from a mission you could play next:
+  //   start / finish: that mission closes it;  chapter: finishing that mission ends the chapter it closes with;
+  //   choice: a decision in that mission, not yet recorded, has an option that locks it.
+  // In-mission pickups (open and close at the same mission) only count for choices; they're done during it.
+  // [{ m, how, d, c }]
+  function threats(item) {
+    if (status(item).s !== "open") return [];
+    const out = [];
+    const p = item.closes || {};
+    if (!inMission(item)) {
+      if (p.mission) {
+        const m = missionById.get(p.mission);
+        if (m && missionAvailable(m)) out.push({ m, how: p.when === "complete" ? "finish" : "start" });
+      } else if (p.chapter) {
+        const ch = chapterById.get(p.chapter);
+        const end = ch && chapterEnd(ch);
+        if (end && missionAvailable(end)) out.push({ m: end, how: "chapter" });
+      }
+    }
+    (lockedBy.get(item.id) || []).forEach(({ d, c }) => {
+      const m = d.mission && missionById.get(d.mission);
+      if (m && missionAvailable(m) && !state.choices[d.id]) out.push({ m, how: "choice", d, c });
+    });
+    return out;
+  }
+  const isFirst = (t) => t.how !== "choice";
+  function threatText(item, t) {
+    const name = missionLabel(t.m.id);
+    if (t.how === "choice") {
+      return isRedacted(t.d) ? `Careful in ${name}: a choice there can lock this.`
+        : `Careful in ${name}: picking "${t.c.label}" in "${decisionTitle(t.d)}" locks this.`;
+    }
+    const when = t.how === "start" ? `start ${name}` : `finish ${name}`;
+    const tail = t.how === "chapter" ? ` (that ends ${chapterLabel(t.m.chapter)})` : "";
+    return item.tracking === "lookout" ? `Only possible until you ${when}${tail}, which is open now.`
+      : `Do this first: it closes when you ${when}${tail}, which is open now.`;
+  }
+  // Open items (shown with the current filters) that a given available mission puts at risk.
+  function atRisk(m) {
+    const first = [], locks = [];
+    missables.forEach((i) => {
+      if (!isShown(i) || i.tracking === "lookout") return;
+      const th = threats(i).filter((t) => t.m.id === m.id);
+      if (th.some(isFirst)) first.push(i); else if (th.length && !inMission(i)) locks.push(i); // in-mission ones count as "during"
+    });
+    return { first, locks };
+  }
+
   // { s: open | upcoming | done | missed | waiting, reason }
   function status(item) {
     if (state.itemsDone[item.id]) return { s: "done" };
@@ -325,8 +373,11 @@
     const red = isRedacted(item);
     const st = opts.status || status(item);
     const checkId = "it-" + item.id + (opts.suffix || "");
+    const th = done ? [] : threats(item);
+    const doFirst = item.tracking !== "lookout" && th.some(isFirst);
 
     const flags = [
+      doFirst ? chip("⚠ DO FIRST", "flag flag-first") : null,
       item.tracking === "lookout" ? chip("LOOK OUT", "flag flag-lookout") : null,
       expires(item) ? chip("MUST DO", "flag flag-must") : null,
       !expires(item) && item.tracking !== "lookout" ? chip("NOTE", "flag flag-note") : null,
@@ -358,6 +409,7 @@
           red ? revealBtn(item.id) : null),
         h("div", { class: "chips" }, flags),
         opts.reason || (st.s === "missed" && st.reason) ? h("p", { class: "reason" }, opts.reason || st.reason) : null,
+        th.map((t) => h("p", { class: "do-first" + (isFirst(t) ? "" : " is-choice") }, "⚠ " + threatText(item, t))),
         lead,
         panels(item.id + (opts.suffix || ""), [
           { key: "details", icon: "details", label: "Details", content: () => [
@@ -474,14 +526,17 @@
     const avail = missions.filter((m) => isTracked(m) && missionAvailable(m)).sort((a, b) => posOf(a) - posOf(b));
     const used = new Set();
     const groups = avail.map((m) => {
-      const during = openItems.filter((i) => inMission(i) && i.opens.mission === m.id && i.tracking !== "lookout");
-      const beforeStart = openItems.filter((i) => !inMission(i) && i.tracking !== "lookout" && i.closes && i.closes.mission === m.id && i.closes.when !== "complete");
-      const beforeEnd = openItems.filter((i) => !inMission(i) && i.tracking !== "lookout" && i.closes && i.closes.mission === m.id && i.closes.when === "complete");
-      [...during, ...beforeStart, ...beforeEnd].forEach((i) => used.add(i.id));
-      return { m, during, beforeStart, beforeEnd };
+      const here = (i) => threats(i).filter((t) => t.m.id === m.id);
+      const notLookout = openItems.filter((i) => i.tracking !== "lookout");
+      const during = notLookout.filter((i) => inMission(i) && i.opens.mission === m.id);
+      const beforeStart = notLookout.filter((i) => here(i).some((t) => t.how === "start"));
+      const beforeEnd = notLookout.filter((i) => here(i).some((t) => t.how === "finish" || t.how === "chapter"));
+      const lockable = notLookout.filter((i) => !beforeStart.includes(i) && !beforeEnd.includes(i) && !during.includes(i) && here(i).some((t) => t.how === "choice"));
+      [...during, ...beforeStart, ...beforeEnd, ...lockable].forEach((i) => used.add(i.id));
+      return { m, during, beforeStart, beforeEnd, lockable };
     });
-    const toDoCount = new Map(groups.map((g) => [g.m.id, g.during.length + g.beforeStart.length + g.beforeEnd.length]));
-    const itemGroups = groups.filter((g) => toDoCount.get(g.m.id) || g.m.point_of_no_return);
+    const counts = new Map(groups.map((g) => [g.m.id, { first: g.beforeStart.length + g.beforeEnd.length, locks: g.lockable.length, during: g.during.length }]));
+    const itemGroups = groups.filter((g) => g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length || g.m.point_of_no_return);
     const later = openItems.filter((i) => i.tracking !== "lookout" && !used.has(i.id)).sort(byClosing);
     const doneItems = missables.filter((i) => state.itemsDone[i.id] && isShown(i)).sort(byClosing);
 
@@ -496,7 +551,7 @@
     return [
       nothingChecked ? h("p", { class: "notice" }, "Check off missions under Up next (or in the Missions tab) as you finish them. Everything below updates to match.") : null,
       avail.length ? section("▶ Up next", "check off as you finish", "sec-upnext",
-        h("ul", { class: "upnext" }, avail.map((m) => upNextRow(m, toDoCount.get(m.id) || 0)))) : null,
+        h("ul", { class: "upnext" }, avail.map((m) => upNextRow(m, counts.get(m.id))))) : null,
       endings.map((ch) => h("div", { class: "notice notice-must" },
         h("strong", {}, `MUST DO before ${chapterLabel(ch.id)} ends: `), describe(ch.transition))),
       lookouts.length || freeDecisions.length ? section("👀 Keep an eye out", "can happen any time now", "sec-lookout",
@@ -516,9 +571,19 @@
     ];
   }
 
+  // Chips on a mission you can play next: open items to do before it, items a choice in it can lock, pickups during it.
+  function riskChips(n) {
+    n = n || {};
+    return [
+      n.first ? chip(`⚠ ${n.first} to do first`, "flag flag-first") : null,
+      n.locks ? chip(`⚠ choice can lock ${n.locks}`, "chip-hard") : null,
+      n.during ? chip(`${n.during} during`, "chip-hard") : null
+    ];
+  }
+
   // One row per mission you can play next: check it off here, and open it to see and record its decisions.
   const openUpNext = new Set();
-  function upNextRow(m, toDo) {
+  function upNextRow(m, n) {
     const decs = decisions.filter((d) => d.mission === m.id && ["ahead", "made"].includes(decisionState(d)));
     const made = decs.filter((d) => state.choices[d.id]).length;
     const id = "un-" + m.id;
@@ -531,7 +596,7 @@
         m.kind === "side" ? chip("Side") : chip("Story"),
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
         PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null,
-        toDo ? chip(`${toDo} to do`, "chip-hard") : null));
+        ...riskChips(n)));
     if (!decs.length) return h("li", { class: "upnext-row" }, head);
     return h("li", { class: "upnext-row" }, head,
       h("details", { class: "upnext-decs", open: openUpNext.has(m.id),
@@ -541,8 +606,8 @@
         h("ul", { class: "cards" }, decs.map((d) => decisionCard(d, { suffix: "-up" })))));
   }
 
-  function missionGroup({ m, during, beforeStart, beforeEnd }) {
-    const remaining = beforeStart.length + during.length + beforeEnd.length;
+  function missionGroup({ m, during, beforeStart, beforeEnd, lockable }) {
+    const remaining = beforeStart.length + during.length + beforeEnd.length + lockable.length;
     const save1 = during.length || m.point_of_no_return;
     return h("div", { class: "group" + (m.point_of_no_return ? " is-pnr" : "") },
       h("div", { class: "group-head" },
@@ -559,7 +624,8 @@
         { key: "pnr", icon: "warning", label: "What changes at this point of no return", content: () => h("p", {}, describe(m.pnr_note)) }])) : null,
       beforeStart.length ? [h("h3", {}, "Do before starting it"), h("ul", { class: "cards" }, beforeStart.map((i) => itemCard(i, { suffix: "-bs" })))] : null,
       during.length ? [h("h3", {}, "During the mission"), h("ul", { class: "cards" }, during.map((i) => itemCard(i, { suffix: "-du" })))] : null,
-      beforeEnd.length ? [h("h3", {}, "Do before finishing it"), h("ul", { class: "cards" }, beforeEnd.map((i) => itemCard(i, { suffix: "-be" })))] : null
+      beforeEnd.length ? [h("h3", {}, "Do before finishing it"), h("ul", { class: "cards" }, beforeEnd.map((i) => itemCard(i, { suffix: "-be" })))] : null,
+      lockable.length ? [h("h3", {}, "A choice in it can lock these"), h("ul", { class: "cards" }, lockable.map((i) => itemCard(i, { suffix: "-lk" })))] : null
     );
   }
 
@@ -604,6 +670,7 @@
     const avail = missionAvailable(m);
     const closesHere = missables.filter((i) => i.closes && i.closes.mission === m.id && passesBaseFilters(i)).length;
     const decs = decisions.filter((d) => d.mission === m.id).length;
+    const risk = avail && tracked ? atRisk(m) : { first: [], locks: [] };
     const id = "mi-" + m.id;
     return h("li", { class: `mission${done ? " done" : ""}${tracked ? "" : " untracked"}${avail && tracked ? " available" : ""}` },
       tracked
@@ -615,6 +682,7 @@
         m.kind === "side" ? chip("Side") : null,
         avail && tracked ? chip("Up next", "chip-next") : null,
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
+        ...riskChips({ first: risk.first.length, locks: risk.locks.length }),
         closesHere ? chip(`${closesHere} close here`) : null,
         decs ? chip(`${decs} decision${decs === 1 ? "" : "s"}`) : null)
     );

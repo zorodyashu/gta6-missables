@@ -195,6 +195,7 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .flag-lookout { color: #062722; background: var(--lookout); }
 .flag-note { color: var(--text); background: #3a3f4b; }
 .flag-action { color: #2a2002; background: var(--warn); }
+.flag-first { color: #2a1702; background: var(--hard); }
 .chip-time { color: var(--warn); background: rgba(243, 202, 98, 0.12); }
 .chip-completion { color: #ffe08a; background: rgba(255, 224, 138, 0.12); }
 .chip-hard { color: var(--hard); background: rgba(242, 170, 69, 0.12); }
@@ -210,6 +211,8 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .lead { margin: 2px 0 4px; font-size: 0.95rem; }
 .trigger { color: var(--muted); font-style: italic; }
 .reason { margin: 4px 0; font-size: 0.88rem; color: #ffbdbf; }
+.do-first { margin: 4px 0; padding: 4px 8px; border-radius: 6px; font-size: 0.88rem; font-weight: 600; color: var(--hard); background: rgba(242, 170, 69, 0.1); }
+.do-first.is-choice { font-weight: 500; }
 .picked { margin: 4px 0; font-size: 0.9rem; color: var(--ok); }
 .reveal-btn {
   display: inline-flex; align-items: center; gap: 4px;
