@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-03T13:51:02",
+    "generated":  "2026-12-03T14:13:15",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -133,7 +133,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/missions/gta-6/prologue",
+                                         "https://www.videogameschronicle.com/guide/gta-6-prologue-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -156,7 +158,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/gone-fishing",
+                                         "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -179,7 +183,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/gear-up",
+                                         "https://www.videogameschronicle.com/guide/gta-6-gear-up-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -189,7 +195,7 @@ window.GUIDE_DATA = {
                          "order":  40,
                          "kind":  "story",
                          "requires":  [
-                                          "m-gear-up"
+                                          "m-gone-fishing"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -202,7 +208,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/lab-fees",
+                                         "https://www.videogameschronicle.com/guide/gta-6-lab-fees-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -212,7 +220,7 @@ window.GUIDE_DATA = {
                          "order":  50,
                          "kind":  "story",
                          "requires":  [
-                                          "m-lab-fees"
+                                          "m-gone-fishing"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -225,7 +233,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/just-a-scratch",
+                                         "https://www.videogameschronicle.com/guide/gta-6-just-a-scratch-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -235,7 +245,7 @@ window.GUIDE_DATA = {
                          "order":  60,
                          "kind":  "story",
                          "requires":  [
-                                          "m-just-a-scratch"
+                                          "m-gone-fishing"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -248,7 +258,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/unwanted-attention",
+                                         "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -258,7 +270,7 @@ window.GUIDE_DATA = {
                          "order":  70,
                          "kind":  "story",
                          "requires":  [
-                                          "m-unwanted-attention"
+                                          "m-gone-fishing"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -272,7 +284,9 @@ window.GUIDE_DATA = {
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://game-checklists.com/gta6/guides/missables/"
+                                         "https://game-checklists.com/gta6/guides/missables/",
+                                         "https://www.gtabase.com/gta-6/missions/pipework",
+                                         "https://www.videogameschronicle.com/guide/gta-6-pipework-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -282,7 +296,7 @@ window.GUIDE_DATA = {
                          "order":  80,
                          "kind":  "story",
                          "requires":  [
-                                          "m-pipework"
+                                          "m-gone-fishing"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -295,7 +309,10 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/hey-arnold",
+                                         "https://www.videogameschronicle.com/guide/gta-6-hey-arnold-walkthrough/",
+                                         "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -305,7 +322,7 @@ window.GUIDE_DATA = {
                          "order":  90,
                          "kind":  "story",
                          "requires":  [
-                                          "m-hey-arnold"
+                                          "m-gone-fishing"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -318,7 +335,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/island-dreams",
+                                         "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/"
                                      ]
                      },
                      {
@@ -328,7 +347,7 @@ window.GUIDE_DATA = {
                          "order":  100,
                          "kind":  "story",
                          "requires":  [
-                                          "m-island-dreams"
+                                          "m-hey-arnold"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -341,7 +360,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/feng-shui"
                                      ]
                      },
                      {
@@ -364,7 +384,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/coming-home"
                                      ]
                      },
                      {
@@ -388,7 +409,8 @@ window.GUIDE_DATA = {
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://game-checklists.com/gta6/guides/missables/"
+                                         "https://game-checklists.com/gta6/guides/missables/",
+                                         "https://www.gtabase.com/gta-6/missions/clean-up-after-donnie"
                                      ]
                      },
                      {
@@ -398,7 +420,7 @@ window.GUIDE_DATA = {
                          "order":  130,
                          "kind":  "story",
                          "requires":  [
-                                          "m-clean-up-after-donnie"
+                                          "m-coming-home"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -411,7 +433,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/buck-me"
                                      ]
                      },
                      {
@@ -421,6 +444,7 @@ window.GUIDE_DATA = {
                          "order":  140,
                          "kind":  "story",
                          "requires":  [
+                                          "m-clean-up-after-donnie",
                                           "m-buck-me"
                                       ],
                          "protagonist":  "jason",
@@ -434,7 +458,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/down-to-earth"
                                      ]
                      },
                      {
@@ -456,7 +481,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://beebom.com/gta-6-missions-list-walkthrough/",
-                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
+                                         "https://www.gtabase.com/gta-6/missions/deposit-cash-into-buckme"
                                      ]
                      },
                      {
@@ -478,7 +504,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://beebom.com/gta-6-missions-list-walkthrough/",
-                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
+                                         "https://www.gtabase.com/gta-6/missions/save-for-the-future"
                                      ]
                      },
                      {
@@ -488,7 +515,7 @@ window.GUIDE_DATA = {
                          "order":  170,
                          "kind":  "story",
                          "requires":  [
-                                          "m-save-for-the-future"
+                                          "m-down-to-earth"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -501,7 +528,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/day-release"
                                      ]
                      },
                      {
@@ -511,7 +539,7 @@ window.GUIDE_DATA = {
                          "order":  180,
                          "kind":  "story",
                          "requires":  [
-                                          "m-day-release"
+                                          "m-down-to-earth"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -524,7 +552,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/clear-skies"
                                      ]
                      },
                      {
@@ -545,7 +574,8 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/building-a-life"
                                      ]
                      },
                      {
@@ -555,6 +585,7 @@ window.GUIDE_DATA = {
                          "order":  200,
                          "kind":  "story",
                          "requires":  [
+                                          "m-day-release",
                                           "m-building-a-life"
                                       ],
                          "protagonist":  "jason",
@@ -568,7 +599,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/swamped"
                                      ]
                      },
                      {
@@ -591,7 +623,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/don-gone",
+                                         "https://www.videogameschronicle.com/guide/gta-6-don-gone-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -619,7 +653,8 @@ window.GUIDE_DATA = {
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
                                          "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606",
-                                         "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+                                         "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+                                         "https://www.gtabase.com/gta-6/missions/recalibration"
                                      ]
                      },
                      {
@@ -647,7 +682,9 @@ window.GUIDE_DATA = {
                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
                                          "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/",
                                          "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
-                                         "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606"
+                                         "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606",
+                                         "https://www.gtabase.com/gta-6/missions/tourist-trap",
+                                         "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -712,7 +749,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/home-sweet-home",
+                                         "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -735,7 +774,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/discharge-time",
+                                         "https://www.gtabase.com/gta-6/missions/home-sweet-home"
                                      ]
                      },
                      {
@@ -758,7 +799,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/whats-in-the-bag"
                                      ]
                      },
                      {
@@ -781,7 +823,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/ambulance-chaser"
                                      ]
                      },
                      {
@@ -791,7 +834,7 @@ window.GUIDE_DATA = {
                          "order":  30,
                          "kind":  "story",
                          "requires":  [
-                                          "m-ambulance-chaser"
+                                          "m-whats-in-the-bag"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -803,7 +846,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/take-care-of-jason"
                                      ]
                      },
                      {
@@ -825,7 +869,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/overnight-charges"
                                      ]
                      },
                      {
@@ -848,7 +893,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/just-moved-in",
+                                         "https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -858,6 +905,7 @@ window.GUIDE_DATA = {
                          "order":  60,
                          "kind":  "story",
                          "requires":  [
+                                          "m-overnight-charges",
                                           "m-just-moved-in"
                                       ],
                          "protagonist":  "lucia",
@@ -871,7 +919,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/girls-trip"
                                      ]
                      },
                      {
@@ -894,7 +943,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/moses",
+                                         "https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -904,7 +955,7 @@ window.GUIDE_DATA = {
                          "order":  80,
                          "kind":  "story",
                          "requires":  [
-                                          "m-moses"
+                                          "m-girls-trip"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -915,7 +966,9 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/new-look",
+                                         "https://www.gtabase.com/gta-6/missions/painkiller-supplier"
                                      ]
                      },
                      {
@@ -925,7 +978,7 @@ window.GUIDE_DATA = {
                          "order":  90,
                          "kind":  "story",
                          "requires":  [
-                                          "m-new-look"
+                                          "m-girls-trip"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -936,7 +989,9 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/how-do-i-look",
+                                         "https://www.gtabase.com/gta-6/missions/painkiller-supplier"
                                      ]
                      },
                      {
@@ -946,7 +1001,7 @@ window.GUIDE_DATA = {
                          "order":  100,
                          "kind":  "story",
                          "requires":  [
-                                          "m-how-do-i-look"
+                                          "m-girls-trip"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -958,7 +1013,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/painkiller-supplier"
                                      ]
                      },
                      {
@@ -968,7 +1024,7 @@ window.GUIDE_DATA = {
                          "order":  110,
                          "kind":  "story",
                          "requires":  [
-                                          "m-painkiller-supplier"
+                                          "m-moses"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -981,7 +1037,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/daily-driver"
                                      ]
                      },
                      {
@@ -991,7 +1048,7 @@ window.GUIDE_DATA = {
                          "order":  120,
                          "kind":  "story",
                          "requires":  [
-                                          "m-daily-driver"
+                                          "m-whats-in-the-bag"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -1003,7 +1060,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/behind-on-payments"
                                      ]
                      },
                      {
@@ -1013,7 +1071,7 @@ window.GUIDE_DATA = {
                          "order":  130,
                          "kind":  "story",
                          "requires":  [
-                                          "m-behind-on-payments"
+                                          "m-painkiller-supplier"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -1026,7 +1084,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/slam-dunk",
+                                         "https://www.gtabase.com/gta-6/missions/painkiller-supplier"
                                      ]
                      },
                      {
@@ -1049,7 +1109,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/breakfast-run"
                                      ]
                      },
                      {
@@ -1072,7 +1133,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/coffee-break",
+                                         "https://www.videogameschronicle.com/guide/gta-6-coffee-break-walkthrough/"
                                      ]
                      },
                      {
@@ -1095,7 +1158,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://beebom.com/gta-6-missions-list-walkthrough/",
-                                         "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/"
+                                         "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
+                                         "https://www.gtabase.com/gta-6/missions/prepare-for-vice-city"
                                      ]
                      },
                      {
@@ -1105,7 +1169,7 @@ window.GUIDE_DATA = {
                          "order":  170,
                          "kind":  "story",
                          "requires":  [
-                                          "m-prepare-for-vice-city"
+                                          "m-coffee-break"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1118,7 +1182,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/afternoon-delight",
+                                         "https://www.videogameschronicle.com/guide/gta-6-coffee-break-walkthrough/"
                                      ]
                      },
                      {
@@ -1128,7 +1194,8 @@ window.GUIDE_DATA = {
                          "order":  180,
                          "kind":  "story",
                          "requires":  [
-                                          "m-afternoon-delight"
+                                          "m-afternoon-delight",
+                                          "m-prepare-for-vice-city"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  true,
@@ -1144,7 +1211,8 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
-                                         "https://finalboss.io/gta-6-missables"
+                                         "https://finalboss.io/gta-6-missables",
+                                         "https://www.gtabase.com/gta-6/missions/checking-out"
                                      ]
                      },
                      {
@@ -1167,7 +1235,8 @@ window.GUIDE_DATA = {
                                          "https://finalboss.io/gta-6-kyle-questline",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                         "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+                                         "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm"
                                      ]
                      },
                      {
@@ -1190,7 +1259,8 @@ window.GUIDE_DATA = {
                                          "https://finalboss.io/gta-6-kyle-questline",
                                          "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-collect-chemicals-for-kyle-pay-or-steal/",
                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
-                                         "https://www.powerpyx.com/?p=367985"
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://www.gtabase.com/gta-6/strangers/collect-chemicals-for-kyle"
                                      ]
                      },
                      {
@@ -1214,7 +1284,8 @@ window.GUIDE_DATA = {
                                          "https://finalboss.io/gta-6-kyle-questline",
                                          "https://holdtoreset.com/gta-6-check-on-kyle-guide/",
                                          "https://meowdb.com/gta6/choices",
-                                         "https://www.powerpyx.com/?p=367985"
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://www.gtabase.com/gta-6/strangers/buddy"
                                      ]
                      },
                      {
@@ -1236,7 +1307,8 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://holdtoreset.com/gta-6-gellhorns-missing-tourists-guide/",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                         "https://www.powerpyx.com/?p=367985"
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists"
                                      ]
                      },
                      {
@@ -1259,7 +1331,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -1282,7 +1355,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.videogameschronicle.com/guide/gta-6-dealers-choice-walkthrough-should-you-choose-cut-or-pure/"
                                      ]
                      },
                      {
@@ -1305,7 +1379,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.videogameschronicle.com/guide/gta-6-meet-the-heders-walkthrough-find-and-open-the-scoop-container/"
                                      ]
                      },
                      {
@@ -1341,7 +1416,7 @@ window.GUIDE_DATA = {
                          "order":  50,
                          "kind":  "story",
                          "requires":  [
-                                          "m-dubious-provenance"
+                                          "m-dealers-choice"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -1354,7 +1429,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/mami-knows-best",
+                                         "https://www.videogameschronicle.com/guide/gta-6-mami-knows-best-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -1467,7 +1544,8 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/send-more-money-to-lorena"
                                      ]
                      },
                      {
@@ -1477,7 +1555,7 @@ window.GUIDE_DATA = {
                          "order":  110,
                          "kind":  "story",
                          "requires":  [
-                                          "m-send-more-money-to-lorena"
+                                          "m-car-service"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1490,7 +1568,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/top-billing"
                                      ]
                      },
                      {
@@ -1500,7 +1579,7 @@ window.GUIDE_DATA = {
                          "order":  120,
                          "kind":  "story",
                          "requires":  [
-                                          "m-top-billing"
+                                          "m-dealers-choice"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -1513,7 +1592,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/boobie-time"
                                      ]
                      },
                      {
@@ -1535,7 +1615,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs"
                                      ]
                      },
                      {
@@ -1567,7 +1648,7 @@ window.GUIDE_DATA = {
                          "order":  140,
                          "kind":  "story",
                          "requires":  [
-                                          "m-yasmanis-jewelry-jobs"
+                                          "m-car-service"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1580,7 +1661,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/first-impressions"
                                      ]
                      },
                      {
@@ -1590,6 +1672,7 @@ window.GUIDE_DATA = {
                          "order":  150,
                          "kind":  "story",
                          "requires":  [
+                                          "m-boobie-time",
                                           "m-first-impressions"
                                       ],
                          "protagonist":  "any",
@@ -1603,7 +1686,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/caught-slipping"
                                      ]
                      },
                      {
@@ -1613,7 +1697,7 @@ window.GUIDE_DATA = {
                          "order":  160,
                          "kind":  "story",
                          "requires":  [
-                                          "m-caught-slipping"
+                                          "m-car-service"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -1626,7 +1710,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/crosstown-traffic"
                                      ]
                      },
                      {
@@ -1649,7 +1734,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/credit-check"
                                      ]
                      },
                      {
@@ -1759,7 +1845,8 @@ window.GUIDE_DATA = {
                          "verified":  false,
                          "sources":  [
                                          "https://www.gtabase.com/gta-6/weapons/brainwasher-1992",
-                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                         "https://www.gtabase.com/gta-6/strangers-missions/",
+                                         "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing"
                                      ]
                      },
                      {
@@ -1790,7 +1877,7 @@ window.GUIDE_DATA = {
                          "order":  180,
                          "kind":  "story",
                          "requires":  [
-                                          "m-credit-check"
+                                          "m-crosstown-traffic"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1803,7 +1890,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs"
                                      ]
                      },
                      {
@@ -1813,7 +1901,7 @@ window.GUIDE_DATA = {
                          "order":  190,
                          "kind":  "story",
                          "requires":  [
-                                          "m-clonin-keys-makin-gs"
+                                          "m-credit-check"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1826,7 +1914,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/sinfrontera-national-bank"
                                      ]
                      },
                      {
@@ -1849,7 +1938,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/security-expert"
                                      ]
                      },
                      {
@@ -1870,7 +1960,8 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/heist-planning"
                                      ]
                      },
                      {
@@ -1880,7 +1971,7 @@ window.GUIDE_DATA = {
                          "order":  220,
                          "kind":  "story",
                          "requires":  [
-                                          "m-heist-planning"
+                                          "m-credit-check"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -1893,7 +1984,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/ride-or-die"
                                      ]
                      },
                      {
@@ -1903,7 +1995,7 @@ window.GUIDE_DATA = {
                          "order":  230,
                          "kind":  "story",
                          "requires":  [
-                                          "m-ride-or-die"
+                                          "m-security-expert"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1916,7 +2008,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/company-property"
                                      ]
                      },
                      {
@@ -1939,7 +2032,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/the-missing-link"
                                      ]
                      },
                      {
@@ -1949,7 +2043,7 @@ window.GUIDE_DATA = {
                          "order":  250,
                          "kind":  "story",
                          "requires":  [
-                                          "m-the-missing-link"
+                                          "m-company-property"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1962,7 +2056,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/safe-word"
                                      ]
                      },
                      {
@@ -1972,7 +2067,7 @@ window.GUIDE_DATA = {
                          "order":  260,
                          "kind":  "story",
                          "requires":  [
-                                          "m-safe-word"
+                                          "m-ride-or-die"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -1985,7 +2080,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/cooties"
                                      ]
                      },
                      {
@@ -1995,7 +2091,7 @@ window.GUIDE_DATA = {
                          "order":  270,
                          "kind":  "story",
                          "requires":  [
-                                          "m-cooties"
+                                          "m-mami-knows-best"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -2008,7 +2104,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/south-leonida-real-estate"
                                      ]
                      },
                      {
@@ -2018,7 +2115,8 @@ window.GUIDE_DATA = {
                          "order":  280,
                          "kind":  "story",
                          "requires":  [
-                                          "m-south-leonida-real-estate"
+                                          "m-company-property",
+                                          "m-cooties"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2031,7 +2129,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/hidden-charges"
                                      ]
                      },
                      {
@@ -2041,7 +2140,19 @@ window.GUIDE_DATA = {
                          "order":  290,
                          "kind":  "story",
                          "requires":  [
-                                          "m-hidden-charges"
+                                          "m-hidden-charges",
+                                          "m-dubious-provenance",
+                                          "m-here-kitty-kitty",
+                                          "m-send-money-to-lorena",
+                                          "m-send-more-money-to-lorena",
+                                          "m-top-billing",
+                                          "m-yasmanis-jewelry-jobs",
+                                          "m-caught-slipping",
+                                          "m-clonin-keys-makin-gs",
+                                          "m-heist-planning",
+                                          "m-the-missing-link",
+                                          "m-safe-word",
+                                          "m-south-leonida-real-estate"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2054,7 +2165,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/bricked-up"
                                      ]
                      },
                      {
@@ -2080,7 +2192,8 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://finalboss.io/gta-6-missables",
-                                         "https://ksgamingmedia.com/gta6/chapters/3/"
+                                         "https://ksgamingmedia.com/gta6/chapters/3/",
+                                         "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
                                      ]
                      },
                      {
@@ -2103,7 +2216,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/ocean-beach"
                                      ]
                      },
                      {
@@ -2126,7 +2240,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/another-life"
                                      ]
                      },
                      {
@@ -2149,7 +2264,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
-                                         "https://www.gtabase.com/missions/gta-6/"
+                                         "https://www.gtabase.com/missions/gta-6/",
+                                         "https://www.gtabase.com/gta-6/missions/pool-day"
                                      ]
                      },
                      {
@@ -2174,7 +2290,8 @@ window.GUIDE_DATA = {
                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/",
                                          "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
                                          "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-                                         "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+                                         "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+                                         "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party"
                                      ]
                      },
                      {
@@ -2197,7 +2314,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=372374",
                                          "https://finalboss.io/gta-6-pilot-pete-the-last-mile",
                                          "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-                                         "https://ksgamingmedia.com/gta6/guides/chapter-4/"
+                                         "https://ksgamingmedia.com/gta6/guides/chapter-4/",
+                                         "https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch"
                                      ]
                      },
                      {
@@ -2207,7 +2325,7 @@ window.GUIDE_DATA = {
                          "order":  30,
                          "kind":  "story",
                          "requires":  [
-                                          "m-another-life"
+                                          "m-pool-day"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2220,7 +2338,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/company-cars",
+                                         "https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/"
                                      ]
                      },
                      {
@@ -2230,7 +2350,7 @@ window.GUIDE_DATA = {
                          "order":  40,
                          "kind":  "story",
                          "requires":  [
-                                          "m-company-cars"
+                                          "m-pool-day"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2243,7 +2363,9 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/lawyer-up",
+                                         "https://www.videogameschronicle.com/guide/gta-6-lawyer-up-mission-walkthrough/"
                                      ]
                      },
                      {
@@ -2282,7 +2404,8 @@ window.GUIDE_DATA = {
                                          "https://ksgamingmedia.com/gta6/chapters/4/",
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
                                          "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-                                         "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
+                                         "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/",
+                                         "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from"
                                      ]
                      },
                      {
@@ -2292,7 +2415,7 @@ window.GUIDE_DATA = {
                          "order":  45,
                          "kind":  "other",
                          "requires":  [
-                                          "m-lawyer-up"
+                                          "m-party-hard"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2304,7 +2427,8 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/lawyer-up"
                                      ]
                      },
                      {
@@ -2326,7 +2450,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/heavy-lifting"
                                      ]
                      },
                      {
@@ -2336,7 +2461,7 @@ window.GUIDE_DATA = {
                          "order":  60,
                          "kind":  "story",
                          "requires":  [
-                                          "m-heavy-lifting"
+                                          "m-lawyer-up"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2349,7 +2474,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/party-hard"
                                      ]
                      },
                      {
@@ -2385,7 +2511,8 @@ window.GUIDE_DATA = {
                                          "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
                                          "https://finalboss.io/gta-6-missables",
-                                         "https://ksgamingmedia.com/gta6/guides/chapter-4/"
+                                         "https://ksgamingmedia.com/gta6/guides/chapter-4/",
+                                         "https://www.gtabase.com/gta-6/missions/bad-driver"
                                      ]
                      },
                      {
@@ -2408,7 +2535,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/photo-shoot"
                                      ]
                      },
                      {
@@ -2438,7 +2566,7 @@ window.GUIDE_DATA = {
                          "order":  80,
                          "kind":  "story",
                          "requires":  [
-                                          "m-photo-shoot"
+                                          "m-heavy-lifting"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -2451,7 +2579,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/making-gainz"
                                      ]
                      },
                      {
@@ -2473,7 +2602,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/blood-sweat-and-gear"
                                      ]
                      },
                      {
@@ -2483,7 +2613,7 @@ window.GUIDE_DATA = {
                          "order":  100,
                          "kind":  "story",
                          "requires":  [
-                                          "m-blood-sweat-and-gear"
+                                          "m-making-gainz"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -2496,7 +2626,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/too-much-baggage"
                                      ]
                      },
                      {
@@ -2506,7 +2637,7 @@ window.GUIDE_DATA = {
                          "order":  110,
                          "kind":  "story",
                          "requires":  [
-                                          "m-too-much-baggage"
+                                          "m-making-gainz"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -2519,7 +2650,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/watch-it"
                                      ]
                      },
                      {
@@ -2529,7 +2661,7 @@ window.GUIDE_DATA = {
                          "order":  120,
                          "kind":  "story",
                          "requires":  [
-                                          "m-watch-it"
+                                          "m-blood-sweat-and-gear"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -2542,7 +2674,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/amateur-hour"
                                      ]
                      },
                      {
@@ -2565,7 +2698,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/cash-injections"
                                      ]
                      },
                      {
@@ -2575,6 +2709,7 @@ window.GUIDE_DATA = {
                          "order":  140,
                          "kind":  "story",
                          "requires":  [
+                                          "m-too-much-baggage",
                                           "m-cash-injections"
                                       ],
                          "protagonist":  "any",
@@ -2588,7 +2723,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/dirty-work"
                                      ]
                      },
                      {
@@ -2598,7 +2734,7 @@ window.GUIDE_DATA = {
                          "order":  150,
                          "kind":  "story",
                          "requires":  [
-                                          "m-dirty-work"
+                                          "m-making-gainz"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -2611,7 +2747,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/adventures-in-babysitting"
                                      ]
                      },
                      {
@@ -2621,6 +2758,7 @@ window.GUIDE_DATA = {
                          "order":  160,
                          "kind":  "story",
                          "requires":  [
+                                          "m-watch-it",
                                           "m-adventures-in-babysitting"
                                       ],
                          "protagonist":  "jason",
@@ -2634,7 +2772,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/fresh-evidence"
                                      ]
                      },
                      {
@@ -2657,7 +2796,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/childs-play"
                                      ]
                      },
                      {
@@ -2680,7 +2820,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/power-play"
                                      ]
                      },
                      {
@@ -2703,7 +2844,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/close-surveillance"
                                      ]
                      },
                      {
@@ -2713,7 +2855,7 @@ window.GUIDE_DATA = {
                          "order":  200,
                          "kind":  "story",
                          "requires":  [
-                                          "m-close-surveillance"
+                                          "m-power-play"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -2726,7 +2868,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/delivery-method"
                                      ]
                      },
                      {
@@ -2736,7 +2879,7 @@ window.GUIDE_DATA = {
                          "order":  210,
                          "kind":  "story",
                          "requires":  [
-                                          "m-delivery-method"
+                                          "m-power-play"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -2749,7 +2892,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/team-building"
                                      ]
                      },
                      {
@@ -2759,7 +2903,7 @@ window.GUIDE_DATA = {
                          "order":  220,
                          "kind":  "story",
                          "requires":  [
-                                          "m-team-building"
+                                          "m-power-play"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2772,7 +2916,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/fully-catered"
                                      ]
                      },
                      {
@@ -2782,6 +2927,9 @@ window.GUIDE_DATA = {
                          "order":  230,
                          "kind":  "story",
                          "requires":  [
+                                          "m-close-surveillance",
+                                          "m-delivery-method",
+                                          "m-team-building",
                                           "m-fully-catered"
                                       ],
                          "protagonist":  "any",
@@ -2795,7 +2943,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/headliners"
                                      ]
                      },
                      {
@@ -2805,6 +2954,7 @@ window.GUIDE_DATA = {
                          "order":  240,
                          "kind":  "story",
                          "requires":  [
+                                          "m-dirty-work",
                                           "m-headliners"
                                       ],
                          "protagonist":  "any",
@@ -2818,7 +2968,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/vcia-takedown"
                                      ]
                      },
                      {
@@ -2840,7 +2991,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough"
+                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
+                                         "https://www.gtabase.com/gta-6/missions/tie-up-loose-ends"
                                      ]
                      },
                      {
@@ -2866,7 +3018,9 @@ window.GUIDE_DATA = {
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
                                          "https://finalboss.io/gta-6-missables",
-                                         "https://ksgamingmedia.com/gta6/chapters/4/"
+                                         "https://ksgamingmedia.com/gta6/chapters/4/",
+                                         "https://www.gtabase.com/gta-6/missions/sunset",
+                                         "https://www.gtabase.com/gta-6/missions/tie-up-loose-ends"
                                      ]
                      },
                      {
@@ -2889,7 +3043,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
-                                         "https://www.gfinityesports.com/article/gta-6-complete-mission-list-and-story-recap"
+                                         "https://www.gfinityesports.com/article/gta-6-complete-mission-list-and-story-recap",
+                                         "https://www.gtabase.com/gta-6/missions/starting-from-zero"
                                      ]
                      },
                      {
@@ -2911,7 +3066,9 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list"
+                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list",
+                                         "https://www.gtabase.com/gta-6/missions/bird-in-the-hand",
+                                         "https://www.gtabase.com/gta-6/missions/starting-from-zero"
                                      ]
                      },
                      {
@@ -2933,7 +3090,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list"
+                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list",
+                                         "https://www.gtabase.com/gta-6/missions/taking-liberties"
                                      ]
                      },
                      {
@@ -2955,7 +3113,9 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list"
+                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list",
+                                         "https://www.gtabase.com/gta-6/missions/doggie-bag",
+                                         "https://www.gtabase.com/gta-6/missions/taking-liberties"
                                      ]
                      },
                      {
@@ -2965,7 +3125,7 @@ window.GUIDE_DATA = {
                          "order":  40,
                          "kind":  "story",
                          "requires":  [
-                                          "m-doggie-bag"
+                                          "m-taking-liberties"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2977,7 +3137,9 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list"
+                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list",
+                                         "https://www.gtabase.com/gta-6/missions/vc-baby",
+                                         "https://www.gtabase.com/gta-6/missions/taking-liberties"
                                      ]
                      },
                      {
@@ -2987,6 +3149,7 @@ window.GUIDE_DATA = {
                          "order":  50,
                          "kind":  "story",
                          "requires":  [
+                                          "m-doggie-bag",
                                           "m-vc-baby"
                                       ],
                          "protagonist":  "any",
@@ -2999,7 +3162,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list"
+                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list",
+                                         "https://www.gtabase.com/gta-6/missions/operation-savage-glory"
                                      ]
                      },
                      {
@@ -3021,7 +3185,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/honest-abe"
                                      ]
                      },
                      {
@@ -3044,7 +3209,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/unfinished-business"
                                      ]
                      },
                      {
@@ -3066,7 +3232,8 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/unfinished-business"
                                      ]
                      },
                      {
@@ -3088,7 +3255,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list"
+                                         "https://www.redbull.com/au-en/gta-6-complete-mission-list",
+                                         "https://www.gtabase.com/gta-6/missions/protective-custody"
                                      ]
                      },
                      {
@@ -3110,7 +3278,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.gfinityesports.com/article/gta-6-complete-mission-list-and-story-recap"
+                                         "https://www.gfinityesports.com/article/gta-6-complete-mission-list-and-story-recap",
+                                         "https://www.gtabase.com/gta-6/missions/protective-custody"
                                      ]
                      }
                  ],
