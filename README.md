@@ -46,7 +46,7 @@ This guide is built around **where you are**, meaning the missions you've checke
    - **Open, closes later:** everything else that's available, soonest-closing first.
    - **✓ Checked off:** collapsed at the bottom. Tap to see the items you've already done.
    - A **MUST DO** banner when a chapter is about to end and something resets.
-4. **Decisions tab:** every decision you've unlocked. Record what you picked, and the guide updates which items you can still get.
+4. **Decisions tab:** every decision you've unlocked. Record what you picked, and the guide updates which items you can still get. **⚠️ Needs action** at the top lists decisions in missions you've checked off but haven't recorded a choice for (tagged NEEDS ACTION, and counted on the tab's badge). Once recorded, they move down into their chapter.
 5. **Missed tab:** anything whose window closed, or that a choice locked, with the reason.
 
 ### Flags

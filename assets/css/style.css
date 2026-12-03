@@ -148,8 +148,6 @@ input[type="search"]::placeholder { color: var(--faint); }
 
 /* ---------- Main ---------- */
 main { padding-top: 14px; padding-bottom: 24px; }
-.toolbar { margin-bottom: 10px; }
-.toolbar input[type="search"] { width: 100%; }
 
 .notice {
   background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius);
@@ -165,6 +163,8 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .sec-upnext > h2 { color: var(--accent); }
 .sec-lookout > h2 { color: var(--lookout); }
 .sec-next > h2 { color: #ff9a9d; }
+.sec-needs > h2 { color: var(--warn); }
+.section-note { margin: 0 0 8px; font-size: 0.85rem; }
 
 /* ---------- Cards ---------- */
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
@@ -194,6 +194,7 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .flag-must { color: #fff; background: #c7383d; }
 .flag-lookout { color: #062722; background: var(--lookout); }
 .flag-note { color: var(--text); background: #3a3f4b; }
+.flag-action { color: #2a2002; background: var(--warn); }
 .chip-time { color: var(--warn); background: rgba(243, 202, 98, 0.12); }
 .chip-completion { color: #ffe08a; background: rgba(255, 224, 138, 0.12); }
 .chip-hard { color: var(--hard); background: rgba(242, 170, 69, 0.12); }
@@ -204,6 +205,7 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .card.decision.imp-major { border-left-color: var(--hard); }
 .card.decision.imp-critical { border-left-color: var(--must); }
 .card.decision.imp-none, .card.decision.imp-cosmetic { border-left-color: var(--faint); }
+.card.decision.needs-action { border-left-color: var(--warn); }
 
 .lead { margin: 2px 0 4px; font-size: 0.95rem; }
 .trigger { color: var(--muted); font-style: italic; }

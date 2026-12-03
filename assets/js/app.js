@@ -81,7 +81,7 @@
   // ---------- State ----------
   const defaults = {
     missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {},
-    tab: "todo", spoiler: "minimal", showSoft: false, showUnverified: false, kind: "all", search: "", showDone: false
+    tab: "todo", spoiler: "minimal", showSoft: false, showUnverified: false, kind: "all", showDone: false
   };
   let state = load();
   const revealed = new Set(); // ids revealed this session only
@@ -276,10 +276,7 @@
   function isShown(item) {
     if (!passesBaseFilters(item)) return false;
     if (state.kind !== "all" && item.kind !== state.kind) return false;
-    const q = state.search.trim().toLowerCase();
-    if (!q) return true;
-    const text = isRedacted(item) ? itemTitle(item) : [item.name, item.hint, item.trigger_hint, item.what].join(" ");
-    return text.toLowerCase().includes(q);
+    return true;
   }
   function closingPos(item) {
     const p = item.closes || {};
@@ -417,11 +414,13 @@
     const picked = state.choices[d.id];
     const pickedChoice = (d.choices || []).find((c) => c.id === picked);
     const name = "dc-" + d.id + (opts.suffix || "");
+    const needsAction = decisionState(d) === "unrecorded";
 
-    return h("li", { class: `card decision imp-${d.impact}${picked ? " done" : ""}${red ? " redacted" : ""}` },
+    return h("li", { class: `card decision imp-${d.impact}${picked ? " done" : ""}${red ? " redacted" : ""}${needsAction ? " needs-action" : ""}` },
       h("div", { class: "card-body" },
         h("div", { class: "card-title" }, h("span", { class: "name" }, decisionTitle(d)), red ? revealBtn(d.id) : null),
         h("div", { class: "chips" },
+          needsAction ? chip("NEEDS ACTION", "flag flag-action") : null,
           chip(IMPACT_LABEL[d.impact] || d.impact, "chip-impact imp-" + d.impact),
           d.timed ? chip("⏱ TIMED", "flag flag-must") : null,
           d.reversible === "no" ? chip("Can't undo", "chip-hard") : null,
@@ -495,9 +494,6 @@
     const empty = !lookouts.length && !freeDecisions.length && !itemGroups.length && !later.length && !unrecorded.length && !endings.length;
 
     return [
-      h("div", { class: "toolbar" },
-        h("input", { type: "search", id: "search", placeholder: "Search items…", value: state.search,
-          oninput: (e) => { state.search = e.target.value; save(); render(); } })),
       nothingChecked ? h("p", { class: "notice" }, "Check off missions under Up next (or in the Missions tab) as you finish them. Everything below updates to match.") : null,
       avail.length ? section("▶ Up next", "check off as you finish", "sec-upnext",
         h("ul", { class: "upnext" }, avail.map((m) => upNextRow(m, toDoCount.get(m.id) || 0)))) : null,
@@ -625,17 +621,26 @@
   }
 
   function renderDecisions() {
+    const byMission = (a, b) => posOf(missionById.get(a.mission)) - posOf(missionById.get(b.mission));
     const out = [h("p", { class: "notice" }, "Every decision you can see so far, including the ones that don't matter. Record what you picked, and the guide updates which items you can still get.")];
-    let any = false;
+
+    // Missions you've checked off whose choice isn't recorded yet come first, so they don't get lost in the chapter lists.
+    const needs = decisions.filter((d) => decisionState(d) === "unrecorded").sort(byMission);
+    if (needs.length) out.push(section("⚠️ Needs action", "played, choice not recorded", "sec-needs",
+      h("ul", { class: "cards" }, needs.map((d) => decisionCard(d, { showMission: true, suffix: "-na",
+        prompt: "You've played this. Tap the checkbox icon to record what you picked." })))));
+
+    let any = needs.length > 0;
     chapters.filter(chapterVisible).forEach((ch) => {
-      const list = decisions.filter((d) => d.chapter === ch.id && decisionState(d) !== "hidden")
-        .sort((a, b) => posOf(missionById.get(a.mission)) - posOf(missionById.get(b.mission)));
-      if (!list.length) return;
+      const all = decisions.filter((d) => d.chapter === ch.id && decisionState(d) !== "hidden");
+      if (!all.length) return;
       any = true;
-      const made = list.filter((d) => state.choices[d.id]).length;
-      out.push(section(chapterLabel(ch.id), `${made}/${list.length} recorded`, "",
-        h("ul", { class: "cards" }, list.map((d) => decisionCard(d, { showMission: true, suffix: "-all",
-          prompt: decisionState(d) === "unrecorded" ? "You've played this. Tap the checkbox icon to record what you picked." : null })))));
+      const made = all.filter((d) => state.choices[d.id]).length;
+      const list = all.filter((d) => decisionState(d) !== "unrecorded").sort(byMission);
+      const waiting = all.length - list.length;
+      out.push(section(chapterLabel(ch.id), `${made}/${all.length} recorded`, "",
+        waiting ? h("p", { class: "muted section-note" }, `${waiting} more under Needs action above.`) : null,
+        list.length ? h("ul", { class: "cards" }, list.map((d) => decisionCard(d, { showMission: true, suffix: "-all" }))) : null));
     });
     if (!any) out.push(h("p", { class: "empty" }, "No decisions unlocked yet."));
     return out;
@@ -687,7 +692,6 @@
     Object.keys(state.missionsDone).forEach((id) => ancestors(id, doneAnc));
 
     const focusId = document.activeElement && document.activeElement.id;
-    const caret = focusId === "search" ? document.activeElement.selectionStart : null;
 
     renderTabs();
     renderSettings();
@@ -699,7 +703,7 @@
 
     if (focusId) {
       const el = document.getElementById(focusId);
-      if (el) { el.focus(); if (caret != null && el.setSelectionRange) el.setSelectionRange(caret, caret); }
+      if (el) el.focus();
     }
   }
 
