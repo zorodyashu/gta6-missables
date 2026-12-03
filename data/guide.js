@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-02T19:05:43",
+    "generated":  "2026-12-02T22:33:53",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -1626,6 +1626,70 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-no-paws-clause",
+                         "name":  "No Paws Clause",
+                         "chapter":  "ch03",
+                         "order":  176,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A man in a fox costume is cornered by the police in Crosstown, and he needs a ride.",
+                         "notes":  "- Also called: the furry mission, Chase, the fox-costume guy.\r\n- It\u0027s a random night-time encounter, from Chapter 3 on. See ms-furry-dw-9 for how to trigger it and what to do.\r\n- Afterwards, the furries\u0027 hideout on Starfish Island keeps an armory of weapons, ammo and armor you can use.",
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+                                         "https://www.gtabase.com/gta-6/weapons/furry-dw-9",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                     ]
+                     },
+                     {
+                         "id":  "m-capri-cops",
+                         "name":  "Capri Cops (By Invitation Only)",
+                         "chapter":  "ch03",
+                         "order":  177,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Get picked up by Capri\u0027s private police and wake up somewhere you need to break out of.",
+                         "notes":  "- Also called: the Capri jail break, the Capri cells escape.\r\n- There\u0027s no marker. To start it, get arrested by the Capri police near the Beacon Circle pavilion (by the gold street performer outside the Bean Machine), or surrender to them at one or two stars.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                     ]
+                     },
+                     {
+                         "id":  "m-project-rumba",
+                         "name":  "Project Rumba (Brainwashing)",
+                         "chapter":  "ch03",
+                         "order":  178,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Files found in a secret bunker point to a government program that someone wanted kept buried.",
+                         "notes":  "- Also called: the brainwashing mission, the Big Pine bunker.\r\n- It\u0027s part of Jose Bermudez\u0027s bunker strand (after President Russo\u0027s Bunkers).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/weapons/brainwasher-1992",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                     ]
+                     },
+                     {
                          "id":  "m-clonin-keys-makin-gs",
                          "name":  "Clonin\u0027 Keys, Makin\u0027 Gs",
                          "chapter":  "ch03",
@@ -3113,39 +3177,6 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
-                          "id":  "ms-bank-cash-in-buckme",
-                          "name":  "Bank your cash",
-                          "kind":  "economy",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-whats-in-the-bag",
-                                        "when":  "start",
-                                        "chapter":  "ch02"
-                                    },
-                          "closes":  {
-
-                                     },
-                          "hint":  "Money in your pocket isn\u0027t safe. Put it somewhere it can\u0027t be dropped.",
-                          "completion":  "none",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Keeps your savings safe, and pays for car registration",
-                          "what":  "Cash you carry can be lost if you die or get arrested, while money in your BuckMe account stays put. Some purchases, like registering a car with Moses, only take BuckMe funds.",
-                          "how":  "Deposit cash at an ATM regularly, especially before risky jobs and before the end-of-chapter money check.",
-                          "notes":  "Several payouts this chapter (the Delights job, Slam Dunk) arrive in BuckMe the next in-game day, so wait a day if your total looks short.",
-                          "spoiler":  "minimal",
-                          "verified":  true,
-                          "sources":  [
-                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
-                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
-                                          "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-2-walkthrough-paradise-lost/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/"
-                                      ]
-                      },
-                      {
                           "id":  "ms-bank-pocket-cash",
                           "name":  "Bank your pocket cash",
                           "kind":  "economy",
@@ -3250,6 +3281,41 @@ window.GUIDE_DATA = {
                                           "https://www.powerpyx.com/?p=369784",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3-choices/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-brainwasher-1922",
+                          "name":  "Brainwasher 1922",
+                          "clue":  "Check by the TV",
+                          "kind":  "weapon",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-project-rumba",
+                                        "when":  "start",
+                                        "chapter":  "ch03"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-project-rumba",
+                                         "when":  "complete",
+                                         "chapter":  "ch03",
+                                         "note":  "Before you leave the brainwashing room"
+                                     },
+                          "hint":  "When the program ends, look around the room you wake up in before you go.",
+                          "completion":  "unknown",
+                          "location":  "Next to the TV in the brainwashing room, Big Pine bunker",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Brainwasher 1922, a unique pistol",
+                          "what":  "A unique pistol in the brainwashing room at the end of Project Rumba. The pistol you use inside the program is a standard one, not this.",
+                          "how":  "After the program ends (once you\u0027ve dealt with the president inside it), pick up the pistol next to the TV in the brainwashing room before you leave.",
+                          "notes":  "- Also called: the brainwashing pistol.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/weapons/brainwasher-1992"
                                       ]
                       },
                       {
@@ -3360,41 +3426,6 @@ window.GUIDE_DATA = {
                                           "https://www.powerpyx.com/?p=369784",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3-choices/"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-children-of-wizard-wang",
-                          "name":  "Children of Wizard Wang (reading)",
-                          "kind":  "collectible",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-whats-in-the-bag",
-                                        "when":  "start",
-                                        "chapter":  "ch02"
-                                    },
-                          "closes":  {
-                                         "note":  "The motel copy goes at Checking Out, but other copies exist elsewhere."
-                                     },
-                          "hint":  "Something to read is lying near the radio where the motel guests eat.",
-                          "completion":  "none",
-                          "location":  "Starlet Motel cafeteria, by the radio, Port Gellhorn",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Counts toward Magazines, Books and Comics",
-                          "what":  "A comic in the motel cafeteria that counts toward the reading collection. Copies exist outside the motel.",
-                          "how":  "Read it from the cafeteria table beside the radio. If you miss it, read another copy later.",
-                          "spoiler":  "minimal",
-                          "verified":  true,
-                          "sources":  [
-                                          "https://powerpyx.com/gta-6-all-magazines-books-comics-locations",
-                                          "https://ksgamingmedia.com/gta6/chapters/2/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                          "https://fandomwire.com/gta-6-important-things-before-finishing-chapter-2/",
-                                          "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
-                                          "https://finalboss.io/gta-6-magazine-book-comic-locations"
                                       ]
                       },
                       {
@@ -3546,6 +3577,42 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3-choices/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-cpd-moreland-850",
+                          "name":  "CPD Moreland 850",
+                          "clue":  "Check the trunk",
+                          "kind":  "weapon",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-capri-cops",
+                                        "when":  "start",
+                                        "chapter":  "ch03"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-capri-cops",
+                                         "when":  "complete",
+                                         "chapter":  "ch03",
+                                         "note":  "Before you escape"
+                                     },
+                          "hint":  "When you get your gear back, take everything in the trunk, not just your own stuff.",
+                          "completion":  "unknown",
+                          "location":  "The police car trunk where your confiscated gear is kept",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "CPD Moreland 850, a unique shotgun",
+                          "what":  "A unique police shotgun. It\u0027s in the same trunk as your confiscated gear during the Capri Cops breakout, and you aren\u0027t given it automatically.",
+                          "how":  "After you break out of the cage and get the keys, open the police car trunk to recover your gear, and take the shotgun from the same trunk before you leave.",
+                          "notes":  "- Also called: the Capri Cops shotgun.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+                                          "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850"
                                       ]
                       },
                       {
@@ -3798,6 +3865,41 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-dwnplys-k17",
+                          "name":  "DWNPLY\u0027s K17",
+                          "clue":  "The club\u0027s back rooms",
+                          "kind":  "weapon",
+                          "tracking":  "checklist",
+                          "severity":  "hard",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-headliners",
+                                        "when":  "start",
+                                        "chapter":  "ch04"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-headliners",
+                                         "when":  "complete",
+                                         "chapter":  "ch04",
+                                         "note":  "Before you leave the club at the end of the mission"
+                                     },
+                          "hint":  "After the fight at the club, stay a while and look around the back rooms.",
+                          "completion":  "unknown",
+                          "location":  "The club\u0027s storage area, left of the stairs past the DJ booth, through the next door",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "DWNPLY\u0027s K17, a unique pistol",
+                          "what":  "A unique pistol on the floor of a back room in the club during Headliners. It isn\u0027t handed to you, and it\u0027s reported to be gone once the mission\u0027s over.",
+                          "how":  "After the fight, say yes when you\u0027re asked to stay. Go past the DJ booth into the storage room to the left of the stairs, then through the next door. The pistol is on the floor. Pick it up before you leave the club.",
+                          "notes":  "- Also called: the Headliners pistol.\r\n- If you miss it, replaying Headliners is reported to bring it back.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/weapons/dwnplys-k17"
+                                      ]
+                      },
+                      {
                           "id":  "ms-dye-pack-jammer",
                           "name":  "Dye pack jammer",
                           "kind":  "upgrade",
@@ -4012,6 +4114,42 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-furry-dw-9",
+                          "name":  "Furry DW-9",
+                          "clue":  "A costumed man in trouble",
+                          "kind":  "weapon",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch03",
+                                        "note":  "From Chapter 3 on, at night"
+                                    },
+                          "closes":  {
+                                         "note":  "Gone if the police shoot Chase before you reach him, or if you take the cash at the end"
+                                     },
+                          "hint":  "If you see someone in a costume surrounded by cops at night, stop and help.",
+                          "trigger":  "encounter",
+                          "trigger_hint":  "If police have a man in a fox costume cornered in Crosstown at night…",
+                          "response":  "Drive straight up and choose Offer Ride right away. Lose the cops at the parking garage, drive the van to the hideout, and take the gun, not the cash.",
+                          "time_limit":  "Seconds. If you wait or drive off, the police shoot him.",
+                          "completion":  "unknown",
+                          "location":  "Miramar Drive, Crosstown (also reported in Bayside, east of Jack of Hearts)",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Furry DW-9, a unique SMG",
+                          "what":  "A unique SMG, the reward for helping Chase (No Paws Clause). The encounter is random, and it can fail in seconds, and at the end you choose between the gun and cash.",
+                          "how":  "Drive around Crosstown between about 9 PM and 4 AM. When you see police surrounding a man in a fox costume, pull up and choose Offer Ride immediately. That gives you three stars. Follow his directions to a parking garage to lose them, then drive the group\u0027s van to their hideout on Starfish Island without drawing police. At the end, take the gun (d-no-paws-clause-reward).",
+                          "notes":  "- Also called: the furry gun, the furry mission\u0027s gun.\r\n- If it doesn\u0027t show up, keep checking on other nights.\r\n- Like other unique variants, it can\u0027t be modified.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+                                          "https://www.gtabase.com/gta-6/weapons/furry-dw-9"
+                                      ]
+                      },
+                      {
                           "id":  "ms-ganado-retro-build",
                           "name":  "Free retro build at the auto shop",
                           "kind":  "upgrade",
@@ -4120,42 +4258,6 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
-                          "id":  "ms-help-me-help-you-help-me",
-                          "name":  "Help Me, Help You, Help Me (reading)",
-                          "kind":  "collectible",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-whats-in-the-bag",
-                                        "when":  "start",
-                                        "chapter":  "ch02"
-                                    },
-                          "closes":  {
-                                         "note":  "The motel copy goes at Checking Out, but other copies exist elsewhere."
-                                     },
-                          "hint":  "Something to read is lying around the motel front desk.",
-                          "completion":  "none",
-                          "location":  "Starlet Motel reception table, Port Gellhorn",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Counts toward Magazines, Books and Comics",
-                          "what":  "A readable magazine on the motel reception table. It counts toward the reading collection, and copies exist outside the motel.",
-                          "how":  "Interact with it on the reception table to read it. If you miss it, read another copy later.",
-                          "notes":  "Read it here because it\u0027s on your way. The 100% list needs 30 reading items, book swaps included.",
-                          "spoiler":  "minimal",
-                          "verified":  true,
-                          "sources":  [
-                                          "https://powerpyx.com/gta-6-all-magazines-books-comics-locations",
-                                          "https://ksgamingmedia.com/gta6/chapters/2/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                          "https://fandomwire.com/gta-6-important-things-before-finishing-chapter-2/",
-                                          "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
-                                          "https://finalboss.io/gta-6-magazine-book-comic-locations"
-                                      ]
-                      },
-                      {
                           "id":  "ms-hidden-charges-all-three-towers",
                           "name":  "Plant all three charges",
                           "clue":  "Every charge",
@@ -4191,40 +4293,6 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3-choices/",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-hit-avery-pawn",
-                          "name":  "Hit Avery Pawn",
-                          "kind":  "side-mission",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-coffee-break",
-                                        "when":  "complete",
-                                        "chapter":  "ch02"
-                                    },
-                          "closes":  {
-                                         "note":  "No source confirms it closes. Guides recommend it before Checking Out."
-                                     },
-                          "hint":  "A local shop full of jewelry looks like an easy score.",
-                          "completion":  "unknown",
-                          "location":  "Avery Pawn, Port Gellhorn",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Cash from fencing the loot",
-                          "what":  "An optional robbery of a Port Gellhorn pawn shop that appears with the other jobs after the reunion. The loot is fenced for cash.",
-                          "how":  "Threaten the staff, take jewelry from the cases (and the back-room safe if you get the code), escape the two-star search, then fence the bag at Dunk\u0027s trailer.",
-                          "notes":  "Smashing a case sets off the alarm, so move quickly.",
-                          "spoiler":  "minimal",
-                          "verified":  false,
-                          "sources":  [
-                                          "https://www.gtabase.com/gta-6/missions/hit-avery-pawn",
-                                          "https://finalboss.io/gta-6-chapter-2-walkthrough",
-                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
-                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
                                       ]
                       },
                       {
@@ -4301,42 +4369,6 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
-                          "id":  "ms-house-books-and-magazines",
-                          "name":  "Reading material at Jason\u0027s house",
-                          "kind":  "collectible",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "jason",
-                          "opens":  {
-                                        "chapter":  "ch01",
-                                        "note":  "From when you first have the run of Jason\u0027s house"
-                                    },
-                          "closes":  {
-                                         "mission":  "m-tourist-trap",
-                                         "when":  "start",
-                                         "chapter":  "ch01",
-                                         "note":  "The copies in the house go with the house; other copies reportedly spawn elsewhere later"
-                                     },
-                          "hint":  "Read whatever\u0027s lying around the house.",
-                          "completion":  "none",
-                          "location":  "Bedside, living-room table, east window, the deck by the weights, and the tool shed workbench",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Reading collectibles counted in the Collections menu",
-                          "what":  "Five books, magazines, and comics lying around Jason\u0027s house, including Off the Hook and Body Copy. They count toward the game\u0027s reading collectibles.",
-                          "how":  "Walk through the house and grounds and read each one: by the bed, on the living-room table, at the east window, on the back deck by the gym gear, and on the workbench in the shed under the house.",
-                          "notes":  "Not urgent: the house copies disappear, but the same titles reportedly turn up elsewhere later. Grab them now because it\u0027s easy.",
-                          "spoiler":  "minimal",
-                          "verified":  true,
-                          "sources":  [
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-1/",
-                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
-                                          "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
-                                          "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
-                                      ]
-                      },
-                      {
                           "id":  "ms-house-repairs",
                           "name":  "Fix up Jason\u0027s house",
                           "kind":  "character",
@@ -4370,144 +4402,6 @@ window.GUIDE_DATA = {
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
                                           "https://beebom.com/gta-6-choices-consequences/",
                                           "https://finalboss.io/gta-6-missables"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-impounded-vehicle",
-                          "name":  "Impounded Vehicle",
-                          "kind":  "side-mission",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-coffee-break",
-                                        "when":  "complete",
-                                        "chapter":  "ch02"
-                                    },
-                          "closes":  {
-                                         "note":  "No source confirms it closes. Guides recommend it before Checking Out."
-                                     },
-                          "hint":  "Your own car isn\u0027t where you left it. Go get it back.",
-                          "completion":  "unknown",
-                          "location":  "Police impound, Port Gellhorn",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Lucia\u0027s personal car back",
-                          "what":  "A short job to recover Lucia\u0027s personal car from the police impound. It appears after the reunion.",
-                          "how":  "Head to the green car icon by the Port Gellhorn police station, drive through the impound fence, get in the car, and escape the two-star search.",
-                          "spoiler":  "minimal",
-                          "verified":  false,
-                          "sources":  [
-                                          "https://finalboss.io/gta-6-chapter-2-walkthrough",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
-                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-its-a-date",
-                          "name":  "It\u0027s a Date!",
-                          "kind":  "side-mission",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-heavy-lifting",
-                                        "when":  "complete",
-                                        "chapter":  "ch04",
-                                        "note":  "Needs both characters together at the bar in Stockyard"
-                                    },
-                          "closes":  {
-                                         "note":  "Best done before Making Gainz. From then until the airport heist, the couple can\u0027t be seen together in public."
-                                     },
-                          "hint":  "Take your partner out for a drink while you still can be seen together.",
-                          "completion":  "none",
-                          "location":  "Courtyard bar, Stockyard",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Relationship increase",
-                          "what":  "An optional evening out for Jason and Lucia at a bar in Stockyard. It raises their relationship level.",
-                          "how":  "After Heavy Lifting, take both characters to the marked bar in Stockyard and buy a drink. Do it before Making Gainz.",
-                          "notes":  "If the marker doesn\u0027t show up, KS Gaming Media says a title update fixes it.",
-                          "spoiler":  "minimal",
-                          "verified":  false,
-                          "sources":  [
-                                          "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/",
-                                          "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-late-night-roadside-encounter",
-                          "name":  "Late-night roadside encounter",
-                          "kind":  "random-event",
-                          "tracking":  "lookout",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-whats-in-the-bag",
-                                        "when":  "start",
-                                        "chapter":  "ch02",
-                                        "note":  "Only after 2 a.m. in-game, travelling alone."
-                                    },
-                          "closes":  {
-                                         "chapter":  "ch02",
-                                         "note":  "Listed on one Chapter 2 checklist. Whether it can still fire later is unknown."
-                                     },
-                          "hint":  "The roads near the motel are different in the small hours.",
-                          "trigger":  "encounter",
-                          "trigger_hint":  "If you\u0027re out alone near the motel well after midnight...",
-                          "response":  "Look for a car with flashing lights northwest of the motel and stop to check it out.",
-                          "time_limit":  "After 2 a.m. in-game",
-                          "completion":  "unknown",
-                          "location":  "Northwest of the Starlet Motel, Kelly County",
-                          "requires":  [
-
-                                       ],
-                          "what":  "A night-only encounter reported northwest of the Starlet Motel, involving a car with flashing lights. Nothing more is known about what it leads to.",
-                          "how":  "Travel alone northwest of the motel after 2 a.m. in-game and watch for a car with its lights flashing.",
-                          "spoiler":  "minimal",
-                          "verified":  false,
-                          "sources":  [
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-lets-go-bowling",
-                          "name":  "Kingpin Bowling: take all three valuables",
-                          "kind":  "trophy",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-coffee-break",
-                                        "when":  "complete",
-                                        "chapter":  "ch02"
-                                    },
-                          "closes":  {
-                                         "note":  "Leaving a valuable behind isn\u0027t final. The job comes back on the map in Chapter 3 after a long cooldown."
-                                     },
-                          "hint":  "When you rob somewhere, sweep every room before you run.",
-                          "completion":  "trophy",
-                          "location":  "Kingpin Bowling, Port Gellhorn",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Let\u0027s Go Bowling trophy, a unique shotgun, a luxury watch, and safe cash",
-                          "what":  "The optional bowling alley robbery has three valuables, and taking all of them in one run unlocks a bronze trophy. One of them is a unique shotgun, the Gutterball Moreland 850.",
-                          "how":  "During Hit Kingpin Bowling, grab the luxury watch in the southeast room, the shotgun on the pool table in the northeast corner, and the office safe (bring sticky bombs). Then drive off and lose the police.",
-                          "notes":  "The trophy pops shortly after you leave. Missing a piece only delays it, since the job respawns later.",
-                          "spoiler":  "minimal",
-                          "verified":  true,
-                          "sources":  [
-                                          "https://powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough",
-                                          "https://www.magicgameworld.com/gta-6-kingpin-bowling-safe-code-and-lets-go-bowling-trophy/",
-                                          "https://finalboss.io/gta-6-chapter-2-walkthrough",
-                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
-                                          "https://ksgamingmedia.com/gta6/chapters/2/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/"
                                       ]
                       },
                       {
@@ -4655,71 +4549,6 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough",
                                           "https://finalboss.io/gta-6-missables"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-moses-sultan",
-                          "name":  "Moses\u0027s car list and gift",
-                          "kind":  "vehicle",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-daily-driver",
-                                        "when":  "complete",
-                                        "chapter":  "ch02"
-                                    },
-                          "closes":  {
-                                         "note":  "No source says the list closes. Guides only advise finishing Port Gellhorn work before Checking Out."
-                                     },
-                          "hint":  "The garage owner who gave you work has a longer wish list. See it through.",
-                          "completion":  "unknown",
-                          "location":  "Moses\u0027s shop, Port Gellhorn",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Cash per delivery (about $18,600 in total) and a unique street racer",
-                          "what":  "After the first car job, Moses texts a list of six more vehicles to steal. Delivering them all earns a unique Sultan street racer as a gift.",
-                          "how":  "Steal each requested vehicle and drive it into Moses\u0027s shop in good shape. After the last delivery, wait for his text, then open the smaller garage beside his shop to collect the car and register it.",
-                          "notes":  "The deliveries also pay well, which covers most of the money you need for the move.",
-                          "spoiler":  "minimal",
-                          "verified":  true,
-                          "sources":  [
-                                          "https://finalboss.io/gta-6-moses-vehicle-deliveries",
-                                          "https://www.gtabase.com/gta-6/strangers/collect-moses-gift",
-                                          "https://ksgamingmedia.com/gta6/chapters/2/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                          "https://finalboss.io/gta-6-chapter-2-walkthrough"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-no-flusher-garage",
-                          "name":  "Graffiti trail garage",
-                          "kind":  "property",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "chapter":  "ch03",
-                                        "note":  "Once you\u0027re in Vice City"
-                                    },
-                          "closes":  {
-
-                                     },
-                          "hint":  "Some graffiti around the city is part of a trail. Scan enough of it and see where it leads.",
-                          "completion":  "unknown",
-                          "location":  "Tags around Vice City, then a warehouse and a garage on Sabal Circle",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Access to a garage (contents not reported)",
-                          "what":  "A scavenger trail built around one graffiti tag. Following it leads to a warehouse full of clues and, from there, to a garage.",
-                          "how":  "Scan ten of the tags, then go into the marked warehouse and read the clues before trying the right-hand garage on Sabal Circle.",
-                          "notes":  "The tag reads No Flusher. The warehouse code is 8554013.",
-                          "spoiler":  "minimal",
-                          "verified":  false,
-                          "sources":  [
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-3/"
                                       ]
                       },
                       {
@@ -5016,43 +4845,6 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
-                          "id":  "ms-save-15000-for-the-move",
-                          "name":  "Save $15,000 for the move",
-                          "kind":  "economy",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-coffee-break",
-                                        "when":  "complete",
-                                        "chapter":  "ch02"
-                                    },
-                          "closes":  {
-                                         "mission":  "m-checking-out",
-                                         "when":  "start",
-                                         "chapter":  "ch02",
-                                         "note":  "A gate, not a loss. The chapter\u0027s last mission won\u0027t appear until you hold the money."
-                                     },
-                          "hint":  "The next chapter costs money. Start saving early.",
-                          "completion":  "none",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Unlocks the chapter\u0027s final mission",
-                          "what":  "The chapter\u0027s final mission stays locked until you have at least $15,000 and the other story missions are done. The motel bill is a separate cost on top.",
-                          "how":  "Bank earnings through BuckMe until you pass $15,000. The Delights job, Moses\u0027s car deliveries, and the side jobs cover it comfortably.",
-                          "notes":  "The $900 motel bill comes out of the same money, so earn a little past the target. After you hit the total, some in-game time must pass before you\u0027re called back to the room.",
-                          "spoiler":  "minimal",
-                          "verified":  true,
-                          "sources":  [
-                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
-                                          "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
-                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
-                                          "https://finalboss.io/gta-6-chapter-2-walkthrough",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/"
-                                      ]
-                      },
-                      {
                           "id":  "ms-security-expert-bedroom-watch",
                           "name":  "Collectible watch in the bedroom",
                           "kind":  "collectible",
@@ -5266,13 +5058,15 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "Not reported",
-                          "what":  "An optional moment in the club where you can boost the dancefloor bass during the headliner\u0027s set.",
+                          "what":  "An optional moment in the club, before you meet Real Dimez: boost the bass during the headliner\u0027s set, and have the conversation at the VIP booth.",
                           "how":  "At the downstairs VIP booth, turn up the bass for Dwnfly before you go outside to meet Real Dimez.",
-                          "notes":  "The mission moves on once you go outside, so do this first.",
+                          "notes":  "The mission moves on once you go outside, so do this first.\r\n\r\n- Also called: the club scene before you meet Dimez.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-3/"
+                                          "https://ksgamingmedia.com/gta6/guides/chapter-3/",
+                                          "https://beebom.com/gta-6-chapter-3-missables-items/",
+                                          "https://www.ofzenandcomputing.com/gta-6-chapter-3-missables-and-items-to-get-before-it-ends/"
                                       ]
                       },
                       {
@@ -5462,43 +5256,6 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
-                          "id":  "ms-veteran-hunted",
-                          "name":  "Veteran Hunted",
-                          "kind":  "side-mission",
-                          "tracking":  "checklist",
-                          "severity":  "soft",
-                          "protagonist":  "jason",
-                          "opens":  {
-                                        "mission":  "m-coffee-break",
-                                        "when":  "complete",
-                                        "chapter":  "ch02",
-                                        "note":  "When a hunter texts Jason."
-                                    },
-                          "closes":  {
-                                         "note":  "No source confirms it closes. Guides recommend it before Checking Out."
-                                     },
-                          "hint":  "A text about hunting is meant for Jason alone.",
-                          "trigger":  "text",
-                          "completion":  "unknown",
-                          "location":  "Near Mount Kalaga",
-                          "requires":  [
-
-                                       ],
-                          "reward":  "$500 and the Killtelligence SM-69 rifle variant",
-                          "what":  "The first hunting job for Bret, and it can only be played as Jason, on his own. It pays cash and a unique rifle variant, and opens Bret\u0027s hunting strand.",
-                          "how":  "After Bret\u0027s text, go as Jason without Lucia. Track the deer, study it, and drop it with one clean rifle shot so the carcass stays intact.",
-                          "notes":  "Go alone. The job won\u0027t start with Lucia along.",
-                          "spoiler":  "minimal",
-                          "verified":  false,
-                          "sources":  [
-                                          "https://www.powerpyx.com/?p=367985",
-                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
-                                          "https://finalboss.io/gta-6-chapter-2-walkthrough"
-                                      ]
-                      },
-                      {
                           "id":  "ms-vicki-card",
                           "name":  "Vicki card (Delights Dancers)",
                           "kind":  "collectible",
@@ -5537,38 +5294,37 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
-                          "id":  "ms-victor-maravilla-card",
-                          "name":  "Victor Maravilla card (Los Santos Corkers)",
-                          "kind":  "collectible",
+                          "id":  "ms-wymans-classic-cars",
+                          "name":  "Wyman\u0027s Classic Car Collection (Ultimate Edition)",
+                          "clue":  "Wyman\u0027s project cars",
+                          "kind":  "vehicle",
                           "tracking":  "checklist",
-                          "severity":  "soft",
+                          "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
-                                        "mission":  "m-whats-in-the-bag",
-                                        "when":  "start",
-                                        "chapter":  "ch02"
+                                        "chapter":  "ch02",
+                                        "note":  "Ultimate Edition only. After Thrillbillies, once you pick up Wyman\u0027s Dominator Buggy at Paradise RV Park"
                                     },
                           "closes":  {
-                                         "note":  "The motel copy is lost at Checking Out, but a second copy is reported at a bench in Ambrosia."
+                                         "chapter":  "ch03",
+                                         "note":  "Reported, not confirmed: from about Chapter 4, Wyman stops taking the first payment, which blocks the collection. Finishing it in Chapters 2–3 is safe."
                                      },
-                          "hint":  "Look in the motel\u0027s shared kitchen before you move out.",
-                          "completion":  "none",
-                          "location":  "Starlet Motel kitchen fridge, Port Gellhorn (backup: Ambrosia, Kelly County)",
+                          "hint":  "Ultimate Edition: if Wyman texts about project cars, start scanning wrecks soon. Don\u0027t leave it until late.",
+                          "completion":  "unknown",
+                          "location":  "Wrecks across Leonida. Restored cars appear at Wyman\u0027s scrapyard east of Capri",
                           "requires":  [
 
                                        ],
-                          "reward":  "A Los Santos Corkers set card",
-                          "what":  "A Los Santos Corkers card stuck to the fridge in the Starlet Motel kitchen. Another copy is reported in Ambrosia, so losing the motel one isn\u0027t the end.",
-                          "how":  "Take the card off the fridge in the motel kitchen while you still live there. If you already left, check the bench outside the restrooms at the Ambrosia ball field.",
-                          "notes":  "The motel copy is the easy one. Grab it while you\u0027re home.",
+                          "reward":  "Five restored cars: \u002767 Axanthic Transgressor, \u002770 Survivor Riata, \u002764 Endurance Mamba GT, Reynolds Revival Kit Car, and Born Free Deviant",
+                          "what":  "An Ultimate Edition questline. You find wrecked classic cars for Wyman by scanning them with the WAiNK app, pay him to restore each one, and end up with five cars you can\u0027t get any other way. Players without the Ultimate Edition can ignore this.",
+                          "how":  "After Thrillbillies, pick up the Dominator Buggy at Paradise RV Park, and Wyman texts about project cars. Each car has several scan spots, in any order. Each scan pays $50:\r\n\r\n| Car | Scans |\r\n| --- | --- |\r\n| \u002767 Axanthic Transgressor | 3, all in Port Gellhorn |\r\n| \u002770 Survivor Riata | 3, in the Keys |\r\n| \u002764 Endurance Mamba GT | 4, in Kelly County plus one near Bonanza |\r\n| Reynolds Revival Kit Car | 5, across the map. One is in a container that needs the cut-off tool from Meet the Heders (Chapter 3) |\r\n| Born Free Deviant | No scans. Wyman\u0027s thank-you car once the other four are done |\r\n\r\nAbout a day after a car\u0027s last scan, Wyman asks for $1,500 through BuckMe, and the restored car appears at his scrapyard. For the Deviant, pay his request and then use the barn door at the scrapyard.",
+                          "notes":  "- Also called: Find Cars for Wyman, the Ultimate Edition car mission.\r\n- A collected car has to be parked in a garage you own, or it stays at the scrapyard. Leaving it there is safe.\r\n- Completing it fills the \"Wyman\u0027s Cars\" collection (Progress › Collections › Exploration). Whether that counts toward anything isn\u0027t stated, so `completion: unknown`.",
                           "spoiler":  "minimal",
                           "verified":  true,
                           "sources":  [
-                                          "https://powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations",
-                                          "https://finalboss.io/gta-6-missables",
-                                          "https://fandomwire.com/gta-6-important-things-before-finishing-chapter-2/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+                                          "https://www.gtabase.com/side-missions/gta-6/wyman-s-classic-car-collection",
+                                          "https://www.gamerguides.com/grand-theft-auto-vi/guide/getting-started/introduction/all-ultimate-edition-rewards-in-gta-vi",
+                                          "https://www.gtabase.com/gta-6/strangers-missions/"
                                       ]
                       },
                       {
@@ -5603,6 +5359,39 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-y-hotel-driveway-cars",
+                          "name":  "Cars in the Y Hotel driveway",
+                          "clue":  "A hotel driveway",
+                          "kind":  "vehicle",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch03"
+                                    },
+                          "closes":  {
+                                         "chapter":  "ch03",
+                                         "note":  "Once the Y Hotel becomes your home in Chapter 4, its cars can\u0027t be stolen"
+                                     },
+                          "hint":  "The expensive cars outside the Y Hotel won\u0027t be fair game forever.",
+                          "completion":  "unknown",
+                          "location":  "The Y Hotel driveway, Ocean Beach",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Several valuable cars, some selling for over $10,000 (models not named)",
+                          "what":  "High-end cars parked outside the Y Hotel. You can steal and sell them in Chapter 3, but not once you move into the hotel in Chapter 4.",
+                          "how":  "During Chapter 3, steal the cars from the Y Hotel driveway and sell or keep them, before the chapter ends.",
+                          "notes":  "- Some may be on Randy\u0027s export list.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://meowdb.com/gta6/missables",
+                                          "https://beebom.com/gta-6-chapter-3-missables-items/",
+                                          "https://www.ofzenandcomputing.com/gta-6-chapter-3-missables-and-items-to-get-before-it-ends/"
                                       ]
                       },
                       {
@@ -5897,6 +5686,58 @@ window.GUIDE_DATA = {
                                           "https://beebom.com/gta-6-choices-consequences/",
                                           "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/",
                                           "https://meowdb.com/gta6/choices"
+                                      ]
+                      },
+                      {
+                          "id":  "d-capri-cops-trainee",
+                          "name":  "Spare or kill the trainee",
+                          "clue":  "The last officer",
+                          "mission":  "m-capri-cops",
+                          "chapter":  "ch03",
+                          "protagonist":  "any",
+                          "moment":  "When the last officer surrenders",
+                          "hint":  "No outcome is reported either way.",
+                          "kind":  "action",
+                          "timed":  false,
+                          "impact":  "none",
+                          "affects":  [
+                                          "nothing"
+                                      ],
+                          "reversible":  "unknown",
+                          "situation":  "Once the other officers are down, a trainee surrenders, and you decide what happens to him.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-capri-cops-trainee.a",
+                                              "label":  "Spare him",
+                                              "outcome":  "He\u0027s let go.",
+                                              "gains":  "Nothing reported",
+                                              "loses":  "Nothing reported",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-capri-cops-trainee.b",
+                                              "label":  "Kill him",
+                                              "outcome":  "He\u0027s killed.",
+                                              "gains":  "Nothing reported",
+                                              "loses":  "Nothing reported",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          }
+                                      ],
+                          "recommendation":  "Either. No consequence is reported.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/by-invitation-only"
                                       ]
                       },
                       {
@@ -8487,6 +8328,62 @@ window.GUIDE_DATA = {
                                           "https://www.powerpyx.com/?p=369834",
                                           "https://www.powerpyx.com/gta-6-watch-it-walkthrough/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-4/"
+                                      ]
+                      },
+                      {
+                          "id":  "d-no-paws-clause-reward",
+                          "name":  "Gun or cash",
+                          "clue":  "The hideout reward",
+                          "mission":  "m-no-paws-clause",
+                          "chapter":  "ch03",
+                          "protagonist":  "any",
+                          "moment":  "At the hideout, at the end of the mission",
+                          "hint":  "Money is easy to come by. One-of-a-kind items aren\u0027t.",
+                          "kind":  "action",
+                          "timed":  false,
+                          "impact":  "major",
+                          "affects":  [
+                                          "missables",
+                                          "money"
+                                      ],
+                          "reversible":  "unknown",
+                          "situation":  "When you reach the hideout, you\u0027re offered a reward: a custom SMG, or cash.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-no-paws-clause-reward.a",
+                                              "label":  "Take the gun",
+                                              "outcome":  "You get the Furry DW-9.",
+                                              "gains":  "Furry DW-9, a unique SMG",
+                                              "loses":  "$15,000",
+                                              "unlocks":  [
+                                                              "ms-furry-dw-9"
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-no-paws-clause-reward.b",
+                                              "label":  "Take the cash",
+                                              "outcome":  "You get $15,000.",
+                                              "gains":  "$15,000",
+                                              "loses":  "The Furry DW-9 for good",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+                                                            "ms-furry-dw-9"
+                                                        ]
+                                          }
+                                      ],
+                          "recommended":  "d-no-paws-clause-reward.a",
+                          "recommendation":  "Take the gun. The Furry DW-9 isn\u0027t available anywhere else, and $15,000 is easy to make back. If you don\u0027t choose, you get the gun.",
+                          "notes":  "Either way, you can use the hideout armory afterwards.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+                                          "https://www.gtabase.com/gta-6/weapons/furry-dw-9"
                                       ]
                       },
                       {
