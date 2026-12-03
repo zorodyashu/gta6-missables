@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-02T22:33:53",
+    "generated":  "2026-12-02T22:55:50",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -1116,7 +1116,7 @@ window.GUIDE_DATA = {
                          "point_of_no_return":  false,
                          "replayable":  "no",
                          "summary":  "A pilot-wanted flyer at the motel leads to a crop-dusting job for a farmer named Kyle.",
-                         "notes":  "- It\u0027s the first of Kyle\u0027s Strangers \u0026 Freaks jobs. (Moved from the summary on 2026-12-02.)\r\n\r\nPays $400 and adds Kyle to your contacts.",
+                         "notes":  "- It\u0027s the first of Kyle\u0027s Strangers \u0026 Freaks jobs. (Moved from the summary on 2026-12-02.)\r\n\r\nPays $400 and adds Kyle to your contacts.\r\n\r\n- Make a separate save first. Players report that if Kyle dies or his plane crashes here, his later jobs may not show up. One guide says stealing the plane from the farm afterwards usually brings his next text.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -3649,6 +3649,44 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-delights-pool-game",
+                          "name":  "Pool game at Delights",
+                          "clue":  "A pool table",
+                          "kind":  "activity",
+                          "tracking":  "checklist",
+                          "severity":  "hard",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-afternoon-delight",
+                                        "when":  "complete",
+                                        "chapter":  "ch02"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-checking-out",
+                                         "when":  "start",
+                                         "chapter":  "ch02",
+                                         "note":  "Three guides say it closes when you leave Port Gellhorn. One says the club reopens in Chapter 3"
+                                     },
+                          "hint":  "Someone at the club is looking for a game.",
+                          "completion":  "unknown",
+                          "location":  "Delights Cabaret, Port Gellhorn: the center pool table",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Not reported",
+                          "what":  "A pool opponent at Delights Cabaret after Afternoon Delight. Guides disagree on whether you can come back for it later.",
+                          "how":  "After Afternoon Delight, go back to Delights and play the opponent at the center pool table before Checking Out.",
+                          "notes":  "Also called: the Delights pool side mission, the strip club pool game.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://beebom.com/gta-6-chapter-2-missables-items/",
+                                          "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
+                                          "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
+                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+                                      ]
+                      },
+                      {
                           "id":  "ms-delivery-method-undetected-bonus",
                           "name":  "Delivery Method: undetected bonus",
                           "kind":  "other",
@@ -3862,6 +3900,42 @@ window.GUIDE_DATA = {
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://finalboss.io/gta-6-missables",
                                           "https://finalboss.io/gta-6-chapter-1-walkthrough"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-dr-bill-cash",
+                          "name":  "Slam Dunk: cash on the doctor",
+                          "clue":  "A search",
+                          "kind":  "economy",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "lucia",
+                          "opens":  {
+                                        "mission":  "m-slam-dunk",
+                                        "when":  "start",
+                                        "chapter":  "ch02"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-slam-dunk",
+                                         "when":  "complete",
+                                         "chapter":  "ch02",
+                                         "note":  "Only reachable during the mission"
+                                     },
+                          "hint":  "Check everyone at the airstrip before you leave.",
+                          "completion":  "none",
+                          "location":  "The airstrip, during the mission",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Cash (amount not reported)",
+                          "what":  "Cash you can take from Dr. Bill during the airstrip part of Slam Dunk. It\u0027s gone once the mission ends.",
+                          "how":  "At the airstrip, search Dr. Bill\u0027s body before the mission wraps up.",
+                          "notes":  "Also called: Dr. Bill\u0027s cash, the airstrip cash.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+                                          "https://techwiser.com/gta-6-chapter-2-before-you-finish/"
                                       ]
                       },
                       {
@@ -4639,7 +4713,7 @@ window.GUIDE_DATA = {
                                          "mission":  "m-the-last-mile-passing-the-torch",
                                          "when":  "complete",
                                          "chapter":  "ch04",
-                                         "note":  "Reportedly lost once the plane takes off"
+                                         "note":  "Lost once you board the plane"
                                      },
                           "hint":  "Search the whole hangar before you fly anywhere.",
                           "completion":  "unknown",
@@ -4652,12 +4726,14 @@ window.GUIDE_DATA = {
                           "how":  "Before you board the plane, go through the red door into the back room and take the rifle from the table. The safe in the same area opens with code 3718.",
                           "notes":  "The repeatable delivery jobs that follow don\u0027t offer it again.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.powerpyx.com/?p=372374",
                                           "https://finalboss.io/gta-6-pilot-pete-the-last-mile",
                                           "https://ksgamingmedia.com/gta6/chapters/4/",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/"
+                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/",
+                                          "https://beebom.com/gta-6-chapter-4-missables-items/",
+                                          "https://www.gurugamer.com/pc-console/critical-mistakes-to-avoid-in-gta-6-chapter-4-27609"
                                       ]
                       },
                       {
@@ -4993,7 +5069,11 @@ window.GUIDE_DATA = {
                                           "https://www.powerpyx.com/?p=367985",
                                           "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                          "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-2-walkthrough-paradise-lost/"
+                                          "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-2-walkthrough-paradise-lost/",
+                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+                                          "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
+                                          "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
+                                          "https://techwiser.com/gta-6-chapter-2-before-you-finish/"
                                       ]
                       },
                       {
@@ -7655,7 +7735,7 @@ window.GUIDE_DATA = {
                                           {
                                               "id":  "d-keep-or-sell-the-bike.a",
                                               "label":  "Keep it",
-                                              "outcome":  "The bike joins your vehicles.",
+                                              "outcome":  "Register it at the chop shop (about $3,150) and it\u0027s yours to keep.",
                                               "gains":  "A race bike that\u0027s very fast once upgraded",
                                               "loses":  "The sale money",
                                               "unlocks":  [
@@ -7669,7 +7749,7 @@ window.GUIDE_DATA = {
                                               "id":  "d-keep-or-sell-the-bike.b",
                                               "label":  "Sell it",
                                               "outcome":  "You cash it in.",
-                                              "gains":  "Sale money (amount not reported)",
+                                              "gains":  "Sale money (over $5,000, per one guide)",
                                               "loses":  "The bike",
                                               "unlocks":  [
 
@@ -7681,10 +7761,12 @@ window.GUIDE_DATA = {
                                       ],
                           "recommended":  "d-keep-or-sell-the-bike.a",
                           "recommendation":  "Keep it if you don\u0027t already have a racing bike. PowerPyx says it\u0027s extremely fast once upgraded.",
+                          "notes":  "Also called: Draquon\u0027s bike, Dre\u0027Quan\u0027s Nagasaki, KD\u0027s SFB 1000.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/"
+                                          "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/",
+                                          "https://beebom.com/gta-6-chapter-4-missables-items/"
                                       ]
                       },
                       {
