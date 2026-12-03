@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-03T11:00:35",
+    "generated":  "2026-12-03T13:51:02",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -1315,7 +1315,7 @@ window.GUIDE_DATA = {
                          "order":  40,
                          "kind":  "story",
                          "requires":  [
-                                          "m-meet-the-heders"
+                                          "m-dealers-choice"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1328,7 +1328,10 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.videogameschronicle.com/guide/gta-6-dubious-provenance-walkthrough-should-you-trust-halifax/",
+                                         "in-game",
+                                         "https://www.gtabase.com/gta-6/missions/dubious-provenance"
                                      ]
                      },
                      {
@@ -1361,7 +1364,7 @@ window.GUIDE_DATA = {
                          "order":  60,
                          "kind":  "story",
                          "requires":  [
-                                          "m-mami-knows-best"
+                                          "m-dealers-choice"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -1372,7 +1375,8 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/tyrone"
                                      ]
                      },
                      {
@@ -1395,7 +1399,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/here-kitty-kitty"
                                      ]
                      },
                      {
@@ -1405,7 +1410,7 @@ window.GUIDE_DATA = {
                          "order":  80,
                          "kind":  "story",
                          "requires":  [
-                                          "m-here-kitty-kitty"
+                                          "m-mami-knows-best"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1416,7 +1421,8 @@ window.GUIDE_DATA = {
                          "sources":  [
                                          "https://www.gtabase.com/missions/gta-6/",
                                          "https://www.powerpyx.com/?p=367985",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/"
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/mami-knows-best"
                                      ]
                      },
                      {
@@ -1426,7 +1432,7 @@ window.GUIDE_DATA = {
                          "order":  90,
                          "kind":  "story",
                          "requires":  [
-                                          "m-send-money-to-lorena"
+                                          "m-meet-the-heders"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -1439,7 +1445,8 @@ window.GUIDE_DATA = {
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-                                         "https://www.dexerto.com/wikis/gta-6/mission-list/"
+                                         "https://www.dexerto.com/wikis/gta-6/mission-list/",
+                                         "https://www.gtabase.com/gta-6/missions/car-service"
                                      ]
                      },
                      {
