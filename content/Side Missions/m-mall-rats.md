@@ -7,7 +7,7 @@ chapter: ch03
 order: 175
 missable: false
 kind: side
-requires: []
+requires: [m-twist-wrist-smash-grab]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
@@ -67,8 +67,8 @@ Billy's text comes after his earlier job (ms-twist-wrist-smash-grab, Chapter 2) 
 - KS Gaming Media's checklist: Billy's $12,000 job, from his text after Twist Wrist, Smash, Grab, behind the Malibu in Ocean Beach, solo.
 - FinalBoss: Billy's job, solo. Take the case jewelry and loot the back safe. Let Billy get the code if you'd rather not use explosives.
 - PowerPyx lists it as Billy Quest 3, solo only, in its Chapter 3 block.
-- `requires: []` because the unlock is the Chapter 2 side job Twist Wrist, Smash, Grab, which is a missable (ms-twist-wrist-smash-grab), not a mission. `order: 175` follows GTABase's "around Credit Check" timing.
+- The unlock is the Chapter 2 side job Twist Wrist, Smash, Grab, which has had its own mission note (m-twist-wrist-smash-grab) since 2026-12-04. `order: 175` follows GTABase's "around Credit Check" timing.
 - Not recorded as missable. Bloxodes says Billy's questline can still be done after the story, and no source gives a deadline.
 - This record exists because the mission contains a decision: d-mall-rats-back-safe.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Billy's earlier jobs (Twist Wrist, Smash, Grab), then his call during Chapter 3 (GTABase). They aren't in the tracker, so `requires` stays empty. Checked 2026-12-03.
+- Unlock: Billy's earlier jobs (Twist Wrist, Smash, Grab), then his call during Chapter 3 (GTABase). Checked 2026-12-04. `requires` was `[]` until Twist Wrist, Smash, Grab got a mission note (2026-12-04).

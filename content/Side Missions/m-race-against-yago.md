@@ -1,0 +1,73 @@
+---
+created: "2026-12-04T12:00"
+type: gta-mission
+id: m-race-against-yago
+name: "Race Against Yago"
+chapter: ch03
+order: 134
+kind: side
+requires: [m-dealers-choice]
+protagonist: jason
+point_of_no_return: false
+replayable: unknown
+trigger: invitation
+trigger_hint:
+starts_from:
+missable: true
+opens_mission:
+opens_when:
+opens_chapter: ch03
+opens_note: "A few in-game days after Yago's second job (Bumper to Bumper). His street-racing chain starts after Dealer's Choice."
+closes_mission: m-the-cartel-heist
+closes_when: start
+closes_chapter: ch03
+closes_note: "Also expires on its own when the hourglass runs out"
+spoiler: minimal
+verified: true
+sources:
+  - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/?p=369805"
+  - "https://www.gtabase.com/gta-6/strangers/race-against-yago"
+  - "https://finalboss.io/gta-6-yago-questline"
+  - "https://finalboss.io/gta-6-missables"
+  - "https://ksgamingmedia.com/gta6/chapters/3/"
+  - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
+  - "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions"
+  - "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
+---
+
+# Race Against Yago
+
+## Summary
+
+Yago invites Jason to a street race meetup in Salton.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- The item record for this job is `ms-race-against-yago` (it carries the warning on the site).
+
+## Research
+
+- Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-race-against-yago`. See that note for the evidence.
+- Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-race-against-yago`.
+- Unlock: A few in-game days after Bumper to Bumper (PowerPyx, GTABase, FinalBoss). Yago's chain starts after Dealer's Choice (FinalBoss), and his earlier races aren't tracked, so Dealer's Choice is the anchor. Checked 2026-12-04.

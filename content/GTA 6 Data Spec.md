@@ -91,7 +91,7 @@ A chapter is **reached** when it's the first chapter, when any mission in it is 
 | `point_of_no_return` | boolean | ✅ | `true` if starting or finishing it permanently changes the world or closes a batch of content |
 | `pnr_note` | text | | What changes at the point of no return. This field is spoiler-gated. |
 | `replayable` | enum | | `yes` \| `no` \| `unknown`. Says whether in-mission missables and choices can be redone from a replay. |
-| `opens` / `closes` | window | | Only for side missions that can themselves be missed |
+| `opens` / `closes` | window | | Only for side missions that can themselves be missed. The site doesn't read it, so such a mission also needs a warning `ms-` (see **Where does it go?** under Vault Layout) |
 | `trigger` | enum | side missions | How it starts. Same values as on missables (see **Triggers** below). Leave blank when it's simply a marker that appears after `requires`. |
 | `trigger_hint` | text | side missions | The lead-in in a line, such as "Bud is standing on his car on the highway" or "a flyer at Skeeter's bar" |
 | `starts_from` | encounter id | | The encounter that leads into it, when that encounter has its own record |
@@ -410,6 +410,32 @@ content/                                # In the repo; opens as an Obsidian vaul
 - **Indexing:** the chapter notes' Dataview tables and [[GTA 6 Decisions]] index the records. Queries use `FROM -"_templates"` so template placeholders never show up.
 - **Own words only, everywhere.** The repo is public, so no pasted guide text anywhere, `## Research` and `_Research/` included. Short quotes (under 15 words, in quotation marks, with the source named) are fine. Summarise the rest.
 
+### Where does it go?
+
+`ms-` means **missable** (`type: gta-missable`). The site warns only through `ms-` records. It never reads a mission's own `missable` or `closes`, and `ev-` and `ach-` records aren't exported at all. So anything that can be lost needs an `ms-` record, or the site won't warn about it.
+
+| It is… | Records | `kind` | Folder |
+| --- | --- | --- | --- |
+| A story mission | `m-` | `story` | `Chapters/ChNN - …/` |
+| A named side mission: it appears in a guide's mission or strangers list | `m-` | `side` | Side Missions |
+| …that can close for good | The `m-` (checkbox, decisions, `requires`), plus an `ms-` that carries the warning. Set `missable: true` and the window on the `m-` as well, for the record. | `ms-`: `side-mission` | Side Missions |
+| A side job that isn't a named mission: a timed call, an invite, an errand | `ms-` only | `side-mission`, or `character` for a follow-up with a character | Side Missions, or Misc for `character` |
+| A decision | `d-` | — | Next to its mission. Free-roam decisions go in Events & Encounters |
+| An encounter that gives a separate item | `ev-` for the event, plus an `ms-` for each item, linked with `rewards` / `from_event` | `ev-`: `random-event` / `encounter` / `lead-in` | `ev-` in Events & Encounters. The item goes in its own subject folder |
+| An encounter that can be missed, with no separate item (its reward is a stat or bonus, or nothing) | `ms-` only. Add an `ev-` later if it turns out to give an item | `random-event`, or `upgrade` for a stat boost | Events & Encounters |
+| A weapon, vehicle, or piece of clothing, jewelry or tattoo | `ms-` | `weapon` / `vehicle` / `clothing` (`purchase` if it's lost by not buying it in time) | Weapons / Vehicles / Clothing |
+| A collectible tied to a window | `ms-` | `collectible` | Collectibles |
+| Cash, a stash, a chapter-change reset | `ms-` | `economy` | Money & Bonuses |
+| An optional bonus inside a mission (stay undetected, keep every crate) | `ms-` | `other` | Money & Bonuses |
+| A trophy that can be missed | `ms-` (so the site shows it). An `ach-` is optional, for reference | `trophy` | Achievements |
+| A trophy kept for reference only | `ach-` | — | Achievements |
+| A property or garage, an activity, an upgrade not from an encounter, anything else | `ms-` | `property` / `activity` / `upgrade` / `other` | Misc |
+
+- **Folder = what you end up with; `kind` = what sort of thing it is.** When a record gives two things (a garage that comes with a car), file it by the main reward: `ms-1010-cheetah-garage` is in Vehicles.
+- **A mission and its warning `ms-`:** the `ms-` opens when the mission becomes available (the mission's own `requires`, `opens_when: complete`) and closes when the mission does. Its `## How` names the mission. Its name says what to do: "Play Bad Driver! before Power Play".
+- **Same slug, different prefix is fine:** `m-thrillbillies` (the mission) and `ms-thrillbillies` (its warning) are two records and can both exist.
+- **Not sure?** Pick the closest row, say why in `## Research`, and add a line to the hub's Open Questions.
+
 ## Note Format (Export Contract)
 
 The export script (`tools/export-vault.ps1` in the repo) parses these notes. It has a deliberately simple parser, so these rules are strict.
@@ -446,7 +472,7 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 - **Every source listed was actually read.** Don't cite pages you didn't open.
 - **Don't guess.** If a deadline is only known roughly, set just `closes_chapter`, or use `closes_note`, and say so in `## Research`.
 - **Spoiler levels:** `minimal` if the name, hint, and what-it-is reveal no plot. `standard` if they reveal a character beat or event. `full` for major story spoilers. `moment` and `clue` must make sense at minimal for every entry, and any missable or decision above `minimal` needs a `clue`.
-- **What gets a record (inclusion rule, revised 2026-12-02 per the owner).** The tracker shows **only things that can be lost**: anything that closes at a mission, a chapter change, a choice, a timer, or a random encounter you can drive past or fail. Drive-by encounters count. Content that can't be missed can still be recorded for reference, but with `tracker: false`, so it stays in the vault and never reaches the site. That covers unique rewards that never expire: weapon variants, stat upgrades, yard-sale items, and strands that stay open after the story. If the sources disagree on whether something can be missed, keep it visible and say which source claims what in `## Research` and `closes_note`. Never record automatic story rewards, shop stock, repeatable jobs or Illegal Operations, or scenery. Write the reason for every decision in the [[GTA 6 Coverage Ledger]].
+- **What gets a record (inclusion rule, revised 2026-12-02 per the owner).** The tracker shows **only things that can be lost**: anything that closes at a mission, a chapter change, a choice, a timer, or a random encounter you can drive past or fail. Drive-by encounters count. **The vault logs everything unique** (per the owner, 2026-12-04): every mission and side mission gets an `m-` whether or not it can be missed, and unique rewards that never expire (weapon variants, vehicles, stat upgrades, yard-sale items) get an `ms-` with `missable: false`, so they stay in the vault and never reach the site. Research the missable ones first, and log the rest later or as they come up. If the sources disagree on whether something can be missed, keep it visible and say which source claims what in `## Research` and `closes_note`. Never record automatic story rewards, shop stock, repeatable jobs or Illegal Operations, or scenery. Write the reason for every decision in the [[GTA 6 Coverage Ledger]].
 - **Every mission gets an Unlock line, and `requires` comes from it.** Read the mission's own page, plus the page of the mission before it ("starts right after", "then calls"). Never copy list order or numbering into `requires`. See Prerequisite Rules above.
 - **Sweep by catalogue as well as by chapter.** Follow [[GTA 6 Coverage Protocol]]. Every entry on every catalogue gets a disposition in [[GTA 6 Coverage Ledger]].
 - **List aliases.** In `## Notes`, give the names players use ("Also called: the furry mission"), so the vault can be searched by them.
@@ -456,6 +482,10 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 ## Changelog
 
 This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]].
+
+- 2026-12-04 — Inclusion rule widened, per the owner: the vault logs every mission, side mission and unique item, with the missable ones researched first. Non-missable items stay `missable: false` (vault only). No field change.
+
+- 2026-12-04 — Added **Where does it go?** under Vault Layout: which record, `kind` and folder each sort of thing gets. Per the owner: a side mission that can close gets an `m-` and a warning `ms-` (the site doesn't read a mission's window), and every named side mission gets an `m-`, including those first recorded only as `ms-`. No field change.
 
 - 2026-12-04 — Vault restructure, per the owner. Notes are filed by what they are (Chapters for story missions, then Side Missions, Events & Encounters, Weapons, Vehicles, Clothing, Collectibles, Money & Bonuses, Achievements, Misc), and the exporter finds records by `type` in every folder. `tracker` renamed `missable` and set on every item and side mission (the exporter still reads `tracker`). New vault-only types `gta-encounter` (`ev-`) and `gta-achievement` (`ach-`). Missions gain `trigger`, `trigger_hint`, `starts_from`; missables gain `from_event`. Trigger values `flyer` and `story` added. Nested `gta6/` tags. Every mission now gets a checkbox in the app. Ids unchanged, so saved progress is unaffected. All additive; `schema_version` stays 1.
 

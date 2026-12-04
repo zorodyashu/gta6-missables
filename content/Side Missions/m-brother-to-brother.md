@@ -7,7 +7,7 @@ chapter: ch03
 order: 135
 missable: false
 kind: side
-requires: [m-dealers-choice]
+requires: [m-race-against-yago]
 protagonist: jason
 point_of_no_return: false
 replayable: unknown
@@ -68,4 +68,4 @@ Only reachable if you completed the timed race in ms-race-against-yago. It count
 - `order: 135` is a rough placement. The chain needs several waits of a few in-game days, so it usually finishes mid-chapter.
 - No source says whether Brother to Brother itself expires at the chapter end.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Bumper to Bumper and Race Against Yago, then Yago's message (GTABase). Neither is in the tracker, so Dealer's Choice stays as the anchor. Checked 2026-12-03.
+- Unlock: Bumper to Bumper and Race Against Yago, then Yago's message (GTABase). Checked 2026-12-04. `requires` was `[m-dealers-choice]` until Race Against Yago got a mission note (2026-12-04).

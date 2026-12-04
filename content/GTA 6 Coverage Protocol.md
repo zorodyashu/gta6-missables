@@ -19,14 +19,15 @@ Two passes, crossing each other:
 
 ## 1. Inclusion rule
 
-**The tracker shows only what can be lost** (per the owner, 2026-12-02).
+**The tracker shows only what can be lost** (per the owner, 2026-12-02). **The vault logs everything unique** (per the owner, 2026-12-04): every story mission, every side mission, and every unique vehicle, weapon and other item. The missable ones come first when researching. The rest get logged in later sessions, or when they come up during a missable sweep. Records point at each other: items at missions, missions at missions (`requires`), and decisions at missions.
 
 | The entry… | Record it? | How |
 | --- | --- | --- |
+| Is a named story or side mission | Yes, always, missable or not | An `m-` note with `requires` from its stated unlock, so the mission checklist flows. If it can close, also add a warning `ms-` (see the Data Spec's **Where does it go?**) |
 | Can be missed: closes at a mission, a chapter change, a choice, a timer, or a random encounter you can drive past or fail. This includes a reward you can leave behind inside an encounter, a giver who can be killed, and jobs that disappear if done out of order | Yes, shown | `severity: permanent` or `hard`. A random encounter is `tracking: lookout` |
 | Has a decision in it | Yes, shown | The mission gets a note so the decision has somewhere to live |
 | Sources disagree on whether it can be missed | Yes, shown | Say which source claims what, in `closes_note` and `## Research` |
-| Is a unique reward that never expires (weapon variant, stat upgrade, yard-sale item, strand that stays open) | Optional, hidden | `tracker: false`. It stays in the vault and is never exported |
+| Is a unique reward that never expires (weapon variant, vehicle, stat upgrade, yard-sale item) | Yes, hidden. Lower priority than missables | `missable: false`. It stays in the vault and is never exported. A side mission that stays open still gets its `m-` (row above) |
 | Is an automatic story reward, shop stock, a repeatable job or Illegal Operation, or scenery | No | Write the reason in the ledger |
 
 **Not done yet isn't lost.** A strand that stays open after the story (GTABase's rule for Strangers & Freaks) is only missable if something inside it can fail for good. Check each side mission for that: leaving without the reward, killing the giver, failing, or doing it out of order.
