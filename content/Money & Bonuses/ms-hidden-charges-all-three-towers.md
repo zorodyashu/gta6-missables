@@ -28,6 +28,7 @@ requires: [ms-company-property-all-crates]
 reward: "The longest possible heist timer (almost 11 minutes)"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/hidden-charges"
   - "https://www.gtabase.com/gta-6/missions/the-cartel-heist"

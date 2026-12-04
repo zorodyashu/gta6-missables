@@ -27,6 +27,7 @@ requires: []
 reward: "Better prices than Brian's fence"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"

@@ -21,6 +21,7 @@ reversible: no
 recommended:
 spoiler: standard
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/welcome-to-vice-city"
 tags: [gta6, gta6/decision]

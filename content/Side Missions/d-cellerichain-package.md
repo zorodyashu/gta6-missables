@@ -21,6 +21,7 @@ reversible: unknown
 recommended: d-cellerichain-package.b
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain"
 tags: [gta6, gta6/decision]

@@ -11,6 +11,9 @@ requires: [m-race-against-yago]
 protagonist: jason
 point_of_no_return: false
 replayable: unknown
+trigger: text
+trigger_hint: "Yago messages Jason after his races"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
   - "https://finalboss.io/gta-6-yago-questline"

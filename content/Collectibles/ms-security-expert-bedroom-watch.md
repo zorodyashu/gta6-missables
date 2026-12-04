@@ -27,6 +27,7 @@ requires: []
 reward: "A collectible watch"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/security-expert"
 tags: [gta6, gta6/item, gta6/collectible, gta6/missable]

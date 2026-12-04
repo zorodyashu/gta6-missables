@@ -28,6 +28,7 @@ requires: []
 reward: "All three charges for a later prep job, better heist gear, and a Professional bonus"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/company-property"
   - "https://www.gtabase.com/gta-6/missions/hidden-charges"

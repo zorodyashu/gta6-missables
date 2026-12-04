@@ -21,6 +21,7 @@ reversible: unknown
 recommended: d-freddie-hurricane.b
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses"
 tags: [gta6, gta6/decision]

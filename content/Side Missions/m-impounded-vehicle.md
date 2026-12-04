@@ -6,12 +6,12 @@ name: "Impounded Vehicle"
 chapter: ch02
 order: 158
 kind: side
-requires: [m-coffee-break]
+requires: [m-breakfast-run]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
-trigger:
-trigger_hint:
+trigger: story
+trigger_hint: "A car icon near the Port Gellhorn police station after Breakfast Run"
 starts_from:
 missable: false
 opens_mission:
@@ -24,7 +24,9 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
+  - "https://www.gtabase.com/gta-6/missions/impounded-vehicle"
   - "https://finalboss.io/gta-6-chapter-2-walkthrough"
   - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"
@@ -65,4 +67,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-impounded-vehicle`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-impounded-vehicle`.
-- Unlock: Coffee Break (GamingProMax). Checked 2026-12-04.
+- Unlock: Breakfast Run: the car is impounded and a marker appears by the Port Gellhorn police station (GTABase). GamingProMax says Coffee Break, which comes right after; the earlier anchor is kept so it isn't hidden. Checked 2026-12-04. `requires` was [m-coffee-break].

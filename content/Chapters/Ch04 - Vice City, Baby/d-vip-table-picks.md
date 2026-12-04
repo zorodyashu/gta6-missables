@@ -20,6 +20,7 @@ reversible: no
 recommended: d-vip-table-picks.a
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-4/"

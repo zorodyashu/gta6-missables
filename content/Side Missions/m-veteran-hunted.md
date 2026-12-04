@@ -11,7 +11,7 @@ protagonist: jason
 point_of_no_return: false
 replayable: unknown
 trigger: text
-trigger_hint:
+trigger_hint: "Bret texts after Coffee Break"
 starts_from:
 missable: false
 opens_mission:
@@ -24,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/?p=367985"
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"

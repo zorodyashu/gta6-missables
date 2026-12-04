@@ -20,6 +20,7 @@ reversible: no
 recommended:
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/"
   - "https://www.gtabase.com/gta-6/missions/company-cars"

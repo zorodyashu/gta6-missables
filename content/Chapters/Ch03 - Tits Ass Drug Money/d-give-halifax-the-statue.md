@@ -21,6 +21,7 @@ reversible: no
 recommended: d-give-halifax-the-statue.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/dubious-provenance"
   - "https://www.powerpyx.com/?p=369784"

@@ -11,10 +11,10 @@ protagonist: any
 point_of_no_return: false
 replayable: unknown
 trigger: text
-trigger_hint:
+trigger_hint: "Billy texts a few in-game hours after Thrillbillies"
 starts_from:
 missable: true
-opens_mission: m-coffee-break
+opens_mission: m-thrillbillies
 opens_when: complete
 opens_chapter: ch02
 opens_note: "A few in-game hours after Thrillbillies, when Billy texts."
@@ -24,6 +24,7 @@ closes_chapter: ch02
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/missions/twist-wrist-smash-grab"
   - "https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/"

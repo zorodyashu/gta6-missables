@@ -10,8 +10,8 @@ requires: [m-yasmanis-jewelry-jobs]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
-trigger:
-trigger_hint:
+trigger: other
+trigger_hint: "Ask Yasmani for a new tip after one of his payday loan jobs"
 starts_from:
 missable: true
 opens_mission:
@@ -24,6 +24,7 @@ closes_chapter: ch04
 closes_note: "Yasmani may skip it if you finish That's Where the Money Is… first"
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]

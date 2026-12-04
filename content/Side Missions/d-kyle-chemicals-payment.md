@@ -21,6 +21,7 @@ reversible: no
 recommended: d-kyle-chemicals-payment.b
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://finalboss.io/gta-6-kyle-questline"
   - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-collect-chemicals-for-kyle-pay-or-steal/"

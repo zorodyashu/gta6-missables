@@ -8,7 +8,7 @@ kind: side-mission
 tracking: checklist
 severity: permanent
 protagonist: any
-opens_mission: m-coffee-break
+opens_mission: m-thrillbillies
 opens_when: complete
 opens_chapter: ch02
 opens_note: "A few in-game hours after Thrillbillies, when Billy texts."
@@ -27,6 +27,7 @@ requires: [ms-thrillbillies]
 reward: "$2,000 and a dirt bike you can call up later"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/twist-wrist-smash-grab"
   - "https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/"

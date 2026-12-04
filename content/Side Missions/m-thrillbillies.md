@@ -11,7 +11,7 @@ protagonist: any
 point_of_no_return: false
 replayable: unknown
 trigger: invitation
-trigger_hint:
+trigger_hint: "Wyman at the motel passes on Billy's invite"
 starts_from:
 missable: true
 opens_mission: m-coffee-break
@@ -24,6 +24,7 @@ closes_chapter: ch02
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://finalboss.io/gta-6-missables"
   - "https://finalboss.io/gta-6-billy-questline"

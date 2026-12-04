@@ -27,6 +27,7 @@ requires: []
 reward: "A Los Santos Corkers set card"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations"
   - "https://finalboss.io/gta-6-missables"

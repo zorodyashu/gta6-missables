@@ -20,6 +20,7 @@ reversible: no
 recommended: d-keep-or-sell-the-bike.a
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/"
   - "https://beebom.com/gta-6-chapter-4-missables-items/"

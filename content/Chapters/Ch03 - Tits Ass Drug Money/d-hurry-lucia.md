@@ -20,6 +20,7 @@ reversible: no
 recommended: d-hurry-lucia.a
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/meet-the-heders"
 tags: [gta6, gta6/decision]

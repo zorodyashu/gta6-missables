@@ -11,6 +11,9 @@ requires: []
 protagonist: any
 point_of_no_return: false
 replayable: unknown
+trigger: flyer
+trigger_hint: "Scan the QR code on a \"Stop, Don't Flush!\" poster at night"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/the-final-flush"
   - "https://www.gtabase.com/gta-6/strangers-missions/"

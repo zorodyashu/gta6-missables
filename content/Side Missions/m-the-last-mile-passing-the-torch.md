@@ -11,6 +11,9 @@ requires: [m-pool-day]
 protagonist: jason
 point_of_no_return: false
 replayable: no
+trigger: phone-call
+trigger_hint: "Pilot Pete calls shortly after Pool Day"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/?p=372374"
   - "https://finalboss.io/gta-6-pilot-pete-the-last-mile"

@@ -27,6 +27,7 @@ requires: []
 reward: "A readable (Two Pricks in the Bush)"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
   - "https://finalboss.io/gta-6-missables"

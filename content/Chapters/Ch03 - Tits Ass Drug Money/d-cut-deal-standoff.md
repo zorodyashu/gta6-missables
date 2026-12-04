@@ -21,6 +21,7 @@ reversible: no
 recommended: d-cut-deal-standoff.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/dealers-choice"
   - "https://www.videogameschronicle.com/guide/gta-6-dealers-choice-walkthrough-should-you-choose-cut-or-pure/"

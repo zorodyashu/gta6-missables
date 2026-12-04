@@ -27,6 +27,7 @@ requires: []
 reward: "+1 meditation and a Focus stat increase"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-all-meditation-spot-locations"
   - "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"

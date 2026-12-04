@@ -21,6 +21,7 @@ reversible: no
 recommended: d-hidden-charges-split-charges.b
 spoiler: standard
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/hidden-charges"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"

@@ -28,6 +28,7 @@ requires: []
 reward: "A one-off stage performance (no item or trophy reported)"
 spoiler: standard
 verified: false
+reviewed:
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://www.vidaextra.com/guias-y-trucos/gta-6-como-conseguir-baile-especial-vicki-evitar-perderlo"

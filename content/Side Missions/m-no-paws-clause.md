@@ -11,6 +11,9 @@ requires: []
 protagonist: any
 point_of_no_return: false
 replayable: unknown
+trigger: encounter
+trigger_hint: "A random night encounter on Miramar Drive"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/no-paws-clause"
   - "https://www.gtabase.com/gta-6/weapons/furry-dw-9"

@@ -20,6 +20,7 @@ reversible: no
 recommended:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://leonidex.com/wiki/discoveries/the-valets-mistake"
 tags: [gta6, gta6/decision]

@@ -21,6 +21,7 @@ reversible: no
 recommended:
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/missing-person"
   - "https://holdtoreset.com/gta-6-gellhorns-missing-tourists-guide/"

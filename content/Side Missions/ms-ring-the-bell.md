@@ -27,6 +27,7 @@ requires: []
 reward: "Rusty Anchor merchandise unlocked at the bar"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://ksgamingmedia.com/gta6/chapters/1/"

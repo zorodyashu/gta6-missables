@@ -29,6 +29,7 @@ reward: "A free garage and the Grotti 1010 Cheetah"
 garage: included
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://meowdb.com/gta6/vehicles/grotti-cheetah"

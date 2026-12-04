@@ -27,6 +27,7 @@ requires: []
 reward: "Prize money by finishing place, up to $3,800 for first"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/?p=367985"
   - "https://www.powerpyx.com/?p=369805"

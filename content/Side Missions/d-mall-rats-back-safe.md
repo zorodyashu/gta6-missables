@@ -20,6 +20,7 @@ reversible: no
 recommended:
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/mall-rats"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"

@@ -10,6 +10,10 @@ requires: [m-making-gainz]
 protagonist: lucia
 point_of_no_return: false
 replayable: no
+trigger:
+trigger_hint:
+starts_from:
+missable:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -20,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/?p=367985"
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"

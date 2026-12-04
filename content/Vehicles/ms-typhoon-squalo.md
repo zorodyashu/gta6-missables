@@ -29,6 +29,7 @@ reward: "The Shitzu Typhoon Squalo (pink and blue livery) and a crate of explosi
 garage: unknown
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://timesaver.gg/tools/gta-6/cars/shitzu-squalo"

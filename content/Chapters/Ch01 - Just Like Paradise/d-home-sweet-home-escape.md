@@ -21,6 +21,7 @@ reversible: reload
 recommended: d-home-sweet-home-escape.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-home-sweet-home-mission-walkthrough/"
   - "https://www.videogameschronicle.com/guide/gta-6-home-sweet-home-mission-walkthrough/"

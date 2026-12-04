@@ -20,6 +20,7 @@ reversible: no
 recommended:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/"
   - "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"

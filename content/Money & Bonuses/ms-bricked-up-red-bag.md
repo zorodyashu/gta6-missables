@@ -27,6 +27,7 @@ requires: []
 reward: "$3,500 and a Professional bonus"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/bricked-up"
   - "https://ksgamingmedia.com/gta6/chapters/3/"

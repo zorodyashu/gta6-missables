@@ -27,6 +27,7 @@ requires: []
 reward: "Unlocks the chapter's final mission"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"
   - "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/"

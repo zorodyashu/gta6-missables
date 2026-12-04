@@ -11,6 +11,9 @@ requires: [m-photo-shoot]
 protagonist: any
 point_of_no_return: false
 replayable: no
+trigger:
+trigger_hint:
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/"
   - "https://www.powerpyx.com/?p=367985"
@@ -60,4 +64,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - No source says whether it can be missed, so no window is set.
 - The decision inside it is d-keep-or-sell-the-bike.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: not stated. Neither GTABase nor VGC has a page for it. Unconfirmed. Checked 2026-12-03.
+- Unlock: not stated. Neither GTABase nor VGC has a page for it. Unconfirmed. Checked 2026-12-03. Re-checked 2026-12-04: not on GTABase's mission list either.

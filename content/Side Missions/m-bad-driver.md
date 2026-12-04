@@ -11,6 +11,9 @@ requires: [m-party-hard]
 protagonist: any
 point_of_no_return: false
 replayable: no
+trigger: phone-call
+trigger_hint: "Andrea gets in touch: Felipe has been seen in Millport"
+starts_from:
 opens_mission: m-party-hard
 opens_when: complete
 opens_chapter: ch04
@@ -21,6 +24,7 @@ closes_chapter: ch04
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough"
   - "https://www.gtabase.com/gta-6/strangers/bad-driver"

@@ -27,6 +27,7 @@ requires: []
 reward: "A cash pickup (amount not reported)"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/"
   - "https://www.gtabase.com/gta-6/missions/doggie-bag"

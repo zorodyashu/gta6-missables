@@ -21,6 +21,7 @@ reversible: unknown
 recommended:
 spoiler: standard
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/the-final-flush"
 tags: [gta6, gta6/decision]

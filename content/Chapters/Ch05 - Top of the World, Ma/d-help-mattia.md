@@ -21,6 +21,7 @@ reversible: no
 recommended: d-help-mattia.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/"
   - "https://www.gtabase.com/gta-6/missions/vc-baby"

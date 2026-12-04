@@ -20,6 +20,7 @@ reversible: no
 recommended: d-security-expert-approach.a
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/security-expert"
 tags: [gta6, gta6/decision]

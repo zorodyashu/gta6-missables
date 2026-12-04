@@ -20,6 +20,7 @@ reversible: reload
 recommended:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://meowdb.com/gta6/choices"
   - "https://powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough"

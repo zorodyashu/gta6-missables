@@ -20,6 +20,7 @@ reversible: no
 recommended: d-heders-dinner-order.a
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/meet-the-heders"
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"

@@ -27,6 +27,7 @@ requires: []
 reward: "Unique H&L .38 revolver, which carries into later chapters"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://ksgamingmedia.com/gta6/chapters/1/"

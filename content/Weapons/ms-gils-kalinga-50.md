@@ -27,6 +27,7 @@ requires: []
 reward: "Gil's Kalinga .50 (unique pistol variant) and $1,500"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/safe-word"
   - "https://ksgamingmedia.com/gta6/chapters/3/"

@@ -21,6 +21,7 @@ reversible: no
 recommended: d-kyle-buddy-ending.b
 spoiler: full
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/?p=369792"
   - "https://finalboss.io/gta-6-kyle-questline"

@@ -20,6 +20,7 @@ reversible: no
 recommended:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/mami-knows-best"
 tags: [gta6, gta6/decision]

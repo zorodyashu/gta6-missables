@@ -19,6 +19,7 @@ location: "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide a
 fail_note: "Refuse to help and the injured hunter bleeds out (holdtoreset). Killing the hunters may still drop the rifle but doesn't complete the rescue"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "in-game"
   - "https://www.gtabase.com/gta-6/weapons/hunters-laird-350"

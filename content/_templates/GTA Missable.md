@@ -30,6 +30,7 @@ reward:
 garage:
 spoiler: minimal
 verified: false
+reviewed:
 sources: []
 tags: [gta6, gta6/item, gta6/<kind>, gta6/missable]
 ---

@@ -11,6 +11,9 @@ requires: []
 protagonist: any
 point_of_no_return: false
 replayable: no
+trigger: flyer
+trigger_hint: "Kyle's flyer outside the Starlet Motel reception"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://finalboss.io/gta-6-kyle-questline"
   - "https://www.powerpyx.com/?p=367985"

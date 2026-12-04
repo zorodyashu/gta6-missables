@@ -21,6 +21,7 @@ reversible: reload
 recommended: d-coming-home-bathroom-offer.b
 spoiler: standard
 verified: false
+reviewed:
 sources:
   - "https://beebom.com/gta-6-choices-consequences/"
   - "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/"

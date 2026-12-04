@@ -28,6 +28,7 @@ requires: []
 reward: "Cold War 556 (unique assault rifle). The same strand also gives Russo's 1922 and the Ridgway tank"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers"
 tags: [gta6, gta6/item, gta6/weapon, gta6/missable]

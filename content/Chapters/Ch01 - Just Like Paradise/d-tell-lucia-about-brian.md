@@ -21,6 +21,7 @@ reversible: reload
 recommended: d-tell-lucia-about-brian.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://beebom.com/gta-6-swamped-mission/"
   - "https://meowdb.com/gta6/choices"

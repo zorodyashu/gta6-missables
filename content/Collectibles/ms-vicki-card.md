@@ -27,6 +27,7 @@ requires: []
 reward: "Card #1 of the Delights Dancers set"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations"
   - "https://fandomwire.com/gta-6-important-things-before-finishing-chapter-2/"

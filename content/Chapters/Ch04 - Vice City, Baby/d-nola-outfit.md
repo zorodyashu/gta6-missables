@@ -20,6 +20,7 @@ reversible: no
 recommended:
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/?p=369834"
   - "https://www.powerpyx.com/gta-6-watch-it-walkthrough/"

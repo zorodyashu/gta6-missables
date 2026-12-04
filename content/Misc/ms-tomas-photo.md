@@ -28,6 +28,7 @@ requires: []
 reward: "A keepsake photo"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://ksgamingmedia.com/gta6/chapters/1/"

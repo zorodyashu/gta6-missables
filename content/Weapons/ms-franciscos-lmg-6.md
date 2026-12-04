@@ -27,6 +27,7 @@ requires: []
 reward: "Francisco's LMG-6 unique weapon variant"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/"
   - "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/"

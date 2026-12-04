@@ -24,10 +24,14 @@ Work still to do, in priority order. Questions only the owner can answer stay in
 4. **Clear the other pending ledger rows:** C4 weapons (6), C6 clothing (2), C10 editions (2).
 5. **Finish the remaining catalogues.** All were counted on 2026-12-04 (ledger, **Category counts**). C9 trophies and C11 garages are done except Domestic Timbers (Randy's garage and Tempesta, log as `missable: false`). C8 collectibles: the counts rest on GameLeap alone; get a second source (PowerPyx), and log the categories. C5 vehicles: GTABase counts 281 standout vehicles in 25 sets but no page says how each is obtained; find a list, and for every reward vehicle set `garage`. Finish C7 stat upgrades.
 6. **Second sources** for the single-source records (25 of 81 missables and 36 of 79 decisions unverified), and for the single-source items in the hub's Open Questions.
-7. **Unlocks not stated:** 19 missions have `- Unlock: not stated` (`grep -rl "^- Unlock: not stated" Chapters "Side Missions"`).
-8. **Side missions added 2026-12-04:** confirm the guessed `order` values, and the two anchored unlocks (Get Shirley's Rum at Gone Fishing, Steal the Gold Blammer at Yasmani's Jewelry Jobs).
+7. **Unlocks not stated:** 18 missions have `- Unlock: not stated` (`grep -rl "^- Unlock: not stated" Chapters "Side Missions"`). On 2026-12-04 the 15 story ones were re-checked against their own GTABase pages and the PowerPyx and VGC hubs with no luck. Next try the per-mission walkthroughs on VGC and PowerPyx (for example VGC's Lab Fees page), not the hubs.
+8. **Side missions added 2026-12-04:** confirm the guessed `order` values, and the anchored unlock of Steal the Gold Blammer (at Yasmani's Jewelry Jobs). Get Shirley's Rum is settled: it opens with Pipework (PowerPyx).
+9. **Side mission lead-ins still unknown:** Dre'Quan's Gift has no `trigger` (no source found; not on GTABase's list). Bad Driver! is recorded as a call, but GTABase only says Andrea "tells you". GTABase has separate pages for Find the Lost Drugs and Donnie's Lost Drugs: is the second a mission of its own?
+10. **No Paws Clause** is a random night encounter, so it needs an `ev-` under the every-event rule.
 
 ## Not research
+
+- **Review the remaining records** against the current Data Spec and set `reviewed` (Data Spec, **Reviewing Records**): missables (96), decisions (79) and the one encounter. Missions and chapters were done 2026-12-04. `export-vault.ps1 -CheckOnly` prints what's left. For missables, also fill the blank `trigger_hint` on the warning `ms-` of side missions, from the matching `m-`.
 
 - **Add `ev-` notes for events already in the vault,** from what their notes already say, linked with `rewards` / `from_event`: UFO Abduction, Defeat Satan, the late-night roadside encounter, the police chase that gives the Furry DW-9, the valet stand (Dragon Gate Furia), and Wyman revving his car at the motel (Thrillbillies). Only the wounded hunters have one so far.
 - **Show the `garage` field in the app** (added 2026-12-04, exported but not displayed). For `needs-slot`, show something like "Free a garage spot before you start" on the item and on the mission that gives it; for `included`, "Comes with its own garage". Bump the JS `?v=` tag.

@@ -27,6 +27,7 @@ requires: []
 reward: "Ganado Retro pro build applied at no cost"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
   - "https://game-checklists.com/gta6/guides/missables/"

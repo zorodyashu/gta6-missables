@@ -27,6 +27,7 @@ requires: []
 reward: "Focus increase and a Professional criminal rating bump"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"

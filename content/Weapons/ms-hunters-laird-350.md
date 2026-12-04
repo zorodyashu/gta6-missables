@@ -29,6 +29,7 @@ from_event: ev-wounded-hunters
 reward: "Hunter's Laird 350, a unique sniper rifle (5 rounds, can't be customized). Two guides also report a +3% Focus boost"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "in-game"
   - "https://www.gtabase.com/gta-6/weapons/hunters-laird-350"

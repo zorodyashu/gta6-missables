@@ -27,6 +27,7 @@ requires: []
 reward: "Keeps your money and counts toward the Family Savings total the ending checks"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
   - "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"

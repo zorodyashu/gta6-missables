@@ -21,6 +21,7 @@ reversible: no
 recommended: d-lex-takedown-timing.a
 spoiler: full
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
 tags: [gta6, gta6/decision]

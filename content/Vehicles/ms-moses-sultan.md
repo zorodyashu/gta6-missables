@@ -28,6 +28,7 @@ reward: "Cash per delivery (about $18,600 in total) and a unique street racer"
 garage: needs-slot
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://finalboss.io/gta-6-moses-vehicle-deliveries"
   - "https://www.gtabase.com/gta-6/strangers/collect-moses-gift"

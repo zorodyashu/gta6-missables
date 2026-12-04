@@ -20,6 +20,7 @@ reversible: no
 recommended:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.videogameschronicle.com/guide/gta-6-dealers-choice-walkthrough-should-you-choose-cut-or-pure/"
   - "https://www.gtabase.com/gta-6/missions/dealers-choice"

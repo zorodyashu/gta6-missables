@@ -28,6 +28,7 @@ requires: []
 reward: "About $25,000"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/the-audacity"
 tags: [gta6, gta6/item, gta6/economy, gta6/missable]

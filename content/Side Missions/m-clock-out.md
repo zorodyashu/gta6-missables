@@ -11,7 +11,7 @@ protagonist: jason
 point_of_no_return: false
 replayable: unknown
 trigger: phone-call
-trigger_hint:
+trigger_hint: "Lucia calls Jason asking for a ride"
 starts_from:
 missable: true
 opens_mission: m-day-release
@@ -24,6 +24,7 @@ closes_chapter: ch01
 closes_note: "No exact cutoff is sourced; treat the end of Chapter 1 free roam as the latest point"
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://ksgamingmedia.com/gta6/chapters/1/"

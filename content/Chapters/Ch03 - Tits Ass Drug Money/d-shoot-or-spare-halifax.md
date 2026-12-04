@@ -21,6 +21,7 @@ reversible: no
 recommended:
 spoiler: full
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/dubious-provenance"
   - "https://www.powerpyx.com/?p=369784"

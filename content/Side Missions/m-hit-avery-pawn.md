@@ -10,8 +10,8 @@ requires: [m-coffee-break]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
-trigger:
-trigger_hint:
+trigger: story
+trigger_hint: "One of the jobs marked on the map after Coffee Break"
 starts_from:
 missable: false
 opens_mission:
@@ -24,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/missions/hit-avery-pawn"
   - "https://finalboss.io/gta-6-chapter-2-walkthrough"

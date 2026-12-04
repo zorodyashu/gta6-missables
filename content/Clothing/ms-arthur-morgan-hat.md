@@ -28,6 +28,7 @@ requires: []
 reward: "Genuine Cowboy Hat, $35. Both protagonists can wear it"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/"
   - "https://beebom.com/gta-6-arthur-morgans-hat/"

@@ -6,6 +6,7 @@ name: "Tits Ass Drug Money"
 order: 3
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
   - "https://www.gtabase.com/missions/gta-6/"

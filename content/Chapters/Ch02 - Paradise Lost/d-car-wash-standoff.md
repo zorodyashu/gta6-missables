@@ -21,6 +21,7 @@ reversible: no
 recommended: d-car-wash-standoff.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://finalboss.io/gta-6-chapter-2-walkthrough"
   - "https://www.gtaboom.com/gta-6-girls-trip-walkthrough-a927"

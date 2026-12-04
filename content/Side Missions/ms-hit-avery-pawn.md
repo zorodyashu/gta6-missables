@@ -27,6 +27,7 @@ requires: []
 reward: "Cash from fencing the loot"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/hit-avery-pawn"
   - "https://finalboss.io/gta-6-chapter-2-walkthrough"

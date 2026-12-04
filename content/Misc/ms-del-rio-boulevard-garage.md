@@ -28,6 +28,7 @@ reward: "A free garage plus the car stored inside it (a Growler)"
 garage: included
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/chapters/3/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"

@@ -27,6 +27,7 @@ requires: []
 reward: "Up to $5,000 carried into Chapter 2, and the Buckin' Broke goal (checking limit rises to $15,000)"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
   - "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606"

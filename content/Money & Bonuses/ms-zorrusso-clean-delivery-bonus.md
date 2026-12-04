@@ -27,6 +27,7 @@ requires: []
 reward: "$10,000 bonus"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"

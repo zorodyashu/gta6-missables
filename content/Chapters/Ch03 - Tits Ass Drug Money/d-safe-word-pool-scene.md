@@ -21,6 +21,7 @@ reversible: no
 recommended: d-safe-word-pool-scene.b
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/safe-word"
   - "https://ksgamingmedia.com/gta6/guides/chapter-3-choices/"

@@ -21,6 +21,7 @@ reversible: no
 recommended: d-monty-fate.a
 spoiler: full
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/the-missing-link"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"

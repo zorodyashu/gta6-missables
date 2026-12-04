@@ -27,6 +27,7 @@ requires: []
 reward: "Lets you take marked bills from banks and payday loan stores and sell them on"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/credit-check"
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"

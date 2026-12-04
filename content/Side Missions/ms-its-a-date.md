@@ -27,6 +27,7 @@ requires: []
 reward: "Relationship increase"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-4/"

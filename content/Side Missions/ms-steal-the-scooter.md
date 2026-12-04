@@ -27,7 +27,9 @@ requires: [ms-shirleys-rum]
 reward: "Use of Shirley's Penumbra (paw-print decals) for the rest of Chapter 1"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
+  - "https://www.gtabase.com/gta-6/missions/steal-the-scooter"
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://ksgamingmedia.com/gta6/chapters/1/"
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"

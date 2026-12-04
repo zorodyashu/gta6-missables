@@ -21,6 +21,7 @@ reversible: no
 recommended: d-shayna-and-raph.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough"
   - "https://www.gtabase.com/gta-6/strangers/this-is-a-free-call-from"

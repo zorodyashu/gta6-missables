@@ -28,6 +28,7 @@ requires: [ms-company-property-all-crates, ms-hidden-charges-all-three-towers]
 reward: "$150,000 instead of $100,000, and a much easier escape"
 spoiler: full
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
 tags: [gta6, gta6/item, gta6/economy, gta6/missable]

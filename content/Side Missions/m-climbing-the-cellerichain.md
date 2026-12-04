@@ -11,6 +11,9 @@ requires: [m-car-service]
 protagonist: lucia
 point_of_no_return: false
 replayable: unknown
+trigger: phone-call
+trigger_hint: "Andy calls Lucia during Chapter 3"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain"
   - "https://www.gtabase.com/gta-6/strangers-missions/"

@@ -28,6 +28,7 @@ reward: "Access to a garage (contents not reported)"
 garage: unknown
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
 tags: [gta6, gta6/item, gta6/property]

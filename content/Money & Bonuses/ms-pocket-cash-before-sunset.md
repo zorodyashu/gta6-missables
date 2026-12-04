@@ -28,6 +28,7 @@ requires: []
 reward: "Spending money during the chapter finale"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/"
   - "https://ksgamingmedia.com/gta6/chapters/4/"

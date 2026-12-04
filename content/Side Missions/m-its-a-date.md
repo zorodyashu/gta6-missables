@@ -10,8 +10,8 @@ requires: [m-heavy-lifting]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
-trigger:
-trigger_hint:
+trigger: story
+trigger_hint: "Marked on the map after Heavy Lifting"
 starts_from:
 missable: false
 opens_mission:
@@ -24,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-4/"

@@ -27,6 +27,7 @@ requires: []
 reward: "One collectible card"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
   - "https://ksgamingmedia.com/gta6/chapters/2/"

@@ -27,6 +27,7 @@ requires: []
 reward: "Monty's 1992 Pistol (unique pistol variant)"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/the-missing-link"
   - "https://ksgamingmedia.com/gta6/chapters/3/"

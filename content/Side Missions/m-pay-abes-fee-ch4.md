@@ -11,6 +11,9 @@ requires: [m-party-hard]
 protagonist: any
 point_of_no_return: false
 replayable: no
+trigger: other
+trigger_hint: "Abe asks for his fee after Party Hard"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/?p=367985"
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
@@ -63,4 +67,4 @@ Recorded as `kind: other` and kept off the main story chain, so no story mission
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - A cash step. FinalBoss and Tech Nerdiness put it right after Lawyer Up. PowerPyx and Beebom put it after Party Hard. GTABase leaves it out. It's kept off the main chain until its exact gate is known. Tech Nerdiness advises having cash ready before Chapter 4. The id has a chapter suffix because Chapter 5 has a step with the same name.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Party Hard: Abe then asks for $75,000. GTABase treats it as the last objective of Lawyer Up, not a mission of its own. Checked 2026-12-03. `requires` was [m-lawyer-up], which came from list order.
+- Unlock: Party Hard: Abe then asks for $75,000. GTABase treats it as the last objective of Lawyer Up, not a mission of its own. Checked 2026-12-03. `requires` was [m-lawyer-up], which came from list order. Re-checked 2026-12-04: GTABase's Party Hard page doesn't mention the fee.

@@ -11,7 +11,7 @@ protagonist: jason
 point_of_no_return: false
 replayable: unknown
 trigger: invitation
-trigger_hint:
+trigger_hint: "Yago messages about a race; a marker with an hourglass shows on the map"
 starts_from:
 missable: true
 opens_mission:
@@ -24,6 +24,7 @@ closes_chapter: ch03
 closes_note: "Also expires on its own when the hourglass runs out"
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/?p=367985"
   - "https://www.powerpyx.com/?p=369805"

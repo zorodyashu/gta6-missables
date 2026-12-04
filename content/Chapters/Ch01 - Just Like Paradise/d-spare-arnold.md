@@ -21,6 +21,7 @@ reversible: reload
 recommended: d-spare-arnold.b
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.dexerto.com/wikis/gta-6/should-you-kill-or-spare-arnold/"
   - "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"

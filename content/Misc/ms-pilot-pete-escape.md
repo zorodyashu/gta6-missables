@@ -27,6 +27,7 @@ requires: []
 reward: "Keeps a later optional storyline with the pilot available"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/company-property"
 tags: [gta6, gta6/item, gta6/character, gta6/missable]

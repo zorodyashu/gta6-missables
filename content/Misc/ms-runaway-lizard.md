@@ -27,6 +27,7 @@ requires: []
 reward:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/"
 tags: [gta6, gta6/item, gta6/activity, gta6/missable]

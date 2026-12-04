@@ -27,6 +27,7 @@ requires: []
 reward: "Counts toward Magazines, Books and Comics"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-all-magazines-books-comics-locations"
   - "https://ksgamingmedia.com/gta6/chapters/2/"

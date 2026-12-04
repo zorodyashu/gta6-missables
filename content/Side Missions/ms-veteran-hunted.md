@@ -27,6 +27,7 @@ requires: []
 reward: "$500 and the Killtelligence SM-69 rifle variant"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.powerpyx.com/?p=367985"
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"

@@ -21,6 +21,7 @@ reversible: reload
 recommended: d-dobbs-and-the-shark.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://games.gg/grand-theft-auto-vi/guides/island-dreams-mission-walkthrough-grand-theft-auto-6/"
   - "https://meowdb.com/gta6/choices"

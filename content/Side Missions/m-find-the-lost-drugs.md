@@ -10,8 +10,8 @@ requires: [m-down-to-earth]
 protagonist: jason
 point_of_no_return: false
 replayable: unknown
-trigger:
-trigger_hint:
+trigger: phone-call
+trigger_hint: "A call after Down to Earth about drugs lost in the swamp; four search zones appear"
 starts_from:
 missable: true
 opens_mission: m-down-to-earth
@@ -24,7 +24,9 @@ closes_chapter: ch01
 closes_note: "Players report the drops can't be collected after Chapter 1. Sell before Clear Skies if you want Donnie's price"
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
+  - "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs"
   - "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
@@ -65,4 +67,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-find-the-lost-drugs`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-find-the-lost-drugs`.
-- Unlock: Down to Earth (Beebom, KS Gaming Media). PowerPyx's list puts Donnie's Lost Drugs after Don Gone, which wasn't re-checked; the earlier anchor is kept so it isn't hidden. Checked 2026-12-04.
+- Unlock: Down to Earth: a phone call afterwards (GTABase; Beebom and KS Gaming Media agree on Down to Earth). PowerPyx's list puts Donnie's Lost Drugs after Don Gone, which wasn't re-checked; the earlier anchor is kept so it isn't hidden. Checked 2026-12-04.

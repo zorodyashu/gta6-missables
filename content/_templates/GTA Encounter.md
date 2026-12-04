@@ -19,6 +19,7 @@ location:
 fail_note:
 spoiler: minimal
 verified: false
+reviewed:
 sources: []
 tags: [gta6, gta6/event]
 ---

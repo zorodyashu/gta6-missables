@@ -20,6 +20,7 @@ reversible: unknown
 recommended:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://beebom.com/gta-6-choices-consequences/"
 tags: [gta6, gta6/decision]

@@ -29,6 +29,7 @@ reward: "Several valuable cars, some selling for over $10,000 (models not named)
 garage: needs-slot
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://meowdb.com/gta6/missables"
   - "https://beebom.com/gta-6-chapter-3-missables-items/"

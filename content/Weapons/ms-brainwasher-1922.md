@@ -28,6 +28,7 @@ requires: []
 reward: "Brainwasher 1922, a unique pistol"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/weapons/brainwasher-1992"
 tags: [gta6, gta6/item, gta6/weapon, gta6/missable]

@@ -28,6 +28,7 @@ requires: []
 reward: "A little over $2,000 (vent by the generator, a small safe inside, loose cash)"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d"

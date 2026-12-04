@@ -27,6 +27,7 @@ requires: []
 reward: "Pete's KZ-59 assault rifle variant"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/?p=372374"
   - "https://finalboss.io/gta-6-pilot-pete-the-last-mile"

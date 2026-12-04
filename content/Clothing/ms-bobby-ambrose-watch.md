@@ -28,6 +28,7 @@ requires: []
 reward: "Crowex Octane 'Bobby Ambrose' watch, wearable from the wardrobe"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/dubious-provenance"
   - "https://www.powerpyx.com/?p=369784"

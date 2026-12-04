@@ -27,6 +27,7 @@ requires: []
 reward: "Up to $2,500 (first place), $1,250 for second"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://finalboss.io/gta-6-missables"
   - "https://finalboss.io/gta-6-billy-questline"

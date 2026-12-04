@@ -10,8 +10,8 @@ requires: [m-get-shirleys-rum]
 protagonist: jason
 point_of_no_return: false
 replayable: unknown
-trigger:
-trigger_hint:
+trigger: encounter
+trigger_hint: "Shirley calls out to Jason again about a day after the rum"
 starts_from:
 missable: true
 opens_mission:
@@ -24,7 +24,9 @@ closes_chapter: ch01
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
+  - "https://www.gtabase.com/gta-6/missions/steal-the-scooter"
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://ksgamingmedia.com/gta6/chapters/1/"
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
@@ -67,4 +69,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-steal-the-scooter`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-steal-the-scooter`.
-- Unlock: Get Shirley's Rum: her second favor comes about an in-game day later (as recorded on ms-steal-the-scooter, which doesn't name the source for the delay). Checked 2026-12-04.
+- Unlock: Get Shirley's Rum: Shirley calls out to Jason again about a day later, and the job is gone once Tourist Trap starts (GTABase). Checked 2026-12-04.

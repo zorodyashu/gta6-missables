@@ -28,6 +28,7 @@ requires: []
 reward: "A permanent boost to max Health, Stamina and Focus, and the hidden trophy The Truth Is Out There"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/ufo-abduction"
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/"

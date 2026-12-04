@@ -21,6 +21,7 @@ reversible: no
 recommended: d-eddies-pitch.b
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/?p=369830"
   - "https://finalboss.io/gta-6-chapter-4-walkthrough"

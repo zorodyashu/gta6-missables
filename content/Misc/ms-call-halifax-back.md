@@ -28,6 +28,7 @@ requires: []
 reward: "Keeps the rest of the antique side story, and its cash and car, available"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/dubious-provenance"
   - "https://www.powerpyx.com/?p=369784"

@@ -21,6 +21,7 @@ reversible: no
 recommended:
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://beebom.com/gta-6-choices-consequences/"
   - "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"

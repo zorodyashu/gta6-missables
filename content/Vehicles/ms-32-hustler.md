@@ -29,6 +29,7 @@ reward: "A '32 Hustler to keep in a garage or sell"
 garage: needs-slot
 spoiler: standard
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/dubious-provenance"
   - "https://www.powerpyx.com/?p=369784"

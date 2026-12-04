@@ -20,6 +20,7 @@ reversible: no
 recommended:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/"
 tags: [gta6, gta6/decision]

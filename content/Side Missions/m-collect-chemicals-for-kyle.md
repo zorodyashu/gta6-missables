@@ -11,6 +11,9 @@ requires: [m-check-out-mckittrick-farm]
 protagonist: any
 point_of_no_return: false
 replayable: no
+trigger: text
+trigger_hint: "Kyle texts about a day after the farm visit"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://finalboss.io/gta-6-kyle-questline"
   - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-collect-chemicals-for-kyle-pay-or-steal/"

@@ -48,6 +48,7 @@ Every chapter, mission, missable, and decision has these:
 | `sources` | string[] | ✅ | URLs or references. At least one, unless it was confirmed in-game (`"in-game"`). |
 | `notes` | text | | Gotchas and extra context |
 | `retired` | boolean | | `true` if research shows the record was wrong. The record is kept rather than deleted, so its id is never reused. Retired records aren't shown. |
+| `reviewed` | date | | Vault only, never exported. The day (`YYYY-MM-DD`) the record was last checked against this spec: fields, sections, folder, tags, and its facts where they needed a look. Blank means never reviewed. See **Reviewing Records** below. Applies to encounters and achievements too. |
 | `missable` | boolean | items, side missions, encounters, achievements | Whether it can be lost. On missables (items), `false` keeps the record in the vault but leaves it out of the export, so the tracker never shows it. Decision choices and `requires` that point at a hidden item are dropped from the export. On side missions, encounters and achievements it's informational for now; what it does there is still to be decided. Replaces `tracker` (2026-12-04). The exporter still honours `tracker: false` on older notes. |
 
 **Text fields** (`summary`, `what`, `how`, `notes`, and so on) are plain text with light Markdown: paragraphs, bullet lists, **bold**. No HTML and no images.
@@ -342,6 +343,14 @@ The site loads it as `data/guide.js` (`window.GUIDE_DATA = { ... }`). That's the
 | Rename or remove a field, or change what it means | Avoid. Only with a version bump. | Bump the version, write the migration in the changelog, and update the export |
 | Rename or reuse an id | **Never** | Retire the old record and create a new one |
 
+Every change to the model, rules or filing gets a dated entry in this note's **Changelog**, even when no field changes.
+
+### Reviewing Records
+
+`reviewed` says when a record was last checked against this spec. The newest date in the Changelog below is the **model date**. A record with `reviewed` blank or older than the model date may not match the current rules, and `export-vault.ps1 -CheckOnly` prints how many of each type are due.
+
+A review checks the record against the spec as it stands: required fields filled for its type and kind, the right folder and tags, sections named as the template has them, the `- Unlock:` line on missions, windows that agree with `requires`, and a warning `ms-` for any missable side mission. Fix what's wrong, research what's missing where a source can settle it, log any data change in [[GTA 6 Changelog]], then set `reviewed` to the day. A gap no source settles stays open (an `Unconfirmed` Unlock line, `verified: false`) and goes in [[GTA 6 Backlog]]; it doesn't stop the record counting as reviewed.
+
 ## How the App Uses This
 
 These are not part of the data model. They're listed here to show the model supports them:
@@ -483,7 +492,9 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 
 ## Changelog
 
-This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]].
+This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]]. The newest date here is the model date (see **Reviewing Records**).
+
+- 2026-12-04 — Every record gains an optional, vault-only `reviewed` date, per the owner, so records left behind by a model change can be found and re-checked. `-CheckOnly` reports how many are due. Not exported; `schema_version` stays 1.
 
 - 2026-12-04 — Inclusion rule widened, per the owner: the vault logs every mission, side mission, event (as `ev-`) and unique item, with the missable ones researched first. Non-missable items stay `missable: false` (vault only). No field change.
 

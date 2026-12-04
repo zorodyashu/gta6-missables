@@ -29,6 +29,7 @@ reward: "Felipe's car, reportedly an '80 Declasse Impaler"
 garage: needs-slot
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough"
   - "https://www.gtabase.com/gta-6/strangers/bad-driver"

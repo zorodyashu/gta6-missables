@@ -27,6 +27,7 @@ requires: []
 reward: "Engraved gold chain for Lucia and a relationship boost"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://beebom.com/gta-6-chapter-1-missable-items-activities/"

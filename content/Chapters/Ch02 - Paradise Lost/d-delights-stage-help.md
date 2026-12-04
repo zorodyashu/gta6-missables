@@ -21,6 +21,7 @@ reversible: no
 recommended:
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.magicgameworld.com/gta-6-afternoon-delight-walkthrough-safe-code-and-dance-choice/"
   - "https://meowdb.com/gta6/choices"

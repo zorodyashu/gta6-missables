@@ -11,6 +11,9 @@ requires: [m-lawyer-up]
 protagonist: lucia
 point_of_no_return: false
 replayable: no
+trigger: text
+trigger_hint: "An old friend texts Lucia for a ride near Hamlet"
+starts_from:
 opens_mission: m-lawyer-up
 opens_when: complete
 opens_chapter: ch04
@@ -21,6 +24,7 @@ closes_chapter: ch04
 closes_note: "Also runs out on its own timer once the hourglass marker is up, so it can vanish well before Sunset"
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough"
   - "https://www.gtabase.com/gta-6/strangers/this-is-a-free-call-from"

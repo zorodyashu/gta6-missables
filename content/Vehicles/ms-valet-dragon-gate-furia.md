@@ -28,6 +28,7 @@ reward: "Piccia Dragon Gate Furia"
 garage: needs-slot
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/chapters/4/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-4/"

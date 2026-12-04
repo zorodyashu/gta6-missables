@@ -28,6 +28,7 @@ requires: []
 reward: "About $2,500 in jewelry and cash"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/dubious-provenance"
   - "https://www.powerpyx.com/?p=369784"

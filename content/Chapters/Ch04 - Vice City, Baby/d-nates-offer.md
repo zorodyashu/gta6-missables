@@ -21,6 +21,7 @@ reversible: no
 recommended:
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/"
   - "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"

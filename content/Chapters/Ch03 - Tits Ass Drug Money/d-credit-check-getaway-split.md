@@ -20,6 +20,7 @@ reversible: no
 recommended: d-credit-check-getaway-split.a
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/credit-check"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"

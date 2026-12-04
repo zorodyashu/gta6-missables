@@ -6,6 +6,7 @@ name: "Top of the World, Ma"
 order: 5
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
   - "https://www.redbull.com/au-en/gta-6-complete-mission-list"

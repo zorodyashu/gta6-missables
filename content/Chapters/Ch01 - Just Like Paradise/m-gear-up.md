@@ -10,6 +10,10 @@ requires: [m-gone-fishing]
 protagonist: jason
 point_of_no_return: false
 replayable: no
+trigger:
+trigger_hint:
+starts_from:
+missable:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -20,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/missions/gta-6/"
   - "https://www.powerpyx.com/?p=367985"
@@ -62,4 +67,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: not stated per mission. VGC says several missions open in any order after Prologue and Gone Fishing without naming them, so it's anchored at Gone Fishing. Unconfirmed. Checked 2026-12-03.
+- Unlock: not stated per mission. VGC says several missions open in any order after Prologue and Gone Fishing without naming them, so it's anchored at Gone Fishing. Unconfirmed. Checked 2026-12-03. Re-checked 2026-12-04 (GTABase mission page, PowerPyx and VGC hubs): still not stated.

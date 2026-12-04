@@ -28,6 +28,7 @@ requires: []
 reward: "A permanent max Health boost, the Hellspawn Comshot 12 (unique shotgun), the Circles of Hell top, and a tattoo design"
 spoiler: standard
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/defeat-satan"
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/"

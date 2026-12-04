@@ -21,6 +21,7 @@ reversible: unknown
 recommended:
 spoiler: full
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/twin-flames"
 tags: [gta6, gta6/decision]

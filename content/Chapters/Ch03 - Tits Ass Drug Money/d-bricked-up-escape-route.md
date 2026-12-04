@@ -20,6 +20,7 @@ reversible: no
 recommended: d-bricked-up-escape-route.a
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/bricked-up"
 tags: [gta6, gta6/decision]

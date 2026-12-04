@@ -21,6 +21,7 @@ reversible: unknown
 recommended: d-no-paws-clause-reward.a
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/no-paws-clause"
   - "https://www.gtabase.com/gta-6/weapons/furry-dw-9"

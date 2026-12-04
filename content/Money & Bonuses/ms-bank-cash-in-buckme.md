@@ -27,6 +27,7 @@ requires: []
 reward: "Keeps your savings safe, and pays for car registration"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"

@@ -28,6 +28,7 @@ requires: []
 reward:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
 tags: [gta6, gta6/item, gta6/event, gta6/missable]

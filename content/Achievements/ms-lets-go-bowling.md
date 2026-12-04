@@ -27,6 +27,7 @@ requires: []
 reward: "Let's Go Bowling trophy, a unique shotgun, a luxury watch, and safe cash"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough"
   - "https://www.magicgameworld.com/gta-6-kingpin-bowling-safe-code-and-lets-go-bowling-trophy/"

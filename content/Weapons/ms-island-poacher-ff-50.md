@@ -28,6 +28,7 @@ requires: []
 reward: "Island Poacher FF-50 (unique sniper rifle), plus a duffel bag of cash in the boathouse (about $15,000)"
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island"
   - "https://www.gtabase.com/gta-6/strangers-missions/"

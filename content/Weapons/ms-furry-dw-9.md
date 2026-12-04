@@ -28,6 +28,7 @@ requires: []
 reward: "Furry DW-9, a unique SMG"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/no-paws-clause"
   - "https://www.gtabase.com/gta-6/weapons/furry-dw-9"

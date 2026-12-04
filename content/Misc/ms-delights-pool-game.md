@@ -28,6 +28,7 @@ requires: []
 reward: "Not reported"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://beebom.com/gta-6-chapter-2-missables-items/"
   - "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/"

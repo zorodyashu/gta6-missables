@@ -27,6 +27,7 @@ requires: []
 reward: "The mission's Professional bonus"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-4/"

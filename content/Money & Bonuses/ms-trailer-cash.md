@@ -27,6 +27,7 @@ requires: []
 reward: "A small cash pickup"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://finalboss.io/gta-6-missables"

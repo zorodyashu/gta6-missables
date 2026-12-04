@@ -20,6 +20,7 @@ reversible: reload
 recommended: d-coming-home-dance.a
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/"
 tags: [gta6, gta6/decision]

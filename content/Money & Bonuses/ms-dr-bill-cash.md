@@ -28,6 +28,7 @@ requires: []
 reward: "Cash (amount not reported)"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
   - "https://techwiser.com/gta-6-chapter-2-before-you-finish/"

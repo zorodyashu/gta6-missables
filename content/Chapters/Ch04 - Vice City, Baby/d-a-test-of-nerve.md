@@ -21,6 +21,7 @@ reversible: no
 recommended:
 spoiler: full
 verified: false
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/"
 tags: [gta6, gta6/decision]

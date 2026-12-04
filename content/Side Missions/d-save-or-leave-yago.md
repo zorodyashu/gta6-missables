@@ -21,6 +21,7 @@ reversible: no
 recommended:
 spoiler: full
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
   - "https://finalboss.io/gta-6-yago-questline"

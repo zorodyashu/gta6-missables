@@ -27,6 +27,7 @@ requires: []
 reward: "Cash when the packages are sold to a fence"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"

@@ -8,7 +8,7 @@ tracking: checklist
 severity: soft
 missable: false
 protagonist: any
-opens_mission: m-coffee-break
+opens_mission: m-breakfast-run
 opens_when: complete
 opens_chapter: ch02
 opens_note:
@@ -27,7 +27,9 @@ requires: []
 reward: "Lucia's personal car back"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
+  - "https://www.gtabase.com/gta-6/missions/impounded-vehicle"
   - "https://finalboss.io/gta-6-chapter-2-walkthrough"
   - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"

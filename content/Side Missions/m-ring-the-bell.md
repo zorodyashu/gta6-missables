@@ -11,7 +11,7 @@ protagonist: jason
 point_of_no_return: false
 replayable: unknown
 trigger: text
-trigger_hint:
+trigger_hint: "Cal texts about meeting up for drinks"
 starts_from:
 missable: true
 opens_mission: m-day-release
@@ -24,6 +24,7 @@ closes_chapter: ch01
 closes_note: "Some players report it can still start after Swamped, up to Tourist Trap. Swamped is the cautious cutoff"
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://ksgamingmedia.com/gta6/chapters/1/"

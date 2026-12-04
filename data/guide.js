@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-04T17:30:51",
+    "generated":  "2026-12-04T17:50:18",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -270,7 +270,10 @@ window.GUIDE_DATA = {
                          "order":  70,
                          "kind":  "story",
                          "requires":  [
-                                          "m-gone-fishing"
+                                          "m-gear-up",
+                                          "m-lab-fees",
+                                          "m-just-a-scratch",
+                                          "m-unwanted-attention"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -286,7 +289,8 @@ window.GUIDE_DATA = {
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://game-checklists.com/gta6/guides/missables/",
                                          "https://www.gtabase.com/gta-6/missions/pipework",
-                                         "https://www.videogameschronicle.com/guide/gta-6-pipework-mission-walkthrough/"
+                                         "https://www.videogameschronicle.com/guide/gta-6-pipework-mission-walkthrough/",
+                                         "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
                                      ]
                      },
                      {
@@ -296,7 +300,10 @@ window.GUIDE_DATA = {
                          "order":  75,
                          "kind":  "side",
                          "requires":  [
-                                          "m-gone-fishing"
+                                          "m-gear-up",
+                                          "m-lab-fees",
+                                          "m-just-a-scratch",
+                                          "m-unwanted-attention"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -351,6 +358,7 @@ window.GUIDE_DATA = {
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/steal-the-scooter",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                          "https://ksgamingmedia.com/gta6/chapters/1/",
                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
@@ -560,6 +568,7 @@ window.GUIDE_DATA = {
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs",
                                          "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
@@ -1365,7 +1374,7 @@ window.GUIDE_DATA = {
                          "summary":  "Billy\u0027s crew plans an armored van robbery near Port Gellhorn.",
                          "notes":  "- The item record for this job is `ms-twist-wrist-smash-grab` (it carries the warning on the site).",
                          "opens":  {
-                                       "mission":  "m-coffee-break",
+                                       "mission":  "m-thrillbillies",
                                        "when":  "complete",
                                        "chapter":  "ch02",
                                        "note":  "A few in-game hours after Thrillbillies, when Billy texts."
@@ -1415,7 +1424,7 @@ window.GUIDE_DATA = {
                          "order":  158,
                          "kind":  "side",
                          "requires":  [
-                                          "m-coffee-break"
+                                          "m-breakfast-run"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1425,6 +1434,7 @@ window.GUIDE_DATA = {
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/impounded-vehicle",
                                          "https://finalboss.io/gta-6-chapter-2-walkthrough",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
@@ -6060,6 +6070,7 @@ window.GUIDE_DATA = {
                           "spoiler":  "minimal",
                           "verified":  true,
                           "sources":  [
+                                          "https://www.gtabase.com/gta-6/missions/steal-the-scooter",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
@@ -6270,7 +6281,7 @@ window.GUIDE_DATA = {
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
-                                        "mission":  "m-coffee-break",
+                                        "mission":  "m-thrillbillies",
                                         "when":  "complete",
                                         "chapter":  "ch02",
                                         "note":  "A few in-game hours after Thrillbillies, when Billy texts."

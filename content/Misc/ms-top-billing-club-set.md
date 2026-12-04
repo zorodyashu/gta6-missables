@@ -27,6 +27,7 @@ requires: []
 reward: "Not reported"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
   - "https://beebom.com/gta-6-chapter-3-missables-items/"

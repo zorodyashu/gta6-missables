@@ -11,6 +11,9 @@ requires: []
 protagonist: any
 point_of_no_return: false
 replayable: unknown
+trigger: pickup
+trigger_hint: "A new button in the Big Pine bunker"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/weapons/brainwasher-1992"
   - "https://www.gtabase.com/gta-6/strangers-missions/"

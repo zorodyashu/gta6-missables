@@ -11,6 +11,9 @@ requires: [m-collect-chemicals-for-kyle]
 protagonist: any
 point_of_no_return: false
 replayable: no
+trigger: text
+trigger_hint: "Kyle texts after the chemicals run; it can take until mid Chapter 3"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: true
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/?p=369792"
   - "https://finalboss.io/gta-6-kyle-questline"

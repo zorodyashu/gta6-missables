@@ -29,6 +29,7 @@ from_event:
 reward: "Felipe's car or a $20,000 bounty, depending on your choice"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough"
   - "https://www.gtabase.com/gta-6/strangers/bad-driver"

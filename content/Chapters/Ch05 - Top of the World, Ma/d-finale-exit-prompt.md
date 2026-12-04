@@ -21,6 +21,7 @@ reversible: replay
 recommended: d-finale-exit-prompt.a
 spoiler: full
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
   - "https://www.gtabase.com/gta-6/missions/the-end-of-the-road"

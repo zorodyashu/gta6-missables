@@ -29,6 +29,7 @@ reward: "Five restored cars: '67 Axanthic Transgressor, '70 Survivor Riata, '64 
 garage: needs-slot
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://www.gtabase.com/side-missions/gta-6/wyman-s-classic-car-collection"
   - "https://www.gamerguides.com/grand-theft-auto-vi/guide/getting-started/introduction/all-ultimate-edition-rewards-in-gta-vi"

@@ -11,6 +11,9 @@ requires: [m-another-life]
 protagonist: jason
 point_of_no_return: false
 replayable: no
+trigger: story
+trigger_hint: "Starts right after Another Life"
+starts_from:
 opens_mission:
 opens_when:
 opens_chapter:
@@ -21,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/?p=367985"
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"

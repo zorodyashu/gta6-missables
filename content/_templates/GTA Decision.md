@@ -21,6 +21,7 @@ reversible: unknown
 recommended:
 spoiler: standard
 verified: false
+reviewed:
 sources: []
 tags: [gta6, gta6/decision]
 ---

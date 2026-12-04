@@ -28,6 +28,7 @@ requires: []
 reward: "$15,000 when you sell the necklace to Yasmani"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]

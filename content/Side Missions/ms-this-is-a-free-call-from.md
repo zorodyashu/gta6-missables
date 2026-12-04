@@ -29,6 +29,7 @@ from_event:
 reward: "Up to about $6,500 in goods to fence, depending on your choices"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough"
   - "https://www.gtabase.com/gta-6/strangers/this-is-a-free-call-from"

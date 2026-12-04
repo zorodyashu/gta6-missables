@@ -27,6 +27,7 @@ requires: []
 reward: "$500 on top of the base fee"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
   - "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"

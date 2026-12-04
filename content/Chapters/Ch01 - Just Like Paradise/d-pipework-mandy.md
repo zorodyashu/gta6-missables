@@ -20,6 +20,7 @@ reversible: reload
 recommended:
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://beebom.com/gta-6-choices-consequences/"
   - "https://meowdb.com/gta6/choices"

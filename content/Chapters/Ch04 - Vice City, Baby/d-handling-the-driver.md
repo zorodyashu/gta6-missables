@@ -21,6 +21,7 @@ reversible: no
 recommended: d-handling-the-driver.a
 spoiler: standard
 verified: true
+reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-4/"

@@ -28,6 +28,7 @@ requires: []
 reward: "CPD Moreland 850, a unique shotgun"
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/by-invitation-only"
   - "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850"

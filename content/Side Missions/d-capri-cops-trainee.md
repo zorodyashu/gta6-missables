@@ -21,6 +21,7 @@ reversible: unknown
 recommended:
 spoiler: minimal
 verified: false
+reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/by-invitation-only"
 tags: [gta6, gta6/decision]

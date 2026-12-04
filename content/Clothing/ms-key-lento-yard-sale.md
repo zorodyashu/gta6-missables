@@ -28,6 +28,7 @@ requires: []
 reward: "Gator Howling Moon T-shirt, purple sunglasses, light blue secondhand sneakers"
 spoiler: minimal
 verified: true
+reviewed:
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://vulkk.com/2026/11/24/how-to-get-the-gator-howling-moon-t-shirt-and-meet-gary-the-gator-in-gta-6/"

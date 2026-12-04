@@ -24,6 +24,7 @@ closes_chapter:
 closes_note:
 spoiler: minimal
 verified: false
+reviewed:
 sources: []
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
