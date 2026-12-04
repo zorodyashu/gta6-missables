@@ -19,7 +19,7 @@ Two passes, crossing each other:
 
 ## 1. Inclusion rule
 
-**The tracker shows only what can be lost** (per the owner, 2026-12-02). **The vault logs everything unique** (per the owner, 2026-12-04): every story mission, every side mission, and every unique vehicle, weapon and other item. The missable ones come first when researching. The rest get logged in later sessions, or when they come up during a missable sweep. Records point at each other: items at missions, missions at missions (`requires`), and decisions at missions.
+**The tracker shows only what can be lost** (per the owner, 2026-12-02). **The vault logs everything unique** (per the owner, 2026-12-04): every story mission, every side mission, every event (random events, world and secret encounters, as `ev-`), and every unique vehicle, weapon and other item. The missable ones come first when researching. The rest get logged in later sessions, or when they come up during a missable sweep. Records point at each other: items at missions, missions at missions (`requires`), and decisions at missions.
 
 | The entry… | Record it? | How |
 | --- | --- | --- |
@@ -27,6 +27,7 @@ Two passes, crossing each other:
 | Can be missed: closes at a mission, a chapter change, a choice, a timer, or a random encounter you can drive past or fail. This includes a reward you can leave behind inside an encounter, a giver who can be killed, and jobs that disappear if done out of order | Yes, shown | `severity: permanent` or `hard`. A random encounter is `tracking: lookout` |
 | Has a decision in it | Yes, shown | The mission gets a note so the decision has somewhere to live |
 | Sources disagree on whether it can be missed | Yes, shown | Say which source claims what, in `closes_note` and `## Research` |
+| Is an event: a random event, a world or secret encounter, a lead-in meeting | Yes, always, missable or not | An `ev-` note (vault only), plus an `ms-` for anything it gives or anything that can be missed |
 | Is a unique reward that never expires (weapon variant, vehicle, stat upgrade, yard-sale item) | Yes, hidden. Lower priority than missables | `missable: false`. It stays in the vault and is never exported. A side mission that stays open still gets its `m-` (row above) |
 | Is an automatic story reward, shop stock, a repeatable job or Illegal Operation, or scenery | No | Write the reason in the ledger |
 

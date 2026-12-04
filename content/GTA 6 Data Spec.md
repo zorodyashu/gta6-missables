@@ -421,8 +421,9 @@ content/                                # In the repo; opens as an Obsidian vaul
 | …that can close for good | The `m-` (checkbox, decisions, `requires`), plus an `ms-` that carries the warning. Set `missable: true` and the window on the `m-` as well, for the record. | `ms-`: `side-mission` | Side Missions |
 | A side job that isn't a named mission: a timed call, an invite, an errand | `ms-` only | `side-mission`, or `character` for a follow-up with a character | Side Missions, or Misc for `character` |
 | A decision | `d-` | — | Next to its mission. Free-roam decisions go in Events & Encounters |
-| An encounter that gives a separate item | `ev-` for the event, plus an `ms-` for each item, linked with `rewards` / `from_event` | `ev-`: `random-event` / `encounter` / `lead-in` | `ev-` in Events & Encounters. The item goes in its own subject folder |
-| An encounter that can be missed, with no separate item (its reward is a stat or bonus, or nothing) | `ms-` only. Add an `ev-` later if it turns out to give an item | `random-event`, or `upgrade` for a stat boost | Events & Encounters |
+| Any event: a random event, a world encounter, a secret encounter, a lead-in meeting | An `ev-`, always, missable or not (vault only) | `random-event` / `encounter` / `lead-in` | Events & Encounters |
+| …that gives a separate item | The `ev-`, plus an `ms-` for each item, linked with `rewards` / `from_event` | The item's own kind | The item goes in its own subject folder |
+| …that can be missed, with no separate item (its reward is a stat or bonus, or nothing) | The `ev-`, plus one `ms-` that carries the warning, with `from_event` | `random-event`, or `upgrade` for a stat boost | Events & Encounters |
 | A weapon, vehicle, or piece of clothing, jewelry or tattoo | `ms-` | `weapon` / `vehicle` / `clothing` (`purchase` if it's lost by not buying it in time) | Weapons / Vehicles / Clothing |
 | A collectible tied to a window | `ms-` | `collectible` | Collectibles |
 | Cash, a stash, a chapter-change reset | `ms-` | `economy` | Money & Bonuses |
@@ -483,7 +484,7 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 
 This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]].
 
-- 2026-12-04 — Inclusion rule widened, per the owner: the vault logs every mission, side mission and unique item, with the missable ones researched first. Non-missable items stay `missable: false` (vault only). No field change.
+- 2026-12-04 — Inclusion rule widened, per the owner: the vault logs every mission, side mission, event (as `ev-`) and unique item, with the missable ones researched first. Non-missable items stay `missable: false` (vault only). No field change.
 
 - 2026-12-04 — Added **Where does it go?** under Vault Layout: which record, `kind` and folder each sort of thing gets. Per the owner: a side mission that can close gets an `m-` and a warning `ms-` (the site doesn't read a mission's window), and every named side mission gets an `m-`, including those first recorded only as `ms-`. No field change.
 
