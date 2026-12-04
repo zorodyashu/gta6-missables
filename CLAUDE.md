@@ -9,7 +9,7 @@ A static missables tracker on GitHub Pages (a public repo), plus the research no
 
 ## Commands
 - Check data: `powershell -ExecutionPolicy Bypass -File tools\export-vault.ps1 -CheckOnly`
-- Publish content and data: `powershell -ExecutionPolicy Bypass -File tools\publish.ps1 -Message "..."`. **Ask first**, because it pushes to the live site.
+- Publish content and data: `powershell -ExecutionPolicy Bypass -File tools\publish.ps1 -Message "..."`. **Publish at the end of every session that changes data, without asking.** Ask first only when a change is major and needs confirming: retiring or removing records, schema changes that break saved progress, mass rewrites, or anything resting on a guess about what the owner wants.
 - Commit code changes on their own. When CSS or JS changes, bump its `?v=` tag in `index.html`.
 
 ## Rules
