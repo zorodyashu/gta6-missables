@@ -26,6 +26,7 @@ completion: none
 location: "Docked at Washington Beach, near Atlantic Ave"
 requires: []
 reward: "The Shitzu Typhoon Squalo (pink and blue livery) and a crate of explosive weapons on board"
+garage: unknown
 spoiler: minimal
 verified: false
 sources:

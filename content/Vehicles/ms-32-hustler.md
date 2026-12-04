@@ -26,6 +26,7 @@ completion: unknown
 location: "Capri"
 requires: []
 reward: "A '32 Hustler to keep in a garage or sell"
+garage: needs-slot
 spoiler: standard
 verified: false
 sources:

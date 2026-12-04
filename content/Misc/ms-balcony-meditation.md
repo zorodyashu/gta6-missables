@@ -36,6 +36,8 @@ sources:
   - "https://finalboss.io/gta-6-missables"
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+  - "https://www.neonlightsmedia.com/blog/gta-6-trophy-list"
 tags: [gta6, gta6/item, gta6/activity, gta6/missable]
 ---
 
@@ -60,3 +62,4 @@ It has no map icon. A manual save before that morning is a cheap safety net.
 - PowerPyx: if skipped, a "Learn to Meditate Together" spot appears in or after Chapter 2 and has to be done to unlock the other meditation spots.
 - Close: KeenGamer says it's gone once Chapter 1 ends. FinalBoss says check again before Tourist Trap. Set to Tourist Trap start.
 - 2026-12-03 game-checklists sweep: game-checklists.com (update of 21 November) says the meditation isn't counted for Positive Mental Attitude and the trophy unlocks without it, citing a player's screenshot on Reddit. That sides with PowerPyx, so `completion: none` stands with more support.
+- 2026-12-04 category-count session: GTABase's trophy list says Positive Mental Attitude needs all 18 meditations and calls this spot "possibly" missable, not confirmed. Neon Lights Media says it is the one missable trophy, lost if Tourist Trap starts first. GameLeap repeats the PowerPyx caveat. Neither gives in-game evidence, so `completion: none` stays with PowerPyx and the Reddit screenshot.

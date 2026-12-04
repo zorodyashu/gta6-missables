@@ -25,6 +25,7 @@ completion: unknown
 location: "Tags around Vice City, then a warehouse and a garage on Sabal Circle"
 requires: []
 reward: "Access to a garage (contents not reported)"
+garage: unknown
 spoiler: minimal
 verified: false
 sources:

@@ -26,6 +26,7 @@ completion: unknown
 location: "Wrecks across Leonida. Restored cars appear at Wyman's scrapyard east of Capri"
 requires: []
 reward: "Five restored cars: '67 Axanthic Transgressor, '70 Survivor Riata, '64 Endurance Mamba GT, Reynolds Revival Kit Car, and Born Free Deviant"
+garage: needs-slot
 spoiler: minimal
 verified: true
 sources:

@@ -146,6 +146,7 @@ When the condition isn't stated, start with `not stated` and end the statement w
 | `location` | text | | Where to find it, spoiler-light |
 | `requires` | missable id[] | | Missables that must be done first, such as owning a garage before keeping a vehicle |
 | `reward` | text | | What you get |
+| `garage` | enum | vehicles | For a reward vehicle you keep: does it come with its own garage space? `included`: yes, the reward is a garage with the car in it. `needs-slot`: no, so have a free garage spot before you start (the app should say so). `unknown`: sources don't say. Leave it empty when no vehicle is kept. Added 2026-12-04 |
 | `from_event` | encounter id | | The encounter that gives it, when the encounter has its own record (vault only, not exported) |
 | `what` | text | ✅ | What it is, in one or two sentences |
 | `how` | text | ✅ | How to get or do it |
@@ -489,6 +490,7 @@ This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Cha
 - 2026-12-04 — Added **Where does it go?** under Vault Layout: which record, `kind` and folder each sort of thing gets. Per the owner: a side mission that can close gets an `m-` and a warning `ms-` (the site doesn't read a mission's window), and every named side mission gets an `m-`, including those first recorded only as `ms-`. No field change.
 
 - 2026-12-04 — Vault restructure, per the owner. Notes are filed by what they are (Chapters for story missions, then Side Missions, Events & Encounters, Weapons, Vehicles, Clothing, Collectibles, Money & Bonuses, Achievements, Misc), and the exporter finds records by `type` in every folder. `tracker` renamed `missable` and set on every item and side mission (the exporter still reads `tracker`). New vault-only types `gta-encounter` (`ev-`) and `gta-achievement` (`ach-`). Missions gain `trigger`, `trigger_hint`, `starts_from`; missables gain `from_event`. Trigger values `flyer` and `story` added. Nested `gta6/` tags. Every mission now gets a checkbox in the app. Ids unchanged, so saved progress is unaffected. All additive; `schema_version` stays 1.
+- 2026-12-04 — Missables gain an optional `garage` field (`included` / `needs-slot` / `unknown`), per the owner: for a reward vehicle, whether it comes with its own garage space, so the app can say "free a garage spot first". The exporter validates and exports it; the app doesn't show it yet. Additive; `schema_version` stays 1.
 
 - 2026-12-03 — `requires` must come from a stated unlock condition, never list order. Added Prerequisite Rules and the required `- Unlock:` line in every mission's `## Research`. No field change.
 

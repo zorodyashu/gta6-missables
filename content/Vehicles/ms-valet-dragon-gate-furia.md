@@ -25,6 +25,7 @@ completion: unknown
 location: "Y Hotel entrance, Ocean Beach"
 requires: []
 reward: "Piccia Dragon Gate Furia"
+garage: needs-slot
 spoiler: minimal
 verified: false
 sources:

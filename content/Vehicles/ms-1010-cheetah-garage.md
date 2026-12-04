@@ -26,11 +26,13 @@ completion: unknown
 location: "Prize garage in Vice City (keypad code 1010)"
 requires: []
 reward: "A free garage and the Grotti 1010 Cheetah"
+garage: included
 spoiler: minimal
 verified: false
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://meowdb.com/gta6/vehicles/grotti-cheetah"
+  - "https://www.gtabase.com/gta-6/properties"
 tags: [gta6, gta6/item, gta6/vehicle, gta6/missable]
 ---
 
@@ -57,3 +59,4 @@ During Chapter 3, check your phone's social posts. When the free-garage offer tu
 - Two sites agree the garage and car exist; only game-checklists says it expires, and the two describe the trigger differently (a post that appears, versus photos you send). `verified: false`, `severity: hard` because it isn't clear whether the offer can come back.
 - **Likely answer to the owner's "Statmatic posts" for the "Ultimation car"** (hub Open Questions, 2026-12-02): Snapmatic posts / photos and a Cheetah, which is also an Ultimate Edition car. Needs the owner to confirm.
 - Found in the 2026-12-03 game-checklists sweep. See [[GTA 6 Coverage Ledger]].
+- 2026-12-04: GTABase's properties page lists Southside Storage (Salton) as a one-spot garage unlocked by finding all five 1010 murals, with the 1010 Cheetah inside. That matches meowdb's route, so the garage and car now have two sources; the deadline still has one. `garage: included`.

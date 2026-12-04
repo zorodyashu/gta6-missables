@@ -26,6 +26,7 @@ completion: none
 location: "Lost Heaven Cemetery (single source)"
 requires: []
 reward: "Felipe's car, reportedly an '80 Declasse Impaler"
+garage: needs-slot
 spoiler: standard
 verified: true
 sources:

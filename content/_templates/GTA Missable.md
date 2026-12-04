@@ -27,6 +27,7 @@ location:
 requires: []
 from_event:
 reward:
+garage:
 spoiler: minimal
 verified: false
 sources: []

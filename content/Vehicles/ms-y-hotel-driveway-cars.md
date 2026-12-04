@@ -26,6 +26,7 @@ completion: unknown
 location: "The Y Hotel driveway, Ocean Beach"
 requires: []
 reward: "Several valuable cars, some selling for over $10,000 (models not named)"
+garage: needs-slot
 spoiler: minimal
 verified: true
 sources:

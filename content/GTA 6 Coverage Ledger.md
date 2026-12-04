@@ -14,18 +14,18 @@ Every entry on every catalogue in [[GTA 6 Coverage Protocol]], with what was dec
 
 | # | Catalogue | Index read to the end? | Entries | Pending | Last swept |
 | --- | --- | --- | --- | --- | --- |
-| C1 | Story missions | Yes (first pass) | 123 | 0 | 2026-12-02 |
+| C1 | Story missions | Yes (GTABase, 2026-12-04) | 109 | 0 | 2026-12-04 |
 | C2 | Strangers & Freaks and other optional missions | Yes (GTABase, two parts), plus GameSpot's 11 givers | 91 + 15 activities | 0 | 2026-12-03 |
-| C3 | Secret encounters and easter eggs | Names only (Dexerto, cut off at about 40k characters, rest summarized) | 35 | 27 | 2026-12-03 |
+| C3 | Secret encounters and easter eggs | Yes, names only (Dexerto, 35, last entry "UFO house Easter egg", 2026-12-04) | 35 | 27 | 2026-12-04 |
 | C4 | Unique weapon variants | Yes, across 7 guides plus 24 GTABase weapon pages | ~130 | 6 | 2026-12-03 |
-| C5 | Unique and gift vehicles | Not started | — | — | — |
+| C5 | Unique and gift vehicles | Counts only: no list of standouts found | 281 standouts (GTABase) | — | 2026-12-04 |
 | C6 | Clothing, masks, tattoos | Chapter 1–4 missables lists and meowdb (Chapter 5: no missables reported) | 9 | 2 | 2026-12-02 |
 | C7 | Permanent stat upgrades | Partly: found through C2/C3 | 2 | — | 2026-12-02 |
-| C8 | Collectibles and Collections | Not started | — | — | — |
-| C9 | Trophies | Not started (strand trophies noted under C2) | — | — | — |
+| C8 | Collectibles and Collections | Counts only (GameLeap) | 11 categories | — | 2026-12-04 |
+| C9 | Trophies | Yes (GTABase, all 55; Neon Lights Media) | 55 | 0 | 2026-12-04 |
 | C10 | Edition and pre-order content | Yes (GamerGuides, AllThings.How) | 20 | 2 | 2026-12-02 |
-| C11 | Properties, garages, businesses | Not started | — | — | — |
-| C12 | Random events | No catalogue exists: GTABase's page is a placeholder and Dexerto's is a 404. 3 found through weapon pages | 3 | 3 | 2026-12-02 |
+| C11 | Properties, garages, businesses | Yes (GTABase properties page) | 23 | 1 | 2026-12-04 |
+| C12 | Random events | No catalogue exists: GTABase's page is still a placeholder and Dexerto's still a 404 (rechecked 2026-12-04). 3 found through weapon pages | 3 | 3 | 2026-12-04 |
 
 **Strangers & Freaks trophy** (8 strands needed). The strands that count are Kirk, Kyle, Yago, Pilot Pete, Papa Audacity, Alvan, Dr Merle and Freddie. Billy, Andy, Yasmani, Tyrone, Eddie Acosta and Shirley don't count. Strands stay open after the story once started, so the trophy itself isn't missable. Only a strand with a timed link (Yago's race) puts it at risk.
 
@@ -463,6 +463,84 @@ Sources: GTABase detail pages for 14 encounters, Gfinity, Beebom, gta6.house and
 | Retest Freddie's Defenses | Choosing Leave at the hurricane warning sends you into the storm, but no loss is stated | decision recorded: `d-freddie-hurricane` (Stay costs relationship; no loss) |
 
 Still unknown: whether killing a stranger outside a mission ends their strand. No guide read says so. The PSNProfiles thread (unread, 403) reportedly has a player who killed Kyle and still got the trophy. Re-check when a source covers it.
+
+---
+
+## Category counts (2026-12-04)
+
+A quick pass for how big each catalogue is, so the sweeps know what "done" looks like. Counts are the sources' own, and the sources disagree with themselves in places, noted below. Sources: GTABase missions, properties, weapons, vehicles, random-events and trophy pages; Dexerto's easter-egg index; GameLeap's collectibles and 100% article; Neon Lights Media's trophy list. Mobalytics (403), TheGamesWiki (429), playnews.gg (403) and GTABase's businesses page (404) couldn't be read.
+
+| # | Catalogue | Count | In the vault | Notes |
+| --- | --- | --- | --- | --- |
+| C1 | Story missions | 109 (GTABase) | 109 `m-` notes | Prologue 1, Ch1 24, Ch2 18, Ch3 30, Ch4 27, Ch5 9. Other sites count 91 to 119 by different rules |
+| C2 | Optional missions | 27 cards on GTABase's mission index (it says 26) | All matched, see C2 | 8 tagged missable by GTABase. The 91 Strangers & Freaks entries are a separate GTABase list |
+| C3 | Easter eggs | 35 (Dexerto) | 27 still pending | Names only; no rewards on the index |
+| C4 | Weapons | 207 total; "over 120" or "130" unique variants (GTABase, both on one page) | ~130 ledger rows | 180 rows marked NEW. 66 standard-issue weapons count for 100% (50 needed) |
+| C5 | Vehicles | 599 or "around 300" (GTABase, both on one page); 281 Standout Vehicles in 25 sets | 8 vehicle `ms-` notes | GameLeap: 277 base models, 200 needed for 100%. No list of how each standout is obtained was found |
+| C8 | Collectibles | See C8 below | Collectible cards and books only | Nothing on the 100% list is called missable, except possibly the Chapter 1 balcony meditation |
+| C9 | Trophies | 55 (1 Platinum, 2 Gold, 6 Silver, 46 Bronze; 28 hidden) | `ms-lets-go-bowling` only | Missable: only Positive Mental Attitude is ever named, and it's disputed (`ms-balcony-meditation`) |
+| C11 | Properties | 15 base-game garages (8 bought, 7 free), 3 edition garages, 5 safehouses, 0 businesses | 2 garages | GTABase's own summary says 12 garages and 18 vehicles; its lists add up to more |
+| C12 | Random events | No list exists yet | 3 | Recheck when a site publishes one |
+
+### C1 — Story missions (GTABase, read to the end 2026-12-04)
+
+Last entry seen: "109. The End of the Road". Every main mission on the index matches a vault note. Two go by other names in the vault: Play Nurse is `m-take-care-of-jason` and Got Pills? is `m-painkiller-supplier` (both aliases are already in the notes). GTABase's index skips number 76 and shows 26 Chapter 4 cards against its own count of 27. The vault's 27th is `m-blood-sweat-and-gear`, which has its own GTABase page but isn't on the index, so it's probably the missing card. The ledger's earlier figure of 123 mixed in optional entries.
+
+### C8 — Collectibles and Collections (GameLeap, 2026-12-04)
+
+Single source, and the article is partly automated, so treat the numbers as a first estimate.
+
+| Collection | Total | Needed for 100% | Missable? |
+| --- | --- | --- | --- |
+| Collectible cards | 480 in 18 sets | 15 sets (Don't Touch My Deck needs 3) | No, but see the card notes under Collectibles |
+| WAiNK locations | Over 100 | 100 (You WAiNKer!) | No |
+| Magazines, books and comics | 27 plus 7 book swaps | 30 of 34 | Those inside story buildings reportedly turn up elsewhere later |
+| Cocaine Flamingos | 125 | 100 | No |
+| Unique playlists | 2 | 2 | Not stated |
+| Discovered Styles (tattoo magazines, luxury watches) | 79 | 70 | Not stated |
+| Meditation spots | 18 (10 places, some count for both characters) | 15; the trophy needs 18 | The Chapter 1 balcony spot, disputed |
+| Kenton's underwater discoveries | 7 dive sets, 33 discoveries | 5 sets and all 33 | No: Kenton goes quiet after Chapter 1 and returns later |
+| Vehicle scans | 277 base models | 200 | No |
+| Animals | 255 | 100 | No |
+| Stunts | 397 (GTABase trophy list) | Cunning Stunts needs 250 | No |
+
+Also on the 100% list: all robberies, Bret's hunting decks, shooting ranges, drone races, and $100,000 of narcotics fenced. Activities: 9 types (Master of None), 80 challenges (One Last Thing needs 50).
+
+### C9 — Trophies (GTABase, all 55; Neon Lights Media)
+
+Both agree on 55 and the grade split. Only one is ever called missable:
+
+| Trophy | Disposition | Notes |
+| --- | --- | --- |
+| Positive Mental Attitude (all 18 meditations) | in vault: `ms-balcony-meditation` (`completion: none`) | GTABase: possibly missable, unconfirmed. Neon: missable if Tourist Trap starts first. PowerPyx and a player's screenshot: not needed |
+| Let's Go Bowling | in vault: `ms-lets-go-bowling` | |
+| Strangers & Freaks, strand trophies | see C2 | |
+| Little Boxes | out: not missable | All 8 bought garages. The free garages don't count |
+| The other 50 | out: story or open after the story | GTABase: nothing on the 100% list can be missed |
+
+Other permanent things the trophy guides mention: an Irredeemable criminal profile is permanent (GTABase), and typing a cheat switches off trophies and saving for that session.
+
+### C11 — Properties and garages (GTABase properties page, 2026-12-04)
+
+**How garages work** (GTABase): Jason and Lucia each have one personal vehicle. Every garage spot adds one stored vehicle. The 8 garages for sale come from the Vice City Real Estate app, which arrives just after Daily Driver (Chapter 2), each with 1 spot. Nothing read says what happens to a reward vehicle when no spot is free. That's why vehicle records now carry `garage` (Data Spec).
+
+| Garage | How you get it | Spots | Disposition |
+| --- | --- | --- | --- |
+| 8 Real Estate app garages ($5,000 to $50,000) | Bought, from Chapter 2 | 1 each | out: shop stock |
+| Port Gellhorn Station Garage | After Daily Driver (Ch2) | 1 | out: automatic reward |
+| Thompson Court Garage | After Company Cars (Ch4) | 2 | out: automatic reward |
+| NE 15th Street Garage | After Operation Savage Glory (Ch5) | 2 | out: automatic reward |
+| Pegassi Residences Garage | After Operation Savage Glory (Ch5) | 3 | out: automatic reward |
+| Southside Storage | Find all five 1010 murals; 1010 Cheetah inside | 1 | in vault: `ms-1010-cheetah-garage` |
+| Del Rio Boulevard Garage | Vanessa's laptop (Ch3), code 92665; car inside | 1 | in vault: `ms-del-rio-boulevard-garage` |
+| Domestic Timbers | Randy's Wish List (Supply & Demand), with a Tempesta | 1 | pending: log as `missable: false` once a second source says the strand stays open |
+| Caledonia Boulevard Garage | GTA+ members, Chapter 3 | 1 | out: membership content (see C10) |
+| Paradise Garage | Ultimate Edition | 1 | out: automatic reward (see C10) |
+| Shore Court Garage | Pre-order bonus, with the '55 Stanier | 1 | out: automatic reward (see C10) |
+| Sabal Circle garage (graffiti trail) | Not on GTABase's list | ? | in vault: `ms-no-flusher-garage` |
+| 5 safehouses (Key Lento, Starlet Motel, Bayside, The Y Hotel, Pegassi Towers) | Story | 0 | out: story. They can't be bought and add no spots |
+
+GTABase lists no businesses.
 
 ---
 

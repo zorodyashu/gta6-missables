@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-04T17:11:30",
+    "generated":  "2026-12-04T17:30:51",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -3714,6 +3714,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "A free garage and the Grotti 1010 Cheetah",
+                          "garage":  "included",
                           "what":  "A free garage with a Grotti 1010 Cheetah inside, offered through the phone. One guide says the offer expires if you don\u0027t act on it.",
                           "how":  "During Chapter 3, check your phone\u0027s social posts. When the free-garage offer turns up, claim it. meowdb describes the route as photographing five secret \"1010\" marks around Vice City and sending them through WhatUp!, then opening the prize garage with keypad code 1010.",
                           "notes":  "- Also called: the 1010 garage, the Snapmatic garage, the Artist 1010 Cheetah, the \"1010\" marks.\r\n- Not the same car as the \u002795 Grotti Cheetah that comes with the Ultimate Edition.\r\n- The Artist 1010 livery is sold at Vice Vinyl (meowdb).",
@@ -3721,7 +3722,8 @@ window.GUIDE_DATA = {
                           "verified":  false,
                           "sources":  [
                                           "https://game-checklists.com/gta6/guides/missables/",
-                                          "https://meowdb.com/gta6/vehicles/grotti-cheetah"
+                                          "https://meowdb.com/gta6/vehicles/grotti-cheetah",
+                                          "https://www.gtabase.com/gta-6/properties"
                                       ]
                       },
                       {
@@ -3751,6 +3753,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "A \u002732 Hustler to keep in a garage or sell",
+                          "garage":  "needs-slot",
                           "what":  "A classic \u002732 Hustler that turns up in the later parts of the antique side story. You can store it or sell it.",
                           "how":  "Play the antique story through to its end, then drive the Hustler to one of your garages instead of leaving it behind.",
                           "notes":  "You only reach it if the statue ends up with Halifax, on the first offer or through ms-call-halifax-back.",
@@ -3881,7 +3884,9 @@ window.GUIDE_DATA = {
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://finalboss.io/gta-6-missables",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+                                          "https://www.neonlightsmedia.com/blog/gta-6-trophy-list"
                                       ]
                       },
                       {
@@ -4306,6 +4311,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "Felipe\u0027s car, reportedly an \u002780 Declasse Impaler",
+                          "garage":  "needs-slot",
                           "what":  "An optional follow-up that hands you Felipe\u0027s own car. It only exists if you spare him in Bad Driver!.",
                           "how":  "Spare Felipe, then wait for his text. Go to the marker it adds and take the car.",
                           "notes":  "Only reachable through the spare path of d-felipes-fate.",
@@ -4590,6 +4596,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "A free garage plus the car stored inside it (a Growler)",
+                          "garage":  "included",
                           "what":  "A hidden garage, with a car parked inside, that you can claim for free. The trail to it starts with the previous tenant\u0027s laptop in the Vice City apartment.",
                           "how":  "Unlock the laptop in the apartment using clues from around the rooms, then read the anonymous chat to get a location and a keypad code. Drive to the garage beside Auntie\u0027s Place in La Perle and use the keypad by the roll-up door.",
                           "notes":  "Spoiler-light answers: the laptop password is built from Muffins, Queen, and 15, and the garage keypad code is 92665. The keypad sits under a pink bow to the right of the gray door.",
@@ -4599,7 +4606,8 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/chapters/3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://finalboss.io/gta-6-missables",
-                                          "https://www.powerpyx.com/?p=370534"
+                                          "https://www.powerpyx.com/?p=370534",
+                                          "https://www.gtabase.com/gta-6/properties"
                                       ]
                       },
                       {
@@ -6355,6 +6363,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "The Shitzu Typhoon Squalo (pink and blue livery) and a crate of explosive weapons on board",
+                          "garage":  "unknown",
                           "what":  "The Ultimate Edition\u0027s speedboat, docked at Washington Beach with a crate of explosive weapons aboard. Guides say it only appears during Chapter 4.",
                           "how":  "Before you check in at the Y Hotel front desk (Sunset), go to the Washington Beach dock, take the crate, and take the boat somewhere you can keep it.",
                           "notes":  "- Also called: the Shitzu Squalo, the Ultimate Edition boat, the Typhoon boat.\r\n- Ultimate Edition only. Standard Edition players can ignore it.",
@@ -6395,6 +6404,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "Piccia Dragon Gate Furia",
+                          "garage":  "needs-slot",
                           "what":  "A random encounter at the hotel. A guest takes Lucia for the valet and hands her the keys to an expensive sports car.",
                           "how":  "As Lucia, wait at the Y Hotel entrance at night. If nobody shows up, try again on another night before the chapter\u0027s last errand.",
                           "notes":  "Lucia gets a quick reaction prompt when it happens. See d-valet-reaction.",
@@ -6541,6 +6551,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "Five restored cars: \u002767 Axanthic Transgressor, \u002770 Survivor Riata, \u002764 Endurance Mamba GT, Reynolds Revival Kit Car, and Born Free Deviant",
+                          "garage":  "needs-slot",
                           "what":  "An Ultimate Edition questline. You find wrecked classic cars for Wyman by scanning them with the WAiNK app, pay him to restore each one, and end up with five cars you can\u0027t get any other way. Players without the Ultimate Edition can ignore this.",
                           "how":  "After Thrillbillies, pick up the Dominator Buggy at Paradise RV Park, and Wyman texts about project cars. Each car has several scan spots, in any order. Each scan pays $50:\r\n\r\n| Car | Scans |\r\n| --- | --- |\r\n| \u002767 Axanthic Transgressor | 3, all in Port Gellhorn |\r\n| \u002770 Survivor Riata | 3, in the Keys |\r\n| \u002764 Endurance Mamba GT | 4, in Kelly County plus one near Bonanza |\r\n| Reynolds Revival Kit Car | 5, across the map. One is in a container that needs the cut-off tool from Meet the Heders (Chapter 3) |\r\n| Born Free Deviant | No scans. Wyman\u0027s thank-you car once the other four are done |\r\n\r\nAbout a day after a car\u0027s last scan, Wyman asks for $1,500 through BuckMe, and the restored car appears at his scrapyard. For the Deviant, pay his request and then use the barn door at the scrapyard.",
                           "notes":  "- Also called: Find Cars for Wyman, the Ultimate Edition car mission.\r\n- A collected car has to be parked in a garage you own, or it stays at the scrapyard. Leaving it there is safe.\r\n- Completing it fills the \"Wyman\u0027s Cars\" collection (Progress › Collections › Exploration). Whether that counts toward anything isn\u0027t stated, so `completion: unknown`.",
@@ -6608,6 +6619,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "Several valuable cars, some selling for over $10,000 (models not named)",
+                          "garage":  "needs-slot",
                           "what":  "High-end cars parked outside the Y Hotel. You can steal and sell them in Chapter 3, but not once you move into the hotel in Chapter 4.",
                           "how":  "During Chapter 3, steal the cars from the Y Hotel driveway and sell or keep them, before the chapter ends.",
                           "notes":  "- Some may be on Randy\u0027s export list.",

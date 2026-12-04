@@ -25,6 +25,7 @@ completion: unknown
 location: "Moses's shop, Port Gellhorn"
 requires: []
 reward: "Cash per delivery (about $18,600 in total) and a unique street racer"
+garage: needs-slot
 spoiler: minimal
 verified: true
 sources:
