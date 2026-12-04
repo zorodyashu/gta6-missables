@@ -3,5 +3,5 @@ Thumbs.db
 *.tmp
 .vscode/
 
-# Local vault path for tools/export-vault.ps1
-tools/vault-path.local
+# Obsidian config for content/ (local to this machine)
+content/.obsidian/

@@ -50,7 +50,7 @@
     (c.locks || []).forEach((id) => { if (!lockedBy.has(id)) lockedBy.set(id, []); lockedBy.get(id).push({ d, c }); });
   }));
 
-  // Every mission is tracked and gets a checkbox, so nothing goes unchecked (per Matt, 2026-12-04).
+  // Every mission is tracked and gets a checkbox, so nothing goes unchecked (owner's call, 2026-12-04).
   // Before that, only missions where something opened or closed, with a decision, or a point of
   // no return got one. The helper stays so the untracked paths below still work if that comes back.
   const isTracked = () => true;

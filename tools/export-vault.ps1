@@ -26,17 +26,9 @@ param(
 $ErrorActionPreference = "Stop"
 $here = if ($PSScriptRoot) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
 if (-not $OutDir) { $OutDir = Join-Path (Split-Path $here -Parent) "data" }
-# Vault folder: -VaultProject, else $env:GTA6_VAULT_PROJECT, else the first line of tools\vault-path.local
-# (git-ignored, so the local path never ends up in the public repo).
-if (-not $VaultProject) { $VaultProject = $env:GTA6_VAULT_PROJECT }
-if (-not $VaultProject) {
-  $localFile = Join-Path $here "vault-path.local"
-  if (Test-Path $localFile) { $VaultProject = (Get-Content $localFile -Encoding UTF8 -TotalCount 1).Trim() }
-}
-if (-not $VaultProject) {
-  Write-Error "No vault folder. Pass -VaultProject, set GTA6_VAULT_PROJECT, or put the path in tools\vault-path.local."
-  exit 1
-}
+# Notes folder: -VaultProject if given, else the repo's own content/ folder.
+if (-not $VaultProject) { $VaultProject = Join-Path (Split-Path $here -Parent) "content" }
+$VaultProject = (Resolve-Path $VaultProject).Path
 $script:Errors = New-Object System.Collections.ArrayList
 $script:Warnings = New-Object System.Collections.ArrayList
 function Add-Err($msg) { [void]$script:Errors.Add($msg) }
@@ -215,9 +207,9 @@ function Test-Required($rec, [string[]]$fields, [string]$where) {
 if (-not (Test-Path (Join-Path $VaultProject "Chapters"))) { throw "Chapters folder not found under: $VaultProject" }
 
 # Records are found by their `type`, not their folder, so notes can be filed by subject
-# (Chapters, Side Missions, Weapons, ...). _Research is raw notes and is never read.
+# (Chapters, Side Missions, Weapons, ...). _Research (raw notes), _templates and .obsidian are never read.
 $notes = Get-ChildItem -Path $VaultProject -Recurse -Filter *.md |
-  Where-Object { $_.FullName.Substring($VaultProject.Length).TrimStart('\') -notmatch '^_Research(\\|$)' } |
+  Where-Object { $_.FullName.Substring($VaultProject.Length).TrimStart('\') -notmatch '^(_Research|_templates|\.obsidian)(\\|$)' } |
   ForEach-Object { Read-Note $_.FullName } | Where-Object { $_ }
 
 $chapters = New-Object System.Collections.ArrayList
