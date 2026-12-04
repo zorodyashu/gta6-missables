@@ -393,6 +393,28 @@ $decisions = @($decisions | Sort-Object { $_.id })
 Write-Host ("Read {0} chapters, {1} missions, {2} missables, {3} decisions" -f $chapters.Count, $missions.Count, $missables.Count, $decisions.Count)
 if ($hiddenIds.Count) { Write-Host ("  left out: {0} items marked missable: false (vault only)" -f $hiddenIds.Count) }
 Write-Host ("  verified: {0}/{1} missables, {2}/{3} decisions" -f @($missables | Where-Object { $_.verified }).Count, $missables.Count, @($decisions | Where-Object { $_.verified }).Count, $decisions.Count)
+# Review status (vault only, never exported): a record whose `reviewed` date is blank or older than
+# the newest entry in the Data Spec's own Changelog may not match the current model yet.
+$specPath = Join-Path $VaultProject "GTA 6 Data Spec.md"
+if (Test-Path $specPath) {
+  $specText = [IO.File]::ReadAllText($specPath)
+  $cl = $specText.IndexOf("`n## Changelog")
+  $m_ = if ($cl -ge 0) { [regex]::Match($specText.Substring($cl), '(?m)^- (\d{4}-\d{2}-\d{2})') } else { $null }
+  if ($m_ -and $m_.Success) {
+    $modelDate = $m_.Groups[1].Value
+    $due = @{}; $total = 0
+    foreach ($n in $notes) {
+      $t = "$($n.Fm['type'])"; if ($t -notlike "gta-*" -or (Get-Bool $n.Fm["retired"])) { continue }
+      $total++
+      $r = "$($n.Fm['reviewed'])"
+      if (-not $r -or $r -lt $modelDate) { $k = $t.Substring(4); $due[$k] = 1 + [int]$due[$k] }
+    }
+    $dueCount = 0; foreach ($v in $due.Values) { $dueCount += $v }
+    $parts = ($due.Keys | Sort-Object | ForEach-Object { "$_ $($due[$_])" }) -join ", "
+    if ($dueCount) { Write-Host ("  review due: {0}/{1} records not reviewed since the last model change ({2}): {3}" -f $dueCount, $total, $modelDate, $parts) }
+    else { Write-Host ("  reviewed: all {0} records are current with the model ({1})" -f $total, $modelDate) }
+  }
+}
 if ($script:Warnings.Count) { Write-Host "`nWarnings ($($script:Warnings.Count)):" -ForegroundColor Yellow; $script:Warnings | ForEach-Object { Write-Host "  - $_" -ForegroundColor Yellow } }
 if ($script:Errors.Count) { Write-Host "`nErrors ($($script:Errors.Count)):" -ForegroundColor Red; $script:Errors | ForEach-Object { Write-Host "  - $_" -ForegroundColor Red } }
 
