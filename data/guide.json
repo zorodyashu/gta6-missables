@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "generated":  "2026-12-03T14:13:15",
+    "generated":  "2026-12-04T16:13:12",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -4915,6 +4915,43 @@
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
                                           "https://beebom.com/gta-6-choices-consequences/",
                                           "https://finalboss.io/gta-6-missables"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-hunters-laird-350",
+                          "name":  "Hunter\u0027s Laird 350",
+                          "clue":  "Hunters in the marsh",
+                          "kind":  "weapon",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "note":  "No source gives a chapter. Grassrivers is on the map from Chapter 1, and one guide says it\u0027s available early in the game"
+                                    },
+                          "closes":  {
+                                         "note":  "Gone if you refuse to help, or kill the hunters: the injured one bleeds out and the rescue is lost. No source says whether the event comes back"
+                                     },
+                          "hint":  "If you hear a gunshot out in the marsh, go and see who needs help.",
+                          "trigger":  "encounter",
+                          "trigger_hint":  "If two hunters flag you down on a dirt road in the marsh, one of them hurt…",
+                          "response":  "Agree to help. Fetch their pickup, drive it back, and take the injured hunter to the hospital\u0027s emergency entrance.",
+                          "completion":  "unknown",
+                          "location":  "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide also found it in Manifest Canyon)",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Hunter\u0027s Laird 350, a unique sniper rifle (5 rounds, can\u0027t be customized). Two guides also report a +3% Focus boost",
+                          "what":  "A unique sniper rifle from a random roadside encounter. Two hunters in the marsh need help after one is accidentally shot, and the rifle is your thanks for getting him to the hospital.",
+                          "how":  "Drive the dirt roads of the Grassrivers marsh southwest of Hamlet and listen for a gunshot. When you find the two hunters, agree to help. Follow the marker to their pickup truck, drive it back so the injured hunter can get in, then follow the route to the hospital and stop at the emergency entrance. He hands over the rifle there.",
+                          "notes":  "- Also called: the hunter\u0027s rifle, the hunters\u0027 sniper, the injured hunter rescue, Todd and Paul.\r\n- It\u0027s random, so the hunters aren\u0027t always there. If they\u0027re missing, leave and come back later.\r\n- The two argue in the truck on the way. Keep driving to the hospital.\r\n- Separate from the other Laird 350 variants: the Mister Mangrove Laird 350 (Kirk) and the Kingfishers Laird 350 (hideout loot).",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "in-game",
+                                          "https://www.gtabase.com/gta-6/weapons/hunters-laird-350",
+                                          "https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/",
+                                          "https://holdtoreset.com/how-to-get-the-hunters-laird-350-sniper-rifle-in-gta-6/",
+                                          "https://www.magicgameworld.com/gta-6-hunters-laird-350-rescue-rifle-guide/"
                                       ]
                       },
                       {
