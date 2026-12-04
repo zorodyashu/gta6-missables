@@ -50,12 +50,10 @@
     (c.locks || []).forEach((id) => { if (!lockedBy.has(id)) lockedBy.set(id, []); lockedBy.get(id).push({ d, c }); });
   }));
 
-  // Tracked missions: something opens or closes there, it has a decision, or it's a point of no return.
-  const referenced = new Set();
-  missables.forEach((i) => [i.opens, i.closes].forEach((p) => p && p.mission && referenced.add(p.mission)));
-  decisions.forEach((d) => d.mission && referenced.add(d.mission));
-  missions.forEach((m) => m.point_of_no_return && referenced.add(m.id));
-  const isTracked = (m) => referenced.has(m.id);
+  // Every mission is tracked and gets a checkbox, so nothing goes unchecked (per Matt, 2026-12-04).
+  // Before that, only missions where something opened or closed, with a decision, or a point of
+  // no return got one. The helper stays so the untracked paths below still work if that comes back.
+  const isTracked = () => true;
 
   // Effective prerequisites: untracked missions are skipped over (their own prerequisites stand in).
   const effReqCache = new Map();
@@ -523,7 +521,10 @@
     const freeDecisions = decisions.filter((d) => !d.mission && decisionState(d) === "ahead");
     const unrecorded = decisions.filter((d) => decisionState(d) === "unrecorded");
 
-    const avail = missions.filter((m) => isTracked(m) && missionAvailable(m)).sort((a, b) => posOf(a) - posOf(b));
+    // Story missions first, then side missions, each in play order.
+    const storyFirst = (m) => (m.kind === "story" ? 0 : 1);
+    const avail = missions.filter((m) => isTracked(m) && missionAvailable(m))
+      .sort((a, b) => storyFirst(a) - storyFirst(b) || posOf(a) - posOf(b));
     const used = new Set();
     const groups = avail.map((m) => {
       const here = (i) => threats(i).filter((t) => t.m.id === m.id);
@@ -631,7 +632,7 @@
 
   function renderMissions() {
     return [
-      h("p", { class: "notice" }, "Check missions off as you finish them. Missions with no checkbox don't affect anything. Later missions appear as you unlock them."),
+      h("p", { class: "notice" }, "Check missions off as you finish them, story and side. Later missions appear as you unlock them."),
       chapters.map((ch) => {
         const reached = chapterReached(ch);
         const ms = missions.filter((m) => m.chapter === ch.id);

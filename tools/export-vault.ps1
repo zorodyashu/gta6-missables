@@ -189,7 +189,7 @@ $Enums = @{
   itemKind    = @("weapon", "vehicle", "clothing", "side-mission", "character", "collectible", "property", "purchase", "upgrade", "activity", "random-event", "trophy", "world-state", "economy", "other")
   tracking    = @("checklist", "lookout")
   severity    = @("permanent", "hard", "soft")
-  trigger     = @("phone-call", "text", "invitation", "encounter", "world-event", "pickup", "other")
+  trigger     = @("phone-call", "text", "invitation", "flyer", "story", "encounter", "world-event", "pickup", "other")
   completion  = @("trophy", "100-percent", "none", "unknown")
   when        = @("start", "complete")
   decisionKind = @("dialogue", "action", "approach", "crew", "target", "other")
@@ -212,10 +212,13 @@ function Test-Required($rec, [string[]]$fields, [string]$where) {
 
 # ---------------------------------------------------------------- read the vault
 
-$chaptersDir = Join-Path $VaultProject "Chapters"
-if (-not (Test-Path $chaptersDir)) { throw "Chapters folder not found: $chaptersDir" }
+if (-not (Test-Path (Join-Path $VaultProject "Chapters"))) { throw "Chapters folder not found under: $VaultProject" }
 
-$notes = Get-ChildItem -Path $chaptersDir -Recurse -Filter *.md | ForEach-Object { Read-Note $_.FullName } | Where-Object { $_ }
+# Records are found by their `type`, not their folder, so notes can be filed by subject
+# (Chapters, Side Missions, Weapons, ...). _Research is raw notes and is never read.
+$notes = Get-ChildItem -Path $VaultProject -Recurse -Filter *.md |
+  Where-Object { $_.FullName.Substring($VaultProject.Length).TrimStart('\') -notmatch '^_Research(\\|$)' } |
+  ForEach-Object { Read-Note $_.FullName } | Where-Object { $_ }
 
 $chapters = New-Object System.Collections.ArrayList
 $missions = New-Object System.Collections.ArrayList
@@ -223,12 +226,13 @@ $missables = New-Object System.Collections.ArrayList
 $decisions = New-Object System.Collections.ArrayList
 $where = @{}   # id -> file, for messages
 $allIds = @{}
-# Missables marked `tracker: false` stay in the vault but are left out of the export:
-# they're recorded for reference, not missable, so the tracker never shows them.
+# Items marked `missable: false` stay in the vault but are left out of the export:
+# they're recorded for reference, so the tracker never shows them. `tracker: false` is the
+# older name for the same flag and is still honoured.
 # References to them from decisions and other missables are dropped quietly.
 $hiddenIds = @{}
 foreach ($n in $notes) {
-  if ("$($n.Fm['type'])" -eq "gta-missable" -and "$($n.Fm['tracker'])" -eq "false") { $hid = Get-Id $n.Fm["id"]; if ($hid) { $hiddenIds[$hid] = $true } }
+  if ("$($n.Fm['type'])" -eq "gta-missable" -and ("$($n.Fm['missable'])" -eq "false" -or "$($n.Fm['tracker'])" -eq "false")) { $hid = Get-Id $n.Fm["id"]; if ($hid) { $hiddenIds[$hid] = $true } }
 }
 function Remove-Hidden($list) {
   $out = New-Object System.Collections.ArrayList
@@ -394,7 +398,7 @@ $missables = @($missables | Sort-Object { $_.id })
 $decisions = @($decisions | Sort-Object { $_.id })
 
 Write-Host ("Read {0} chapters, {1} missions, {2} missables, {3} decisions" -f $chapters.Count, $missions.Count, $missables.Count, $decisions.Count)
-if ($hiddenIds.Count) { Write-Host ("  left out: {0} missables marked tracker: false (vault only)" -f $hiddenIds.Count) }
+if ($hiddenIds.Count) { Write-Host ("  left out: {0} items marked missable: false (vault only)" -f $hiddenIds.Count) }
 Write-Host ("  verified: {0}/{1} missables, {2}/{3} decisions" -f @($missables | Where-Object { $_.verified }).Count, $missables.Count, @($decisions | Where-Object { $_.verified }).Count, $decisions.Count)
 if ($script:Warnings.Count) { Write-Host "`nWarnings ($($script:Warnings.Count)):" -ForegroundColor Yellow; $script:Warnings | ForEach-Object { Write-Host "  - $_" -ForegroundColor Yellow } }
 if ($script:Errors.Count) { Write-Host "`nErrors ($($script:Errors.Count)):" -ForegroundColor Red; $script:Errors | ForEach-Object { Write-Host "  - $_" -ForegroundColor Red } }
