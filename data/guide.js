@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-04T16:13:12",
+    "generated":  "2026-12-04T16:26:39",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -1785,6 +1785,27 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-capri-cops",
+                         "name":  "Capri Cops (By Invitation Only)",
+                         "chapter":  "ch03",
+                         "order":  177,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Get picked up by Capri\u0027s private police and wake up somewhere you need to break out of.",
+                         "notes":  "- Also called: the Capri jail break, the Capri cells escape.\r\n- There\u0027s no marker. To start it, get arrested by the Capri police near the Beacon Circle pavilion (by the gold street performer outside the Bean Machine), or surrender to them at one or two stars.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                     ]
+                     },
+                     {
                          "id":  "m-climbing-the-cellerichain",
                          "name":  "Climbing the Cellerichain",
                          "chapter":  "ch03",
@@ -1804,27 +1825,6 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
                                          "https://www.gtabase.com/gta-6/strangers-missions/",
                                          "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
-                                     ]
-                     },
-                     {
-                         "id":  "m-capri-cops",
-                         "name":  "Capri Cops (By Invitation Only)",
-                         "chapter":  "ch03",
-                         "order":  177,
-                         "kind":  "side",
-                         "requires":  [
-
-                                      ],
-                         "protagonist":  "any",
-                         "point_of_no_return":  false,
-                         "replayable":  "unknown",
-                         "summary":  "Get picked up by Capri\u0027s private police and wake up somewhere you need to break out of.",
-                         "notes":  "- Also called: the Capri jail break, the Capri cells escape.\r\n- There\u0027s no marker. To start it, get arrested by the Capri police near the Beacon Circle pavilion (by the gold street performer outside the Bean Machine), or surrender to them at one or two stars.",
-                         "spoiler":  "minimal",
-                         "verified":  false,
-                         "sources":  [
-                                         "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
-                                         "https://www.gtabase.com/gta-6/strangers-missions/"
                                      ]
                      },
                      {
