@@ -1,0 +1,55 @@
+---
+created: "2026-12-02T23:30"
+type: gta-missable
+id: ms-dwnplys-k17
+name: "DWNPLY's K17"
+clue: "The club's back rooms"
+missable: true
+kind: weapon
+tracking: checklist
+severity: hard
+protagonist: any
+opens_mission: m-headliners
+opens_when: start
+opens_chapter: ch04
+opens_note:
+closes_mission: m-headliners
+closes_when: complete
+closes_chapter: ch04
+closes_note: "Before you leave the club at the end of the mission"
+hint: "After the fight at the club, stay a while and look around the back rooms."
+trigger:
+trigger_hint:
+response:
+time_limit:
+completion: unknown
+location: "The club's storage area, left of the stairs past the DJ booth, through the next door"
+requires: []
+reward: "DWNPLY's K17, a unique pistol"
+spoiler: minimal
+verified: false
+sources:
+  - "https://www.gtabase.com/gta-6/weapons/dwnplys-k17"
+tags: [gta6, gta6/item, gta6/weapon, gta6/missable]
+---
+
+# DWNPLY's K17
+
+## What
+
+A unique pistol on the floor of a back room in the club during Headliners. It isn't handed to you, and it's reported to be gone once the mission's over.
+
+## How
+
+After the fight, say yes when you're asked to stay. Go past the DJ booth into the storage room to the left of the stairs, then through the next door. The pistol is on the floor. Pick it up before you leave the club.
+
+## Notes
+
+- Also called: the Headliners pistol.
+- If you miss it, replaying Headliners is reported to bring it back.
+
+## Research
+
+- GTABase (weapon page): flagged Missable. It's a pickup during Headliners (Chapter 4), at the location above. Players couldn't find it after the main story. The page says you can replay the mission to get it, so it's `severity: hard` rather than `permanent`. User comments agree it isn't there after the story (unverified).
+- **Single source.** `verified: false` until a second source confirms it.
+- Found in the 2026-12-02 unique-weapon sweep. See [[GTA 6 Coverage Ledger]] (C4).

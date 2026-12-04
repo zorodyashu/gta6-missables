@@ -1,0 +1,52 @@
+---
+created: "2026-12-02T19:00"
+type: gta-decision
+id: d-ride-or-die-signature
+name: "Who's the autograph for?"
+mission: m-ride-or-die
+chapter: ch03
+protagonist: jason
+moment: "When the star asks who the signature is for"
+hint: "Give him a reason to take his time."
+trigger:
+trigger_hint:
+time_limit:
+kind: dialogue
+timed: false
+impact: none
+affects: [gameplay]
+consequence_at:
+reversible: no
+recommended:
+spoiler: minimal
+verified: false
+sources:
+  - "https://www.gtabase.com/gta-6/missions/ride-or-die"
+  - "https://finalboss.io/gta-6-chapter-3-walkthrough"
+tags: [gta6, gta6/decision]
+---
+
+# Who's the autograph for?
+
+## Situation
+
+While DWNPLY signs something, Jason tries to lift his keys. The star asks who the signature is for, and the answer decides how long the signing takes.
+
+## Choices
+
+| ID | Label | Outcome | Gains | Loses | Unlocks | Locks |
+| --- | --- | --- | --- | --- | --- | --- |
+| d-ride-or-die-signature.a | For Me | A short signing, so you miss the first chance at the keys. Two more chances follow. |  | The first window |  |  |
+| d-ride-or-die-signature.b | Another answer | Not documented. Probably a longer signing and an earlier shot at the keys. | Possibly an earlier chance |  |  |  |
+
+## Recommendation
+
+No firm advice. You get more chances either way.
+
+## Notes
+
+## Research
+
+- GTABase: answering "For Me" makes the signing too short, missing the first window, with two more chances after. It doesn't list the other answers.
+- FinalBoss: hold the interact button, answer his question, then keep holding to take the keys.
+- No lasting effect, so `impact: none`. .b is a placeholder for the undocumented answers.

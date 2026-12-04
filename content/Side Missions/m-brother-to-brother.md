@@ -1,0 +1,71 @@
+---
+created: "2026-12-02T19:00"
+type: gta-mission
+id: m-brother-to-brother
+name: "Brother to Brother"
+chapter: ch03
+order: 135
+missable: false
+kind: side
+requires: [m-dealers-choice]
+protagonist: jason
+point_of_no_return: false
+replayable: unknown
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: true
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+  - "https://finalboss.io/gta-6-yago-questline"
+  - "https://www.powerpyx.com/?p=367985"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Brother to Brother
+
+## Summary
+
+The last job in Yago's street-racing questline: Jason drives Yago to a deal in Little Cuba.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- The deal goes wrong and it ends in a chase. (Moved from the summary on 2026-12-02.)
+
+Only reachable if you completed the timed race in ms-race-against-yago. It counts toward the Strangers & Freaks trophy. Afterward you can keep Yago's Elegy.
+
+## Research
+
+- GTABase: a Chapter 3 Strangers & Freaks mission for Jason. It needs Bumper to Bumper and Race Against Yago done, then a few in-game days' wait for Yago's message. It starts at the back door of El Rincon Notorio in Little Cuba. You keep Yago's Elegy.
+- FinalBoss: same chain and the same Save or Leave Yago choice. Completing it counts toward Strangers & Freaks.
+- PowerPyx's all-missions index lists it in the Chapter 3 Yago block.
+- `requires: [m-dealers-choice]` because the chain starts after Dealer's Choice (FinalBoss), and the earlier Yago jobs have no mission records. The real gate is the missable ms-race-against-yago. `requires` can only list missions, so that's noted here instead.
+- `order: 135` is a rough placement. The chain needs several waits of a few in-game days, so it usually finishes mid-chapter.
+- No source says whether Brother to Brother itself expires at the chapter end.
+- Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- Unlock: Bumper to Bumper and Race Against Yago, then Yago's message (GTABase). Neither is in the tracker, so Dealer's Choice stays as the anchor. Checked 2026-12-03.

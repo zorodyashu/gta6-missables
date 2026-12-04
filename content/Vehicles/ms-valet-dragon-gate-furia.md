@@ -1,0 +1,56 @@
+---
+created: "2026-12-02T19:00"
+type: gta-missable
+id: ms-valet-dragon-gate-furia
+name: "The Valet Mix-Up"
+missable: true
+kind: vehicle
+tracking: lookout
+severity: permanent
+protagonist: lucia
+opens_mission: m-ocean-beach
+opens_when: complete
+opens_chapter: ch04
+opens_note: "At night, at the hotel entrance, once you're living at the hotel"
+closes_mission: m-sunset
+closes_when: start
+closes_chapter: ch04
+closes_note: "Unconfirmed. It may still happen after this chapter."
+hint: "Hang around the front of your hotel at night as Lucia."
+trigger: encounter
+trigger_hint: "If a guest at the hotel entrance mistakes Lucia for staff..."
+response: "Take the keys and keep the car he hands over"
+time_limit: "Night only"
+completion: unknown
+location: "Y Hotel entrance, Ocean Beach"
+requires: []
+reward: "Piccia Dragon Gate Furia"
+spoiler: minimal
+verified: false
+sources:
+  - "https://ksgamingmedia.com/gta6/chapters/4/"
+  - "https://ksgamingmedia.com/gta6/guides/chapter-4/"
+  - "https://leonidex.com/wiki/discoveries/the-valets-mistake"
+tags: [gta6, gta6/item, gta6/vehicle, gta6/missable]
+---
+
+# The Valet Mix-Up
+
+## What
+
+A random encounter at the hotel. A guest takes Lucia for the valet and hands her the keys to an expensive sports car.
+
+## How
+
+As Lucia, wait at the Y Hotel entrance at night. If nobody shows up, try again on another night before the chapter's last errand.
+
+## Notes
+
+Lucia gets a quick reaction prompt when it happens. See d-valet-reaction.
+
+## Research
+
+- KS Gaming Media's chapter hub and chapter guide both describe it: Lucia, Y Hotel entrance, night, a Dragon Gate Furia. Both say it's unclear whether it stays available after Chapter 4. KS cites Leonidex as its source.
+- Leonidex confirms Lucia, outside the Y Hotel, night, and the Piccia Dragon Gate Furia. It gives no window.
+- `verified: false`: KS draws on Leonidex, so these aren't two independent sources, and the deadline is unconfirmed. `closes_mission: m-sunset` follows KS's advice to try before the chapter transition.
+- Opening after Ocean Beach is an inference: the couple moves into the hotel in that mission.

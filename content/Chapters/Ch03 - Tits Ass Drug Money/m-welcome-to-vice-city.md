@@ -1,0 +1,64 @@
+---
+created: "2026-12-02T18:00"
+type: gta-mission
+id: m-welcome-to-vice-city
+name: "Welcome to Vice City"
+chapter: ch03
+order: 10
+kind: story
+requires: [m-checking-out]
+protagonist: any
+point_of_no_return: false
+replayable: no
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: true
+sources:
+  - "https://www.gtabase.com/missions/gta-6/"
+  - "https://www.powerpyx.com/?p=367985"
+  - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
+  - "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/"
+  - "https://www.dexerto.com/wikis/gta-6/mission-list/"
+  - "https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/"
+tags: [gta6, gta6/mission, gta6/story-mission]
+---
+
+# Welcome to Vice City
+
+## Summary
+
+Jason and Lucia arrive in Vice City and meet Dre'Quan at Jack of Hearts, who gets them a place to stay through his boss, Boobie.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+## Research
+
+- Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
+- Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- Unlock: Checking Out: VGC says it follows the end of Chapter 2. Checked 2026-12-03.

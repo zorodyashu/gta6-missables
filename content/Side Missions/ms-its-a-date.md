@@ -1,0 +1,56 @@
+---
+created: "2026-12-02T19:00"
+type: gta-missable
+id: ms-its-a-date
+name: "It's a Date!"
+kind: side-mission
+tracking: checklist
+severity: soft
+missable: false
+protagonist: any
+opens_mission: m-heavy-lifting
+opens_when: complete
+opens_chapter: ch04
+opens_note: "Needs both characters together at the bar in Stockyard"
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note: "Best done before Making Gainz. From then until the airport heist, the couple can't be seen together in public."
+hint: "Take your partner out for a drink while you still can be seen together."
+trigger:
+trigger_hint:
+response:
+time_limit:
+completion: none
+location: "Courtyard bar, Stockyard"
+requires: []
+reward: "Relationship increase"
+spoiler: minimal
+verified: false
+sources:
+  - "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/"
+  - "https://ksgamingmedia.com/gta6/guides/chapter-4/"
+  - "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/"
+tags: [gta6, gta6/item, gta6/side-mission]
+---
+
+# It's a Date!
+
+## What
+
+An optional evening out for Jason and Lucia at a bar in Stockyard. It raises their relationship level.
+
+## How
+
+After Heavy Lifting, take both characters to the marked bar in Stockyard and buy a drink. Do it before Making Gainz.
+
+## Notes
+
+If the marker doesn't show up, KS Gaming Media says a title update fixes it.
+
+## Research
+
+- PowerPyx: an optional main mission, marked automatically after Heavy Lifting, started by both characters together, with a relationship increase as the reward. It says doing it or skipping it "doesn't have any consequence".
+- KS Gaming Media: do it before Making Gainz "if you want to go out together before the heist."
+- PowerPyx's Making Gainz page says the couple can't be together in public from that mission until VCIA Takedown.
+- No source says it closes for good, so it's `severity: soft` with no close. `verified: false` because the window after Making Gainz is unconfirmed.

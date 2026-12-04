@@ -1,0 +1,53 @@
+---
+created: "2026-12-02T19:00"
+type: gta-missable
+id: ms-pilot-pete-escape
+name: "Don't leave the pilot behind"
+missable: true
+kind: character
+tracking: checklist
+severity: permanent
+protagonist: jason
+opens_mission: m-company-property
+opens_when: start
+opens_chapter: ch03
+opens_note:
+closes_mission: m-company-property
+closes_when: complete
+closes_chapter: ch03
+closes_note:
+hint: "On this job, make sure everyone who came with you leaves with you."
+trigger:
+trigger_hint:
+response:
+time_limit:
+completion: unknown
+location: "The airfield escape"
+requires: []
+reward: "Keeps a later optional storyline with the pilot available"
+spoiler: minimal
+verified: false
+sources:
+  - "https://www.gtabase.com/gta-6/missions/company-property"
+tags: [gta6, gta6/item, gta6/character, gta6/missable]
+---
+
+# Don't leave the pilot behind
+
+## What
+
+The pilot who helps you at the airfield has to get out with you. Abandoning him locks some later optional content.
+
+## How
+
+During the escape, stay with Pilot Pete and make sure he gets away safely instead of driving off without him.
+
+## Notes
+
+Pilot Pete's questline is one of those that count toward the Strangers & Freaks trophy. If his later content is what's lost, missing this could cost that trophy.
+
+## Research
+
+- Only GTABase says this: abandoning Pilot Pete permanently locks you out of "some optional content later". It doesn't say what.
+- Bloxodes lists Pilot Pete's questline among those counting toward Strangers & Freaks, and says it's Jason-only. Whether the locked content is that questline is unconfirmed, so `completion: unknown`.
+- FinalBoss's Chapter 3 walkthrough has Pete leading Jason through the hangar, which is why `protagonist: jason`.

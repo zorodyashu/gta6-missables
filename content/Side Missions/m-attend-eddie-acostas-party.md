@@ -1,0 +1,74 @@
+---
+created: "2026-12-02T19:00"
+type: gta-mission
+id: m-attend-eddie-acostas-party
+name: "Attend Eddie Acosta's Party"
+chapter: ch04
+order: 27
+missable: false
+kind: side
+requires: [m-pool-day]
+protagonist: any
+point_of_no_return: false
+replayable: no
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: true
+sources:
+  - "https://www.powerpyx.com/?p=369830"
+  - "https://finalboss.io/gta-6-chapter-4-walkthrough"
+  - "https://ksgamingmedia.com/gta6/guides/chapter-4/"
+  - "https://www.powerpyx.com/gta-6-pool-day-walkthrough/"
+  - "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+  - "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+  - "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Attend Eddie Acosta's Party
+
+## Summary
+
+A man you meet at the hotel invites you to his party in Heathcliff Heights.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- Optional. Go alone, as either protagonist. (Moved from the summary on 2026-12-02.)
+
+It's a one-off and doesn't count toward the Strangers & Freaks trophy.
+
+## Research
+
+- PowerPyx: the invite comes during Pool Day, and the text follows a few days later. You must go solo. After it ends, "you will never hear of Eddie again."
+- No source gives a deadline, so no window is set. GTABase's page timed out when fetched.
+- The decision inside it is d-eddies-pitch.
+- Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- 2026-12-02 fail-state check: Game Rant calls the party missable but gives no trigger. Outputlag says it isn't. Recorded here; no window set.
+- 2026-12-03 Strangers & Freaks sweep: GameSpot lists Eddie Acosta among its missable Strangers questlines: met at the Y Hotel pool bar in Chapter 4, and the party only happens if you agree to go. It gives no closing point. Sides with Game Rant against Outputlag.
+- Unlock: Pool Day: Eddie texts an invitation a few days later (GTABase). Checked 2026-12-03.

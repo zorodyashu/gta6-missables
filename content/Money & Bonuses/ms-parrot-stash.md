@@ -1,0 +1,58 @@
+---
+created: "2026-12-03T08:15"
+type: gta-missable
+id: ms-parrot-stash
+name: "Parrot stash behind the liquor store"
+clue: "A talking bird"
+missable: true
+kind: economy
+tracking: checklist
+severity: permanent
+protagonist: jason
+opens_mission:
+opens_when:
+opens_chapter: ch01
+opens_note: "Early Chapter 1 free roam. Shirley's rum errand points you to it"
+closes_mission: m-tourist-trap
+closes_when: start
+closes_chapter: ch01
+closes_note: "Claimed by players, not confirmed: access is lost after Chapter 1. Carried cash is wiped at Tourist Trap either way"
+hint: "If you hear strange noises behind a shop, find a way round the back."
+trigger:
+trigger_hint:
+response:
+time_limit:
+completion: none
+location: "Fenced yard behind Three Sheets Liquor, Key Lento"
+requires: []
+reward: "A little over $2,000 (vent by the generator, a small safe inside, loose cash)"
+spoiler: minimal
+verified: false
+sources:
+  - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d"
+tags: [gta6, gta6/item, gta6/economy, gta6/missable]
+---
+
+# Parrot stash behind the liquor store
+
+## What
+
+A hidden cash stash in the yard behind Three Sheets Liquor. A red macaw there points you to it. Players report you can't get to it after Chapter 1.
+
+## How
+
+Take the alley beside Three Sheets Liquor to the broken chain-link fence and climb into the back lot. Deal with the armed men, talk to the parrot, then take the cash from the vent by the generator and from the small safe inside. Bank it in Family Savings, since carried cash is lost at the end of the chapter.
+
+## Notes
+
+- Also called: the parrot money, Strange Noises, the Exotic Animals Front cash, the macaw stash.
+- See ms-shirleys-rum: asking the clerk about the bird noises marks the spot.
+
+## Research
+
+- game-checklists.com: claimed online, not verified, that access is lost after Chapter 1. Gives the route and "a bit over $2,000" in total.
+- GTA BOOM: confirms the route, the parrot, the vent (about $1,000–$1,400), the safe (about $900–$1,000) and loose cash. It doesn't say whether the stash is lost after Chapter 1.
+- Other guides found by search (Magic Game World, games.gg, playday) give amounts from about $1,200 to $2,300. Not opened.
+- The closing claim rests on game-checklists alone, so `verified: false`. The site's "Strange Noises" activity is tied to an Illegal Operation; if it turns out to stay open after Chapter 1, set `tracker: false`.
+- Found in the 2026-12-03 game-checklists sweep. See [[GTA 6 Coverage Ledger]].

@@ -1,0 +1,68 @@
+---
+created: "2026-12-03T09:00"
+type: gta-mission
+id: m-the-final-flush
+name: "The Final Flush"
+chapter: ch01
+order: 237
+missable: false
+kind: side
+requires: []
+protagonist: any
+point_of_no_return: false
+replayable: unknown
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: false
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/the-final-flush"
+  - "https://www.gtabase.com/gta-6/strangers-missions/"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# The Final Flush
+
+## Summary
+
+A strange poster in a public restroom leads to a late-night meeting with a doctor who has theories about the sewers.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- Also called: Dr Merle, Stop Don't Flush, the QR code poster, No Flushers, the sewer mission.
+- Start: scan the QR code on a "Stop, Don't Flush!" poster in a public restroom (Corsair Key, Watson Bay, or the Nine1Nine club in Salton) with the WAiNK app and reply "TRUTH". The meeting is at Frank's Waffles in Tequesta, at night only.
+- Gives a permanent max Stamina increase, but only to the protagonist who does it. GTABase suggests Lucia.
+- Counts toward Strangers & Freaks (Dr Merle is one of the 8 strands). ms-no-flusher-garage covers the graffiti garage tied to the same group.
+- At the plant gate you can Defuse or Lie to the workers; no lasting difference is reported.
+
+## Research
+
+- GTABase: Chapter 1, either protagonist. Follow Dr Merle to a sewage plant near Gloriana Key, get past the gate and staff, find a hidden staircase and reach a chamber. Reward: permanent max Stamina for one protagonist. Ends with a choice (d-final-flush-chamber).
+- Nothing in it is reported as missable. This record exists because of the decision. Single source, `verified: false`.
+- Found in the 2026-12-03 Strangers & Freaks sweep. See [[GTA 6 Coverage Ledger]].
+- Unlock: no mission. Scan the QR code on a "Stop, Don't Flush!" poster and reply TRUTH; night only (GTABase). Checked 2026-12-03.

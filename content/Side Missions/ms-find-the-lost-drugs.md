@@ -1,0 +1,57 @@
+---
+created: "2026-12-02T19:00"
+type: gta-missable
+id: ms-find-the-lost-drugs
+name: "Lost packages in the county"
+missable: true
+kind: side-mission
+tracking: checklist
+severity: permanent
+protagonist: jason
+opens_mission: m-down-to-earth
+opens_when: complete
+opens_chapter: ch01
+opens_note:
+closes_mission: m-tourist-trap
+closes_when: start
+closes_chapter: ch01
+closes_note: "Players report the drops can't be collected after Chapter 1. Sell before Clear Skies if you want Donnie's price"
+hint: "Some packages went missing north of town. Search the marked areas."
+trigger:
+trigger_hint:
+response:
+time_limit:
+completion: unknown
+location: "Four search areas in Mariana County, north of Key Lento"
+requires: []
+reward: "Cash when the packages are sold to a fence"
+spoiler: minimal
+verified: true
+sources:
+  - "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+  - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
+  - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+  - "https://game-checklists.com/gta6/guides/missables/"
+tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
+---
+
+# Lost packages in the county
+
+## What
+
+Find the Lost Drugs: track down four lost drug packages scattered around Mariana County and sell them on.
+
+## How
+
+Check all four search markers (Recreation Area, Burned Houses, Pelican Valley, and Thorpe Adventures), then sell the haul. Donnie pays more than Brian's fence while he's still buying.
+
+## Notes
+
+See ms-donnies-fence for the better-paying buyer, who has an earlier deadline.
+
+## Research
+
+- Opens after Down to Earth: Beebom and KS Gaming Media agree. KeenGamer lists it among Chapter 1 missables without an opening point.
+- No source gives an exact closing mission, only that it's Chapter 1 content, so just `closes_chapter` is set.
+- The chapter note records that PowerPyx's mission list shows "Donnie's Lost Drugs" after Don Gone. That conflicts with the "after Down to Earth" opening here and wasn't re-checked.
+- 2026-12-03 game-checklists sweep: game-checklists.com: clear all four zones and sell before Clear Skies (Donnie stops paying after it); Brian's Lockup also buys the bag for $1,200; players report the drops can't be collected once Chapter 1 ends. Close moved from chapter-only to the start of Tourist Trap on that report. The same page calls it Donnie's lost drugs, so PowerPyx's Donnie's Lost Drugs is this job, not a separate one.

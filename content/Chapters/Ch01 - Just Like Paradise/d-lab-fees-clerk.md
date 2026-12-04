@@ -1,0 +1,51 @@
+---
+created: "2026-12-02T19:00"
+type: gta-decision
+id: d-lab-fees-clerk
+name: "Handling the shop clerk"
+mission: m-lab-fees
+chapter: ch01
+protagonist: jason
+moment: "When the shopkeeper says he can't pay"
+hint: "Either approach gets the job done."
+trigger:
+trigger_hint:
+time_limit:
+kind: dialogue
+timed: false
+impact: minor
+affects: [character]
+consequence_at:
+reversible: reload
+recommended:
+spoiler: minimal
+verified: false
+sources:
+  - "https://meowdb.com/gta6/choices"
+  - "https://powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough"
+  - "https://finalboss.io/gta-6-chapter-1-walkthrough"
+tags: [gta6, gta6/decision]
+---
+
+# Handling the shop clerk
+
+## Situation
+
+The Moonstone clerk claims he has no rent money. Jason can try to calm things down or lean on him.
+
+## Choices
+
+| ID | Label | Outcome | Gains | Loses | Unlocks | Locks |
+| --- | --- | --- | --- | --- | --- | --- |
+| d-lab-fees-clerk.a | Defuse | He gives in and points Jason to the acid in the back. | A cleaner job, which reportedly counts toward a Professional criminal profile |  |  |  |
+| d-lab-fees-clerk.b | Threaten | He gives in and points Jason to the acid in the back. | Same payout |  |  |  |
+
+## Recommendation
+
+No wrong answer. The mission plays out the same and pays the same.
+
+## Notes
+
+## Research
+
+- Only MeowDB lists the Defuse and Threaten options, and the criminal-profile effect. PowerPyx and FinalBoss describe a single punch with no dialogue choice. That's why `verified: false`. Impact is `minor` only because of the possible profile effect. If that's wrong, it's `none`.

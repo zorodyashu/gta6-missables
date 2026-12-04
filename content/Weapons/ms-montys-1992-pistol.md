@@ -1,0 +1,57 @@
+---
+created: "2026-12-02T19:00"
+type: gta-missable
+id: ms-montys-1992-pistol
+name: "Pistol on the photo room floor"
+missable: true
+kind: weapon
+tracking: checklist
+severity: permanent
+protagonist: lucia
+opens_mission: m-the-missing-link
+opens_when: start
+opens_chapter: ch03
+opens_note:
+closes_mission: m-the-missing-link
+closes_when: complete
+closes_chapter: ch03
+closes_note: "Before you follow your partner out"
+hint: "When the shooting starts, go back into the room you just left."
+trigger:
+trigger_hint:
+response:
+time_limit:
+completion: unknown
+location: "The photo room floor"
+requires: []
+reward: "Monty's 1992 Pistol (unique pistol variant)"
+spoiler: minimal
+verified: true
+sources:
+  - "https://www.gtabase.com/gta-6/missions/the-missing-link"
+  - "https://ksgamingmedia.com/gta6/chapters/3/"
+  - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
+  - "https://finalboss.io/gta-6-chapter-3-walkthrough"
+  - "https://finalboss.io/gta-6-missables"
+tags: [gta6, gta6/item, gta6/weapon, gta6/missable]
+---
+
+# Pistol on the photo room floor
+
+## What
+
+A unique pistol variant dropped on the floor of the photo room. This is the only way to get it.
+
+## How
+
+After the first gunman goes down, head back into the photo room and pick the pistol up off the floor before you continue the escape.
+
+## Notes
+
+It's called Monty's 1992 Pistol.
+
+## Research
+
+- GTABase, KS Gaming Media (hub and checklist), and FinalBoss (Chapter 3 walkthrough and missables guide) all agree on the spot and the timing.
+- GTABase's image caption spells it "Monty's 1922". Its link text and the other sources say 1992.
+- FinalBoss notes you can reload an older manual save to get it back. Story missions can't be replayed.

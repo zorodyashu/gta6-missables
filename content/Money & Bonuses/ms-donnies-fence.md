@@ -1,0 +1,56 @@
+---
+created: "2026-12-02T19:00"
+type: gta-missable
+id: ms-donnies-fence
+name: "Sell to Donnie's fence"
+missable: true
+kind: economy
+tracking: checklist
+severity: permanent
+protagonist: jason
+opens_mission:
+opens_when:
+opens_chapter: ch01
+opens_note: "Once you have stolen goods or found packages to sell"
+closes_mission: m-clear-skies
+closes_when: start
+closes_chapter: ch01
+closes_note: "Earliest reported cutoff; other guides say he buys until Swamped"
+hint: "One buyer in the Keys pays better than the other, but not for long."
+trigger:
+trigger_hint:
+response:
+time_limit:
+completion: none
+location: "Donnie's trailer drop-off"
+requires: []
+reward: "Better prices than Brian's fence"
+spoiler: minimal
+verified: false
+sources:
+  - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
+  - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+  - "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+  - "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+  - "https://game-checklists.com/gta6/guides/missables/"
+tags: [gta6, gta6/item, gta6/economy, gta6/missable]
+---
+
+# Sell to Donnie's fence
+
+## What
+
+Donnie runs a fence out of his trailer that pays more for stolen goods than Brian's. He stops buying partway through the chapter.
+
+## How
+
+Store bags in your trunk and sell everything at Donnie's drop-off while he's still taking it, rather than at Brian's.
+
+## Notes
+
+## Research
+
+- All three Chapter 1 guides agree Donnie pays more and goes away. They disagree on when: KS Gaming Media says sell before Clear Skies, while KeenGamer and Beebom say he stops after Swamped. The earliest cutoff is used, and `verified: false` until it's settled.
+- PowerPyx's trophy roadmap: some fences go away for good but carry no quests, so `completion: none`.
+- No source gives an opening mission.
+- 2026-12-03 game-checklists sweep: game-checklists.com says a player reports Donnie stops paying for anything once Clear Skies is done, earlier than the Swamped cutoff other guides give. Agrees with KS on Clear Skies. Still unverified because KeenGamer and Beebom say Swamped.

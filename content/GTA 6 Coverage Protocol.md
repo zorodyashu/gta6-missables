@@ -1,0 +1,116 @@
+---
+created: "2026-12-02T21:45"
+type: note
+tags: [gta6, research, coverage, workflow]
+---
+
+# GTA 6 Coverage Protocol
+
+How to find everything the guide should cover, and how to prove nothing was skipped. The first research pass walked the story chapter by chapter, and it missed a whole class of content: free-roam strangers, secret encounters, yard sales and edition content. The reasons are in [[Coverage Gap Analysis 2026-12-02]]. This protocol adds a second, independent pass that walks the game's **catalogues**, and it records a decision for every entry in [[GTA 6 Coverage Ledger]].
+
+Two passes, crossing each other:
+
+| Pass | Walks | Finds | Blind to |
+| --- | --- | --- | --- |
+| **Story pass** (done) | Each chapter's missions and missables articles | Things tied to missions: in-mission pickups, timed calls, chapter resets, decisions | Anything that lives in free roam |
+| **Catalogue pass** (this note) | Every list of a kind of thing: strangers, weapons, vehicles, easter eggs, trophies… | Free-roam and optional content, unique rewards, edition content | When exactly something closes (the story pass settles that) |
+
+---
+
+## 1. Inclusion rule
+
+**The tracker shows only what can be lost** (per the owner, 2026-12-02).
+
+| The entry… | Record it? | How |
+| --- | --- | --- |
+| Can be missed: closes at a mission, a chapter change, a choice, a timer, or a random encounter you can drive past or fail. This includes a reward you can leave behind inside an encounter, a giver who can be killed, and jobs that disappear if done out of order | Yes, shown | `severity: permanent` or `hard`. A random encounter is `tracking: lookout` |
+| Has a decision in it | Yes, shown | The mission gets a note so the decision has somewhere to live |
+| Sources disagree on whether it can be missed | Yes, shown | Say which source claims what, in `closes_note` and `## Research` |
+| Is a unique reward that never expires (weapon variant, stat upgrade, yard-sale item, strand that stays open) | Optional, hidden | `tracker: false`. It stays in the vault and is never exported |
+| Is an automatic story reward, shop stock, a repeatable job or Illegal Operation, or scenery | No | Write the reason in the ledger |
+
+**Not done yet isn't lost.** A strand that stays open after the story (GTABase's rule for Strangers & Freaks) is only missable if something inside it can fail for good. Check each side mission for that: leaving without the reward, killing the giver, failing, or doing it out of order.
+
+**Verifying:** `verified: true` needs two independent sites. Two pages on the same site (a walkthrough and a weapon page, say) count as one source.
+## 2. The catalogues
+
+Walk every one. A catalogue counts as covered only when **every entry** on it has a row in the ledger.
+
+| # | Catalogue | Primary source | Second source |
+| --- | --- | --- | --- |
+| C1 | Story missions | GTABase `/gta-6/missions/` | PowerPyx all-missions index |
+| C2 | Strangers & Freaks and other optional missions | GTABase `/gta-6/strangers-missions/` | Dexerto, Bloxodes |
+| C3 | Secret encounters and easter eggs | Dexerto `/wikis/gta-6/easter-eggs/` | GTABase strangers "no giver" entries |
+| C4 | Unique weapon variants | GTABase `/gta-6/weapons/` (rows tagged NEW) | Dexerto weapons "Unique Variant" filter |
+| C5 | Unique and gift vehicles | GTABase vehicles index | Dexerto vehicles wiki |
+| C6 | Clothing, masks, tattoos you can't buy | Dexerto clothing wiki | GTABase |
+| C7 | Permanent stat upgrades | Search for "permanent health", "max stamina", "focus" upgrades | — |
+| C8 | Collectibles and in-game Collections (Progress › Collections) | GTABase collectibles | PowerPyx |
+| C9 | Trophies | PowerPyx trophy guide and roadmap | GTABase |
+| C10 | Edition and pre-order content | GamerGuides Ultimate Edition rewards | AllThings.How, Rockstar's edition page |
+| C11 | Properties, garages, businesses | GTABase | — |
+| C12 | Random events | GTABase random events | Dexerto |
+
+If a new kind of list turns up (on a guide site's menu, or in a player's question the ledger can't answer), add a row here.
+
+## 3. Running a sweep
+
+For each catalogue:
+
+1. **Read the whole index.** Fetches get cut at about 40,000 characters. Read the page in parts until you reach the end, and write down the **last entry seen**, so a cut-off list is obvious.
+2. **Copy every entry into the ledger** under that catalogue: its name, chapter, and giver or location. Don't filter yet.
+3. **Match each entry against the vault.** Search by name, by its aliases, and by the reward's name: `grep -ril "<term>" --exclude-dir=_Research .` (notes are filed by subject, so search the whole project).
+4. **Give it a disposition:**
+
+| Disposition | Meaning |
+| --- | --- |
+| `in vault` | Covered. Give the note id. |
+| `added` | Covered by a note made in this sweep. Give the id. |
+| `out: <reason>` | Left out on purpose under the inclusion rule, e.g. `out: repeatable`, `out: auto reward`, `out: scenery` |
+| `pending` | Might qualify, but the index doesn't say enough. Its detail page needs reading. |
+| `ask` | Can't settle without the owner (for example, which mission they mean). |
+
+5. **Clear the `pending` rows** by reading detail pages, in batches of about 10 per research agent. The question for each: what does it give, is any of it unique, and can it close?
+6. **Write notes** for every row that qualifies (`added`), following the templates and the Data Spec. Single-source entries get `verified: false`. In `## Notes`, list the names players use for it. A new **mission** note also gets its `- Unlock:` line and a `requires` taken from it (see §6). Never set `requires` from the order the catalogue lists it in.
+7. **Run `export-vault.ps1 -CheckOnly`**, then add a changelog row for each change, marked `pending`.
+
+### Research agent brief (copy and fill in)
+
+> Read <index URL> **to the end**, in parts if it's truncated, and report the last entry you saw. For each of <entries>, open its detail page and report, in your own words: how it unlocks (chapter, prerequisite, place, time of day, protagonist, solo); what you do (briefly); **every** reward, with exact item names; any choice and what each option gives and loses; and anything said about it being missable, timed, repeatable, or available after the story. Give the URLs you read. Don't guess. Write "not stated" instead.
+
+## 4. When to run it
+
+- **Before calling a chapter "done".** C1, C2 and C3 for that chapter at minimum. Plus the prerequisite audit in §6.
+- **When a guide site adds a new index**, or a big site publishes a "things you missed" article. Read it and run its entries through step 3.
+- **When the owner names something the guide doesn't have.** Find out which catalogue should have caught it. If none would have, add a catalogue.
+- **After a game update or DLC.** Re-run C10, and any catalogue the patch notes touch.
+
+## 5. Name matching
+
+Players and guides use different names. Every note made from now on lists its aliases in `## Notes` ("Also called: the furry mission, Chase, fox costume"). A ledger entry is never marked "not in vault" on a name search alone. Search the reward name and the location too.
+
+## 6. Prerequisite audit
+
+A mission's `requires` decides when it shows up in the tracker. The first pass filled it in from list order, and that hid missions that were really open (Dubious Provenance, found 2026-12-03). Every mission now records what unlocks it in an Unlock line (Data Spec, **Prerequisite Rules**). Run this audit whenever missions are added, and before publishing.
+
+**1. Find missions with no Unlock line.** This must come back empty:
+
+```
+grep -L "^- Unlock:" Chapters/*/m-*.md "Side Missions"/m-*.md
+```
+
+**2. List the unconfirmed ones.** These are re-check candidates. Try them again when a new walkthrough is published, or ask the owner what they saw in game:
+
+```
+grep -l "^- Unlock: not stated" Chapters/*/m-*.md "Side Missions"/m-*.md
+```
+
+**3. For each mission found in step 1,** send a research agent this brief, about 10 missions per agent:
+
+> For each mission, open its GTABase page (`/gta-6/missions/<slug>` or `/gta-6/strangers/<slug>`), and the page of the mission listed before it. Report in one line per mission: what unlocks it (exact mission names, or "chapter start", or "not stated"), any extra condition (a call or text to wait for, time of day, protagonist, place, money), which missions open at the same time, and the URLs you read. If GTABase says nothing, check the VGC guide linked from its walkthrough hub. Don't infer anything from list order or mission numbering. Own words only.
+
+**4. Write the result** into `requires` and the Unlock line, following the Prerequisite Rules table. Add a changelog row for each `requires` change.
+
+**5. When the owner reports a mission showing up early or late in game,** that's `"in-game"` evidence. It beats a source. Fix `requires`, say so in the Unlock line, and check the missions around it, because a list-order error usually affects its neighbours too.
+
+Last full audit: 2026-12-03. All 130 missions have an Unlock line, 55 `requires` were fixed, and 19 are still `not stated`.

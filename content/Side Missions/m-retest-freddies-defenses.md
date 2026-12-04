@@ -1,0 +1,67 @@
+---
+created: "2026-12-03T09:00"
+type: gta-mission
+id: m-retest-freddies-defenses
+name: "Retest Freddie's Defenses"
+chapter: ch01
+order: 236
+missable: false
+kind: side
+requires: []
+protagonist: any
+point_of_no_return: false
+replayable: unknown
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: false
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses"
+  - "https://www.gtabase.com/gta-6/strangers-missions/"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Retest Freddie's Defenses
+
+## Summary
+
+A survivalist whose compound you broke into wants you to test his security again.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- Also called: Freddie's compound, the prepper, the hurricane mission.
+- Starts after you break into Freddie's compound north of Lake Leonida once (any time), then wait a few in-game days for his text.
+- Counts toward Strangers & Freaks (Freddie is one of the 8 strands; see [[GTA 6 Coverage Ledger]]).
+
+## Research
+
+- GTABase: Chapter 1, either protagonist. Get past mines and drones, go in through the water tower roof, and take Freddie's tour. Reward $5,000, and it turns on hurricanes in Leonida's weather. Ends with a choice (d-freddie-hurricane).
+- Nothing in it is reported as missable; the strand stays open after the story (GTABase index). This record exists because of the decision. Single source, `verified: false`.
+- `order: 236` places it with the other Chapter 1 side content.
+- Found in the 2026-12-03 Strangers & Freaks sweep. See [[GTA 6 Coverage Ledger]].
+- Unlock: no mission. Break into Freddie's compound once, then wait a few in-game days for his text (GTABase). Checked 2026-12-03.

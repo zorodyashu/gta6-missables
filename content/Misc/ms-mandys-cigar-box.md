@@ -1,0 +1,52 @@
+---
+created: "2026-12-02T19:00"
+type: gta-missable
+id: ms-mandys-cigar-box
+name: "Mandy's cigar box"
+missable: true
+kind: other
+tracking: checklist
+severity: permanent
+protagonist: jason
+opens_mission: m-pipework
+opens_when: start
+opens_chapter: ch01
+opens_note:
+closes_mission: m-pipework
+closes_when: complete
+closes_chapter: ch01
+closes_note: "Pick it up before you drive away at the end of the mission"
+hint: "If something gets tossed into a yard, go and pick it up."
+trigger:
+trigger_hint:
+response:
+time_limit:
+completion: none
+location: "Mandy's yard, Key Lento"
+requires: []
+reward: "Three Macizo cigars"
+spoiler: minimal
+verified: true
+sources:
+  - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
+  - "https://ksgamingmedia.com/gta6/chapters/1/"
+  - "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+  - "https://finalboss.io/gta-6-missables"
+tags: [gta6, gta6/item, gta6/other, gta6/missable]
+---
+
+# Mandy's cigar box
+
+## What
+
+A box of three Macizo cigars that ends up in the yard during the rent-collection job.
+
+## How
+
+When the box lands outside, walk over and grab it before getting back in the car.
+
+## Notes
+
+## Research
+
+- KS Gaming Media and FinalBoss tie it to the end of Pipework, before you leave the area. Beebom phrases it as "after Pipework" and says it's lost once Chapter 2 starts. The stricter in-mission window is used here. If Beebom is right, it may survive a little longer, so the close could be loosened later.

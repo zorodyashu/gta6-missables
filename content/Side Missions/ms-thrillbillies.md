@@ -1,0 +1,70 @@
+---
+created: "2026-12-02T19:00"
+type: gta-missable
+id: ms-thrillbillies
+name: "Thrillbillies"
+missable: true
+kind: side-mission
+tracking: checklist
+severity: permanent
+protagonist: any
+opens_mission: m-coffee-break
+opens_when: complete
+opens_chapter: ch02
+opens_note:
+closes_mission: m-checking-out
+closes_when: start
+closes_chapter: ch02
+closes_note:
+hint: "Someone working outside your room has a racing invite for you."
+trigger: invitation
+trigger_hint:
+response:
+time_limit:
+completion: unknown
+location: "Thrillbilly Mud Club, Kelly County"
+requires: []
+reward: "Up to $2,500 (first place), $1,250 for second"
+spoiler: minimal
+verified: false
+sources:
+  - "https://finalboss.io/gta-6-missables"
+  - "https://finalboss.io/gta-6-billy-questline"
+  - "https://finalboss.io/gta-6-chapter-2-walkthrough"
+  - "https://www.powerpyx.com/?p=367985"
+  - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"
+  - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
+  - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-2-walkthrough-paradise-lost/"
+  - "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
+  - "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/"
+  - "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/"
+  - "https://techwiser.com/gta-6-chapter-2-before-you-finish/"
+  - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
+---
+
+# Thrillbillies
+
+## What
+
+The first job for Billy's biker crew: a dirt-bike race at the Mud Club. It starts Billy's questline, which carries on in later chapters.
+
+## How
+
+After the invite, go to the Mud Club, buy riding gear for both characters, rent a dirt bike, and finish ahead of at least one rider. A higher finish pays more.
+
+## Notes
+
+Finish it and its follow-up before you leave Port Gellhorn to be safe.
+
+## Research
+
+- Opens after Coffee Break (FinalBoss Billy questline, PowerPyx Prepare for Vice City). KS says the Mud Club invite comes from Wyman, after revving his car outside your room.
+- Closing point is uncertain. FinalBoss's missables page lists Billy's Port Gellhorn jobs among the things to finish before Checking Out, and FandomWire says Chapter 2 side missions vanish after it without naming them. But Billy's questline continues in Chapter 3 (Mall Rats), which suggests the strand doesn't simply vanish. Recorded as closing at Checking Out as the cautious reading, unverified.
+- PowerPyx's chapter list marks Billy's strand as not counting toward Strangers & Freaks, so `completion` is `unknown`, not `trophy`. The Lone Rider trophy comes at the end of the strand (FinalBoss).
+- Payout: FinalBoss gives $2,500 for first and $1,250 for second. GamingProMax says finishing 13th of 14 is enough to clear it.
+- 2026-12-02 audit, Wyman's revving encounter in the motel lot: Ofzen and Rosenberry say it can't be triggered again after you leave the motel; TechWiser says it may be unavailable; KeenGamer says only a save from before Checking Out brings it back. Car model differs (Dominator per KeenGamer, Ofzen, Rosenberry; Mamba GT per TechWiser).
+- Same audit, the strand itself still conflicts: Ofzen says nothing in Billy's Mud Club jobs closes and KeenGamer says the chain carries into Chapter 3, while Rosenberry says it ends with the chapter. KeenGamer says Thrillbillies opens after Coffee Break; Rosenberry says the Wyman encounter opens it. Still `verified: false`.
+- 2026-12-03 game-checklists sweep: game-checklists.com says Thrillbillies is not missable: players played it and the rest of Billy's missions after Chapter 2 once the heat died down. It lists Wyman's Dominator encounter in the motel lot as tied to the motel stay (look out before Checking Out). Adds weight to the 'strand continues' side; still `verified: false`.
+- 2026-12-03 Strangers & Freaks sweep: GameSpot: Billy's questline starts through Wyman in the Starlet Motel lot in Chapter 2 and finishes in Chapter 3. It counts the strand among missable starts but gives no deadline.

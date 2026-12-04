@@ -1,0 +1,67 @@
+---
+created: "2026-12-02T19:00"
+type: gta-mission
+id: m-collect-chemicals-for-kyle
+name: "Collect Chemicals for Kyle"
+chapter: ch02
+order: 210
+missable: false
+kind: side
+requires: [m-check-out-mckittrick-farm]
+protagonist: any
+point_of_no_return: false
+replayable: no
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: true
+sources:
+  - "https://finalboss.io/gta-6-kyle-questline"
+  - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-collect-chemicals-for-kyle-pay-or-steal/"
+  - "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+  - "https://www.powerpyx.com/?p=367985"
+  - "https://www.gtabase.com/gta-6/strangers/collect-chemicals-for-kyle"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Collect Chemicals for Kyle
+
+## Summary
+
+Kyle sends you to pick up a van of chemicals from a gang compound in Leonard County and bring it back to his barn.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+Pays $1,000. Kyle also offers a mutated strawberry that gives a temporary stat boost.
+
+## Research
+
+- Unlocks by Kyle's text about an in-game day after the farm job (FinalBoss, games.gg). Either protagonist (games.gg).
+- Contains d-kyle-chemicals-payment.
+- Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- Unlock: Check Out McKittrick Farm, then Kyle texts about a day later (GTABase). Checked 2026-12-03.
