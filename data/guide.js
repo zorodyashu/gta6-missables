@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-05T11:39:32",
+    "generated":  "2026-12-05T12:05:51",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -1926,15 +1926,15 @@ window.GUIDE_DATA = {
                                        "note":  "Ultimate Edition only. After Thrillbillies, once you pick up Wyman\u0027s Dominator Buggy at Paradise RV Park"
                                    },
                          "closes":  {
-                                        "chapter":  "ch02",
-                                        "note":  "Sources disagree. One guide says Wyman may stop offering it after Chapter 2; player reports put the cutoff around Chapter 4. Chapter 2 is the earliest claim, so finish it there to be safe"
+                                        "chapter":  "ch03",
+                                        "note":  "Pay Wyman for the first car (the Transgressor) by the end of Chapter 3. Player reports say that from about Chapter 4 he stops accepting that payment, which blocks the whole collection. No deadline is reported for the other four cars"
                                     },
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
                                          "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection",
                                          "https://www.powerpyx.com/?p=367985",
-                                         "https://gamerch.com/gta6/1034369"
+                                         "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/"
                                      ]
                      },
                      {
@@ -7789,7 +7789,8 @@ window.GUIDE_DATA = {
                                           "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
                                           "https://techwiser.com/gta-6-chapter-2-before-you-finish/",
                                           "https://game-checklists.com/gta6/guides/missables/",
-                                          "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+                                          "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
+                                          "https://gamerch.com/gta6/1034369"
                                       ]
                       },
                       {
@@ -8186,10 +8187,10 @@ window.GUIDE_DATA = {
                                         "note":  "Ultimate Edition only. After Thrillbillies, once you pick up Wyman\u0027s Dominator Buggy at Paradise RV Park"
                                     },
                           "closes":  {
-                                         "chapter":  "ch02",
-                                         "note":  "Sources disagree. One guide says Wyman may stop offering it after Chapter 2; player reports put the cutoff around Chapter 4. Chapter 2 is the earliest claim, so finish it there to be safe"
+                                         "chapter":  "ch03",
+                                         "note":  "Pay Wyman for the first car (the Transgressor) by the end of Chapter 3. Player reports say that from about Chapter 4 he stops accepting that payment, which blocks the whole collection. No deadline is reported for the other four cars"
                                      },
-                          "hint":  "Ultimate Edition: if Wyman texts about project cars, start scanning wrecks soon. Don\u0027t leave it until late.",
+                          "hint":  "Ultimate Edition: when Wyman texts about project cars, finish and pay for the first car before Chapter 4.",
                           "trigger_hint":  "Wyman texts some time after you pick up his Dominator Buggy",
                           "completion":  "unknown",
                           "location":  "Wrecks across Leonida. Restored cars appear at Wyman\u0027s scrapyard east of Capri",
@@ -8207,7 +8208,10 @@ window.GUIDE_DATA = {
                                           "https://www.gtabase.com/side-missions/gta-6/wyman-s-classic-car-collection",
                                           "https://www.gamerguides.com/grand-theft-auto-vi/guide/getting-started/introduction/all-ultimate-edition-rewards-in-gta-vi",
                                           "https://www.gtabase.com/gta-6/strangers-missions/",
-                                          "https://gamerch.com/gta6/1034369"
+                                          "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+                                          "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection",
+                                          "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
+                                          "https://pushsquare.com/guides/gta-6-wymans-classic-car-locations"
                                       ]
                       },
                       {

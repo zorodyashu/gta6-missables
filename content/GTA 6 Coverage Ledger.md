@@ -436,7 +436,7 @@ Articles that list what can be missed, checked entry by entry against the vault 
 | FinalBoss chapters 1–5 checklist (https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5) | yes | Sunset note at the Y Hotel | All matched. Same site as the FinalBoss pages already cited |
 | eGamers (https://egamers.io/gta-6-missables-guide-what-disappears-in-each-chapter-and-when-to-save/) | yes, two parts | This Is a Free Call From... | All matched |
 | PowerUp Gaming (https://powerupgaming.co.uk/?p=110696) | yes | Pete's KZ-59 | All matched. Second site for `ms-typhoon-squalo` (now verified) |
-| Gamerch, Japanese (https://gamerch.com/gta6/1034369) | yes | Meditation spot | Three one-source conflicts noted: Missing Persons, Impounded Vehicle, Wyman's job |
+| Gamerch, Japanese (https://gamerch.com/gta6/1034369) | yes | Meditation spot | Two one-source conflicts noted: Missing Persons, Impounded Vehicle. Its "Wyman's Mud Club request" is Thrillbillies, not the car collection (corrected 2026-12-05) |
 | GuruGamer points of no return (https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643) | yes | Protective Custody, Postpone | All matched |
 | MMOSO, Chapter 4 (https://www.mmoso.com/news/gta-6-chapter-4-missables-guide) | yes | Sunset note at the Y Hotel | All matched. Led to the Bad Driver! window fix |
 | Playday, Chapter 5 (https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/) | yes | Family Savings and the endings | Second site for `ms-bank-cash-before-finale` (now verified) |
@@ -458,7 +458,7 @@ Entries that weren't a plain match:
 | Victor Maravilla card lost at Checking Out (Beatcop, PowerUp, Gamerch) | in vault: `ms-victor-maravilla-card` (vault only). The same articles give a second copy, so it agrees |
 | Kelly County Missing Persons: finish in Chapter 2 (Gamerch) | in vault: `m-missing-persons`. One hedged source; Open Question |
 | Impounded vehicle before Checking Out (Gamerch) | in vault: `m-impounded-vehicle`. Noted; fail state still open |
-| Wyman's Ultimate Edition job may end after Chapter 2 (Gamerch) | in vault: `ms-wymans-classic-cars`. Noted; Open Question |
+| Wyman's Mud Club request before Checking Out (Gamerch) | in vault: `ms-thrillbillies` (it's Thrillbillies). First read as the car collection; corrected 2026-12-05 |
 | Little Friend W-10 at the Sunlite Motel (Playday) | in vault: `ms-little-friend-w-10` (vault only). Not called lost |
 | Arthur Morgan hat, Port Gellhorn yard sale "may go" after Chapter 2 (Gamerch, unconfirmed) | in vault: `ms-arthur-morgan-hat` (vault only). Unchanged |
 | Kingpin Bowling safe (Gamerch, egamers) | in vault: `ms-lets-go-bowling` (vault only). Both say the safe can be blown later |

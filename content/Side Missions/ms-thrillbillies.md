@@ -17,7 +17,7 @@ closes_mission: m-checking-out
 closes_when: start
 closes_chapter: ch02
 closes_note: "Sources disagree: some say Billy's jobs carry on into Chapter 3. Checking Out is the earlier claim, used to be safe"
-closes_by: "FinalBoss, Rosenberry Rooms, XboxPlay"
+closes_by: "FinalBoss, Rosenberry Rooms, XboxPlay, Gamerch"
 closes_alt: "later: Billy's jobs carry on into Chapter 3 (KeenGamer, Of Zen and Computing, game-checklists player reports)"
 hint: "Someone working outside your room has a racing invite for you."
 trigger: invitation
@@ -46,6 +46,7 @@ sources:
   - "https://techwiser.com/gta-6-chapter-2-before-you-finish/"
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+  - "https://gamerch.com/gta6/1034369"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
 ---
 
@@ -76,3 +77,4 @@ Finish it and its follow-up before you leave Port Gellhorn to be safe.
 - 2026-12-04 second-source pass: XboxPlay's missables guide (https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710) lists finishing Billy's Port Gellhorn jobs before Checking Out as an extra. Gameriv's and FandomWire's lists don't mention Billy. Adds to the cautious side, but the conflict with the 'strand continues' sources stands.
 - 2026-12-04 (events sweep, Wyman's revving scene): PowerPyx's Wyman page (https://www.powerpyx.com/?p=376183) separates the two. The Mud Club invite comes in the story mission Coffee Break, which marks Billy's questline on the map. The revving scene outside your motel room is a separate, optional moment where you help with his car. If that's right, missing the revving scene doesn't lose Thrillbillies, and the scene gives nothing else known. So no `ev-` for it, and this record stays a checklist item tied to Coffee Break. KS's claim that the invite comes from the revving scene conflicts with this.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.
+- 2026-12-05: Gamerch's warning to finish Wyman's Mud Club request before Checking Out refers to this job (Wyman's dirt-track race at the Thrillbilly Mud Club). That makes Gamerch a fourth site for the Checking Out close. In the Ultimate Edition, Thrillbillies also leads into Wyman's Dominator Buggy pickup and his classic car collection, so missing it may cost that too.
