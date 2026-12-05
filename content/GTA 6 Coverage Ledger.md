@@ -173,7 +173,7 @@ Source: GameSpot, "All Missable Missions In GTA 6 And How To Start Them" (25 Nov
 
 ### Activities (GTABase Activities guide)
 
-Base jumping, basketball, boxing, fishing, gym, hunting, kayaking, mini golf, off-road races, pool, scuba diving, sea races, shooting range, street races, and wrestling: **out: repeatable activity**. Check any activity trophies under C9.
+Base jumping, basketball, boxing, fishing, gym, hunting, kayaking, mini golf, off-road races, pool, scuba diving, sea races, shooting range, street races, and wrestling: **out: repeatable activity**. Check any activity trophies under C9. A single entry (one race, one pool opponent) gets an `ms-` only if a source says it can close or it has a unique reward (per the owner, 2026-12-04); the rest are counted in C13.
 
 ---
 

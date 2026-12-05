@@ -431,8 +431,8 @@ content/                                # In the repo; opens as an Obsidian vaul
 | …that can close for good | The `m-` (checkbox, decisions, `requires`), plus an `ms-` that carries the warning. Set `missable: true` and the window on the `m-` as well, for the record. | `ms-`: `side-mission` | Side Missions |
 | A side job that isn't a named mission: a timed call, an invite, an errand | `ms-` only | `side-mission`, or `character` for a follow-up with a character | Side Missions, or Misc for `character` |
 | A decision | `d-` | — | Next to its mission. Free-roam decisions go in Events & Encounters |
-| Any event: a random event, a world encounter, a secret encounter, a lead-in meeting | An `ev-`, always, missable or not (vault only) | `random-event` / `encounter` / `lead-in` | Events & Encounters |
-| …that gives a separate item | The `ev-`, plus an `ms-` for each item, linked with `rewards` / `from_event` | The item's own kind | The item goes in its own subject folder |
+| Any event: a random event, a world encounter, a secret encounter, a lead-in meeting | An `ev-` (vault only), but only when the event gives something that can be lost (per the owner, 2026-12-04). Otherwise no `ev-`; a unique item it gives still gets its own `ms-` with `missable: false` | `random-event` / `encounter` / `lead-in` | Events & Encounters |
+| …that gives a separate item that can be lost | The `ev-`, plus an `ms-` for each item, linked with `rewards` / `from_event` | The item's own kind | The item goes in its own subject folder |
 | …that can be missed, with no separate item (its reward is a stat or bonus, or nothing) | The `ev-`, plus one `ms-` that carries the warning, with `from_event` | `random-event`, or `upgrade` for a stat boost | Events & Encounters |
 | A weapon, vehicle, or piece of clothing, jewelry or tattoo | `ms-` | `weapon` / `vehicle` / `clothing` (`purchase` if it's lost by not buying it in time) | Weapons / Vehicles / Clothing |
 | A collectible tied to a window | `ms-` | `collectible` | Collectibles |
@@ -493,6 +493,8 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 ## Changelog
 
 This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]]. The newest date here is the model date (see **Reviewing Records**).
+
+- 2026-12-04 — Event rule narrowed, per the owner: an event gets an `ev-` only when it gives something that can be lost. A single activity entry (one race, one pool opponent) gets an `ms-` only if a source says it can close or it has a unique reward. No fields change; the `ev-` notes made earlier stay.
 
 - 2026-12-04 — Every record gains an optional, vault-only `reviewed` date, per the owner, so records left behind by a model change can be found and re-checked. `-CheckOnly` reports how many are due. Not exported; `schema_version` stays 1.
 

@@ -23,7 +23,7 @@ The 2026-12-04 session cleared items 1–10 (hub History). What's left are its f
 1. **Second sources for this session's single-source changes.** The 7 `requires` that now rest on PowerPyx alone (hub Open Questions); most of the 52 new side-mission `m-` notes (GTABase only); the stunt-reward vehicles (Black Dragon Maverick and Mallard, Berserker Sanchez); Midlife Crisis VF5 and the Candy Suxxx Bat.
 2. **Second sources for the rest of the old single-source records:** 20 of 85 missables and 24 of 79 decisions are unverified. About 40 already have a `## Research` line from the 2026-12-04 pass.
 3. **Remaining pending ledger rows:** C2 Steal the Coquette D10 and Yasmani's Bank Jobs; C5 the Blazin' Phoenix (delivered to Brian, or tied to Cal's fishing rewards?). Log the three garage cars from C3 (Christine, the Eclipse, the Toretto car) under C5.
-4. **Events still to log** (if the owner agrees on scope, hub Open Questions): Ghost Ship (Cursed Knife), the Arthur Morgan yard sale, the Iguana Bet, and the two extra Wyman scenes at the Starlet Motel. Check whether GTABase's "Satanic Lunatic" is Defeat Satan.
+4. **Events still to check** (an `ev-` only if something in them can be lost, per the owner 2026-12-04): Ghost Ship (Cursed Knife) and the Iguana Bet. Check whether GTABase's "Satanic Lunatic" is Defeat Satan. The Arthur Morgan yard sale (its hat is `missable: false`) and the extra Wyman scenes need no `ev-` unless a source shows something lost.
 5. **Single questions:**
    - Does the drug-plane event come back? If not, Midlife Crisis VF5 is a real missable.
    - Can the robot-doll warehouse card be left behind for good?
@@ -38,7 +38,7 @@ The 2026-12-04 session cleared items 1–10 (hub History). What's left are its f
 
 - **Review the remaining records** against the current Data Spec and set `reviewed` (Data Spec, **Reviewing Records**): missables (96), decisions (79) and the one encounter. Missions and chapters were done 2026-12-04. `export-vault.ps1 -CheckOnly` prints what's left. For missables, also fill the blank `trigger_hint` on the warning `ms-` of side missions, from the matching `m-`.
 
-- **Add `ev-` notes for events already in the vault,** from what their notes already say, linked with `rewards` / `from_event`: UFO Abduction, Defeat Satan, the late-night roadside encounter, the valet stand (Dragon Gate Furia), and Wyman revving his car at the motel (Thrillbillies). Only the wounded hunters have one so far.
+- **Add `ev-` notes for events already in the vault whose item can be lost,** from what their notes already say, linked with `rewards` / `from_event`: Defeat Satan, the late-night roadside encounter, the valet stand (Dragon Gate Furia), and Wyman revving his car at the motel (Thrillbillies). UFO Abduction gets none, because its rewards can't be lost. The wounded hunters and No Paws Clause already have one.
 - **Show the `garage` field in the app** (added 2026-12-04, exported but not displayed). For `needs-slot`, show something like "Free a garage spot before you start" on the item and on the mission that gives it; for `included`, "Comes with its own garage". Bump the JS `?v=` tag.
 - Check on the live site that the side missions added 2026-12-04 (13, then 52 more) show in the right places in the mission flow, especially the 7 missions whose `requires` changed (hub Open Questions).
 - **Fixes the 2026-12-04 research found, from sources already on the notes:**
