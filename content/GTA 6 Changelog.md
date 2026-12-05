@@ -125,5 +125,5 @@ Every change to the guide data gets one row here: something added, removed or ad
 | 2026-12-05 | ch04, ch05 | m-pay-abes-fee-ch4, m-pay-abes-fee-ch5 | removed | Retired: folded into Lawyer Up and Unfinished Business (per the owner) | GTABase | ✅ 2026-12-05 16ef835 |
 | 2026-12-05 | ch04 | ms-attend-eddie-acostas-party | adjusted | Warning now says to go as soon as you're invited (per the owner) | — | ✅ 2026-12-05 16ef835 |
 | 2026-12-05 | ch01 | m-hey-arnold, m-feng-shui | adjusted | `requires`: Hey Arnold! needs Unwanted Attention (was Gone Fishing); Feng Shui also needs Gear Up and Just a Scratch | gta.wiki, GamesFuze | ✅ 2026-12-05 16ef835 |
-| 2026-12-05 | ch02, ch03 | ms-wymans-classic-cars, m-wymans-classic-car-collection | adjusted | Close back to the end of Chapter 3, and the warning now names the first car's payment. Corrects today's earlier move to Chapter 2, which misread Gamerch | PowerPyx, GTABase | pending |
-| 2026-12-05 | ch02 | ms-thrillbillies | adjusted | Gamerch added as a fourth site for the Checking Out close | Gamerch | pending |
+| 2026-12-05 | ch02, ch03 | ms-wymans-classic-cars, m-wymans-classic-car-collection | adjusted | Close back to the end of Chapter 3, and the warning now names the first car's payment. Corrects today's earlier move to Chapter 2, which misread Gamerch | PowerPyx, GTABase | ✅ 2026-12-05 a10ea40 |
+| 2026-12-05 | ch02 | ms-thrillbillies | adjusted | Gamerch added as a fourth site for the Checking Out close | Gamerch | ✅ 2026-12-05 a10ea40 |
