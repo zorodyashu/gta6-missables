@@ -358,12 +358,14 @@ These are not part of the data model. They're listed here to show the model supp
 
 - **Position = checked missions.** There's no "current chapter". Lists aren't split by chapter. An item shows while its window is open, whichever chapters it spans.
 - **To Do:**
-  - "Up next" at the top: every tracked mission you can play now, with a checkbox, and its decisions behind a tap so they can be recorded there
-  - a pinned "Keep an eye out" panel for lookouts
-  - one card for each upcoming mission that has items, with what to do before starting it, during it, before finishing it, and what a choice in it can lock
-  - **Do first:** when an item is open and something that takes it away can be played now, the item gets a ⚠ DO FIRST flag and a line naming that mission. That covers the mission it closes at, the last mission of the chapter it closes with, or a choice in a mission that locks it (choices get a line but no flag). The mission's Up next row, and its row in Missions, show "⚠ N to do first" and "⚠ choice can lock N". All of this is worked out from `closes`, chapter ends and choice `locks`; nothing extra is entered
-  - **Missable side missions** (an `ms-` with `for_mission`): the mission's Up next row and Missions row get "⚠ Missable · gone when…", and Up next lists them right after the story missions, soonest to close first. Once the window closes, the mission leaves Up next and shows "Missed". Checking off the mission or its `ms-` checks off both
-  - "Open, closes later" for everything else
+  - Sorted by urgency (2026-12-04, per the owner). Missions and items share the lists, and a missable side mission appears once, as its `ms-` card:
+  - **▶ Story:** the story missions you can play now, with checkboxes, and their decisions behind a tap
+  - **⚠️ Closing soon:** one card for each mission you could play now that would close or lock something, with what to do before starting it, during it, before finishing it, and what a choice in it can lock. Missable side missions land here when their deadline is next
+  - **👀 Keep an eye out:** lookouts that aren't missions (calls, texts, random events) and free-roam decisions
+  - **📋 Do eventually:** every other open item, missable side missions included, soonest deadline first
+  - **Anytime** (collapsed): side missions that never close, with checkboxes
+  - **Do first:** when an item is open and something that takes it away can be played now, the item gets a ⚠ DO FIRST flag and a line naming that mission. That covers the mission it closes at, the last mission of the chapter it closes with, or a choice in a mission that locks it (choices get a line but no flag). The mission's Story row, and its row in Missions, show "⚠ N to do first" and "⚠ choice can lock N". All of this is worked out from `closes`, chapter ends and choice `locks`; nothing extra is entered
+  - **Missable side missions** (an `ms-` with `for_mission`): the card goes by the mission's name, and its checkbox is the mission's. The mission's row in Missions gets "⚠ Missable · gone when…", and "Missed" once the window closes
   - "Checked off", collapsed, for items already done
 - **Missions:** grouped by chapter, with each chapter collapsed. Missions stay hidden until their prerequisites are checked. Tracked missions get checkboxes, and there's a "Mark all done" button for each chapter.
 - **Decisions:** every decision the player can see, where they record what they picked. Recorded choices then lock or unlock missables.
