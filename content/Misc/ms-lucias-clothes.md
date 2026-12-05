@@ -4,6 +4,7 @@ type: gta-missable
 id: ms-lucias-clothes
 name: "Pick up clothes for Lucia"
 missable: true
+for_mission: m-get-lucias-clothes
 kind: character
 tracking: checklist
 severity: permanent
@@ -52,3 +53,4 @@ Drive to Andy's bar, pick up the bag, and store it in your car's trunk before th
 
 - KS Gaming Media, KeenGamer, and FinalBoss all place this after Feng Shui. VGC recommends taking Jason's own vehicle so the bag goes in the trunk.
 - FinalBoss lists "Lucia's pre-release clothes" as skippable for 100%, hence `completion: none`.
+- 2026-12-05: linked to its new mission note `m-get-lucias-clothes` with `for_mission`.

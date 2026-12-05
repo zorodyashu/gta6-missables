@@ -4,6 +4,7 @@ type: gta-missable
 id: ms-flowers-for-lucia
 name: "Flowers"
 missable: true
+for_mission: m-buy-flowers
 kind: character
 tracking: checklist
 severity: permanent
@@ -51,3 +52,4 @@ Stop at the flower shop marked on the map and buy flowers before the prison run.
 ## Research
 
 - Listed with the homecoming errands by KS Gaming Media, KeenGamer, VGC, and Beebom (choices). VGC places the shop near the earlier weed dealer.
+- 2026-12-05: linked to its new mission note `m-buy-flowers` with `for_mission`.

@@ -18,6 +18,8 @@ closes_mission:
 closes_when:
 closes_chapter:
 closes_note:
+closes_by:
+closes_alt:
 hint:
 trigger:
 trigger_hint:

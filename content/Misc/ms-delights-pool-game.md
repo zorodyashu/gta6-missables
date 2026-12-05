@@ -17,6 +17,8 @@ closes_mission: m-checking-out
 closes_when: start
 closes_chapter: ch02
 closes_note: "Three guides say it closes when you leave Port Gellhorn. One says the club reopens in Chapter 3"
+closes_by: "Beebom, Of Zen and Computing, Rosenberry Rooms"
+closes_alt: "never: the club reopens in Chapter 3 (KeenGamer, eGamers, Beatcop)"
 hint: "Someone at the club is looking for a game."
 trigger:
 trigger_hint:
@@ -65,3 +67,4 @@ Also called: the Delights pool side mission, the strip club pool game.
 - Found in the 2026-12-02 chapter-coverage audit. See [[GTA 6 Coverage Ledger]].
 - 2026-12-03 game-checklists sweep: game-checklists.com says to beat the Delights pool player before Checking Out because the club closes for a while, and that the opponent is gone until the club reopens. That sides with KeenGamer: lost for a stretch, not for good.
 - 2026-12-05: eGamers and Beatcop both say the pool opponent comes back when the club reopens. That supports re-rating it as not missable (Backlog, owner's call).
+- 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.

@@ -16,8 +16,10 @@ opens_chapter: ch02
 opens_note: "Ultimate Edition only. After Thrillbillies, once you pick up Wyman's Dominator Buggy at Paradise RV Park"
 closes_mission:
 closes_when:
-closes_chapter: ch03
-closes_note: "Reported, not confirmed: from about Chapter 4, Wyman stops taking the first payment, which blocks the collection. Finishing it in Chapters 2–3 is safe."
+closes_chapter: ch02
+closes_note: "Sources disagree. One guide says Wyman may stop offering it after Chapter 2; player reports put the cutoff around Chapter 4. Chapter 2 is the earliest claim, so finish it there to be safe"
+closes_by: "Gamerch (one source, hedged)"
+closes_alt: "later: around Chapter 4, when Wyman reportedly stops taking the first payment (GTABase, from player reports). Recorded as the end of Chapter 3 until 2026-12-05"
 hint: "Ultimate Edition: if Wyman texts about project cars, start scanning wrecks soon. Don't leave it until late."
 trigger:
 trigger_hint: "Wyman texts some time after you pick up his Dominator Buggy"
@@ -74,3 +76,4 @@ About a day after a car's last scan, Wyman asks for $1,500 through BuckMe, and t
 - This might be what the owner meant by "Statmatic posts for the Ultimation car". The scan spots are the closest match, but that isn't confirmed (see the ledger's Waiting on the owner list).
 - There's no `edition` field yet, so the edition is in the name. See [[GTA 6 Coverage Ledger]] (C10).
 - 2026-12-05: Gamerch lists a Wyman Ultimate Edition job (it calls it Wyman's Mud Club request, likely this one) and says it may stop being offered after Chapter 2. That's earlier than the Chapter 4 reports. One hedged source; deadline unchanged (Open Questions).
+- 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check. The close moved from the end of Chapter 3 to the end of Chapter 2.

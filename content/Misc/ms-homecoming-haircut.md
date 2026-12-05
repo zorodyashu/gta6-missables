@@ -4,6 +4,7 @@ type: gta-missable
 id: ms-homecoming-haircut
 name: "Fresh haircut"
 missable: true
+for_mission: m-get-the-chop
 kind: character
 tracking: checklist
 severity: permanent
@@ -53,3 +54,4 @@ The haircut itself isn't lost (barbers stay open). What's missable is the relati
 ## Research
 
 - Listed with the homecoming errands by KS Gaming Media, KeenGamer, VGC, and Beebom (choices).
+- 2026-12-05: linked to its new mission note `m-get-the-chop` with `for_mission`.

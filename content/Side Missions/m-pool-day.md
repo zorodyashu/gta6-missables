@@ -31,6 +31,7 @@ sources:
   - "https://finalboss.io/gta-6-chapter-4-walkthrough"
   - "https://www.gtabase.com/missions/gta-6/"
   - "https://www.gtabase.com/gta-6/missions/pool-day"
+  - "https://gta.wiki/wiki/Pool_Day"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -69,4 +70,5 @@ Recorded as `kind: other` and kept off the main story chain, so no story mission
 - PowerPyx, Tech Nerdiness, Beebom, and FinalBoss list it in the main chain. GTABase calls it optional. It's kept off the main story chain (Company Cars doesn't require it) until that's settled. Protagonist per FinalBoss. GTABase also lists an optional Attend Eddie Acosta's Party here.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Fail state (2026-12-04): conflict. GTABase now calls it a missable, time-sensitive optional mission that can only be played at this point, but it also starts right after Another Life and Company Cars and Lawyer Up need it (Unlock line), so in practice it can't be skipped. One GTABase commenter says after a save and quit the pool option never came; unconfirmed. No warning added; listed in the report.
+- 2026-12-05: gta.wiki lists it as a story mission that unlocks Company Cars and Lawyer Up. No source says it can be declined. One unmoderated comment on GTABase says the pool never came up after a save and reload.
 - Unlock: Another Life: starts right after (GTABase). GTABase calls it optional, yet Company Cars and Lawyer Up both need it (GTABase, VGC). Checked 2026-12-03.

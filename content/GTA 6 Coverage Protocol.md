@@ -131,7 +131,7 @@ A cheaper, repeatable check on the tracker itself. It asks: does every missables
 powershell -ExecutionPolicy Bypass -File tools\audit-missables.ps1
 ```
 
-It prints four lists. Each is a work queue, and none needs the notes opened to build:
+It prints five lists. Each is a work queue, and none needs the notes opened to build:
 
 | Section | Means | What to do |
 | --- | --- | --- |
@@ -139,6 +139,7 @@ It prints four lists. Each is a work queue, and none needs the notes opened to b
 | 2. Verified on one site | `verified: true` without two different sites | Find a second source, or set `verified: false` |
 | 3. Tracked but unverified | The research queue, fewest sites first | Look for a second site in the next article sweep |
 | 4. Linked missions with a weak Unlock | Missions that open, close or carry a missable, whose Unlock line names fewer than two sites | Use the §6 brief, about 10 missions per agent |
+| 5. Disputed deadlines | Missables whose sources disagree on when they close: the placeholder close, its sources, and the other claim (`closes_alt`) | When a source on either side updates, re-read it. If the later claim wins, move the close and clear `closes_alt` |
 
 **2. Find new articles.** Search for "GTA 6 missables", "points of no return" and "chapter N missables". Check each URL against the C15 list in [[GTA 6 Coverage Ledger]] (`grep -rlF "<domain/path>" content`). Only unread articles go on.
 
@@ -149,7 +150,7 @@ It prints four lists. Each is a work queue, and none needs the notes opened to b
 **4. Triage.** For each `NEW` or `CONFLICT`, grep the vault by name, reward and place (§5): most turn out to be handled already in a note's `## Research` or a ledger row. What's left:
 - A real gap goes through §1 and becomes a note.
 - A second site that agrees with an unverified record: add the source and a Research line, and set `verified: true`.
-- A conflict from one hedged source: add a Research line and an Open Question. Data stays unchanged.
+- A conflict over a deadline: use the earliest claimed close as a placeholder, say in `closes_note` that it may stay open longer, and fill `closes_by` and `closes_alt` (per the owner, 2026-12-05). A missable-or-not dispute stays shown, with the "may not be lost" claim in `closes_alt`.
 - An entry that agrees adds nothing; it gets no edit.
 
 **5. Record it.** Add the articles to the C15 list with what each produced, a changelog row for each field change, and rerun steps 1 and 7 of §3 (`export-vault.ps1 -CheckOnly`).

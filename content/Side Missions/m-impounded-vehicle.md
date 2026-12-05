@@ -6,22 +6,22 @@ name: "Impounded Vehicle"
 chapter: ch02
 order: 159
 kind: side
-requires: [m-breakfast-run]
+requires: [m-coffee-break]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
 trigger: story
 trigger_hint: "A car icon near the Port Gellhorn police station after Breakfast Run"
 starts_from:
-missable: false
+missable: true
 opens_mission:
 opens_when:
 opens_chapter:
 opens_note:
-closes_mission:
-closes_when:
-closes_chapter:
-closes_note:
+closes_mission: m-checking-out
+closes_when: start
+closes_chapter: ch02
+closes_note: "Sources disagree. One guide lists it among the things to finish before Checking Out; others give no deadline. Treated as closing at Checking Out to be safe; it may stay open"
 spoiler: minimal
 verified: false
 reviewed: 2026-12-04
@@ -32,6 +32,9 @@ sources:
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"
   - "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
   - "https://gamerch.com/gta6/1034369"
+  - "https://powerpyx.com/gta-6-impounded-vehicle-walkthrough"
+  - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-impounded-vehicle-mission/"
+  - "https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -71,4 +74,6 @@ WHERE type = "gta-decision" AND mission = this.id
 - Order (2026-12-04, Backlog item 8): PowerPyx's list puts it after Hit Avery Pawn and Hit Kingpin Bowling, before Prepare for Vice City. Moved from 158 to 159 to make room for Hit Kingpin Bowling (158).
 - Fail state (2026-12-04): sources silent. Its GTABase page names no fail state or closing point and doesn't say whether it stays open after the story. No source says what failing it does. GTABase commenters report the car sometimes isn't at the impound; no permanent loss reported.
 - 2026-12-05: Gamerch lists recovering the impounded car among the things to finish before Checking Out. One source; the fail state is still open (Backlog).
-- Unlock: Breakfast Run: the car is impounded and a marker appears by the Port Gellhorn police station (GTABase). GamingProMax says Coffee Break, which comes right after; the earlier anchor is kept so it isn't hidden. Checked 2026-12-04. `requires` was [m-coffee-break].
+- 2026-12-05: now `missable: true`, closing at Checking Out as a placeholder (Gamerch's earlier claim). The warning is `ms-impounded-vehicle`.
+- 2026-12-05: the car is impounded after Breakfast Run (GTABase, games.gg), but the job appears after Coffee Break (games.gg, PowerPyx), so `requires` moved to Coffee Break. KeenGamer's Prepare for Vice City walkthrough says it must be done before Checking Out; if so it can't actually be missed, and the placeholder close is harmless.
+- Unlock: Coffee Break: the job is marked after it (games.gg, PowerPyx). The car itself is impounded after Breakfast Run (GTABase, games.gg). Changed from Breakfast Run 2026-12-05. Checked 2026-12-05.

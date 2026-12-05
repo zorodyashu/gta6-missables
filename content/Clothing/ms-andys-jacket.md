@@ -16,7 +16,9 @@ opens_note:
 closes_mission: m-home-sweet-home
 closes_when: complete
 closes_chapter: ch01
-closes_note:
+closes_note: "Disputed: players report you can still call Andy back right after the escape"
+closes_by: "KS Gaming Media, Beebom, games.gg"
+closes_alt: "may not be lost: call Andy back right after the escape (game-checklists player reports)"
 hint: "When you need a ride out, call a friend instead of stealing one, and stay out of sight."
 trigger:
 trigger_hint:
@@ -58,3 +60,4 @@ Tied to the escape-route decision in the same mission. Only the call-Andy route 
 - KS Gaming Media, Beebom, and games.gg agree: call Andy and reach her car undetected. games.gg adds that a stolen car doesn't count.
 - VGC says Andy hands over the jacket at the hospital and lists no stealth condition. The stealth requirement is kept because three sources state it.
 - 2026-12-03 game-checklists sweep: **Conflict.** game-checklists.com (update of 23 November) says two players report the jacket isn't lost if you skip Andy's offer: call Andy back right after escaping the house in Home Sweet Home, and a waypoint leads to her car. That contradicts the stealth condition here. The window is still inside Home Sweet Home either way, so nothing else changes. Flagged in [[GTA 6 Coverage Ledger]].
+- 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.

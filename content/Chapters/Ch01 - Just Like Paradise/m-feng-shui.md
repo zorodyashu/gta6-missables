@@ -6,7 +6,7 @@ name: "Feng Shui"
 chapter: ch01
 order: 100
 kind: story
-requires: [m-island-dreams]
+requires: [m-island-dreams, m-gear-up, m-just-a-scratch]
 protagonist: jason
 point_of_no_return: false
 replayable: no
@@ -32,6 +32,9 @@ sources:
   - "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/"
   - "https://www.dexerto.com/wikis/gta-6/mission-list/"
   - "https://www.gtabase.com/gta-6/missions/feng-shui"
+  - "https://gamesfuze.com/gta-6-wiki/missions/feng-shui/"
+  - "https://gamesfuze.com/gta-6-wiki/missions/gear-up/"
+  - "https://gta.wiki/wiki/Feng_Shui"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -66,4 +69,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Island Dreams, then a message (from Cal, per games.gg) and a marker at Jason's house (KeenGamer, https://www.keengamer.com/articles/guides/gta-6-feng-shui-walkthrough/; games.gg, https://games.gg/grand-theft-auto-vi/guides/gta-6-feng-shui-mission/; gta.wiki, https://gta.wiki/wiki/Feng_Shui; GamesFuze, https://gamesfuze.com/gta-6-wiki/missions/feng-shui/). GTABase alone says Cal texts after Hey Arnold! and that Island Dreams isn't needed: four sites against one. GamesFuze alone adds owning a long gun and a repaired Ganado. Checked 2026-12-05. `requires` was [m-hey-arnold] (GTABase), and before that [m-island-dreams] from list order.
+- 2026-12-05: GamesFuze's Feng Shui page says it also needs a long gun and a repaired Ganado, and its Gear Up page says Feng Shui waits for a long gun. So Gear Up and Just a Scratch were added to `requires`. gta.wiki gives Island Dreams only, which doesn't rule the other two out. One site for the extra conditions.
+- Unlock: Island Dreams, then a message (from Cal, per games.gg) and a marker at Jason's house (KeenGamer, https://www.keengamer.com/articles/guides/gta-6-feng-shui-walkthrough/; games.gg, https://games.gg/grand-theft-auto-vi/guides/gta-6-feng-shui-mission/; gta.wiki, https://gta.wiki/wiki/Feng_Shui; GamesFuze, https://gamesfuze.com/gta-6-wiki/missions/feng-shui/). GTABase alone says Cal texts after Hey Arnold! and that Island Dreams isn't needed: four sites against one. GamesFuze alone adds owning a long gun and a repaired Ganado. GamesFuze adds a long gun (Gear Up) and a repaired Ganado (Just a Scratch), both in `requires` since 2026-12-05. Checked 2026-12-05. `requires` was [m-hey-arnold] (GTABase), and before that [m-island-dreams] from list order.

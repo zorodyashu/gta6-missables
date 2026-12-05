@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "generated":  "2026-12-05T10:39:22",
+    "generated":  "2026-12-05T11:39:32",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -372,7 +372,7 @@
                          "order":  80,
                          "kind":  "story",
                          "requires":  [
-                                          "m-gone-fishing"
+                                          "m-unwanted-attention"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -388,7 +388,11 @@
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/hey-arnold",
                                          "https://www.videogameschronicle.com/guide/gta-6-hey-arnold-walkthrough/",
-                                         "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
+                                         "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/",
+                                         "https://gamesfuze.com/gta-6-wiki/missions/hey-arnold/",
+                                         "https://gta.wiki/wiki/Hey_Arnold!",
+                                         "https://gamesfuze.com/gta-6-wiki/missions/pipework/",
+                                         "https://gta.wiki/wiki/Unwanted_Attention"
                                      ]
                      },
                      {
@@ -444,7 +448,9 @@
                          "order":  100,
                          "kind":  "story",
                          "requires":  [
-                                          "m-island-dreams"
+                                          "m-island-dreams",
+                                          "m-gear-up",
+                                          "m-just-a-scratch"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -458,7 +464,142 @@
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
-                                         "https://www.gtabase.com/gta-6/missions/feng-shui"
+                                         "https://www.gtabase.com/gta-6/missions/feng-shui",
+                                         "https://gamesfuze.com/gta-6-wiki/missions/feng-shui/",
+                                         "https://gamesfuze.com/gta-6-wiki/missions/gear-up/",
+                                         "https://gta.wiki/wiki/Feng_Shui"
+                                     ]
+                     },
+                     {
+                         "id":  "m-pick-up-groceries",
+                         "name":  "Pick Up Groceries",
+                         "chapter":  "ch01",
+                         "order":  101,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-feng-shui"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Jason stocks up the kitchen for Lucia\u0027s return: three items from a Key Lento store, carried home from the trunk.",
+                         "notes":  "- One of the five Coming Home errands. The item record for this errand is `ms-homecoming-groceries` (it carries the warning on the site).\r\n- Raises Lucia\u0027s relationship (PowerPyx). Doing all the errands starts her at three of four hearts (GTABase, PowerPyx Coming Home pages).",
+                         "opens":  {
+                                       "mission":  "m-feng-shui",
+                                       "when":  "complete",
+                                       "chapter":  "ch01"
+                                   },
+                         "closes":  {
+                                        "mission":  "m-coming-home",
+                                        "when":  "start",
+                                        "chapter":  "ch01",
+                                        "note":  "Do it before you pick Lucia up. GTABase and PowerPyx give no close of their own; the item record\u0027s sources put it at Coming Home"
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/pick-up-groceries",
+                                         "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/coming-home"
+                                     ]
+                     },
+                     {
+                         "id":  "m-buy-flowers",
+                         "name":  "Buy Flowers",
+                         "chapter":  "ch01",
+                         "order":  102,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-feng-shui"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Jason buys flowers for Lucia at a stand in south Key Lento, to be delivered to the house.",
+                         "notes":  "- One of the five Coming Home errands. The item record for this errand is `ms-flowers-for-lucia` (it carries the warning on the site).\r\n- Raises Lucia\u0027s relationship (PowerPyx). Doing all the errands starts her at three of four hearts (GTABase, PowerPyx Coming Home pages).",
+                         "opens":  {
+                                       "mission":  "m-feng-shui",
+                                       "when":  "complete",
+                                       "chapter":  "ch01"
+                                   },
+                         "closes":  {
+                                        "mission":  "m-coming-home",
+                                        "when":  "start",
+                                        "chapter":  "ch01",
+                                        "note":  "Do it before you pick Lucia up. GTABase and PowerPyx give no close of their own; the item record\u0027s sources put it at Coming Home"
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/buy-flowers",
+                                         "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/coming-home"
+                                     ]
+                     },
+                     {
+                         "id":  "m-buy-lucia-a-necklace",
+                         "name":  "Buy Lucia a Necklace",
+                         "chapter":  "ch01",
+                         "order":  103,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-feng-shui"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Jason buys Lucia an engraved gold chain at The Siren\u0027s Chest in south Key Lento.",
+                         "notes":  "- One of the five Coming Home errands. The item record for this errand is `ms-lucias-necklace` (it carries the warning on the site).\r\n- Raises Lucia\u0027s relationship (PowerPyx). Doing all the errands starts her at three of four hearts (GTABase, PowerPyx Coming Home pages).",
+                         "opens":  {
+                                       "mission":  "m-feng-shui",
+                                       "when":  "complete",
+                                       "chapter":  "ch01"
+                                   },
+                         "closes":  {
+                                        "mission":  "m-coming-home",
+                                        "when":  "start",
+                                        "chapter":  "ch01",
+                                        "note":  "Do it before you pick Lucia up. GTABase and PowerPyx give no close of their own; the item record\u0027s sources put it at Coming Home"
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/buy-lucia-a-necklace",
+                                         "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/coming-home"
+                                     ]
+                     },
+                     {
+                         "id":  "m-get-the-chop",
+                         "name":  "Get The Chop",
+                         "chapter":  "ch01",
+                         "order":  104,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-feng-shui"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Jason gets a haircut at the Barnacle Beauties salon before Lucia comes home.",
+                         "notes":  "- One of the five Coming Home errands. The item record for this errand is `ms-homecoming-haircut` (it carries the warning on the site).\r\n- Raises Lucia\u0027s relationship (PowerPyx). Doing all the errands starts her at three of four hearts (GTABase, PowerPyx Coming Home pages).",
+                         "opens":  {
+                                       "mission":  "m-feng-shui",
+                                       "when":  "complete",
+                                       "chapter":  "ch01"
+                                   },
+                         "closes":  {
+                                        "mission":  "m-coming-home",
+                                        "when":  "start",
+                                        "chapter":  "ch01",
+                                        "note":  "Do it before you pick Lucia up. GTABase and PowerPyx give no close of their own; the item record\u0027s sources put it at Coming Home"
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/get-the-chop",
+                                         "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/coming-home"
                                      ]
                      },
                      {
@@ -480,6 +621,39 @@
                          "sources":  [
                                          "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
                                          "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-get-lucias-clothes",
+                         "name":  "Get Lucia\u0027s Clothes",
+                         "chapter":  "ch01",
+                         "order":  106,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-feng-shui"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Andy calls Jason to collect a bag of Lucia\u0027s clothes from her at a bar in north Key Lento.",
+                         "notes":  "- One of the five Coming Home errands. The item record for this errand is `ms-lucias-clothes` (it carries the warning on the site).\r\n- Raises Lucia\u0027s relationship (PowerPyx). Doing all the errands starts her at three of four hearts (GTABase, PowerPyx Coming Home pages).",
+                         "opens":  {
+                                       "mission":  "m-feng-shui",
+                                       "when":  "complete",
+                                       "chapter":  "ch01"
+                                   },
+                         "closes":  {
+                                        "mission":  "m-coming-home",
+                                        "when":  "start",
+                                        "chapter":  "ch01",
+                                        "note":  "Do it before you pick Lucia up. GTABase and PowerPyx give no close of their own; the item record\u0027s sources put it at Coming Home"
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/get-lucias-clothes",
+                                         "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/coming-home"
                                      ]
                      },
                      {
@@ -646,10 +820,10 @@
                                        "chapter":  "ch01"
                                    },
                          "closes":  {
-                                        "mission":  "m-tourist-trap",
-                                        "when":  "start",
+                                        "mission":  "m-swamped",
+                                        "when":  "complete",
                                         "chapter":  "ch01",
-                                        "note":  "Players report the drops can\u0027t be collected after Chapter 1. Sell before Clear Skies if you want Donnie\u0027s price"
+                                        "note":  "Sources disagree. One guide says the payout is gone once Swamped is done; others say the drops last until Tourist Trap. Sell before Clear Skies for Donnie\u0027s better price"
                                     },
                          "spoiler":  "minimal",
                          "verified":  true,
@@ -1635,13 +1809,19 @@
                          "order":  159,
                          "kind":  "side",
                          "requires":  [
-                                          "m-breakfast-run"
+                                          "m-coffee-break"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
                          "replayable":  "unknown",
                          "summary":  "Get Lucia\u0027s car back from the Port Gellhorn police impound.",
                          "notes":  "- The item record for this job is `ms-impounded-vehicle` (vault only: no source says it closes).",
+                         "closes":  {
+                                        "mission":  "m-checking-out",
+                                        "when":  "start",
+                                        "chapter":  "ch02",
+                                        "note":  "Sources disagree. One guide lists it among the things to finish before Checking Out; others give no deadline. Treated as closing at Checking Out to be safe; it may stay open"
+                                    },
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
@@ -1650,7 +1830,10 @@
                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
-                                         "https://gamerch.com/gta6/1034369"
+                                         "https://gamerch.com/gta6/1034369",
+                                         "https://powerpyx.com/gta-6-impounded-vehicle-walkthrough",
+                                         "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-impounded-vehicle-mission/",
+                                         "https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/"
                                      ]
                      },
                      {
@@ -1741,14 +1924,15 @@
                                        "note":  "Ultimate Edition only. After Thrillbillies, once you pick up Wyman\u0027s Dominator Buggy at Paradise RV Park"
                                    },
                          "closes":  {
-                                        "chapter":  "ch03",
-                                        "note":  "Reported, not confirmed: from about Chapter 4, Wyman stops taking the first payment, which blocks the collection. Finishing it in Chapters 2–3 is safe."
+                                        "chapter":  "ch02",
+                                        "note":  "Sources disagree. One guide says Wyman may stop offering it after Chapter 2; player reports put the cutoff around Chapter 4. Chapter 2 is the earliest claim, so finish it there to be safe"
                                     },
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
                                          "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection",
-                                         "https://www.powerpyx.com/?p=367985"
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://gamerch.com/gta6/1034369"
                                      ]
                      },
                      {
@@ -1802,7 +1986,9 @@
                                          "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
                                          "https://finalboss.io/gta-6-missables",
                                          "https://www.gtabase.com/gta-6/missions/checking-out",
-                                         "https://www.gtabase.com/gta-6/articles/everything-to-do-before-the-final-mission-of-chapter-2-in-gta-6"
+                                         "https://www.gtabase.com/gta-6/articles/everything-to-do-before-the-final-mission-of-chapter-2-in-gta-6",
+                                         "https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/",
+                                         "https://gta.wiki/wiki/Checking_Out"
                                      ]
                      },
                      {
@@ -1875,7 +2061,8 @@
                                          "https://holdtoreset.com/gta-6-check-on-kyle-guide/",
                                          "https://meowdb.com/gta6/choices",
                                          "https://www.powerpyx.com/?p=367985",
-                                         "https://www.gtabase.com/gta-6/strangers/buddy"
+                                         "https://www.gtabase.com/gta-6/strangers/buddy",
+                                         "https://www.pushsquare.com/guides/gta-6-check-on-kyle-kyle-buddy-walkthrough"
                                      ]
                      },
                      {
@@ -1915,6 +2102,12 @@
                          "replayable":  "unknown",
                          "summary":  "The missing-tourists tip line asks you to return to the Port Gellhorn warehouse.",
                          "notes":  "- Also called: Missing Person, Return to the Trophy Room, Alvan\u0027s second mission.\r\n- The choice about going alone or together is `d-missing-tourists-warehouse`, which still points at `m-gellhorns-missing-tourists`. It\u0027s made at the start of this mission.",
+                         "closes":  {
+                                        "mission":  "m-checking-out",
+                                        "when":  "start",
+                                        "chapter":  "ch02",
+                                        "note":  "One guide says finish it in Chapter 2, because starting it in Chapter 3 may soft-lock it. Others give no deadline"
+                                    },
                          "spoiler":  "standard",
                          "verified":  false,
                          "sources":  [
@@ -2737,6 +2930,27 @@
                                      ]
                      },
                      {
+                         "id":  "m-capri-cops",
+                         "name":  "Capri Cops (By Invitation Only)",
+                         "chapter":  "ch03",
+                         "order":  177,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Get picked up by Capri\u0027s private police and wake up somewhere you need to break out of.",
+                         "notes":  "- Also called: the Capri jail break, the Capri cells escape.\r\n- There\u0027s no marker. To start it, get arrested by the Capri police near the Beacon Circle pavilion (by the gold street performer outside the Bean Machine), or surrender to them at one or two stars.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                     ]
+                     },
+                     {
                          "id":  "m-climbing-the-cellerichain",
                          "name":  "Climbing the Cellerichain",
                          "chapter":  "ch03",
@@ -2756,27 +2970,6 @@
                                          "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
                                          "https://www.gtabase.com/gta-6/strangers-missions/",
                                          "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
-                                     ]
-                     },
-                     {
-                         "id":  "m-capri-cops",
-                         "name":  "Capri Cops (By Invitation Only)",
-                         "chapter":  "ch03",
-                         "order":  177,
-                         "kind":  "side",
-                         "requires":  [
-
-                                      ],
-                         "protagonist":  "any",
-                         "point_of_no_return":  false,
-                         "replayable":  "unknown",
-                         "summary":  "Get picked up by Capri\u0027s private police and wake up somewhere you need to break out of.",
-                         "notes":  "- Also called: the Capri jail break, the Capri cells escape.\r\n- There\u0027s no marker. To start it, get arrested by the Capri police near the Beacon Circle pavilion (by the gold street performer outside the Bean Machine), or surrender to them at one or two stars.",
-                         "spoiler":  "minimal",
-                         "verified":  false,
-                         "sources":  [
-                                         "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
-                                         "https://www.gtabase.com/gta-6/strangers-missions/"
                                      ]
                      },
                      {
@@ -3325,7 +3518,8 @@
                          "sources":  [
                                          "https://www.gtabase.com/gta-6/strangers/brother-to-brother",
                                          "https://finalboss.io/gta-6-yago-questline",
-                                         "https://www.powerpyx.com/?p=367985"
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://gameriv.com/gta-6-how-to-unlock-yagos-secret-race/"
                                      ]
                      },
                      {
@@ -3659,7 +3853,8 @@
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
                                          "https://www.gtabase.com/missions/gta-6/",
-                                         "https://www.gtabase.com/gta-6/missions/pool-day"
+                                         "https://www.gtabase.com/gta-6/missions/pool-day",
+                                         "https://gta.wiki/wiki/Pool_Day"
                                      ]
                      },
                      {
@@ -3891,29 +4086,6 @@
                                          "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
                                          "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/",
                                          "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from"
-                                     ]
-                     },
-                     {
-                         "id":  "m-pay-abes-fee-ch4",
-                         "name":  "Pay Abe\u0027s Fee",
-                         "chapter":  "ch04",
-                         "order":  45,
-                         "kind":  "other",
-                         "requires":  [
-                                          "m-party-hard"
-                                      ],
-                         "protagonist":  "any",
-                         "point_of_no_return":  false,
-                         "replayable":  "no",
-                         "summary":  "Pay Abe his fee.",
-                         "notes":  "Recorded as `kind: other` and kept off the main story chain, so no story mission requires it. Promote it to `story` and wire it into `requires` once its gate is confirmed.",
-                         "spoiler":  "minimal",
-                         "verified":  false,
-                         "sources":  [
-                                         "https://www.powerpyx.com/?p=367985",
-                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://finalboss.io/gta-6-chapter-4-walkthrough",
-                                         "https://www.gtabase.com/gta-6/missions/lawyer-up"
                                      ]
                      },
                      {
@@ -4577,7 +4749,8 @@
                                          "https://finalboss.io/gta-6-missables",
                                          "https://ksgamingmedia.com/gta6/chapters/4/",
                                          "https://www.gtabase.com/gta-6/missions/sunset",
-                                         "https://www.gtabase.com/gta-6/missions/tie-up-loose-ends"
+                                         "https://www.gtabase.com/gta-6/missions/tie-up-loose-ends",
+                                         "https://powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough"
                                      ]
                      },
                      {
@@ -4771,29 +4944,6 @@
                                      ]
                      },
                      {
-                         "id":  "m-pay-abes-fee-ch5",
-                         "name":  "Pay Abe\u0027s Fee",
-                         "chapter":  "ch05",
-                         "order":  75,
-                         "kind":  "other",
-                         "requires":  [
-                                          "m-honest-abe"
-                                      ],
-                         "protagonist":  "any",
-                         "point_of_no_return":  false,
-                         "replayable":  "no",
-                         "summary":  "Pay Abe\u0027s second fee.",
-                         "notes":  "Recorded as `kind: other` and kept off the main story chain, so no story mission requires it. Promote it to `story` and wire it into `requires` once its gate is confirmed.",
-                         "spoiler":  "minimal",
-                         "verified":  false,
-                         "sources":  [
-                                         "https://www.powerpyx.com/?p=367985",
-                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
-                                         "https://www.gtabase.com/gta-6/missions/unfinished-business"
-                                     ]
-                     },
-                     {
                          "id":  "m-protective-custody",
                          "name":  "Protective Custody",
                          "chapter":  "ch05",
@@ -4813,7 +4963,8 @@
                                          "https://www.powerpyx.com/?p=367985",
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.redbull.com/au-en/gta-6-complete-mission-list",
-                                         "https://www.gtabase.com/gta-6/missions/protective-custody"
+                                         "https://www.gtabase.com/gta-6/missions/protective-custody",
+                                         "https://gta.wiki/wiki/Protective_Custody"
                                      ]
                      },
                      {
@@ -4940,7 +5091,8 @@
                           "closes":  {
                                          "mission":  "m-home-sweet-home",
                                          "when":  "complete",
-                                         "chapter":  "ch01"
+                                         "chapter":  "ch01",
+                                         "note":  "Disputed: players report you can still call Andy back right after the escape"
                                      },
                           "hint":  "When you need a ride out, call a friend instead of stealing one, and stay out of sight.",
                           "completion":  "unknown",
@@ -4981,12 +5133,12 @@
                                          "mission":  "m-sunset",
                                          "when":  "start",
                                          "chapter":  "ch04",
-                                         "note":  "GTABase calls it time-sensitive but names no closing point. Sunset, the end of Chapter 4, is the latest it could last; it may go sooner"
+                                         "note":  "No source says what closes it, so go as soon as you\u0027re invited. Sunset, the end of Chapter 4, is the latest it could last"
                                      },
                           "hint":  "A man from the hotel pool will invite you to a party. Don\u0027t sit on it.",
                           "trigger":  "invitation",
                           "trigger_hint":  "If a man you met at the hotel pool texts you a party invitation…",
-                          "response":  "Go to the party soon after the text arrives, alone, before moving the story on.",
+                          "response":  "Go as soon as the invitation arrives, alone, before moving the story on.",
                           "completion":  "none",
                           "location":  "Heathcliff Heights",
                           "requires":  [
@@ -5147,7 +5299,8 @@
                           "closes":  {
                                          "mission":  "m-recalibration",
                                          "when":  "start",
-                                         "chapter":  "ch01"
+                                         "chapter":  "ch01",
+                                         "note":  "Sources disagree: some say the cash goes at Tourist Trap or at the end of the chapter. Recalibration is the earliest claim"
                                      },
                           "hint":  "Don\u0027t walk into the late-chapter missions with a full wallet.",
                           "completion":  "none",
@@ -6205,10 +6358,10 @@
                                         "chapter":  "ch01"
                                     },
                           "closes":  {
-                                         "mission":  "m-tourist-trap",
-                                         "when":  "start",
+                                         "mission":  "m-swamped",
+                                         "when":  "complete",
                                          "chapter":  "ch01",
-                                         "note":  "Players report the drops can\u0027t be collected after Chapter 1. Sell before Clear Skies if you want Donnie\u0027s price"
+                                         "note":  "Sources disagree. One guide says the payout is gone once Swamped is done; others say the drops last until Tourist Trap. Sell before Clear Skies for Donnie\u0027s better price"
                                      },
                           "hint":  "Some packages went missing north of town. Search the marked areas.",
                           "trigger_hint":  "A call after Down to Earth about drugs lost in the swamp; four search zones appear",
@@ -6236,6 +6389,7 @@
                       {
                           "id":  "ms-flowers-for-lucia",
                           "name":  "Flowers",
+                          "for_mission":  "m-buy-flowers",
                           "kind":  "character",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -6568,6 +6722,7 @@
                       {
                           "id":  "ms-homecoming-groceries",
                           "name":  "Stock the kitchen",
+                          "for_mission":  "m-pick-up-groceries",
                           "kind":  "character",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -6604,6 +6759,7 @@
                       {
                           "id":  "ms-homecoming-haircut",
                           "name":  "Fresh haircut",
+                          "for_mission":  "m-get-the-chop",
                           "kind":  "character",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -6710,6 +6866,47 @@
                                           "https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/",
                                           "https://holdtoreset.com/how-to-get-the-hunters-laird-350-sniper-rifle-in-gta-6/",
                                           "https://www.magicgameworld.com/gta-6-hunters-laird-350-rescue-rifle-guide/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-impounded-vehicle",
+                          "name":  "Impounded Vehicle",
+                          "for_mission":  "m-impounded-vehicle",
+                          "kind":  "side-mission",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-coffee-break",
+                                        "when":  "complete",
+                                        "chapter":  "ch02"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-checking-out",
+                                         "when":  "start",
+                                         "chapter":  "ch02",
+                                         "note":  "Sources disagree. One guide lists it among the things to finish before Checking Out; others give no deadline. Treated as closing at Checking Out to be safe; it may stay open"
+                                     },
+                          "hint":  "Your own car isn\u0027t where you left it. Go get it back.",
+                          "trigger_hint":  "A car icon near the Port Gellhorn police station after Breakfast Run",
+                          "response":  "Get the car back before you start Checking Out.",
+                          "completion":  "unknown",
+                          "location":  "Police impound, Port Gellhorn",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Lucia\u0027s personal car back",
+                          "what":  "A short job to recover Lucia\u0027s personal car from the police impound. It appears after the reunion.",
+                          "how":  "Head to the green car icon by the Port Gellhorn police station, drive through the impound fence, get in the car, and escape the two-star search.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/missions/impounded-vehicle",
+                                          "https://finalboss.io/gta-6-chapter-2-walkthrough",
+                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
+                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
+                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+                                          "https://gamerch.com/gta6/1034369"
                                       ]
                       },
                       {
@@ -6823,6 +7020,7 @@
                       {
                           "id":  "ms-lucias-clothes",
                           "name":  "Pick up clothes for Lucia",
+                          "for_mission":  "m-get-lucias-clothes",
                           "kind":  "character",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -6859,6 +7057,7 @@
                       {
                           "id":  "ms-lucias-necklace",
                           "name":  "Necklace for Lucia",
+                          "for_mission":  "m-buy-lucia-a-necklace",
                           "kind":  "purchase",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -6909,7 +7108,7 @@
                                          "mission":  "m-pipework",
                                          "when":  "complete",
                                          "chapter":  "ch01",
-                                         "note":  "Pick it up before you drive away at the end of the mission"
+                                         "note":  "Pick it up before you drive away at the end of the mission. Some guides say it stays until the end of Chapter 1"
                                      },
                           "hint":  "If something gets tossed into a yard, go and pick it up.",
                           "completion":  "none",
@@ -6964,6 +7163,44 @@
                           "verified":  false,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/weapons/midlife-crisis-vf5"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-missing-persons",
+                          "name":  "Missing Persons",
+                          "clue":  "A tip line job",
+                          "for_mission":  "m-missing-persons",
+                          "kind":  "side-mission",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-gellhorns-missing-tourists",
+                                        "when":  "complete",
+                                        "chapter":  "ch02",
+                                        "note":  "The tip line asks you to come back once Gellhorn\u0027s Missing Tourists is done"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-checking-out",
+                                         "when":  "start",
+                                         "chapter":  "ch02",
+                                         "note":  "One guide says finish it in Chapter 2, because starting it in Chapter 3 may soft-lock it. Others give no deadline, so it may stay open"
+                                     },
+                          "hint":  "If the tip line asks for a follow-up, do it before you leave Port Gellhorn.",
+                          "trigger":  "other",
+                          "trigger_hint":  "The tip line asks you to come back alone to the warehouse across from Moses\u0027 shop",
+                          "completion":  "unknown",
+                          "location":  "Warehouse across from Moses\u0027 shop, Port Gellhorn",
+                          "requires":  [
+
+                                       ],
+                          "what":  "The follow-up to Gellhorn\u0027s Missing Tourists: the tip line asks you to return to a Port Gellhorn warehouse.",
+                          "how":  "Once the tip line calls you back, go to the warehouse across from Moses\u0027 shop before you start Checking Out.",
+                          "notes":  "- The warning for [[m-missing-persons]]. Also called: Kelly County Missing Persons.",
+                          "spoiler":  "standard",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://gamerch.com/gta6/1034369"
                                       ]
                       },
                       {
@@ -7519,7 +7756,8 @@
                           "closes":  {
                                          "mission":  "m-checking-out",
                                          "when":  "start",
-                                         "chapter":  "ch02"
+                                         "chapter":  "ch02",
+                                         "note":  "Sources disagree: some say Billy\u0027s jobs carry on into Chapter 3. Checking Out is the earlier claim, used to be safe"
                                      },
                           "hint":  "Someone working outside your room has a racing invite for you.",
                           "trigger":  "invitation",
@@ -7675,7 +7913,8 @@
                           "closes":  {
                                          "mission":  "m-checking-out",
                                          "when":  "start",
-                                         "chapter":  "ch02"
+                                         "chapter":  "ch02",
+                                         "note":  "Sources disagree: some say Billy\u0027s jobs carry on into Chapter 3. Checking Out is the earlier claim, used to be safe"
                                      },
                           "hint":  "The biker crew will want help with something bigger than a race.",
                           "trigger":  "text",
@@ -7868,7 +8107,8 @@
                           "closes":  {
                                          "mission":  "m-checking-out",
                                          "when":  "start",
-                                         "chapter":  "ch02"
+                                         "chapter":  "ch02",
+                                         "note":  "Disputed: some players took it after Chapter 2, others found the room boarded up"
                                      },
                           "hint":  "Check the small rooms near the front desk of your new home.",
                           "completion":  "none",
@@ -7944,8 +8184,8 @@
                                         "note":  "Ultimate Edition only. After Thrillbillies, once you pick up Wyman\u0027s Dominator Buggy at Paradise RV Park"
                                     },
                           "closes":  {
-                                         "chapter":  "ch03",
-                                         "note":  "Reported, not confirmed: from about Chapter 4, Wyman stops taking the first payment, which blocks the collection. Finishing it in Chapters 2–3 is safe."
+                                         "chapter":  "ch02",
+                                         "note":  "Sources disagree. One guide says Wyman may stop offering it after Chapter 2; player reports put the cutoff around Chapter 4. Chapter 2 is the earliest claim, so finish it there to be safe"
                                      },
                           "hint":  "Ultimate Edition: if Wyman texts about project cars, start scanning wrecks soon. Don\u0027t leave it until late.",
                           "trigger_hint":  "Wyman texts some time after you pick up his Dominator Buggy",
@@ -11015,6 +11255,62 @@
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/the-missing-link",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                      ]
+                      },
+                      {
+                          "id":  "d-naked-gene-cover-story",
+                          "name":  "Gene\u0027s cover story",
+                          "clue":  "A cover story",
+                          "chapter":  "ch03",
+                          "protagonist":  "any",
+                          "moment":  "At the end of a free-roam ride, when someone at the door asks who you are",
+                          "hint":  "If someone asks you to back up their story, back it up.",
+                          "trigger":  "encounter",
+                          "trigger_hint":  "If a naked man on the Vice Beach seafront flags you down for a lift…",
+                          "kind":  "dialogue",
+                          "timed":  false,
+                          "impact":  "minor",
+                          "affects":  [
+                                          "missables",
+                                          "money"
+                                      ],
+                          "reversible":  "unknown",
+                          "situation":  "In the Naked Gene event you drive Gene home after he\u0027s been robbed of his clothes. His wife is waiting at the door, and you either back up the story he gives her or tell her the truth.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-naked-gene-cover-story.a",
+                                              "label":  "Back up his story",
+                                              "outcome":  "You pose as an old client and Gene\u0027s story holds. He pays you with a luxury watch.",
+                                              "gains":  "The Novak Laurent Haute Grandeur watch",
+                                              "unlocks":  [
+                                                              "ms-haute-grandeur-watch"
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-naked-gene-cover-story.b",
+                                              "label":  "Tell his wife the truth",
+                                              "outcome":  "Gene\u0027s story falls apart. No reward.",
+                                              "loses":  "The watch",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+                                                            "ms-haute-grandeur-watch"
+                                                        ]
+                                          }
+                                      ],
+                          "recommended":  "d-naked-gene-cover-story.a",
+                          "recommendation":  "Back up his story. It\u0027s the only way to get the watch, and no source says the event comes back.",
+                          "notes":  "- A free-roam choice inside the event [[ev-naked-gene]]. The watch it decides is [[ms-haute-grandeur-watch]].\r\n- The labels describe the options; the game\u0027s exact wording isn\u0027t in any source read.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/random-events/",
+                                          "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/naked-gene/",
+                                          "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide"
                                       ]
                       },
                       {

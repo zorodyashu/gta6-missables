@@ -6,7 +6,7 @@ name: "Hey Arnold!"
 chapter: ch01
 order: 80
 kind: story
-requires: [m-gone-fishing]
+requires: [m-unwanted-attention]
 protagonist: jason
 point_of_no_return: false
 replayable: no
@@ -34,6 +34,10 @@ sources:
   - "https://www.gtabase.com/gta-6/missions/hey-arnold"
   - "https://www.videogameschronicle.com/guide/gta-6-hey-arnold-walkthrough/"
   - "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
+  - "https://gamesfuze.com/gta-6-wiki/missions/hey-arnold/"
+  - "https://gta.wiki/wiki/Hey_Arnold!"
+  - "https://gamesfuze.com/gta-6-wiki/missions/pipework/"
+  - "https://gta.wiki/wiki/Unwanted_Attention"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -68,4 +72,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: after the run-in with the Kingfishers (GTABase), which VGC's Hey Arnold guide places in Gone Fishing. Then talk to Brian at the pool bar south of Key Lento. Checked 2026-12-03. `requires` was [m-pipework], which came from list order.
+- 2026-12-05: GamesFuze chains Pipework > Hey Arnold! > Island Dreams > Feng Shui, and gta.wiki says Unwanted Attention unlocks it. Both put Unwanted Attention first (GamesFuze through Pipework, which needs it), so `requires` moved from Gone Fishing to Unwanted Attention. GamesFuze's extra Pipework step is one site, so it isn't added. This also puts Unwanted Attention before Tourist Trap, so Shirley's rum can't close before it opens.
+- Unlock: Unwanted Attention (gta.wiki directly; GamesFuze through Pipework). GTABase ties the lead-in to the Kingfishers run-in during Gone Fishing and a talk with Brian at the pool bar, which is the marker rather than the gate. Changed from Gone Fishing 2026-12-05. Checked 2026-12-05.

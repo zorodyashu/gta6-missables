@@ -16,6 +16,7 @@ closes_mission: m-the-cartel-heist
 closes_when: start
 closes_chapter: ch03
 closes_note: "Leaving the apartment at the chapter's end. Disputed: one guide reports a second copy in a house in Capri"
+closes_alt: "may not be lost: a second copy in a house in Capri (game-checklists player reports)"
 hint: "Look at the table in front of the TV in your new home."
 trigger:
 trigger_hint:
@@ -55,3 +56,4 @@ It's titled Two Pricks in the Bush. See also ms-passion-bc-book.
 - FinalBoss's missables guide says to collect both apartment publications before The Cartel Heist.
 - `completion: unknown`, for the same reason as the book.
 - 2026-12-03 game-checklists sweep: **Conflict.** game-checklists.com says it's not missable: the apartment copy goes with the apartment, but players found a second copy on a bed in a house on the north-west road of Capri, Mariana County. KS and FinalBoss say grab it before the Cartel Heist. Kept on the tracker because sources disagree (protocol rule); if a second site confirms the Capri copy, set `tracker: false`.
+- 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.

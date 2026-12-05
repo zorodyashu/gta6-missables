@@ -20,14 +20,15 @@ opens_chapter: ch02
 opens_note: "Ultimate Edition only. After Thrillbillies, once you pick up Wyman's Dominator Buggy at Paradise RV Park"
 closes_mission:
 closes_when:
-closes_chapter: ch03
-closes_note: "Reported, not confirmed: from about Chapter 4, Wyman stops taking the first payment, which blocks the collection. Finishing it in Chapters 2–3 is safe."
+closes_chapter: ch02
+closes_note: "Sources disagree. One guide says Wyman may stop offering it after Chapter 2; player reports put the cutoff around Chapter 4. Chapter 2 is the earliest claim, so finish it there to be safe"
 spoiler: minimal
 verified: false
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://gamerch.com/gta6/1034369"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note. The window is carried over from `ms-wymans-classic-cars`, which carries the warning on the site.
 - GTABase: Ultimate Edition only. After Thrillbillies and picking up Wyman's Dominator Buggy, Wyman texts. Scan 15 spots on five wrecks and pay $1,500 per car. The fifth car needs the other four, a few days and a call. A community tip there says Wyman may stop taking the first payment from about Chapter 4.
+- 2026-12-05: close moved to the end of Chapter 2, the earliest claim (Gamerch), as a placeholder. See `ms-wymans-classic-cars`.
 - Unlock: Thrillbillies, then the Buggy pickup and Wyman's text (GTABase). The pickup isn't tracked, so Thrillbillies is the anchor. Checked 2026-12-04.

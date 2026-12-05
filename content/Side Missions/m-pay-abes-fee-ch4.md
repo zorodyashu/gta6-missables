@@ -22,6 +22,7 @@ closes_mission:
 closes_when:
 closes_chapter:
 closes_note:
+retired: true
 spoiler: minimal
 verified: false
 reviewed: 2026-12-04
@@ -68,4 +69,5 @@ Recorded as `kind: other` and kept off the main story chain, so no story mission
 - A cash step. FinalBoss and Tech Nerdiness put it right after Lawyer Up. PowerPyx and Beebom put it after Party Hard. GTABase leaves it out. It's kept off the main chain until its exact gate is known. Tech Nerdiness advises having cash ready before Chapter 4. The id has a chapter suffix because Chapter 5 has a step with the same name.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Fail state (2026-12-04): no loss found. GTABase lists the payment as a Lawyer Up objective needed to move on, so the story can't pass it. No source says what failing it does.
+- 2026-12-05, per the owner: retired. No source lists the fee as a mission of its own; GTABase treats the $75,000 payment as part of `m-lawyer-up`, so it's folded into that mission.
 - Unlock: Party Hard: Abe then asks for $75,000. GTABase treats it as the last objective of Lawyer Up, not a mission of its own. Checked 2026-12-03. `requires` was [m-lawyer-up], which came from list order. Re-checked 2026-12-04: GTABase's Party Hard page doesn't mention the fee.

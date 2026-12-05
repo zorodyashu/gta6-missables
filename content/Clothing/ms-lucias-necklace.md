@@ -4,6 +4,7 @@ type: gta-missable
 id: ms-lucias-necklace
 name: "Necklace for Lucia"
 missable: true
+for_mission: m-buy-lucia-a-necklace
 kind: purchase
 tracking: checklist
 severity: permanent
@@ -53,3 +54,4 @@ After the house is set up, drive to The Siren's Chest in southwest Key Lento and
 
 - Opens after Feng Shui: KS Gaming Media and Beebom agree. KeenGamer and VGC list it with the homecoming errands that are due before the prison pickup.
 - FinalBoss (walkthrough) says buying it reportedly opens a collateral option at the Starlet Motel in Chapter 2. A search summary also pointed to a guide calling the related Chapter 2 scene "no difference". Not confirmed either way, so it isn't modeled as unlocking anything.
+- 2026-12-05: linked to its new mission note `m-buy-lucia-a-necklace` with `for_mission`.

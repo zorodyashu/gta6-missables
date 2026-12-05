@@ -16,6 +16,7 @@ closes_mission: m-checking-out
 closes_when: start
 closes_chapter: ch02
 closes_note: "Disputed: players report finding Bryson Powers elsewhere after Chapter 2"
+closes_alt: "may not be lost: players report a copy elsewhere after Chapter 2 (game-checklists player reports)"
 hint: "Laundry day at the motel is worth it."
 trigger:
 trigger_hint:
@@ -55,3 +56,4 @@ Check the top of the washing machine in the motel laundry room and pick up the c
 - Treated as closing at Checking Out like the other motel pickups. If a second copy turns up elsewhere, downgrade to `soft`.
 - 2026-12-03 game-checklists sweep: **Conflict.** game-checklists.com says it's not missable: the laundry room may be boarded up after Chapter 2, but players have found Bryson Powers elsewhere. That's the second-copy case the note above anticipates, but it's player reports on one site, so the card stays on the tracker as disputed until a second site confirms.
 - 2026-12-04 second-source pass: Gameriv's points-of-no-return list and FandomWire's missables checklist (now updated) both put the Bryson Powers card on a washing machine in the motel laundry room, to collect before leaving the motel at Checking Out. That's two more sites agreeing with KS, so `verified: true`. game-checklists' player reports of a second copy elsewhere are still unconfirmed by any other site, so the dispute in the hub stays open.
+- 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.

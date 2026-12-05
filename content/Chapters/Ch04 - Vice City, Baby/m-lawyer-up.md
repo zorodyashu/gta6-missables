@@ -68,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Beebom and Tech Nerdiness list It's a Date! after Lawyer Up. PowerPyx, GTABase, and FinalBoss don't, so it has no record.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- 2026-12-05: Pay Abe's Fee ($75,000) is part of this mission. The separate record `m-pay-abes-fee-ch4` was retired, per the owner.
 - Unlock: Pool Day, then Valentina calls (GTABase, VGC). Checked 2026-12-03. `requires` was [m-company-cars], which came from list order.

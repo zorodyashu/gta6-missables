@@ -4,6 +4,7 @@ type: gta-missable
 id: ms-homecoming-groceries
 name: "Stock the kitchen"
 missable: true
+for_mission: m-pick-up-groceries
 kind: character
 tracking: checklist
 severity: permanent
@@ -51,3 +52,4 @@ Pick up a few food and drink items at the grocery store. You only need a handful
 ## Research
 
 - Listed with the homecoming errands by KS Gaming Media, KeenGamer, VGC, and Beebom (choices). VGC notes only a few items are needed.
+- 2026-12-05: linked to its new mission note `m-pick-up-groceries` with `for_mission`.

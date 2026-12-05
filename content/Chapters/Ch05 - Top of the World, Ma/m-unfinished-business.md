@@ -70,4 +70,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Chapter 5 pass (2026-12-02): PowerPyx describes this as the "tie up loose ends" free-roam stretch. The law firm texts a hint about a $2M Family Savings target, and PowerPyx warns that pocket cash is lost when the ending starts (`ms-bank-cash-before-finale`, unverified). GTABase's "two ways" are Tie Up Loose Ends or Take Abe's Offer, which is the same commitment as the Proceed/Postpone prompt, recorded as `d-finale-confirmation`. GTABase lists the $150,000 fee as this mission's requirement.
 - PNR conflict: GTABase puts the point of no return here (signing Abe's deal). PowerPyx labels both this page and Protective Custody as the Chapter 5 point of no return. Both describe the Postpone prompt as the real commitment.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- 2026-12-05: Pay Abe's Fee ($150,000) is part of this mission. The separate record `m-pay-abes-fee-ch5` was retired, per the owner.
 - Unlock: Honest Abe: starts right after (GTABase). Checked 2026-12-03.

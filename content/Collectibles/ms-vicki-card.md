@@ -15,7 +15,8 @@ opens_note:
 closes_mission: m-checking-out
 closes_when: start
 closes_chapter: ch02
-closes_note:
+closes_note: "Disputed: some players took it after Chapter 2, others found the room boarded up"
+closes_alt: "may not be lost: some players took it after Chapter 2 (game-checklists player reports)"
 hint: "Check the small rooms near the front desk of your new home."
 trigger:
 trigger_hint:
@@ -60,3 +61,4 @@ Missing it means the Delights Dancers set can never be finished on this save. Th
 - Card rules (PowerPyx card hub, FinalBoss card page): 480 cards in 18 sets, 3 sets for Don't Touch My Deck, 15 sets for 100%. That's why `completion` is `none` rather than `100-percent`.
 - Closes at the start of Checking Out, which permanently ends the motel as a home (VGC, GTABase via the mission note).
 - 2026-12-03 game-checklists sweep: **Conflict.** game-checklists.com calls it disputed: some players took it from the office bathroom after Chapter 2, another says the back area is boarded up afterwards. VidaExtra (read for ms-vicki-dance) places a Vicki card in the bathroom of room 10, not the office. Kept as is (six sources say missable).
+- 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.

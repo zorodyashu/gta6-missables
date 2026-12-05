@@ -150,6 +150,8 @@ When the condition isn't stated, start with `not stated` and end the statement w
 | `garage` | enum | vehicles | For a reward vehicle you keep: does it come with its own garage space? `included`: yes, the reward is a garage with the car in it. `needs-slot`: no, so have a free garage spot before you start (the app should say so). `unknown`: sources don't say. Leave it empty when no vehicle is kept. Added 2026-12-04 |
 | `for_mission` | mission id | missable side missions | The `m-` this record carries the warning for. Required when that mission has `missable: true`: the exporter fails the check if a missable mission has no `ms-` pointing back at it, or if two do. The app gives the mission a "⚠ Missable" chip, shows the record under the mission's name once the mission is on show, and shares one done state between the two. Keep the closing point the same on both (the check warns if they differ). Added 2026-12-04 |
 | `from_event` | encounter id | | The encounter that gives it, when the encounter has its own record (vault only, not exported) |
+| `closes_by` | text | | Vault only. The sites behind the recorded `closes`, when sources disagree on the deadline. Added 2026-12-05 |
+| `closes_alt` | text | | Vault only. The other deadline sources claim, with who claims it, starting with `earlier:`, `later:`, `never:` or `may not be lost:`. **When sources disagree, the record uses the earliest claimed close as a placeholder**, says in `closes_note` that it may stay open longer, and keeps the other claim here so later research knows what to re-check (per the owner, 2026-12-05). `tools/audit-missables.ps1` section 5 lists every record that has one. Added 2026-12-05 |
 | `what` | text | ✅ | What it is, in one or two sentences |
 | `how` | text | ✅ | How to get or do it |
 
@@ -498,6 +500,7 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 
 This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]]. The newest date here is the model date (see **Reviewing Records**).
 
+- 2026-12-05 — Missables gain `closes_by` and `closes_alt` (vault only, optional). Per the owner: when sources disagree on a deadline, use the earliest claim as a placeholder, say so in `closes_note`, and record the other claim and its sources for re-checking. No version bump (optional fields).
 - 2026-12-04 — Missables gain `for_mission`: the `m-` a side-mission warning belongs to. Missable side missions showed in Up next as plain side missions, because nothing tied the `m-` to its `ms-`. The exporter now fails the check when a `missable: true` mission has no linked `ms-`, and the app flags the mission, sorts it up and shares the done state. All 14 existing pairs linked. Additive; `schema_version` stays 1 and saved progress is unaffected.
 
 - 2026-12-04 — Event rule narrowed, per the owner: an event gets an `ev-` only when it gives something that can be lost. A single activity entry (one race, one pool opponent) gets an `ms-` only if a source says it can close or it has a unique reward. No fields change; the `ev-` notes made earlier stay.

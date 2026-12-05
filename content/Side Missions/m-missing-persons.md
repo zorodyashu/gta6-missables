@@ -5,7 +5,7 @@ id: m-missing-persons
 name: "Missing Persons"
 chapter: ch02
 order: 231
-missable: false
+missable: true
 kind: side
 requires: [m-gellhorns-missing-tourists]
 protagonist: any
@@ -18,10 +18,10 @@ opens_mission:
 opens_when:
 opens_chapter:
 opens_note:
-closes_mission:
-closes_when:
-closes_chapter:
-closes_note:
+closes_mission: m-checking-out
+closes_when: start
+closes_chapter: ch02
+closes_note: "One guide says finish it in Chapter 2, because starting it in Chapter 3 may soft-lock it. Others give no deadline"
 spoiler: standard
 verified: false
 reviewed: 2026-12-04
@@ -68,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - GTABase: after Gellhorn's Missing Tourists, return alone to the warehouse (map label "Return to the Trophy Room"). Going with both protagonists ends it early; going alone is the only way to the relationship boost. One unlock, not named. `spoiler: standard` because the mission name and setup hint at a twist.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Going in with both protagonists ends it at once and loses the relationship boost (GTABase, PowerPyx https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/), already in `d-missing-tourists-warehouse`. meowdb (https://meowdb.com/gta6/missables) advises a manual save first, as some players found Jason greyed out; unconfirmed.
 - 2026-12-05: Gamerch's missables list (Japanese) says to finish it in Chapter 2, and that starting it in Chapter 3 may soft-lock it. One hedged source, so nothing changed (Open Questions).
+- 2026-12-05: now `missable: true`, closing at Checking Out as a placeholder (Gamerch's earlier claim). The warning is `ms-missing-persons`.
 - Unlock: Gellhorn's Missing Tourists, then the tip line's request (GTABase). Checked 2026-12-04.

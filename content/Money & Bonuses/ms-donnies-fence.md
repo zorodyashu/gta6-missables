@@ -16,6 +16,8 @@ closes_mission: m-clear-skies
 closes_when: start
 closes_chapter: ch01
 closes_note: "Earliest reported cutoff; other guides say he buys until Swamped"
+closes_by: "KS Gaming Media, game-checklists"
+closes_alt: "later: Swamped (PowerPyx, KeenGamer, Beebom, Beatcop). Both missions open after Down to Earth; Clear Skies usually comes first"
 hint: "One buyer in the Keys pays better than the other, but not for long."
 trigger:
 trigger_hint:
@@ -58,3 +60,4 @@ Store bags in your trunk and sell everything at Donnie's drop-off while he's sti
 - 2026-12-03 game-checklists sweep: game-checklists.com says a player reports Donnie stops paying for anything once Clear Skies is done, earlier than the Swamped cutoff other guides give. Agrees with KS on Clear Skies. Still unverified because KeenGamer and Beebom say Swamped.
 - 2026-12-04 second-source pass: **Cutoff still disputed, data not changed.** PowerPyx's fence locations page (https://www.powerpyx.com/?p=370548) says Donnie is unavailable after Swamped, siding with KeenGamer and Beebom (a search summary says Bloxodes agrees; not opened). That's now three opened sites for Swamped against KS and game-checklists for Clear Skies. Every source agrees the fence goes away in Chapter 1. PowerPyx also rates Donnie's prices as low, not higher than other fences, which questions the 'pays more' reward.
 - 2026-12-05: Beatcop also says Donnie's trailer fence closes after Swamped, siding with PowerPyx, KeenGamer and Beebom against the record's Clear Skies. Still listed in Open Questions; data unchanged.
+- 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.

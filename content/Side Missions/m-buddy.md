@@ -32,6 +32,7 @@ sources:
   - "https://meowdb.com/gta6/choices"
   - "https://www.powerpyx.com/?p=367985"
   - "https://www.gtabase.com/gta-6/strangers/buddy"
+  - "https://www.pushsquare.com/guides/gta-6-check-on-kyle-kyle-buddy-walkthrough"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -73,4 +74,5 @@ The text that starts it can take several in-game weeks to arrive, so it often sh
 - Either protagonist can start it (PowerPyx). Contains d-kyle-buddy-ending.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. The $5,000 is lost if Kyle beats the police first (PowerPyx, https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/; see `d-kyle-buddy-ending`). One GTABase commenter says dying while carrying Kyle's body cost them the mission and the reward; unconfirmed. GTABase says it can still trigger after the story.
+- 2026-12-05: settled as a Chapter 2 job whose text often arrives in Chapter 3. GTABase and Push Square list it in Chapter 2; KeenGamer and games.gg see the text in Chapter 3. Stays in Ch02.
 - Unlock: Collect Chemicals for Kyle, then Kyle's text, which can take until mid Chapter 3 (GTABase). Checked 2026-12-03.

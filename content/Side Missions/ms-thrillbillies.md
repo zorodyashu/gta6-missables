@@ -16,7 +16,9 @@ opens_note:
 closes_mission: m-checking-out
 closes_when: start
 closes_chapter: ch02
-closes_note:
+closes_note: "Sources disagree: some say Billy's jobs carry on into Chapter 3. Checking Out is the earlier claim, used to be safe"
+closes_by: "FinalBoss, Rosenberry Rooms, XboxPlay"
+closes_alt: "later: Billy's jobs carry on into Chapter 3 (KeenGamer, Of Zen and Computing, game-checklists player reports)"
 hint: "Someone working outside your room has a racing invite for you."
 trigger: invitation
 trigger_hint: "Wyman at the motel passes on Billy's invite"
@@ -73,3 +75,4 @@ Finish it and its follow-up before you leave Port Gellhorn to be safe.
 - 2026-12-03 Strangers & Freaks sweep: GameSpot: Billy's questline starts through Wyman in the Starlet Motel lot in Chapter 2 and finishes in Chapter 3. It counts the strand among missable starts but gives no deadline.
 - 2026-12-04 second-source pass: XboxPlay's missables guide (https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710) lists finishing Billy's Port Gellhorn jobs before Checking Out as an extra. Gameriv's and FandomWire's lists don't mention Billy. Adds to the cautious side, but the conflict with the 'strand continues' sources stands.
 - 2026-12-04 (events sweep, Wyman's revving scene): PowerPyx's Wyman page (https://www.powerpyx.com/?p=376183) separates the two. The Mud Club invite comes in the story mission Coffee Break, which marks Billy's questline on the map. The revving scene outside your motel room is a separate, optional moment where you help with his car. If that's right, missing the revving scene doesn't lose Thrillbillies, and the scene gives nothing else known. So no `ev-` for it, and this record stays a checklist item tied to Coffee Break. KS's claim that the invite comes from the revving scene conflicts with this.
+- 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.

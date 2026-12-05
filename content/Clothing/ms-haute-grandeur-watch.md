@@ -59,3 +59,4 @@ When Gene flags you down, give him a lift, shake off the women chasing you, and 
 - GTABase's random-events list names the watch as the reward and calls it "otherwise missable". Dexerto agrees that only covering for Gene earns it. gamertagmythras (citing Game Rant) says the truth gives no watch.
 - PowerPyx lists it among the 34 luxury watches with no location text, so no other way to get it is known.
 - Logged like `ms-hunters-laird-350`: a random event with a unique reward and no source saying it comes back. `verified: false` because nobody confirms the loss is permanent.
+- 2026-12-05: the cover-or-tell choice now has its own decision note, `d-naked-gene-cover-story` (.a unlocks this watch, .b locks it).
