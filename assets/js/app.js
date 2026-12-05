@@ -291,6 +291,38 @@
     });
     return { first, locks };
   }
+  // Open side missions that playing m would close or lock (owner's call, 2026-12-05). A missable side mission
+  // reaches the app through its ms- warning (for_mission), so this reads those warnings' threats.
+  function missionsClosedBy(m) {
+    const out = [];
+    missables.forEach((i) => {
+      if (!i.for_mission || i.for_mission === m.id || !passesBaseFilters(i)) return;
+      const th = threats(i).filter((t) => t.m.id === m.id);
+      if (th.length) out.push({ i, t: th.find(isFirst) || th[0] });
+    });
+    return out;
+  }
+  // A tappable chip on a mission row, and the list it opens: which side missions you'd lose, and how.
+  const openCloses = new Set();
+  function closesFlag(m, key) {
+    const list = missionsClosedBy(m);
+    if (!list.length) return { chip: null, panel: null };
+    const k = key + m.id;
+    const open = openCloses.has(k);
+    const hard = list.some(({ t }) => isFirst(t));
+    const label = hard ? `⛔ Closes ${plural(list.length, "side mission")}` : `⚠ A choice can lock ${plural(list.length, "side mission")}`;
+    const how = (t) => t.how === "start" ? "gone when you start this mission"
+      : t.how === "finish" ? "gone when you finish this mission"
+      : t.how === "chapter" ? `gone when this mission ends ${chapterLabel(t.m.chapter)}`
+      : isRedacted(t.d) ? "a choice in this mission can lock it" : `picking "${t.c.label}" in "${decisionTitle(t.d)}" locks it`;
+    return {
+      chip: h("button", { type: "button", class: "chip chip-btn " + (hard ? "flag flag-must" : "chip-hard"), "aria-expanded": open ? "true" : "false",
+        title: "Show which missions", onclick: () => { open ? openCloses.delete(k) : openCloses.add(k); render(); } }, label, open ? " ▴" : " ▾"),
+      panel: open ? h("div", { class: "closes-list" },
+        h("p", {}, hard ? "Play these first, or you lose them:" : "Watch your choice here, or you lose:"),
+        h("ul", {}, list.map(({ i, t }) => h("li", {}, h("strong", {}, itemTitle(i)), ": ", how(t))))) : null
+    };
+  }
 
   // { s: open | upcoming | done | missed | waiting, reason }
   function status(item) {
@@ -688,7 +720,9 @@
       [...during, ...beforeStart, ...beforeEnd, ...lockable].forEach((i) => used.add(i.id));
       return { m, during, beforeStart, beforeEnd, lockable };
     });
-    const counts = new Map(groups.map((g) => [g.m.id, { first: g.beforeStart.length + g.beforeEnd.length, locks: g.lockable.length, during: g.during.length }]));
+    // Side-mission warnings are counted by the "Closes N side missions" chip instead, so they aren't counted twice.
+    const own = (arr) => arr.filter((i) => !i.for_mission).length;
+    const counts = new Map(groups.map((g) => [g.m.id, { first: own(g.beforeStart) + own(g.beforeEnd), locks: own(g.lockable), during: g.during.length }]));
     const itemGroups = groups.filter((g) => g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length || (g.m.point_of_no_return && g.m.kind === "story"));
     const eventually = openItems.filter((i) => !isLookout(i) && !used.has(i.id)).sort(byClosing);
     const doneItems = missables.filter((i) => itemDone(i) && isShown(i)).sort(byClosing);
@@ -743,6 +777,7 @@
     const decs = decisions.filter((d) => d.mission === m.id && ["ahead", "made"].includes(decisionState(d)));
     const made = decs.filter((d) => state.choices[d.id]).length;
     const id = "un-" + m.id;
+    const cf = closesFlag(m, "un-");
     const head = h("div", { class: "upnext-head" },
       h("input", { type: "checkbox", id, checked: mDone(m.id), "aria-label": "Mark done: " + m.name,
         onchange: (e) => setMission(m.id, e.target.checked) }),
@@ -752,8 +787,10 @@
         m.kind === "side" ? chip("Side") : chip("Story"),
         missableChip(m),
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
+        cf.chip,
         PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null,
-        ...riskChips(n)));
+        ...riskChips(n)),
+      cf.panel);
     if (!decs.length) return h("li", { class: "upnext-row" }, head);
     return h("li", { class: "upnext-row" }, head,
       h("details", { class: "upnext-decs", open: openUpNext.has(m.id),
@@ -765,6 +802,7 @@
 
   function missionGroup({ m, during, beforeStart, beforeEnd, lockable }) {
     const remaining = beforeStart.length + during.length + beforeEnd.length + lockable.length;
+    const cf = closesFlag(m, "gr-");
     const save1 = during.length || m.point_of_no_return;
     return h("div", { class: "group" + (m.point_of_no_return ? " is-pnr" : "") },
       h("div", { class: "group-head" },
@@ -773,7 +811,9 @@
           h("div", { class: "chips" },
             m.kind === "side" ? chip("Side") : chip("Story"),
             m.point_of_no_return ? chip("⛔ Point of no return", "flag flag-must") : null,
-            PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null)),
+            cf.chip,
+            PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null),
+          cf.panel),
         h("span", { class: "group-count" }, remaining ? `${remaining} to do` : "")),
       save1 ? h("p", { class: "advice" }, "💾 Make a manual save before you start this one",
         during.length ? ": it has one-time pickups." : ".") : null,
@@ -831,6 +871,8 @@
     const closesHere = missables.filter((i) => i.closes && i.closes.mission === m.id && passesBaseFilters(i)).length;
     const decs = decisions.filter((d) => d.mission === m.id).length;
     const risk = avail && tracked ? atRisk(m) : { first: [], locks: [] };
+    const cf = avail && tracked ? closesFlag(m, "mi-") : { chip: null, panel: null };
+    const own = (arr) => arr.filter((i) => !i.for_mission).length;
     const id = "mi-" + m.id;
     // Counted as played because a later mission is ticked (or a later chapter reached): shown ticked, but dimmed.
     const implied = done && !mDone(m.id);
@@ -848,9 +890,11 @@
         missableChip(m),
         !done && missionMissed(m) ? chip("Missed") : null,
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
-        ...riskChips({ first: risk.first.length, locks: risk.locks.length }),
+        cf.chip,
+        ...riskChips({ first: own(risk.first), locks: own(risk.locks) }),
         closesHere ? chip(`${closesHere} close here`) : null,
-        decs ? chip(`${decs} decision${decs === 1 ? "" : "s"}`) : null)
+        decs ? chip(`${decs} decision${decs === 1 ? "" : "s"}`) : null),
+      cf.panel
     );
   }
 

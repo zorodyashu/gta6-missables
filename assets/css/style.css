@@ -343,6 +343,11 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .mission.done .mission-name { color: var(--faint); text-decoration: line-through; }
 .mission.available .mission-name { color: var(--accent); }
 .mission .chips { grid-column: 2; margin: 2px 0 0; }
+.chip-btn { border: 0; font-family: inherit; cursor: pointer; }
+.chip-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.closes-list { grid-column: 2; margin: 6px 0 2px; padding: 8px 10px; border-left: 3px solid #c7383d; border-radius: 6px; background: rgba(199, 56, 61, 0.1); font-size: 0.88rem; }
+.closes-list p { margin: 0 0 4px; font-weight: 600; }
+.closes-list ul { margin: 0; padding-left: 18px; }
 .mission-summary { grid-column: 2; margin: 2px 0 0; color: var(--muted); font-size: 0.85rem; line-height: 1.35; }
 /* Spoiler-tag summary on missions not yet checked off: blurred until clicked or tapped. */
 .summary-toggle {
