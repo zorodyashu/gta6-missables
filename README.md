@@ -40,10 +40,11 @@ This guide is built around **where you are**, meaning the missions you've checke
    - **Install it as an app** (optional). On Android or desktop Chrome/Edge, tap **Install** in the header (or Install app in the browser menu). On iPhone or iPad, tap Share in Safari, then **Add to Home Screen**. It then opens full screen from its own icon and works offline. Progress in the installed app is separate from the browser's on iPhone, so move it with a backup code.
 2. **Missions tab:** check off each mission as you finish it. Missions are grouped by chapter (collapsed), and new ones appear as their prerequisites are checked. Only missions that matter get a checkbox. The rest are listed for orientation.
 3. **To Do tab:** your main screen.
-   - **▶ Up next:** the missions you can play now. Check them off right here. Tap "N decisions in this mission" to see its decisions and record what you pick.
-   - **👀 Keep an eye out:** things that can happen at any moment now, each with "if this happens… do this", and any time limit.
-   - **⚠️ Before your next missions:** a card for each upcoming mission that has items, showing what to do before starting it, what to grab during it, what to do before finishing it, and a save reminder when it has one-time pickups or is a point of no return.
-   - **Open, closes later:** everything else that's available, soonest-closing first.
+   - **▶ Story:** the story missions you can play now. Check them off right here. Tap "N decisions in this mission" to see its decisions and record what you pick.
+   - **⚠️ Closing soon:** a card for each mission you could play now that would close something, showing what to do before starting it, what to grab during it, what to do before finishing it, and a save reminder when it has one-time pickups or is a point of no return.
+   - **👀 Keep an eye out:** calls, texts and events that can happen at any moment now, each with "if this happens… do this", and any time limit.
+   - **📋 Do eventually:** everything else that's open, missable side missions included, soonest deadline first.
+   - **Anytime:** collapsed. Side missions that never close.
    - **✓ Checked off:** collapsed at the bottom. Tap to see the items you've already done.
    - A **MUST DO** banner when a chapter is about to end and something resets.
 4. **Decisions tab:** every decision you've unlocked. Record what you picked, and the guide updates which items you can still get. **⚠️ Needs action** at the top lists decisions in missions you've checked off but haven't recorded a choice for (tagged NEEDS ACTION, and counted on the tab's badge). Once recorded, they move down into their chapter.

@@ -551,32 +551,41 @@
       h("summary", {}, h("h2", {}, title, sub ? h("span", { class: "section-sub" }, sub) : null)), ...content);
   }
 
+  // To Do is sorted by urgency (owner's call, 2026-12-04):
+  //   Story: the next story missions, whose checkboxes move your position on.
+  //   Closing soon: whatever a mission you could play now would close or lock.
+  //   Keep an eye out: calls, texts and events you can't schedule, only react to.
+  //   Do eventually: open now, gone at a later deadline (soonest first), or kept for the record.
+  //   Anytime: side missions that never close.
+  // A missable side mission appears once, as its ms- card, which shares the mission's checkbox.
   function renderTodo() {
     const openItems = missables.filter((i) => status(i).s === "open" && isShown(i));
-    const lookouts = openItems.filter((i) => i.tracking === "lookout").sort(byClosing);
+    const isLookout = (i) => i.tracking === "lookout" && !i.for_mission;
+    const lookouts = openItems.filter(isLookout).sort(byClosing);
     const freeDecisions = decisions.filter((d) => !d.mission && decisionState(d) === "ahead");
     const unrecorded = decisions.filter((d) => decisionState(d) === "unrecorded");
 
-    // Story missions first, then missable side missions (soonest to close first), then the rest, each in play order.
-    // A missable side mission whose window has closed drops out.
-    const rank = (m) => (m.kind === "story" ? 0 : missableChip(m) ? 1 : 2);
-    const closeKey = (m) => (rank(m) === 1 ? closingPos(missionItem(m)) : 0);
     const avail = missions.filter((m) => isTracked(m) && missionAvailable(m) && !missionMissed(m))
-      .sort((a, b) => rank(a) - rank(b) || closeKey(a) - closeKey(b) || posOf(a) - posOf(b));
+      .sort((a, b) => posOf(a) - posOf(b));
+    const story = avail.filter((m) => m.kind === "story");
+    // Side missions whose ms- card stands in for them (open, with a real deadline) are left out here.
+    const cardFor = (m) => { const i = missionItem(m); return i && status(i).s === "open" && expires(i) ? i : null; };
+    const anytime = avail.filter((m) => m.kind !== "story" && !cardFor(m));
+
     const used = new Set();
     const groups = avail.map((m) => {
       const here = (i) => threats(i).filter((t) => t.m.id === m.id);
-      const notLookout = openItems.filter((i) => i.tracking !== "lookout");
-      const during = notLookout.filter((i) => inMission(i) && i.opens.mission === m.id);
-      const beforeStart = notLookout.filter((i) => here(i).some((t) => t.how === "start"));
-      const beforeEnd = notLookout.filter((i) => here(i).some((t) => t.how === "finish" || t.how === "chapter"));
-      const lockable = notLookout.filter((i) => !beforeStart.includes(i) && !beforeEnd.includes(i) && !during.includes(i) && here(i).some((t) => t.how === "choice"));
+      const pool = openItems.filter((i) => !isLookout(i));
+      const during = pool.filter((i) => inMission(i) && i.opens.mission === m.id);
+      const beforeStart = pool.filter((i) => here(i).some((t) => t.how === "start"));
+      const beforeEnd = pool.filter((i) => here(i).some((t) => t.how === "finish" || t.how === "chapter"));
+      const lockable = pool.filter((i) => !beforeStart.includes(i) && !beforeEnd.includes(i) && !during.includes(i) && here(i).some((t) => t.how === "choice"));
       [...during, ...beforeStart, ...beforeEnd, ...lockable].forEach((i) => used.add(i.id));
       return { m, during, beforeStart, beforeEnd, lockable };
     });
     const counts = new Map(groups.map((g) => [g.m.id, { first: g.beforeStart.length + g.beforeEnd.length, locks: g.lockable.length, during: g.during.length }]));
-    const itemGroups = groups.filter((g) => g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length || g.m.point_of_no_return);
-    const later = openItems.filter((i) => i.tracking !== "lookout" && !used.has(i.id)).sort(byClosing);
+    const itemGroups = groups.filter((g) => g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length || (g.m.point_of_no_return && g.m.kind === "story"));
+    const eventually = openItems.filter((i) => !isLookout(i) && !used.has(i.id)).sort(byClosing);
     const doneItems = missables.filter((i) => itemDone(i) && isShown(i)).sort(byClosing);
 
     const endings = chapters.filter((ch) => ch.transition && chapterReached(ch)).filter((ch) => {
@@ -586,23 +595,25 @@
 
     const nothingChecked = !Object.keys(state.missionsDone).length;
     const soonCount = itemGroups.reduce((n, g) => n + g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length, 0);
-    const empty = !lookouts.length && !freeDecisions.length && !itemGroups.length && !later.length && !unrecorded.length && !endings.length;
+    const empty = !story.length && !lookouts.length && !freeDecisions.length && !itemGroups.length && !eventually.length && !unrecorded.length && !endings.length && !anytime.length;
 
     return [
-      nothingChecked ? h("p", { class: "notice" }, "Check off missions under Do next (or in the Missions tab) as you finish them. Everything below updates to match.") : null,
-      avail.length ? section({ key: "todo-next", title: "▶ Do next", sub: `${avail.length} · check off as you finish`, cls: "sec-upnext" },
-        h("ul", { class: "upnext" }, avail.map((m) => upNextRow(m, counts.get(m.id))))) : null,
+      nothingChecked ? h("p", { class: "notice" }, "Check off story missions under Story (or anything in the Missions tab) as you finish them. Everything below updates to match.") : null,
+      story.length ? section({ key: "todo-story", title: "▶ Story", sub: `${story.length} · check off as you finish`, cls: "sec-upnext" },
+        h("ul", { class: "upnext" }, story.map((m) => upNextRow(m, counts.get(m.id))))) : null,
       endings.map((ch) => h("div", { class: "notice notice-must" },
         h("strong", {}, `MUST DO before ${chapterLabel(ch.id)} ends: `), describe(ch.transition))),
-      itemGroups.length ? section({ key: "todo-soon", title: "⚠️ Missable soon", sub: `${soonCount} · gone after your next missions`, cls: "sec-next" },
+      itemGroups.length ? section({ key: "todo-soon", title: "⚠️ Closing soon", sub: `${soonCount} · do before your next missions`, cls: "sec-next" },
         itemGroups.map((g) => missionGroup(g))) : null,
       lookouts.length || freeDecisions.length ? section({ key: "todo-lookout", title: "👀 Keep an eye out", sub: `${lookouts.length + freeDecisions.length} · can happen any time now`, cls: "sec-lookout" },
         h("ul", { class: "cards" }, lookouts.map((i) => itemCard(i, { suffix: "-lo" })), freeDecisions.map((d) => decisionCard(d, { suffix: "-fr" })))) : null,
+      eventually.length ? section({ key: "todo-eventually", title: "📋 Do eventually", sub: `${eventually.length} · open now, soonest deadline first`, cls: "sec-later" },
+        h("ul", { class: "cards" }, eventually.map((i) => itemCard(i, { suffix: "-ev" })))) : null,
       unrecorded.length ? section({ key: "todo-record", title: "📝 Record your choices", sub: `${unrecorded.length} · you've played these` },
         h("ul", { class: "cards" }, unrecorded.map((d) => decisionCard(d, { showMission: true, suffix: "-un",
           prompt: "Already played this? Tap the checkbox icon and record what you picked, so the guide can update." })))) : null,
-      later.length ? section({ key: "todo-later", title: "Open, closes later", sub: `${later.length}`, cls: "sec-later", open: false },
-        h("ul", { class: "cards" }, later.map((i) => itemCard(i, { suffix: "-lt" })))) : null,
+      anytime.length ? section({ key: "todo-anytime", title: "Anytime", sub: `${anytime.length} · side missions that never close`, cls: "sec-anytime", open: false },
+        h("ul", { class: "upnext" }, anytime.map((m) => upNextRow(m, counts.get(m.id))))) : null,
       empty && !nothingChecked ? h("p", { class: "empty" }, "Nothing open right now with these filters. 🎉") : null,
       doneItems.length ? h("details", { class: "done-section", open: state.showDone,
         ontoggle: (e) => { state.showDone = e.target.open; save(); } },
@@ -721,7 +732,7 @@
       missionSummary(m),
       h("span", { class: "chips" },
         m.kind === "side" ? chip("Side") : null,
-        avail && tracked && !missionMissed(m) ? chip("Do next", "chip-next") : null,
+        avail && tracked && !missionMissed(m) ? chip("Available", "chip-next") : null,
         missableChip(m),
         !done && missionMissed(m) ? chip("Missed") : null,
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
