@@ -6,8 +6,8 @@ name: "Island Poacher FF-50"
 clue: "An island hunt"
 missable: true
 kind: weapon
-tracking: checklist
-severity: hard
+tracking: lookout
+severity: permanent
 protagonist: any
 opens_mission:
 opens_when:
@@ -18,17 +18,18 @@ closes_when:
 closes_chapter:
 closes_note: "Lost if you leave the island without taking it from the hunter"
 hint: "If you end up somewhere you didn't plan to be, search everyone before you go home."
-trigger:
-trigger_hint:
-response:
+trigger: other
+trigger_hint: "If you end up stranded somewhere you didn't plan to be, hunted…"
+response: "Take the rifle from the man hunting you before you leave. It doesn't come back."
 time_limit:
 completion: unknown
 location: "Hyde Island, north Lummox County"
 requires: []
+from_event: ev-manhunt-hyde-island
 reward: "Island Poacher FF-50 (unique sniper rifle), plus a duffel bag of cash in the boathouse (about $15,000)"
 spoiler: standard
 verified: true
-reviewed:
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island"
   - "https://www.gtabase.com/gta-6/strangers-missions/"
@@ -58,3 +59,4 @@ Get taken to Hyde Island: either take a boat from the docks on the Moreau River 
 - Only GTABase covers it so far (the index and the detail page are one site), so `verified: false`. `hard` rather than `permanent` because no source says whether the hunt can be done again.
 - Ledger C2 row "Manhunt (Hyde Island)" and C4 row "Island Poacher FF-50" asked exactly this question. Found in the 2026-12-02 fail-state check. See [[GTA 6 Coverage Ledger]].
 - 2026-12-03 game-checklists sweep: game-checklists.com says players report the FF-50 doesn't come back: take it from the hunter's body before escaping through the boathouse. It also says Manhunt isn't tied to Chapter 2 (players did it in Chapter 3). That's a second independent site agreeing with GTABase on the loss, so `verified: true`.
+- 2026-12-04 (events sweep): linked to its new event, `ev-manhunt-hyde-island`, and made a `lookout` (the loss happens inside an encounter you can stumble into). `hard` changed to `permanent`: both sources say the rifle itself doesn't come back, whatever happens to the hunt.

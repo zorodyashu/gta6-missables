@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-04T21:05:40",
+    "generated":  "2026-12-04T21:31:33",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -3674,6 +3674,12 @@ window.GUIDE_DATA = {
                          "replayable":  "no",
                          "summary":  "A man you meet at the hotel invites you to his party in Heathcliff Heights.",
                          "notes":  "- Optional. Go alone, as either protagonist. (Moved from the summary on 2026-12-02.)\r\n\r\nIt\u0027s a one-off and doesn\u0027t count toward the Strangers \u0026 Freaks trophy.",
+                         "closes":  {
+                                        "mission":  "m-sunset",
+                                        "when":  "start",
+                                        "chapter":  "ch04",
+                                        "note":  "Time-sensitive per GTABase, close not named. Sunset is the latest point; it may go sooner"
+                                    },
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -4954,6 +4960,46 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-attend-eddie-acostas-party",
+                          "name":  "Go to Eddie Acosta\u0027s party when the invite arrives",
+                          "kind":  "side-mission",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-pool-day",
+                                        "when":  "complete",
+                                        "chapter":  "ch04",
+                                        "note":  "Eddie texts the invitation a few days after Pool Day"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-sunset",
+                                         "when":  "start",
+                                         "chapter":  "ch04",
+                                         "note":  "GTABase calls it time-sensitive but names no closing point. Sunset, the end of Chapter 4, is the latest it could last; it may go sooner"
+                                     },
+                          "hint":  "A man from the hotel pool will invite you to a party. Don\u0027t sit on it.",
+                          "trigger":  "invitation",
+                          "trigger_hint":  "If a man you met at the hotel pool texts you a party invitation…",
+                          "response":  "Go to the party soon after the text arrives, alone, before moving the story on.",
+                          "completion":  "none",
+                          "location":  "Heathcliff Heights",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "None (a pitch you can turn down)",
+                          "what":  "The one-off side mission Attend Eddie Acosta\u0027s Party. GTABase says it can only be played at one point in the story, so it can be lost by putting it off.",
+                          "how":  "After Pool Day, wait for Eddie\u0027s text, then go to the marked party in Heathcliff Heights on your own. Do it before pressing on with Chapter 4\u0027s story.",
+                          "notes":  "- The mission itself is `m-attend-eddie-acostas-party`. Its decision is `d-eddies-pitch`.\r\n- It gives nothing you keep, and Eddie doesn\u0027t count toward Strangers \u0026 Freaks, so missing it costs only the mission.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party",
+                                          "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+                                          "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+                                      ]
+                      },
+                      {
                           "id":  "ms-bad-driver",
                           "name":  "Play Bad Driver! before Power Play",
                           "kind":  "side-mission",
@@ -5661,7 +5707,7 @@ window.GUIDE_DATA = {
                           "name":  "Defeat Satan (Circles of Hell)",
                           "clue":  "A late-night metal party",
                           "kind":  "upgrade",
-                          "tracking":  "checklist",
+                          "tracking":  "lookout",
                           "severity":  "hard",
                           "protagonist":  "any",
                           "opens":  {
@@ -5672,6 +5718,10 @@ window.GUIDE_DATA = {
                                          "note":  "The shotgun must be picked up by the throne before you leave. Provoking the metalheads reportedly ruins the encounter"
                                      },
                           "hint":  "A house in north Port Gellhorn throws loud parties after midnight. Go alone, and be polite about the music.",
+                          "trigger":  "encounter",
+                          "trigger_hint":  "If a garage in north Port Gellhorn is open late at night, red-lit and blasting metal…",
+                          "response":  "Go in alone and be friendly about the music. After the fight, pick up the shotgun by the throne before you leave.",
+                          "time_limit":  "Late at night",
                           "completion":  "unknown",
                           "location":  "The \"Welcome to the Hellhole\" house in north Port Gellhorn, near the water tower and Draper Bay",
                           "requires":  [
@@ -5685,7 +5735,8 @@ window.GUIDE_DATA = {
                           "verified":  false,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/strangers/defeat-satan",
-                                          "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/"
+                                          "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+                                          "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6"
                                       ]
                       },
                       {
@@ -6422,6 +6473,42 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-haute-grandeur-watch",
+                          "name":  "Novak Laurent Haute Grandeur watch",
+                          "clue":  "A thank-you from a man in trouble",
+                          "kind":  "clothing",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "note":  "No source read gives a chapter. One guide, citing Game Rant, says Chapter 3 or 4, in the evening"
+                                    },
+                          "closes":  {
+                                         "note":  "Lost if you tell Gene\u0027s wife the truth. No source says the event comes back"
+                                     },
+                          "hint":  "If someone asks you to back up their story, back it up.",
+                          "trigger":  "encounter",
+                          "trigger_hint":  "If a naked man on the Vice Beach seafront flags you down for a lift…",
+                          "response":  "Drive him home, lose the chase, and cover for him in front of his wife. The truth gets you nothing.",
+                          "completion":  "none",
+                          "location":  "Ocean Beach, Vice Beach",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Novak Laurent Haute Grandeur, a luxury watch (one of the 34 watch Styles)",
+                          "what":  "A luxury watch Gene gives you for covering for him with his wife, at the end of the Naked Gene random event.",
+                          "how":  "When Gene flags you down, give him a lift, shake off the women chasing you, and at his house back his story. See [[ev-naked-gene]].",
+                          "notes":  "- Also called: Gene\u0027s watch, the Haute Grandeur, the naked-man watch. Spelled \"Novak Lauret\" or \"Noval Laurent\" on some sites.\r\n- `completion: none`: watches count as Styles, and 100% needs any 70 of the 79 (PowerPyx), so one missing watch doesn\u0027t block it.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/random-events/",
+                                          "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/naked-gene/",
+                                          "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide",
+                                          "https://www.powerpyx.com/?p=382295"
+                                      ]
+                      },
+                      {
                           "id":  "ms-hidden-charges-all-three-towers",
                           "name":  "Plant all three charges",
                           "clue":  "Every charge",
@@ -6598,6 +6685,7 @@ window.GUIDE_DATA = {
                           "spoiler":  "minimal",
                           "verified":  false,
                           "sources":  [
+                                          "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/hunter-in-a-deer-costume/",
                                           "in-game",
                                           "https://www.gtabase.com/gta-6/weapons/hunters-laird-350",
                                           "https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/",
@@ -6610,8 +6698,8 @@ window.GUIDE_DATA = {
                           "name":  "Island Poacher FF-50",
                           "clue":  "An island hunt",
                           "kind":  "weapon",
-                          "tracking":  "checklist",
-                          "severity":  "hard",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
                                         "chapter":  "ch02",
@@ -6621,6 +6709,9 @@ window.GUIDE_DATA = {
                                          "note":  "Lost if you leave the island without taking it from the hunter"
                                      },
                           "hint":  "If you end up somewhere you didn\u0027t plan to be, search everyone before you go home.",
+                          "trigger":  "other",
+                          "trigger_hint":  "If you end up stranded somewhere you didn\u0027t plan to be, hunted…",
+                          "response":  "Take the rifle from the man hunting you before you leave. It doesn\u0027t come back.",
                           "completion":  "unknown",
                           "location":  "Hyde Island, north Lummox County",
                           "requires":  [
@@ -7414,6 +7505,7 @@ window.GUIDE_DATA = {
                           "spoiler":  "minimal",
                           "verified":  false,
                           "sources":  [
+                                          "https://www.powerpyx.com/?p=376183",
                                           "https://finalboss.io/gta-6-missables",
                                           "https://finalboss.io/gta-6-billy-questline",
                                           "https://finalboss.io/gta-6-chapter-2-walkthrough",
@@ -7687,7 +7779,8 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://ksgamingmedia.com/gta6/chapters/4/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-4/",
-                                          "https://leonidex.com/wiki/discoveries/the-valets-mistake"
+                                          "https://leonidex.com/wiki/discoveries/the-valets-mistake",
+                                          "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/"
                                       ]
                       },
                       {

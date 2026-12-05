@@ -157,8 +157,8 @@ Source: GameSpot, "All Missable Missions In GTA 6 And How To Start Them" (25 Nov
 | 3 | Get Your Wheels | added: `m-get-your-wheels` | Was out as a story step. GTABase: a standalone optional mission, added on moving into Bayside after Dealer's Choice |
 | 3 | Race Against Yago | in vault: `m-race-against-yago`, `ms-race-against-yago` | `requires` now `[m-bumper-to-bumper]`. Order 134 → 225 (PowerPyx: after Ride or Die); Brother to Brother 135 → 255 to stay after it |
 | 3 | Pick Up Shayna | in vault: `m-this-is-a-free-call-from` | |
-| 4 | Pool Day | in vault: `m-pool-day` | |
-| 4 | Attend Eddie Acosta's Party | in vault: `m-attend-eddie-acostas-party` | |
+| 4 | Pool Day | in vault: `m-pool-day` | Fail-state check (2026-12-04): GTABase now calls it missable and time-sensitive, but story missions need it, so it can't be skipped. No warning; flagged for the owner |
+| 4 | Attend Eddie Acosta's Party | in vault: `m-attend-eddie-acostas-party`, warning added: `ms-attend-eddie-acostas-party` | Fail-state check (2026-12-04): GTABase (page now loads) says time-sensitive, playable at one point only, close not named. Window set to close at Sunset as the latest point; unverified |
 | 4 | It's a Date! | in vault: `m-its-a-date`, `ms-its-a-date` | Order 55 confirmed (PowerPyx: after Heavy Lifting) |
 | 4 | Bad Driver! | in vault: `m-bad-driver`, `ms-bad-driver` | Lead-in: The Droid Guy says Andrea calls; GTABase, PowerPyx and MagicGameWorld don't say call or text. `trigger: phone-call` kept |
 | 4 | That's Where the Money Is… | added: `m-thats-where-the-money-is` | Was out as repeatable. A named mission after VCIA Takedown; the vaults stay open after it (VICE, GTABase). Not missable itself, but finishing it first can skip Steal the Gold Blammer |
@@ -170,6 +170,17 @@ Source: GameSpot, "All Missable Missions In GTA 6 And How To Start Them" (25 Nov
 | Check in with Kenton | in vault: part of `m-search-the-dive-sites` | GTABase treats it as a scene in that strand |
 | Steal the Coquette D10 (Randy) | pending | No GTABase page. May be one of Randy's Wish List cars or a job of its own |
 | Yasmani's Bank Jobs | pending | No GTABase page. May be another name for Tail the Security Van, or the free-roam bank jobs (C14) |
+
+PowerPyx now has walkthroughs for both pending entries (seen in its index 2026-12-04, not read): https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/ and https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/. Read them in a research session.
+
+### Side-mission fail-state check (2026-12-04)
+
+Every side-mission `m-` without its own warning `ms-` was checked (73 notes) for the owner's six ways to lose one: failing it, killing or angering the giver, ignoring or driving past the start, steps out of order, a wrong action inside it, or a story point. Each note's `## Research` now has a `- Fail state (2026-12-04):` line. Sources: each mission's GTABase page (all 73 where one exists), PowerPyx walkthroughs for 20, PowerPyx's strand list, GTABase's Strangers index, and the missables guides from game-checklists, FandomWire, XboxPlay, Gameriv and meowdb (none of their comment sections had reports).
+
+- **The general rule holds:** GTABase's Strangers index says a started strand stays open after the story; PowerPyx's strand list says the same for every strand it doesn't mark missable. No page says killing a giver outside a mission ends a strand, and no page says what failing a side mission does (the GTA convention is a retry, but no source states it).
+- **New warning:** `ms-attend-eddie-acostas-party` (time-sensitive per GTABase).
+- **Losses already warned elsewhere, no new record:** No Paws Clause (`ms-furry-dw-9`), Missing Persons (`d-missing-tourists-warehouse`), Buddy? (`d-kyle-buddy-ending`), and the left-behind items in Capri Cops, Collect Chemicals for Kyle, President Russo's Bunkers, Project Rumba, The Audacity and Passing the Torch. Brother to Brother and Billy's Chapter 3 missions hang on `ms-race-against-yago` and the disputed `ms-thrillbillies` close.
+- **Sources silent** (no page says whether they stay open after the story): Donnie's Lost Drugs (its sale point, Brian's Lockup, closes after Chapter 1), Pick Up a Gun, Get Your Wheels, Hit Avery Pawn, Impounded Vehicle, Dre'Quan's Gift.
 
 ### Activities (GTABase Activities guide)
 
@@ -184,11 +195,11 @@ Source: Dexerto easter-egg index (35 entries). The index gives names only, with 
 | Entry | Disposition | Notes |
 | --- | --- | --- |
 | Arthur Morgan's hat | added (vault only): `ms-arthur-morgan-hat` | |
-| Satan | added (vault only): `ms-defeat-satan` | |
-| UFO | added (vault only): `ms-ufo-abduction` | |
+| Satan | added (vault only): `ev-defeat-satan`, `ms-defeat-satan` (lookout) | 2026-12-04: the shotgun can be left behind and provoking the hosts "ruins" it (GTABase). Sources silent on repeats. GTABase's "Satanic Lunatic" is a different event (C12) |
+| UFO | added (vault only): `ms-ufo-abduction` | 2026-12-04: can't be lost (try another night; egg-room failures restart). No `ev-` |
 | UFO house | added (vault only): `ev-ufo-house` | Rooftop chair after 2 AM in Ambrosia. No items. Dexerto says it gives The Truth Is Out There, which the vault credits to UFO Abduction (2026-12-04) |
-| Hyde Island hunt | added: `ms-island-poacher-ff-50` | Same as Manhunt (C2) |
-| Mushroom | out: not missable | Same as Mushroom Trip (C2) |
+| Hyde Island hunt | added: `ev-manhunt-hyde-island`, `ms-island-poacher-ff-50` (lookout, permanent) | Same as Manhunt (C2). The rifle is lost if you leave without it (GTABase, game-checklists) |
+| Mushroom | out: not missable | Same as Mushroom Trip (C2). Rechecked 2026-12-04: no loss stated (GTABase list). Item: `ms-mushroom-trip-stamina` |
 | Skunk Ape | out: not missable | Kirk's strand (C2). GTABase: starts from a flyer at Skeeter's bar in Hamlet; night only; $1,000 |
 | "Don't Flush" QR code | in vault: `m-the-final-flush` | The QR poster starts Dr Merle's mission (C2, 2026-12-03) |
 | Tommy Vercetti | added (vault only): `ev-vice-city-portal`, `ms-tommy-vercetti-shirt`, `ms-vice-city-portal-bike` | Substation puzzle to a portal at Turtle Head (Dexerto, KeenGamer). Failing only resets it. Bike name differs between the two |
@@ -198,14 +209,14 @@ Source: Dexerto easter-egg index (35 entries). The index gives names only, with 
 | Christine | out: not an event | A Standout car (Albany Driveshaft Devanity) parked in a farmhouse garage, North Leonard County (Dexerto). Belongs to C5 unique vehicles, not yet logged |
 | Paul Walker's Mitsubishi Eclipse | out: not an event | A Maibatsu '97 Penumbra FF locked in a Vespucci Island villa garage; steal it and register it for $6,750 (Dexerto). Belongs to C5, not yet logged |
 | Dominic Toretto / Fast and Furious | out: not an event | A Declasse '74 Vamos in a west Capri garage; break in and register it (Dexerto). Belongs to C5, not yet logged |
-| Ghost Ship | out: not missable | Gives the Cursed Knife (GTABase, Dexerto). The only condition is time of day (dive at 1:30 AM) |
+| Ghost Ship | out: not missable | Gives the Cursed Knife (GTABase, Dexerto). The only condition is time of day (dive at 1:30 AM). 2026-12-04: holdtoreset says a missed ship "sails by again" the next night, from Chapter 1. Knife logged as `ms-cursed-knife` (`missable: false`) |
 | Braithwaite Manor | out: scenery | A dog house in Capri. The Collectible Card on its roof is a C8 collectible |
 | Dexter | out: scenery | Set dressing in Washington Island and Key Lento. The knife and $68 are loose pickups |
 | Driscoll Tower | out: scenery | An open tower to climb. The parachute and card on the roof are pickups |
 | Easter egg nest | added (vault only): `ev-easter-egg-nest` | Throw an egg off a Bluegrass radio tower for a hidden scene. No reward |
 | Giant Crab | added (vault only): `ev-giant-crab` | Scripted ambush at the Gullet Marsh outpost. Dexerto puts a Crabshack VF5 in its boathouse, but C4 lists that gun as repeatable Illegal Operations stock, so it has no `ms-` yet |
 | Immortal Man | added (vault only): `ev-immortal-man` | Hostile man on a Key Lento deck. No reward |
-| Jet Ski Dog | added (vault only): `ev-jet-ski-dog` | Cool Dog drops a wallet (about $1,218). No item |
+| Jet Ski Dog | added (vault only): `ev-jet-ski-dog` | Cool Dog drops a wallet (about $1,218). No item. 2026-12-04: Dexerto's NPC page says the ride happens once, but only cash is at stake; the Cool Glasses are at the dogs' night camp |
 | Kraken | out: scenery | Static model on a sunken ship. No interaction or reward |
 | Looney Tunes | out: scenery | A painted wall in the Vice Decor District. No reward |
 | Marbelle Hotel / Silent Hill | added (vault only): `ev-marbelle-hotel` | Scripted horror scene. The safe gives cash, a watch and a comic card. No unique item |
@@ -213,11 +224,13 @@ Source: Dexerto easter-egg index (35 entries). The index gives names only, with 
 | Pennywise | added (vault only): `ev-pennywise-elevator` | Elevator jump scare in the Haymarket. No reward |
 | Pet Sematary | out: scenery | A hidden cemetery. Scanning it gives a C8 Curiosity collectible |
 | Red Hulk | in vault: Kyle's strand (`m-buddy` and later missions, C2) | Dexerto ties it to Kyle McKittrick's last Strangers mission. Not a separate event |
-| Robot doll warehouse | added (vault only): `ev-robot-doll-warehouse` | Night fight with animatronic dolls. Gives a collectible card you can perhaps leave behind (open question) |
-| Scarface | added (vault only): `ev-scarface-motel`, `ms-little-friend-w-10` | Sunlite Motel scene, 12 PM to 1 PM. Little Friend W-10 plus cash and drugs |
+| Robot doll warehouse | added (vault only): `ev-robot-doll-warehouse` | Night fight with animatronic dolls, as Jason. Gives a collectible card. 2026-12-04: Dexerto's NPC page is also silent on leaving it, so `missable: false` and no `ms-` (open question) |
+| Scarface | added (vault only): `ev-scarface-motel`, `ms-little-friend-w-10` | Sunlite Motel scene, 12 PM to 1 PM. Little Friend W-10 plus cash and drugs. 2026-12-04: holdtoreset agrees and is silent on leaving the gun, so `missable: false` stands |
 | Self-aware NPC | out: scenery | A conspiracy board in a Belville garage. No trigger or reward |
 | SpongeBob's house | out: scenery | A pineapple bus stop. No interaction |
 | Teenage Mutant Ninja Turtles | out: scenery | A night-time view at a Millport water plant. The scan is a C8 Curiosity, plus a card |
+
+**Scenery check (2026-12-04 events sweep):** the ten `out: scenery` rows give nothing unique. The only things at them are loose pickups that stay put (a knife and $68, a parachute, collectible cards) or C8 Curiosity scans, none tied to a scene that can fail. **Under the owner's event rule, 14 existing `ev-` notes hold nothing that can be lost:** nine with no item (`ev-easter-egg-nest`, `ev-giant-crab`, `ev-haunted-car`, `ev-immortal-man`, `ev-jet-ski-dog`, `ev-marbelle-hotel`, `ev-merman`, `ev-pennywise-elevator`, `ev-ufo-house`) and five whose items stay or recur (`ev-dumpster-lawyer`, `ev-super-mario-block`, `ev-vice-city-portal`, `ev-scarface-motel`, `ev-robot-doll-warehouse`; the last two hang on open questions). They were kept, not retired; retiring them is the owner's call.
 
 ---
 
@@ -349,17 +362,51 @@ Sources, all read to the end: GTABase's stat-boost article (https://www.gtabase.
 
 ## C12 — Random events
 
-**GTABase now has a list (seen 2026-12-04):** `gtabase.com/gta-6/random-events/` is no longer a placeholder. It's a community-submitted map of 560 locations, read to the end (last entry "#560 Zeke Pimple: Target Practice"). Most entries give only a name, an area and a line of description; rewards are rare and nothing is marked missable. Many are duplicate sightings of one event (11 Skunk Ape effigies, about 8 Bud sightings, several UFO believers). Its entries have **not** been copied in here: logging all of them as `ev-` is an owner decision (see the hub's Open Questions). Dexerto also has an NPC-encounters wiki (`dexerto.com/wikis/gta-6/npc-encounters/`), not yet read.
+**GTABase now has a list (seen 2026-12-04):** `gtabase.com/gta-6/random-events/` is no longer a placeholder. It's a community-submitted map of 560 locations, read to the end (last entry "#560 Zeke Pimple: Target Practice"). Most entries give only a name, an area and a line of description; rewards are rare and nothing is marked missable. Many are duplicate sightings of one event (11 Skunk Ape effigies, about 8 Bud sightings, several UFO believers). Per the owner (2026-12-04), only events where something can be lost get an `ev-`; the rest are listed below with the reason. Dexerto's NPC-encounters wiki (`dexerto.com/wikis/gta-6/npc-encounters/`, 82 entries) was indexed in the 2026-12-04 events sweep, and the entries with a reward were opened.
 
-The encounters found so far through weapon pages:
+**How events respawn (general, timesaver.gg summary of several outlets):** a finished interactive event never spawns again; one you drive past goes on a short cooldown and comes back; one you watch and then leave gets a longer cooldown. So the risk is mostly in failing an event or choosing wrong, less in driving past. No source applies this to a named event.
 
 | Encounter | Reward | Disposition |
 | --- | --- | --- |
-| Chase cornered by police (No Paws Clause) | Furry DW-9 | in vault: `ms-furry-dw-9` (lookout). Event added: `ev-no-paws-clause` (2026-12-04) |
-| Wounded hunters, Grassrivers marsh | Hunter's Laird 350 | in vault: `ev-wounded-hunters`, `ms-hunters-laird-350` (lookout). The owner played it in-game 2026-12-04 |
-| Night drug-plane landing, Kelly County airstrip | Midlife Crisis VF5 | added (vault only): `ev-drug-plane-landing`, `ms-midlife-crisis-vf5`. GTABase only; whether the event recurs isn't stated, so not shown yet |
-| Dumpster Lawyer | Dumpster K17 MCD | added (vault only): `ev-dumpster-lawyer`, `ms-dumpster-k17-mcd`. Recurs in dumpsters around Vice City, so not missable (GTABase, The Nerd Stash) |
-| Wyman revving his car at the Starlet Motel | The Mud Club invite (Thrillbillies) | in vault: `ms-thrillbillies`. Beebom says it can't be triggered after you leave the motel. Its `ev-` is backlog work ("Not research") |
+| Chase cornered by police (No Paws Clause) | Furry DW-9 | in vault: `ev-no-paws-clause`, `ms-furry-dw-9` (lookout). Lost if the police kill Chase (GTABase, Gfinity) |
+| Wounded hunters (Grassrivers and six other spots) | Hunter's Laird 350, +Focus | in vault: `ev-wounded-hunters`, `ms-hunters-laird-350` (lookout). Refusing lets Todd bleed out (holdtoreset); Dexerto and GTABase list several spawn points but say nothing on repeats. Unverified |
+| Night drug-plane landing, Kelly County airstrip | Midlife Crisis VF5 | in vault: `ev-drug-plane-landing` (now `missable: true`), `ms-midlife-crisis-vf5` (lookout). Still GTABase only; probably GTABase's list entry "Night Plane Drop" (Port Gellhorn). Sources silent on repeats |
+| Dumpster Lawyer | Dumpster K17 MCD | in vault: `ev-dumpster-lawyer`, `ms-dumpster-k17-mcd`. Recurs, so not missable (GTABase, The Nerd Stash) |
+| Wyman revving his car at the Starlet Motel | Nothing known | out: no `ev-`. PowerPyx's Wyman page says the Mud Club invite comes in the story mission Coffee Break; the revving scene is a separate optional moment. Can't be triggered after you leave the motel (Ofzen, Rosenberry, KeenGamer), but nothing known is lost with it. Noted on `ms-thrillbillies` |
+| Naked Gene (GTABase: Robbed Naked Man), Vice Beach | Novak Laurent Haute Grandeur watch | added (2026-12-04): `ev-naked-gene`, `ms-haute-grandeur-watch` (lookout). Telling his wife the truth gives no watch (Dexerto, GTABase "otherwise missable"). Unverified |
+| Valet mix-up, Y Hotel (Lucia, Ch4) | Dragon Gate Furia / Grotti Furia | added (2026-12-04): `ev-valet-mix-up`, linked to `ms-valet-dragon-gate-furia`. Tied to the hotel stay; PlayDay is a second source for the encounter, but the deadline rests on KS alone |
+| Hyde Island manhunt (couch job or boat) | Island Poacher FF-50 | added (2026-12-04): `ev-manhunt-hyde-island`, linked to `ms-island-poacher-ff-50` (now lookout, `permanent`) |
+| Defeat Satan garage party | Health, Hellspawn Comshot 12 | added (2026-12-04): `ev-defeat-satan`, linked to `ms-defeat-satan` (now lookout) |
+
+### Events sweep (2026-12-04): GTABase list and Dexerto NPC encounters
+
+Events with a reward or a named character, repeat sightings grouped. "No `ev-`" means nothing in it can be lost as far as any source says.
+
+| Event | Reward | Disposition |
+| --- | --- | --- |
+| Satanic Lunatic (GTABase, Key Lento) | Trunk loot | out: not Defeat Satan. A hostile man in a silver car, after Unwanted Attention. No unique reward |
+| Iguana Target Practice / Iguana Shooting Contest (GTABase, Dexerto; 3 spots) | $250 | out: no loss stated. GTABase and Dexerto say $250, no stat; `ms-iguana-bet-focus` (gtaboss: $500 + Focus) now looks doubtful |
+| Mushroom Trip (GTABase) | Stamina | out: no loss stated (`ms-mushroom-trip-stamina`) |
+| Yard sale with the Arthur Morgan hat (GTABase) | Hat | out: no loss stated (`ms-arthur-morgan-hat`) |
+| Wyman and Vicki talk about Zach; Wyman locked out; Toilet Talk (GTABase) | None | out: scenery with a named character |
+| Ghost Ship (GTABase, holdtoreset, Gfinity) | Cursed Knife | out: comes back the next night. Knife logged as `ms-cursed-knife` (`missable: false`) |
+| Sex Robot Warehouse (Dexerto) | Collectible card | in vault: `ev-robot-doll-warehouse`, `missable: false`. Sources silent on leaving the card; one of 480 cards, so no `ms-` (open question) |
+| Cool Dog / Cool Dog Camping (Dexerto, GTABase) | Wallet cash; Cool Glasses at the night camp | in vault: `ev-jet-ski-dog`, `missable: false`. The ride happens once, but only cash is lost; the glasses stay at the camp. Glasses not yet logged as an item |
+| VR Gamer's house (Dexerto, GTABase; Capri and Key Lento) | Luxury watch and cash in a safe; a unique car in the garage | out: who is home changes between visits (Dexerto). House loot, not an event reward |
+| Tow Truck Scuffle / repo man and the Tempesta (GTABase, timesaver.gg) | Pink Tempesta for Randy | out here: part of Randy's Wish List (side missions); no loss stated |
+| PTT Youngin$ car crash (GTABase) | Stash bag, unique gun | out: the PTT Youngin$ K17 also comes from an Illegal Operation (search results: GTABase, gtaboss, Dexerto) |
+| Final Chapter Beating (GTABase) | Opens the Hog Stars Garage Illegal Operation | out: Illegal Operations are repeatable. Whether the event is the only way to open it isn't stated |
+| Wounded Drug Dealer (GTABase, Port Gellhorn) | A muscle car | out for now: model not named, nothing says it's unique or lost |
+| Broken-Down Mobster (GTABase, Key Lento) | Cash, a Wortham W-10 | out: a standard SMG |
+| Bikers About to Kill a Man (GTABase) | Moreland 850 | out: a standard shotgun |
+| Ghost Encounter (GTABase, Capri) | Says "The Truth Is Out There" trophy | out: the trophy belongs to UFO Abduction; likely a mislabelled entry |
+| Matching Tattoos (GTABase, Lucia) | Cutscene, relationship bonus | out: no item, no loss stated |
+| Kyle Returns, Kyle and Tootsie (GTABase) | Loot | out: Kyle's strand (C2) |
+| Bud sightings (about 8), UFO believers | None | out: repeatable, lead to UFO Abduction |
+| Sahara Delivery Disaster (Dexerto) | None stated (gamertagmythras, citing Game Rant: $438 and Focus) | out for now: single relayed source for the Focus; no loss stated |
+| Alan's missing wife (Dexerto, GTABase) | About $300 | out: cash only |
+| Choke Challenge, Gym Bro Choke Challenge, ATV Rally, Apple Shot | Small cash bets | out: repeatable minigames |
+| Cash and drug events (armored trucks, drug busts, smuggler boats, plane crashes, Plane Drug Deal, etc.) | Cash or drugs | out: no unique reward |
 
 ---
 
@@ -541,8 +588,8 @@ Sources: GTABase detail pages for 14 encounters, Gfinity, Beebom, gta6.house and
 | Item | Can it be lost? | Result |
 | --- | --- | --- |
 | No Paws Clause (furry) | Yes: drive past or wait and the police kill Chase. Gfinity says you can't get it again; gta6.house agrees. No page says it respawns | `ms-furry-dw-9` was already shown (look out, Ch3+). Now has independent sources; Rockridge spot and a Ch5 sighting added |
-| Defeat Satan | The Comshot must be picked up before you leave; provoking the hosts "ruins" it (GTABase) | `ms-defeat-satan` back on the tracker, `hard`, unverified |
-| Manhunt (Hyde Island) | The FF-50 is lost if you leave the island without it (GTABase) | added: `ms-island-poacher-ff-50` |
+| Defeat Satan | The Comshot must be picked up before you leave; provoking the hosts "ruins" it (GTABase) | `ms-defeat-satan` back on the tracker, `hard`, unverified. 2026-12-04: now a lookout with `ev-defeat-satan`; bringing your partner keeps the garage shut |
+| Manhunt (Hyde Island) | The FF-50 is lost if you leave the island without it (GTABase) | added: `ms-island-poacher-ff-50`. 2026-12-04: lookout, `permanent`, with `ev-manhunt-hyde-island` |
 | Missing Persons | Going in together ends it at once; the relationship boost is solo only (GTABase, Hold to Reset) | `d-missing-tourists-warehouse` verified, recommendation now "go alone" |
 | Steal the Gold Blammer | Yasmani may skip it if you do That's Where the Money Is… first (GTABase) | added: `ms-gold-blammer` |
 | Buddy? (Kyle) | The $5,000 is lost if Kyle kills the police first; either ending counts (PowerPyx) | in vault: `d-kyle-buddy-ending` |
@@ -554,6 +601,22 @@ Sources: GTABase detail pages for 14 encounters, Gfinity, Beebom, gta6.house and
 | It's a Date! | GTABase: skipping it has no consequences | stays vault only |
 | Mushroom Trip, Scarlet Sun, Skunk Ape, Dive Sites, Bret's decks | No loss stated; dives and decks stay open after the story | out (C2) |
 | Retest Freddie's Defenses | Choosing Leave at the hurricane warning sends you into the storm, but no loss is stated | decision recorded: `d-freddie-hurricane` (Stay costs relationship; no loss) |
+
+**Events sweep (2026-12-04):** the same question asked of every event (drive past, fail, kill or anger the person, leave the reward, wrong chapter or time of day).
+
+| Event | Can it be lost? | Result |
+| --- | --- | --- |
+| Naked Gene | Yes: telling his wife the truth gives no watch (Dexerto, GTABase). Repeats unknown | added: `ev-naked-gene`, `ms-haute-grandeur-watch` (lookout, unverified) |
+| Wounded hunters | Refusing lets the hunter bleed out (holdtoreset). Seven spawn points (Dexerto), repeats unknown | unchanged: lookout, unverified |
+| Drug-plane landing | Sources silent; night only | `ev-drug-plane-landing` now `missable: true`; `ms-midlife-crisis-vf5` stays a lookout, unverified |
+| Valet mix-up | Tied to the Chapter 4 hotel stay (KS, unconfirmed); no other way to lose it stated | added: `ev-valet-mix-up` |
+| Ghost Ship | No: a missed ship returns the next night (holdtoreset) | out; `ms-cursed-knife` logged `missable: false` |
+| Wyman's revving scene | Can't be triggered after the motel, but the Mud Club invite comes in Coffee Break (PowerPyx), so nothing known is lost | out; noted on `ms-thrillbillies` |
+| Iguana bet, Mushroom Trip, UFO Abduction, yard sale | No loss stated | out |
+| Robot doll warehouse, Scarface motel | Sources silent on leaving the card or gun | kept `missable: false` (open question) |
+| Cool Dog ride | Happens once, but only cash is lost | `missable: false` |
+
+General rule found (timesaver.gg, summarising several outlets): finished events don't return; driven-past events come back after a cooldown.
 
 Still unknown: whether killing a stranger outside a mission ends their strand. No guide read says so. The PSNProfiles thread (unread, 403) reportedly has a player who killed Kyle and still got the trophy. Re-check when a source covers it.
 
@@ -686,7 +749,7 @@ Resolved 2026-12-04 (no per-job lists exist; GTABase's 100% guide says the map's
 | Stick-ups (91) | out: repeatable, not missable | Only 50 of 91 needed. No closure stated |
 | Bank vaults (8) | out: repeatable, not missable; missions added: `m-thats-where-the-money-is`, `m-tail-the-security-van` | GTABase: the vaults open with That's Where the Money Is… (after VCIA Takedown); after it, Yasmani's $10,000 van tips can be bought again and again. Steal the Gold Blammer is in vault: `m-steal-the-gold-blammer`, `ms-gold-blammer` |
 | Yasmani's ATM jobs (3 marked ATMs) | added: `m-yasmanis-atm-jobs`, `ms-yasmanis-atm-jobs` | The only job type found that closes: the tip's ATMs are full for one in-game day (GTABase, PowerPyx). Not on the 100% list |
-| Robbery tips: Dunk, Tyrone | added: `m-dunks-robbery-tips`, `m-tyrones-robbery-tips` | See C2 |
+| Robbery tips: Dunk, Tyrone | added: `m-dunks-robbery-tips`, `m-tyrones-robbery-tips` | See C2. Fail-state check (2026-12-04): no loss found on GTABase for either, or for Yasmani's payday loan jobs, Tail the Security Van and That's Where the Money Is… (C2's fail-state check) |
 | Hit Avery Pawn, Hit Kingpin Bowling | in vault: `m-hit-avery-pawn`, `ms-hit-avery-pawn`, `m-hit-kingpin-bowling`, `ms-lets-go-bowling` | See C2 |
 | Brian's fence (Key Lento) | out: no unique content | Opens after Lab Fees (GTABase); closes after Chapter 1 (PowerPyx). Fence totals count any fence, so it doesn't matter for 100% |
 | Donnie's fence (Key Lento) | in vault: `ms-donnies-fence` | Closes after Swamped (PowerPyx) |

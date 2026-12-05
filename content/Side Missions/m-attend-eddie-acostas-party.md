@@ -5,7 +5,7 @@ id: m-attend-eddie-acostas-party
 name: "Attend Eddie Acosta's Party"
 chapter: ch04
 order: 27
-missable: false
+missable: true
 kind: side
 requires: [m-pool-day]
 protagonist: any
@@ -18,10 +18,10 @@ opens_mission:
 opens_when:
 opens_chapter:
 opens_note:
-closes_mission:
-closes_when:
-closes_chapter:
-closes_note:
+closes_mission: m-sunset
+closes_when: start
+closes_chapter: ch04
+closes_note: "Time-sensitive per GTABase, close not named. Sunset is the latest point; it may go sooner"
 spoiler: minimal
 verified: true
 reviewed: 2026-12-04
@@ -33,7 +33,7 @@ sources:
   - "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
   - "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
   - "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party"
-tags: [gta6, gta6/mission, gta6/side-mission]
+tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
 # Attend Eddie Acosta's Party
@@ -75,4 +75,5 @@ It's a one-off and doesn't count toward the Strangers & Freaks trophy.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - 2026-12-02 fail-state check: Game Rant calls the party missable but gives no trigger. Outputlag says it isn't. Recorded here; no window set.
 - 2026-12-03 Strangers & Freaks sweep: GameSpot lists Eddie Acosta among its missable Strangers questlines: met at the Y Hotel pool bar in Chapter 4, and the party only happens if you agree to go. It gives no closing point. Sides with Game Rant against Outputlag.
+- Fail state (2026-12-04): can be lost. GTABase's page (now loading) calls it time-sensitive, playable only at one point in the story, without naming the close. PowerPyx's walkthrough (https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/) is silent. Warning added: `ms-attend-eddie-acostas-party`, closing at Sunset as the latest point.
 - Unlock: Pool Day: Eddie texts an invitation a few days later (GTABase). Checked 2026-12-03.

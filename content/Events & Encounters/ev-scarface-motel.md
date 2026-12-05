@@ -21,6 +21,7 @@ spoiler: minimal
 verified: false
 reviewed: 2026-12-04
 sources:
+  - "https://holdtoreset.com/where-to-find-the-scarface-easter-eggs-in-gta-6/"
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/scarface/"
 tags: [gta6, gta6/event]
 ---
@@ -43,3 +44,4 @@ Between 12 PM and 1 PM, go upstairs, try the first room's door, walk along the b
 ## Research
 
 - 2026-12-04: Dexerto only. It doesn't say whether the scene or the loot can be missed. The C4 ledger already listed Little Friend W-10 as a world pickup that stays put.
+- 2026-12-04 (events sweep): holdtoreset agrees on the scene: the door only opens between noon and 1 PM, and the Little Friend W-10 lies inside after the getaway cutscene. It advises leaving fast because police come, but says nothing on leaving the gun or repeating the scene. Sources silent, and you trigger the scene on purpose rather than stumbling on it, so `missable: false` stands (open question for the owner).

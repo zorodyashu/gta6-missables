@@ -22,6 +22,7 @@ verified: false
 reviewed: 2026-12-04
 sources:
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/robot-doll-warehouse/"
+  - "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/sex-robot-warehouse/"
 tags: [gta6, gta6/event]
 ---
 
@@ -43,3 +44,4 @@ Go in at night. Fight with fists or the hammers and crowbars on the floor, then 
 ## Research
 
 - 2026-12-04: Dexerto only. Its play-through was as Jason; it doesn't say Lucia can't. Its advice to grab the card before leaving hints the card could be left behind; not confirmed, so `missable: false` for now (open question in the report).
+- 2026-12-04 (events sweep): Dexerto's NPC-encounter page ("Sex Robot Warehouse") agrees: a garage on NE 17th Street in the Decor District, at night, as Jason; the card on the desk is the only reward. It says nothing on leaving it behind or the scene repeating. A search found card guides advising you to grab it before the exit, and card databases flag other cards "Missable: No", but none flags this one. Sources silent, and it's one of 480 collectible cards rather than a unique item, so it stays `missable: false` and gets no `ms-` (open question for the owner).

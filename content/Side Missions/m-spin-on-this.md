@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: opens once enough Kitty Litter labs are destroyed (the number isn't given). $10,000 and the hidden trophy Spin On This!. Staying hidden changes a scene but nothing is lost.
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Being spotted only changes how the clerk is dealt with (GTABase, PowerPyx https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/).
 - Unlock: enough of Take Out Kitty Litter's labs (GTABase). Only part of that strand is needed, so it's anchored at Here, Kitty Kitty, the strand's own prerequisite. Checked 2026-12-04.

@@ -22,12 +22,11 @@ The 2026-12-04 session cleared items 1–10 (hub History). What's left are its f
 
 1. **Second sources for this session's single-source changes.** The 7 `requires` that now rest on PowerPyx alone (hub Open Questions); most of the 52 new side-mission `m-` notes (GTABase only); the stunt-reward vehicles (Black Dragon Maverick and Mallard, Berserker Sanchez); Midlife Crisis VF5 and the Candy Suxxx Bat.
 2. **Second sources for the rest of the old single-source records:** 20 of 85 missables and 24 of 79 decisions are unverified. About 40 already have a `## Research` line from the 2026-12-04 pass.
-3. **Remaining pending ledger rows:** C2 Steal the Coquette D10 and Yasmani's Bank Jobs; C5 the Blazin' Phoenix (delivered to Brian, or tied to Cal's fishing rewards?). Log the three garage cars from C3 (Christine, the Eclipse, the Toretto car) under C5.
-4. **Events still to check** (an `ev-` only if something in them can be lost, per the owner 2026-12-04): Ghost Ship (Cursed Knife) and the Iguana Bet. Check whether GTABase's "Satanic Lunatic" is Defeat Satan. The Arthur Morgan yard sale (its hat is `missable: false`) and the extra Wyman scenes need no `ev-` unless a source shows something lost.
+3. **Remaining pending ledger rows:** C2 Steal the Coquette D10 and Yasmani's Bank Jobs; C5 the Blazin' Phoenix (delivered to Brian, or tied to Cal's fishing rewards?). PowerPyx now has walkthroughs for the two C2 entries (URLs in the ledger). Log the three garage cars from C3 (Christine, the Eclipse, the Toretto car) under C5.
+4. **Fail states with no source** (2026-12-04 check): do Donnie's Lost Drugs, Pick Up a Gun, Get Your Wheels, Hit Avery Pawn, Impounded Vehicle and Dre's Gift stay open? What closes Eddie Acosta's party? Do random events you drive past come back after a cooldown (one general guide says so)? Do the wounded hunters and Defeat Satan repeat?
 5. **Single questions:**
-   - Does the drug-plane event come back? If not, Midlife Crisis VF5 is a real missable.
-   - Can the robot-doll warehouse card be left behind for good?
-   - Can Donnie's Lost Drugs be missed?
+   - Does the drug-plane event come back? Sources are silent, so Midlife Crisis VF5 stays a lookout on GTABase alone; it needs a second source.
+   - Can the robot-doll warehouse card or the Scarface motel gun be left behind for good? (Sources silent, 2026-12-04.)
    - Name the second Ultimate Edition robbery, and Sal's quest.
    - The portal bike's name: Biker Angel or Western Malibu Zombie Bobber (game-checklists backs the second).
    - The Crabshack VF5's source: the crab outpost boathouse or Illegal Operations?
@@ -38,7 +37,6 @@ The 2026-12-04 session cleared items 1–10 (hub History). What's left are its f
 
 - **Review the remaining records** against the current Data Spec and set `reviewed` (Data Spec, **Reviewing Records**): missables (96), decisions (79) and the one encounter. Missions and chapters were done 2026-12-04. `export-vault.ps1 -CheckOnly` prints what's left. For missables, also fill the blank `trigger_hint` on the warning `ms-` of side missions, from the matching `m-`.
 
-- **Add `ev-` notes for events already in the vault whose item can be lost,** from what their notes already say, linked with `rewards` / `from_event`: Defeat Satan, the late-night roadside encounter, the valet stand (Dragon Gate Furia), and Wyman revving his car at the motel (Thrillbillies). UFO Abduction gets none, because its rewards can't be lost. The wounded hunters and No Paws Clause already have one.
 - **Show the `garage` field in the app** (added 2026-12-04, exported but not displayed). For `needs-slot`, show something like "Free a garage spot before you start" on the item and on the mission that gives it; for `included`, "Comes with its own garage". Bump the JS `?v=` tag.
 - Check on the live site that the side missions added 2026-12-04 (13, then 52 more) show in the right places in the mission flow, especially the 7 missions whose `requires` changed (hub Open Questions).
 - **Fixes the 2026-12-04 research found, from sources already on the notes:**
@@ -49,3 +47,5 @@ The 2026-12-04 session cleared items 1–10 (hub History). What's left are its f
   - `m-collect-chemicals-for-kyle`: the strawberry's boost is permanent, not temporary.
   - `ms-race-against-yago`: its reward should say it unlocks Yago's Elegy.
   - Tyrone's W-10 has no item note.
+  - `ms-iguana-bet-focus`: GTABase and Dexerto both say the prize is $250 with no stat boost. Correct or retire it (retiring needs the owner's OK).
+  - Manhunt (Hyde Island) has an `ev-` and a warning but no `m-` note. Add one if it's a named Stranger.

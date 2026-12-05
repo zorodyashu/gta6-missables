@@ -24,15 +24,17 @@ time_limit: "Night only"
 completion: unknown
 location: "Y Hotel entrance, Ocean Beach"
 requires: []
+from_event: ev-valet-mix-up
 reward: "Piccia Dragon Gate Furia"
 garage: needs-slot
 spoiler: minimal
 verified: false
-reviewed:
+reviewed: 2026-12-04
 sources:
   - "https://ksgamingmedia.com/gta6/chapters/4/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-4/"
   - "https://leonidex.com/wiki/discoveries/the-valets-mistake"
+  - "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/"
 tags: [gta6, gta6/item, gta6/vehicle, gta6/missable]
 ---
 
@@ -57,3 +59,4 @@ Lucia gets a quick reaction prompt when it happens. See d-valet-reaction.
 - `verified: false`: KS draws on Leonidex, so these aren't two independent sources, and the deadline is unconfirmed. `closes_mission: m-sunset` follows KS's advice to try before the chapter transition.
 - Opening after Ocean Beach is an inference: the couple moves into the hotel in that mission.
 - 2026-12-04 second-source pass: no independent second source. A search found guides placing a Dragon Gate Furia at the Y Hotel valet drop-off from Chapter 4 (games.gg, XboxPlay, not opened), one saying it doesn't show every visit; none described the mix-up or a deadline.
+- 2026-12-04 (events sweep): linked to its new event, `ev-valet-mix-up`. PlayDay's Chapter 4 list is an independent second source for the encounter: a motorist mistakes you for valet staff during the Y Hotel stay and hands over a Furia (it says Grotti Furia), which Randy may buy for over $25,000. It gives no deadline and doesn't call it missable. The encounter is now confirmed by two sites, but the deadline still rests on KS alone, so still `verified: false`.

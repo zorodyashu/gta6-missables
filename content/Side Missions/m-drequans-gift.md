@@ -66,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - The decision inside it is d-keep-or-sell-the-bike.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Lead-in (2026-12-04, Backlog item 9): MagicGameWorld says Dre'Quan's "message" points to the gift and adds the map marker, a few in-game days after Photo/Shoot. PowerPyx says he reaches out and marks it on the map. Neither says text or call outright, so `trigger: text` (a message) is the best fit, not confirmed.
+- Fail state (2026-12-04): sources silent. PowerPyx's walkthrough names no fail state or closing point, and neither GTABase nor VGC has a page. No source says what failing it does.
 - Unlock: a few in-game days after Photo/Shoot, Dre'Quan gets in touch and marks it on the map (PowerPyx mission page, https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/). Neither GTABase nor VGC has a page for it. Checked 2026-12-04.

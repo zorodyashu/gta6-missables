@@ -69,4 +69,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - GTABase: Chapter 1, either protagonist. Follow Dr Merle to a sewage plant near Gloriana Key, get past the gate and staff, find a hidden staircase and reach a chamber. Reward: permanent max Stamina for one protagonist. Ends with a choice (d-final-flush-chamber).
 - Nothing in it is reported as missable. This record exists because of the decision. Single source, `verified: false`.
 - Found in the 2026-12-03 Strangers & Freaks sweep. See [[GTA 6 Coverage Ledger]].
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. The QR poster start is hidden, not timed, and the choice is in `d-final-flush-chamber`.
 - Unlock: no mission. Scan the QR code on a "Stop, Don't Flush!" poster and reply TRUTH; night only (GTABase). Checked 2026-12-03.

@@ -21,6 +21,8 @@ spoiler: minimal
 verified: false
 reviewed: 2026-12-04
 sources:
+  - "https://www.gtabase.com/gta-6/random-events/"
+  - "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/cool-dog/"
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/"
   - "https://www.gtabase.com/gta-6/random-events/"
 tags: [gta6, gta6/event]
@@ -44,3 +46,4 @@ Take a boat out, swim away from it, and keep clear of other boats and islands. I
 ## Research
 
 - 2026-12-04: details from Dexerto. GTABase's random-events list also has Cool Dog on a Jet Ski (Key Lento) and a night-time Cool Dog Camping entry, names only.
+- 2026-12-04 (events sweep): Dexerto's NPC-encounter page ("Cool Dog") says the jet-ski ride "only happens once" (three possible spots in Gambit Bay). Its reward is the wallet cash. The Cool Glasses are in a loot box at the dogs' night camp, which you can find later. GTABase's list has the same camp ("Cool Dog Camping", Key Lento, night). Nothing unique is lost if you miss the ride, so it stays `missable: false`. Under the owner's event rule this note wouldn't be created today.

@@ -65,4 +65,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2). It was only context in `ms-race-against-yago` before.
 - GTABase: a few in-game days after Join a Street Race the mission appears in Little Cuba; if it shows a lock, sleep and try in the afternoon or evening. Jason. $500. GTABase doesn't say how it's announced, so `trigger` is blank (a marker after `requires`).
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does.
 - Unlock: Join a Street Race, then a few in-game days (GTABase). Checked 2026-12-04.

@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: Cal texts Jason after Feng Shui. Anchor a boat at the marked spot and catch a stoplight parrotfish over 2 lb. GTABase says the challenge stays active after Chapter 1; only the boat at Jason's house goes, and any boat will do.
+- Fail state (2026-12-04): no loss found. GTABase says the challenge stays active after Chapter 1. The boat moored at Jason's house is Chapter 1 only, but the page doesn't say the mission needs it. No source says what failing it does.
 - Unlock: Feng Shui, then Cal's text (GTABase). Checked 2026-12-04.

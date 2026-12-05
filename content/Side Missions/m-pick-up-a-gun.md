@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2). It was ruled out in the ledger as a story step, but GTABase calls it a standalone optional mission that counts toward the 100 optional tasks, so it gets a note like every named side mission. Nothing in it can be lost.
 - GTABase: marked after Girls' Trip, Lucia. Buy a gun or use the weapon locker. Ultimate Edition owners can swap some guns for a gold variant there. PowerPyx lists it straight after Girls' Trip.
+- Fail state (2026-12-04): sources silent. Its GTABase page names no fail state or closing point and doesn't say whether it stays open after the story. No source says what failing it does. PowerPyx's walkthrough (https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/) is silent too.
 - Unlock: Girls' Trip (GTABase). Checked 2026-12-04.

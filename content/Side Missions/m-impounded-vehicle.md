@@ -68,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-impounded-vehicle`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-impounded-vehicle`.
 - Order (2026-12-04, Backlog item 8): PowerPyx's list puts it after Hit Avery Pawn and Hit Kingpin Bowling, before Prepare for Vice City. Moved from 158 to 159 to make room for Hit Kingpin Bowling (158).
+- Fail state (2026-12-04): sources silent. Its GTABase page names no fail state or closing point and doesn't say whether it stays open after the story. No source says what failing it does. GTABase commenters report the car sometimes isn't at the impound; no permanent loss reported.
 - Unlock: Breakfast Run: the car is impounded and a marker appears by the Port Gellhorn police station (GTABase). GamingProMax says Coffee Break, which comes right after; the earlier anchor is kept so it isn't hidden. Checked 2026-12-04. `requires` was [m-coffee-break].

@@ -65,4 +65,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: unlocked by Island Dreams, Jason only. Dive to wrecks, dig up treasure and sell it to Kenton. After the first two sites a "Check in with Kenton" scene adds three more; Maritime Disputes adds the last two. GTABase says nothing in it is missable and it can be finished after the story.
 - PowerPyx lists Search the Dive Sites, Check in with Kenton and Maritime Dispute under Kenton.
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. GTABase says nothing here is missable and the dives can be finished in free roam.
 - Unlock: Island Dreams (GTABase). Checked 2026-12-04.

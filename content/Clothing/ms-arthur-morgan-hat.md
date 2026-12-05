@@ -30,6 +30,7 @@ spoiler: minimal
 verified: true
 reviewed:
 sources:
+  - "https://www.gtabase.com/gta-6/random-events/"
   - "https://www.videogameschronicle.com/guide/gta-6-arthur-morgan-hat-location/"
   - "https://beebom.com/gta-6-arthur-morgans-hat/"
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/"
@@ -57,3 +58,4 @@ From Chapter 2, go to the blue house with the American flag on Orchard Avenue du
 - Neither says it can be missed. One earlier lead (single source, not re-found) said it's Lucia-only in Chapter 2, and another gave $5. Both pages read here say otherwise, so they're not used.
 - Dexerto lists it on its easter-egg index.
 - Found in the 2026-12-02 catalogue sweep. See [[Coverage Gap Analysis 2026-12-02]].
+- 2026-12-04 (events sweep): GTABase's random-events list has the yard sale with the hat (Port Gellhorn), with no deadline or loss. No `ev-` (owner's event rule).

@@ -68,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-veteran-hunted`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-veteran-hunted`.
 - Order (2026-12-04, Backlog item 8): was 159, a guess. PowerPyx's list puts it after Prepare for Vice City (160), so 165.
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does.
 - Unlock: Coffee Break: Bret texts afterwards (KS Gaming Media). Checked 2026-12-04.

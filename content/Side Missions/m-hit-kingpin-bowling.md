@@ -65,4 +65,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: one of four jobs marked after Coffee Break, either protagonist. Loot a watch, the Gutterball Moreland 850 shotgun and the office safe (sticky bombs). If you miss a valuable the alley respawns weeks later in Chapter 3, so neither the trophy nor the job is lost. PowerPyx lists it between Hit Avery Pawn and Impounded Vehicle.
+- Fail state (2026-12-04): no loss found. GTABase says the alley respawns during Chapter 3 and Let's Go Bowling isn't missable, so missed valuables can be taken later. No source says what failing it does.
 - Unlock: Coffee Break (GTABase, PowerPyx via `ms-lets-go-bowling`). Checked 2026-12-04.

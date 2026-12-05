@@ -67,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - `order: 178` places it after Sisters of the Sea (165) and Bring Out the Chimp (166).
 - This record exists because the mission contains a decision. Single source, `verified: false`.
 - Found in the 2026-12-03 Strangers & Freaks sweep. See [[GTA 6 Coverage Ledger]].
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. PowerPyx (https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/) is silent too. The choice is in `d-twin-flames-steve`; no reward either way.
 - Unlock: Sisters of the Sea and Bring Out the Chimp, then Tyler's message (GTABase). Checked 2026-12-04. `requires` was `[]` until both got mission notes (2026-12-04).

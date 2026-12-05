@@ -5,7 +5,7 @@ id: ev-drug-plane-landing
 name: "Night drug-plane landing"
 clue: "A plane at night"
 kind: random-event
-missable: false
+missable: true
 trigger: world-event
 trigger_hint: "If a small plane comes down at a remote airstrip after dark…"
 leads_to:
@@ -22,7 +22,8 @@ verified: false
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/weapons/midlife-crisis-vf5"
-tags: [gta6, gta6/event]
+  - "https://www.gtabase.com/gta-6/random-events/"
+tags: [gta6, gta6/event, gta6/missable]
 ---
 
 # Night drug-plane landing
@@ -45,3 +46,4 @@ Go to the airstrip at night and wait for the plane. Deal with the trade and open
 - 2026-12-04: single source (GTABase's weapon page). It says the van only shows up during this night event, and says nothing on chapter, protagonist, or whether the event comes back. `missable: false` is provisional: if it turns out not to recur, set `missable: true` here and on the weapon and make the weapon a lookout.
 - GTABase's random-events list has several plane entries (Night Plane Drop in Port Gellhorn, Plane Drug Deal in Ambrosia, three plane crashes). The list gives names only, so which one this is can't be told.
 - A search result mentioned a GameTrek page for the weapon; its text didn't load past the menus, so it isn't cited.
+- 2026-12-04 (events sweep): still single-source. Two searches found no other page on the weapon or the event. GTABase's list (read in full) has "Night Plane Drop" in Port Gellhorn, Kelly County: a plane lands at night and trades with the local gang. That fits this event, but the entry names no reward. Nothing says whether it comes back. Under the owner's rule (a unique reward and nothing says it returns, like the hunters) it's now `missable: true`; `recurs: unknown`, `verified: false`.

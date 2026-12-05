@@ -32,6 +32,7 @@ spoiler: minimal
 verified: true
 reviewed: 2026-12-04
 sources:
+  - "https://www.gtabase.com/gta-6/random-events/"
   - "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6"
   - "https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades"
   - "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/"
@@ -58,3 +59,4 @@ Also called: Mushroom Trip, the mushroom maze, Obstacle Course.
 - gtaboss (stat upgrades): +max Stamina; middle container at the unmarked camp; whoever finishes the maze gets it.
 - Dexerto lists the mushroom maze as a permanent Stamina boost.
 - `missable: false`: no source gives a deadline, and the ledger (C2) found nothing missable. A named GTABase entry, so it will also get an `m-` under Backlog item 2.
+- 2026-12-04 (events sweep): GTABase's random-events list also has it ("Mushroom Trip", Millport): eat the mushrooms in the open orange container and finish the obstacle course for Stamina. No source gives a way to lose it, so no `ev-` (owner's event rule).

@@ -65,4 +65,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-its-a-date`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-its-a-date`.
+- Fail state (2026-12-04): no loss found. PowerPyx says doing it or not has no consequence. No source says what failing it does.
 - Unlock: Heavy Lifting: marked automatically afterwards (PowerPyx). Checked 2026-12-04.

@@ -67,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - **Single source.** Only GTABase's walkthrough has been read. Kept `verified: false` until a second source is found.
 - `order: 177`: it can happen any time from Chapter 3 on.
 - Found in the 2026-12-02 catalogue sweep. See [[Coverage Gap Analysis 2026-12-02]].
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. The shotgun left in the police car is the loss, already in `ms-cpd-moreland-850`. A GTABase commenter asks whether it stays open after the story; unanswered. The ledger row calls this strand single source.
 - Unlock: no mission. Get arrested by, or surrender to, the Capri police at Beacon Circle (GTABase, page By Invitation Only). Checked 2026-12-03.

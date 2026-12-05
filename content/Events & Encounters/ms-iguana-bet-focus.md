@@ -32,6 +32,8 @@ spoiler: minimal
 verified: false
 reviewed: 2026-12-04
 sources:
+  - "https://www.gtabase.com/gta-6/random-events/"
+  - "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/"
   - "https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades"
 tags: [gta6, gta6/item, gta6/upgrade]
 ---
@@ -55,3 +57,4 @@ Also called: the iguana contest, the iguana cull.
 - gtaboss (stat upgrades): North Kelly County clearing, beat the ecologists' iguana count for $500 and +Focus; no requirements listed.
 - The ledger's chapter audit had an "iguana contest" as out: unnamed or repeatable. Even if the contest repeats, the boost is a one-time unique reward, so it's logged here (vault only).
 - Single source. Needs an `ev-` record (events sweep), then `from_event`.
+- 2026-12-04 (events sweep): GTABase's random-events list ("Iguana Target Practice", Port Gellhorn) and Dexerto's "Iguana Shooting Contest" both describe the bet as $250, with no stat boost. Dexerto says it can happen at any of three spots. Neither says what happens if you lose or refuse. The Focus boost and the $500 rest on gtaboss alone and conflict with both. Nothing can be lost as far as any source says, so no `ev-` (owner's event rule) and `missable: false`. Treat the boost itself as doubtful until a second source confirms it.

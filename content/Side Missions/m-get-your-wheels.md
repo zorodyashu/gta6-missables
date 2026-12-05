@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2). The ledger had it as a story step, but GTABase calls it an optional mission of its own, so it gets a note. Nothing in it can be lost.
 - GTABase: added automatically on moving into the Bayside apartments after Dealer's Choice. Recover an impounded car through the Scooter Bros app (about $700–$900) or register a new one at a Pay 'n' Spray. PowerPyx lists it after Mami Knows Best.
+- Fail state (2026-12-04): sources silent. Its GTABase page names no fail state or closing point and doesn't say whether it stays open after the story. No source says what failing it does. PowerPyx's walkthrough (https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/) is silent too; the car can also be got back through Scooter Bros.
 - Unlock: Dealer's Choice (GTABase). Checked 2026-12-04.

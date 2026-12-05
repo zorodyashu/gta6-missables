@@ -67,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2). The ledger had it out as repeatable, but it's a named optional mission, so it gets a note. Nothing in it can be lost.
 - GTABase: Chapter 4, after VCIA Takedown Yasmani gets in touch with a van tip. Tail the van, rob the vault, escape a four-star wanted level and sell the bills to Yasmani (about $80,000). Trophy: A Classic Blitz Play. Afterwards his van tips let you rob vaults whenever you like.
 - GTABase's 100% guide: the 8 vaults unlock with this mission. PowerPyx lists it after Tie Up Loose Ends.
+- Fail state (2026-12-04): no loss found. The vaults stay open after it (VICE, GTABase, see above). Doing it first can skip Steal the Gold Blammer, already in `ms-gold-blammer`. No source says what failing it does.
 - Unlock: VCIA Takedown, then Yasmani's tip (GTABase). Checked 2026-12-04.

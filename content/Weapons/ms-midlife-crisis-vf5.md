@@ -55,3 +55,4 @@ Also called: the drug plane SMG, the airstrip VF5.
 - GTABase (weapon page): weapon case in the back of a van, only during the night-time drug plane event when a plane lands to trade with the Final Chapter bikers. It gives a map marker. A commenter missed it by going in daytime.
 - Search results describe GameTrek calling it a plane-smuggling random encounter, but its page didn't load the details, so it isn't cited.
 - Logged like `ms-hunters-laird-350`: a world event you can pass by, recurrence unknown, so it's a lookout and unverified. Its event is `ev-drug-plane-landing`.
+- 2026-12-04 (events sweep): no second source found, and nothing says whether the landing happens again. Stays a lookout, `missable: true`, `verified: false`. The event is now `missable: true` too.

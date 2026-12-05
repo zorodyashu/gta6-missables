@@ -69,4 +69,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - GameSpot: Andy's strand begins in Chapter 3 at a house in Belville.
 - `requires: [m-car-service]` from GTABase's "usually after". Nothing in the strand is reported as missable; this record exists because of the decision. `verified: false` (the choice is single-source).
 - Found in the 2026-12-03 Strangers & Freaks sweep. See [[GTA 6 Coverage Ledger]].
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does.
 - Unlock: no hard prerequisite. Andy calls Lucia in Chapter 3, usually after Mami Knows Best and Car Service (GTABase). Checked 2026-12-03.

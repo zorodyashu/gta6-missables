@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: Jason only, after Veteran Hunted; Bret texts the next of 15 decks as each is finished. Rewards: cash per deck, a camo outfit, the SMS-01, a shirt, the Fair Game trophy and Bret's Rebel truck. The decks stay available after the story. Red Bull's 100% list needs all 15 (C13).
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. GTABase adds that the decks stay available after the story; a damaged carcass just doesn't count, so you hunt again.
 - Unlock: Veteran Hunted, then Bret's texts (GTABase). Checked 2026-12-04.

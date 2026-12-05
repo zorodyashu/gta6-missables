@@ -69,4 +69,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - `order: 176` places it beside the other Chapter 3 side content. It can happen any time from Chapter 3 on.
 - This record exists because the mission contains a decision: d-no-paws-clause-reward.
 - Found in the 2026-12-02 catalogue sweep. See [[Coverage Gap Analysis 2026-12-02]].
+- Fail state (2026-12-04): can be lost. GTABase: if you wait too long or drive off, the police shoot Chase and the mission is gone. Already warned by `ms-furry-dw-9` (look out), so no second warning was added. What failing it later does isn't stated.
 - Unlock: no mission. A random night encounter on Miramar Drive from Chapter 3 on (GTABase). Checked 2026-12-03.

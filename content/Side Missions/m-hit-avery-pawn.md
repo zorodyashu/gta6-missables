@@ -66,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-hit-avery-pawn`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-hit-avery-pawn`.
+- Fail state (2026-12-04): sources silent. Its GTABase page names no fail state or closing point and doesn't say whether it stays open after the story. No source says what failing it does. Fleeing early only means less loot (GTABase).
 - Unlock: Coffee Break: one of four jobs marked after it (GTABase). Checked 2026-12-04.

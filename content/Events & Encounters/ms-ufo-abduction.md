@@ -28,7 +28,7 @@ requires: []
 reward: "A permanent boost to max Health, Stamina and Focus, and the hidden trophy The Truth Is Out There"
 spoiler: standard
 verified: true
-reviewed:
+reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/ufo-abduction"
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/"
@@ -56,3 +56,4 @@ Go alone, at night, from Chapter 2 on. Drive the dark dirt roads of Kelly County
 - Dexerto: from Chapter 2, northwest of the Starlet Motel, alone. Same stat reward. Its page says "after 2 PM", which disagrees with GTABase's "after 10 PM". That came from a summarized part of the page, so night is used here.
 - Neither source says it can be missed. Strangers content stays open after the story (GTABase list intro).
 - Found in the 2026-12-02 catalogue sweep. See [[Coverage Gap Analysis 2026-12-02]].
+- 2026-12-04 (events sweep): GTABase's encounter page re-read for fail states. The car only appears after 10 PM from Chapter 2; if it isn't there, try another night. Failing the egg room sends you back to retry, and after two failures you can carry on or go home. Nothing can be lost, so it stays `missable: false` with no `ev-` (owner's event rule). The old "late-night roadside encounter" (`ms-late-night-roadside-encounter`, retired) was this event's start.

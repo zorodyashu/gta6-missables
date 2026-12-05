@@ -68,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Nothing in it is reported as missable; the strand stays open after the story (GTABase index). This record exists because of the decision. Single source, `verified: false`.
 - `order: 236` places it with the other Chapter 1 side content.
 - Found in the 2026-12-03 Strangers & Freaks sweep. See [[GTA 6 Coverage Ledger]].
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. GTABase: it ends either way and Freddie pays; the choice is in `d-freddie-hurricane`.
 - Unlock: no mission. Break into Freddie's compound once, then wait a few in-game days for his text (GTABase). Checked 2026-12-03.

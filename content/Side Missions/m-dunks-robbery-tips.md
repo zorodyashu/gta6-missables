@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: Chapter 3, either protagonist, no prerequisite named. Three stashes (Scattered Pines, Lost Vista, a 247 gas station), sold at Dunk's Trailer; the first two fetched about $2,160. No other reward.
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. GTABase doesn't say unsold goods are lost.
 - Unlock: not named by GTABase. It's listed under Chapter 3, so it's anchored at the chapter start. Dunk's fence opens after Slam Dunk (GTABase fence guide). Checked 2026-12-04.

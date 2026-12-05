@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: after all seven AudaCity Stunts, Papa Audacity calls you to Sundown Airfield. No cash or trophy.
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. GTABase: wait for each objective to update before the next; a stunt flown the wrong way just doesn't count.
 - Unlock: AudaCity Stunts, then Papa Audacity's call (GTABase). Checked 2026-12-04.

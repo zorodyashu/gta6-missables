@@ -29,6 +29,7 @@ spoiler: minimal
 verified: false
 reviewed:
 sources:
+  - "https://www.powerpyx.com/?p=376183"
   - "https://finalboss.io/gta-6-missables"
   - "https://finalboss.io/gta-6-billy-questline"
   - "https://finalboss.io/gta-6-chapter-2-walkthrough"
@@ -70,3 +71,4 @@ Finish it and its follow-up before you leave Port Gellhorn to be safe.
 - 2026-12-03 game-checklists sweep: game-checklists.com says Thrillbillies is not missable: players played it and the rest of Billy's missions after Chapter 2 once the heat died down. It lists Wyman's Dominator encounter in the motel lot as tied to the motel stay (look out before Checking Out). Adds weight to the 'strand continues' side; still `verified: false`.
 - 2026-12-03 Strangers & Freaks sweep: GameSpot: Billy's questline starts through Wyman in the Starlet Motel lot in Chapter 2 and finishes in Chapter 3. It counts the strand among missable starts but gives no deadline.
 - 2026-12-04 second-source pass: XboxPlay's missables guide (https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710) lists finishing Billy's Port Gellhorn jobs before Checking Out as an extra. Gameriv's and FandomWire's lists don't mention Billy. Adds to the cautious side, but the conflict with the 'strand continues' sources stands.
+- 2026-12-04 (events sweep, Wyman's revving scene): PowerPyx's Wyman page (https://www.powerpyx.com/?p=376183) separates the two. The Mud Club invite comes in the story mission Coffee Break, which marks Billy's questline on the map. The revving scene outside your motel room is a separate, optional moment where you help with his car. If that's right, missing the revving scene doesn't lose Thrillbillies, and the scene gives nothing else known. So no `ev-` for it, and this record stays a checklist item tied to Coffee Break. KS's claim that the invite comes from the revving scene conflicts with this.

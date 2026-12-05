@@ -29,8 +29,9 @@ from_event: ev-wounded-hunters
 reward: "Hunter's Laird 350, a unique sniper rifle (5 rounds, can't be customized). Two guides also report a +3% Focus boost"
 spoiler: minimal
 verified: false
-reviewed:
+reviewed: 2026-12-04
 sources:
+  - "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/hunter-in-a-deer-costume/"
   - "in-game"
   - "https://www.gtabase.com/gta-6/weapons/hunters-laird-350"
   - "https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/"
@@ -67,3 +68,4 @@ Drive the dirt roads of the Grassrivers marsh southwest of Hamlet and listen for
 - **Conflict:** gameriv and holdtoreset say killing the hunters may still give you the rifle, which would make the gun itself not missable, only the rescue and the Focus boost. Recorded as missable on the owner's in-game report until that's settled.
 - **Window:** no source gives a chapter, so `opens_chapter` is blank (from game start) and the note is filed in Ch01, where Grassrivers is first on the map. Protagonist isn't stated, so `any`.
 - Ledger: clears the pending C4 "Hunter's Laird 350" row and the C12 "Wounded hunters" row. The C4 "World pickups that stay put" row listed "Hunter's Laird / Twin's Laird 350" as not missable. That was wrong for this rifle and is corrected there. See [[GTA 6 Coverage Ledger]].
+- 2026-12-04 (events sweep): Dexerto's "Hunter in a Deer Costume" page is a further source for the event and the unique Laird 350 reward (seven possible spawn points). It doesn't cover refusing, failing or a repeat, so the loss still rests on holdtoreset and the owner's flag. Details on `ev-wounded-hunters`.

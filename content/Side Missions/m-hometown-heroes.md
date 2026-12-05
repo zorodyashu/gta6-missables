@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: a few in-game days after The Impaler, Billy texts. Both protagonists take part. You keep $10,000; The Lone Rider trophy. Ends Billy's strand.
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. PowerPyx (https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/) is silent too. Reached only through Twist Wrist, Smash, Grab, and whether Billy's strand closes at Checking Out is disputed (`ms-thrillbillies`).
 - Unlock: The Impaler, then Billy's text (GTABase). Checked 2026-12-04.

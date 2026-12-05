@@ -64,4 +64,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: a couple of in-game days after both Pete's Deliveries runs, Pete messages and a marker appears in Leonard County. $20,000 only if all seven land by 08:00.
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Late drops only cut the pay; the mission still completes Pete's strand.
 - Unlock: both Pete's Deliveries runs, then Pete's message (GTABase names only the Avery Allen run; the other is implied by "both"). Checked 2026-12-04.

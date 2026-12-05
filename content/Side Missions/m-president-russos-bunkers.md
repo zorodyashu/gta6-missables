@@ -66,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: Chapter 3, no marker; find Jose at the memorial and ask what really happened. Rewards: Russo's 1922, the Cold War 556 and the Ridgway tank (which respawns in the bunker and can't be garaged). Project Rumba opens from a new button in the control room.
 - The mission itself isn't missable; only the rifle is disputed (see `ms-cold-war-556`).
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. The tank respawns in the bunker. The rifle is the possible loss, already in `ms-cold-war-556` (disputed).
 - Unlock: no mission. Talk to Jose at the memorial (GTABase). Checked 2026-12-04.

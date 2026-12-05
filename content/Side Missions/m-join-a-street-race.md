@@ -65,4 +65,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04 (Backlog item 2). It was only context in `ms-race-against-yago` before.
 - GTABase: Dealer's Choice, then a text from Manuel a few minutes later. Pick one of three cars ($600–$900) and race; up to $3,000. Counts toward Strangers & Freaks. Nothing said about missing it. Jason is the one added to the chat, so `protagonist: jason`.
+- Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does.
 - Unlock: Dealer's Choice, then Manuel's text (GTABase; FinalBoss agrees, per `ms-race-against-yago`). Checked 2026-12-04.
