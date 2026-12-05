@@ -158,12 +158,18 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .empty { color: var(--muted); text-align: center; padding: 24px 0; }
 
 .section { margin: 20px 0; }
-.section > h2 { font-size: 1.05rem; margin: 0 0 8px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+/* Sections fold: the whole heading row is the toggle, with a chevron on the left. */
+.section > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 6px; min-height: var(--tap); margin-bottom: 4px; -webkit-tap-highlight-color: transparent; }
+.section > summary::-webkit-details-marker { display: none; }
+.section > summary::before { content: "▸"; color: var(--faint); width: 1em; flex: 0 0 auto; }
+.section[open] > summary::before { content: "▾"; }
+.section > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.section h2 { font-size: 1.05rem; margin: 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .section-sub { color: var(--faint); font-size: 0.78rem; font-weight: 500; }
-.sec-upnext > h2 { color: var(--accent); }
-.sec-lookout > h2 { color: var(--lookout); }
-.sec-next > h2 { color: #ff9a9d; }
-.sec-needs > h2 { color: var(--warn); }
+.sec-upnext > summary h2 { color: var(--accent); }
+.sec-lookout > summary h2 { color: var(--lookout); }
+.sec-next > summary h2 { color: #ff9a9d; }
+.sec-needs > summary h2 { color: var(--warn); }
 .section-note { margin: 0 0 8px; font-size: 0.85rem; }
 
 /* ---------- Cards ---------- */
@@ -178,8 +184,8 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .card.sev-hard { border-left-color: var(--hard); }
 .card.item.done { opacity: 0.65; }
 .card.item.done .name { text-decoration: line-through; }
-.check { display: flex; justify-content: center; padding-top: 2px; cursor: pointer; }
-.check input { width: 22px; height: 22px; accent-color: var(--ok); cursor: pointer; }
+.check { display: flex; justify-content: center; padding-top: 2px; }
+.check input { width: 24px; height: 24px; margin: 0; accent-color: var(--ok); cursor: pointer; }
 .card-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .name { font-weight: 650; }
 .card.redacted .name { font-style: italic; }
@@ -255,7 +261,7 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .upnext { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
 .upnext-row + .upnext-row { border-top: 1px solid var(--border); }
 .upnext-head { display: grid; grid-template-columns: var(--tap) 1fr; align-items: center; padding: 8px 14px 8px 4px; }
-.upnext-head input { width: 22px; height: 22px; justify-self: center; accent-color: var(--ok); cursor: pointer; }
+.upnext-head input { width: 24px; height: 24px; margin: 0; justify-self: center; accent-color: var(--ok); cursor: pointer; }
 .upnext-head .chips { grid-column: 2; margin: 2px 0 0; }
 .upnext-decs { margin: 0 12px 10px var(--tap); }
 .upnext-decs > summary { cursor: pointer; color: var(--accent); font-size: 0.88rem; min-height: 32px; display: flex; align-items: center; gap: 8px; }
@@ -294,10 +300,10 @@ main { padding-top: 14px; padding-bottom: 24px; }
   display: grid; grid-template-columns: var(--tap) 1fr; align-items: center; column-gap: 2px;
   padding: 6px 14px 6px 4px; border-top: 1px solid var(--border);
 }
-.mission input { width: 22px; height: 22px; justify-self: center; accent-color: var(--ok); cursor: pointer; }
+.mission input { width: 24px; height: 24px; margin: 0; justify-self: center; accent-color: var(--ok); cursor: pointer; }
 .mission .dot { justify-self: center; color: var(--faint); }
-.mission-name { font-weight: 600; cursor: pointer; }
-.mission.untracked .mission-name { color: var(--muted); font-weight: 400; cursor: default; }
+.mission-name { font-weight: 600; }
+.mission.untracked .mission-name { color: var(--muted); font-weight: 400; }
 .mission.done .mission-name { color: var(--faint); text-decoration: line-through; }
 .mission.available .mission-name { color: var(--accent); }
 .mission .chips { grid-column: 2; margin: 2px 0 0; }

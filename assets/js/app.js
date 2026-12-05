@@ -78,7 +78,7 @@
 
   // ---------- State ----------
   const defaults = {
-    missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {},
+    missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {}, openSections: {},
     tab: "todo", spoiler: "minimal", showSoft: false, showUnverified: false, kind: "all", showDone: false
   };
   let state = load();
@@ -89,10 +89,10 @@
     try {
       const s = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
       const out = { ...defaults, ...s };
-      ["missionsDone", "itemsDone", "choices", "openChapters"].forEach((k) => { out[k] = { ...(s[k] || {}) }; });
+      ["missionsDone", "itemsDone", "choices", "openChapters", "openSections"].forEach((k) => { out[k] = { ...(s[k] || {}) }; });
       return out;
     } catch (e) {
-      return { ...defaults, missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {} };
+      return { ...defaults, missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {}, openSections: {} };
     }
   }
   function save() {
@@ -399,7 +399,8 @@
     const sev = ["permanent", "hard"].includes(item.severity) ? "sev-" + item.severity : "sev-soft";
 
     return h("li", { class: `card item ${sev}${done ? " done" : ""}${red ? " redacted" : ""}` },
-      h("label", { class: "check", for: checkId },
+      // Only the checkbox itself checks an item off, not the strip around it (owner's call, 2026-12-04).
+      h("div", { class: "check" },
         h("input", { type: "checkbox", id: checkId, checked: done, "aria-label": "Mark done: " + itemTitle(item),
           onchange: (e) => setItem(item.id, e.target.checked) })),
       h("div", { class: "card-body" },
@@ -510,9 +511,12 @@
   }
 
   // ---------- Views ----------
-  function section(title, sub, cls, ...content) {
-    return h("section", { class: "section " + (cls || "") },
-      h("h2", {}, title, sub ? h("span", { class: "section-sub" }, sub) : null), ...content);
+  // Every section folds up. Open/closed is remembered per key; `open` is the default until you touch it.
+  function section({ key, title, sub, cls, open = true }, ...content) {
+    const saved = state.openSections[key];
+    return h("details", { class: "section " + (cls || ""), open: saved != null ? saved : open,
+      ontoggle: (e) => { state.openSections[key] = e.target.open; save(); } },
+      h("summary", {}, h("h2", {}, title, sub ? h("span", { class: "section-sub" }, sub) : null)), ...content);
   }
 
   function renderTodo() {
@@ -547,22 +551,23 @@
     });
 
     const nothingChecked = !Object.keys(state.missionsDone).length;
+    const soonCount = itemGroups.reduce((n, g) => n + g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length, 0);
     const empty = !lookouts.length && !freeDecisions.length && !itemGroups.length && !later.length && !unrecorded.length && !endings.length;
 
     return [
-      nothingChecked ? h("p", { class: "notice" }, "Check off missions under Up next (or in the Missions tab) as you finish them. Everything below updates to match.") : null,
-      avail.length ? section("▶ Up next", "check off as you finish", "sec-upnext",
+      nothingChecked ? h("p", { class: "notice" }, "Check off missions under Do next (or in the Missions tab) as you finish them. Everything below updates to match.") : null,
+      avail.length ? section({ key: "todo-next", title: "▶ Do next", sub: `${avail.length} · check off as you finish`, cls: "sec-upnext" },
         h("ul", { class: "upnext" }, avail.map((m) => upNextRow(m, counts.get(m.id))))) : null,
       endings.map((ch) => h("div", { class: "notice notice-must" },
         h("strong", {}, `MUST DO before ${chapterLabel(ch.id)} ends: `), describe(ch.transition))),
-      lookouts.length || freeDecisions.length ? section("👀 Keep an eye out", "can happen any time now", "sec-lookout",
-        h("ul", { class: "cards" }, lookouts.map((i) => itemCard(i, { suffix: "-lo" })), freeDecisions.map((d) => decisionCard(d, { suffix: "-fr" })))) : null,
-      itemGroups.length ? section("⚠️ Before your next missions", "only these close soon", "sec-next",
+      itemGroups.length ? section({ key: "todo-soon", title: "⚠️ Missable soon", sub: `${soonCount} · gone after your next missions`, cls: "sec-next" },
         itemGroups.map((g) => missionGroup(g))) : null,
-      unrecorded.length ? section("📝 Record your choices", "you've played these", "",
+      lookouts.length || freeDecisions.length ? section({ key: "todo-lookout", title: "👀 Keep an eye out", sub: `${lookouts.length + freeDecisions.length} · can happen any time now`, cls: "sec-lookout" },
+        h("ul", { class: "cards" }, lookouts.map((i) => itemCard(i, { suffix: "-lo" })), freeDecisions.map((d) => decisionCard(d, { suffix: "-fr" })))) : null,
+      unrecorded.length ? section({ key: "todo-record", title: "📝 Record your choices", sub: `${unrecorded.length} · you've played these` },
         h("ul", { class: "cards" }, unrecorded.map((d) => decisionCard(d, { showMission: true, suffix: "-un",
           prompt: "Already played this? Tap the checkbox icon and record what you picked, so the guide can update." })))) : null,
-      later.length ? section("Open, closes later", `${later.length}`, "sec-later",
+      later.length ? section({ key: "todo-later", title: "Open, closes later", sub: `${later.length}`, cls: "sec-later", open: false },
         h("ul", { class: "cards" }, later.map((i) => itemCard(i, { suffix: "-lt" })))) : null,
       empty && !nothingChecked ? h("p", { class: "empty" }, "Nothing open right now with these filters. 🎉") : null,
       doneItems.length ? h("details", { class: "done-section", open: state.showDone,
@@ -591,7 +596,7 @@
     const head = h("div", { class: "upnext-head" },
       h("input", { type: "checkbox", id, checked: mDone(m.id), "aria-label": "Mark done: " + m.name,
         onchange: (e) => setMission(m.id, e.target.checked) }),
-      h("label", { for: id, class: "mission-name" }, m.name),
+      h("span", { class: "mission-name" }, m.name),
       missionSummary(m),
       h("span", { class: "chips" },
         m.kind === "side" ? chip("Side") : chip("Story"),
@@ -675,13 +680,13 @@
     const id = "mi-" + m.id;
     return h("li", { class: `mission${done ? " done" : ""}${tracked ? "" : " untracked"}${avail && tracked ? " available" : ""}` },
       tracked
-        ? h("input", { type: "checkbox", id, checked: mDone(m.id), onchange: (e) => setMission(m.id, e.target.checked) })
+        ? h("input", { type: "checkbox", id, checked: mDone(m.id), "aria-label": "Mark done: " + m.name, onchange: (e) => setMission(m.id, e.target.checked) })
         : h("span", { class: "dot", "aria-hidden": "true" }, "•"),
-      h("label", { for: tracked ? id : null, class: "mission-name" }, m.name),
+      h("span", { class: "mission-name" }, m.name),
       missionSummary(m),
       h("span", { class: "chips" },
         m.kind === "side" ? chip("Side") : null,
-        avail && tracked ? chip("Up next", "chip-next") : null,
+        avail && tracked ? chip("Do next", "chip-next") : null,
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
         ...riskChips({ first: risk.first.length, locks: risk.locks.length }),
         closesHere ? chip(`${closesHere} close here`) : null,
@@ -695,7 +700,7 @@
 
     // Missions you've checked off whose choice isn't recorded yet come first, so they don't get lost in the chapter lists.
     const needs = decisions.filter((d) => decisionState(d) === "unrecorded").sort(byMission);
-    if (needs.length) out.push(section("⚠️ Needs action", "played, choice not recorded", "sec-needs",
+    if (needs.length) out.push(section({ key: "dec-needs", title: "⚠️ Needs action", sub: `${needs.length} · played, choice not recorded`, cls: "sec-needs" },
       h("ul", { class: "cards" }, needs.map((d) => decisionCard(d, { showMission: true, suffix: "-na",
         prompt: "You've played this. Tap the checkbox icon to record what you picked." })))));
 
@@ -707,7 +712,7 @@
       const made = all.filter((d) => state.choices[d.id]).length;
       const list = all.filter((d) => decisionState(d) !== "unrecorded").sort(byMission);
       const waiting = all.length - list.length;
-      out.push(section(chapterLabel(ch.id), `${made}/${all.length} recorded`, "",
+      out.push(section({ key: "dec-" + ch.id, title: chapterLabel(ch.id), sub: `${made}/${all.length} recorded` },
         waiting ? h("p", { class: "muted section-note" }, `${waiting} more under Needs action above.`) : null,
         list.length ? h("ul", { class: "cards" }, list.map((d) => decisionCard(d, { showMission: true, suffix: "-all" }))) : null));
     });
