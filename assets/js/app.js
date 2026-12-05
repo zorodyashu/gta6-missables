@@ -82,7 +82,7 @@
   // ---------- State ----------
   const defaults = {
     missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {}, openSections: {},
-    tab: "todo", spoiler: "minimal", showSoft: false, showUnverified: false, kind: "all", showDone: false
+    tab: "todo", spoiler: "minimal", showUnverified: false, kind: "all", showDone: false
   };
   let state = load();
   const revealed = new Set(); // ids revealed this session only
@@ -329,7 +329,6 @@
       h("span", { class: "summary-text" }, text));
   }
   function passesBaseFilters(item) {
-    if (item.severity === "soft" && !state.showSoft) return false;
     if (item.verified === false && !state.showUnverified) return false;
     return true;
   }
@@ -926,7 +925,6 @@
 
   function renderSettings() {
     document.querySelectorAll('input[name="spoiler"]').forEach((r) => { r.checked = r.value === state.spoiler; });
-    document.getElementById("show-soft").checked = state.showSoft;
     document.getElementById("show-unverified").checked = state.showUnverified;
     if (!kindSelect.options.length) {
       kindSelect.append(h("option", { value: "all" }, "All kinds"), ...Object.entries(KIND_LABEL).map(([v, l]) => h("option", { value: v }, l)));
@@ -977,7 +975,6 @@
   document.querySelectorAll('input[name="spoiler"]').forEach((r) =>
     r.addEventListener("change", () => { state.spoiler = r.value; save(); render(); }));
   kindSelect.addEventListener("change", () => { state.kind = kindSelect.value; save(); render(); });
-  document.getElementById("show-soft").addEventListener("change", (e) => { state.showSoft = e.target.checked; save(); render(); });
   document.getElementById("show-unverified").addEventListener("change", (e) => { state.showUnverified = e.target.checked; save(); render(); });
   document.getElementById("reset-progress").addEventListener("click", () => {
     if (!confirm("Clear all checked missions, items and recorded choices?")) return;
