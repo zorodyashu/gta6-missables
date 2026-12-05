@@ -72,4 +72,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Marked CHAPTER 4 POINT OF NO RETURN on GTABase. KS Gaming Media's Chapter 4 hub says the front desk message starts the chapter transition and free roam pauses. FinalBoss says to leave the front desk note until other extras are done.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- Unlock check (2026-12-05): gta.wiki (https://gta.wiki/wiki/Sunset) gives VCIA Takedown as the unlock, with Santino calling about a note at the hotel desk, and doesn't name Tie Up Loose Ends (which itself opens right after VCIA Takedown). `requires` stays at Tie Up Loose Ends, which GTABase states; hub Open Questions.
 - Unlock: Tie Up Loose Ends: the note at the Y Hotel front desk starts it (GTABase). Checked 2026-12-03.

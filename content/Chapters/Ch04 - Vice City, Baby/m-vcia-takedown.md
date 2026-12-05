@@ -66,4 +66,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: twelve named missions, Making Gainz through Headliners (GTABase). Dirty Work and Headliners carry all twelve between them. Checked 2026-12-03. `requires` was [m-headliners], which came from list order.
+- Unlock: twelve named missions, Making Gainz through Headliners (GTABase). Dirty Work and Headliners carry all twelve between them. gta.wiki's infobox names five of the twelve: Headliners and its four setup jobs (https://gta.wiki/wiki/VCIA_Takedown). Checked 2026-12-05. `requires` was [m-headliners], which came from list order.

@@ -70,4 +70,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - VGC's guide title says it contains a choice.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - 2026-12-03 prerequisite fix: it opens after Dealer's Choice, not Meet the Heders. VGC's walkthrough says it becomes available after Dealer's Choice, and the owner saw it in game with Meet the Heders not done. GTABase's page states no prerequisite. The old value came from the first pass treating Chapter 3 as one straight line in list order.
-- Unlock: Dealer's Choice (VGC, and seen in game). Checked 2026-12-03.
+- Unlock: Dealer's Choice (VGC, and seen in game). gta.wiki's infobox agrees (https://gta.wiki/wiki/Dubious_Provenance). Checked 2026-12-05.

@@ -68,4 +68,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-shirleys-rum`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-shirleys-rum`.
-- Unlock: Shirley first appears once Pipework is on the map, which PowerPyx says comes after Gear Up, Lab Fees, Just a Scratch and Unwanted Attention, so `requires` matches Pipework's. Checked 2026-12-04. `requires` was [m-gone-fishing] until Pipework's unlock was found.
+- Unlock: Shirley first appears once Pipework is on the map, which PowerPyx says comes after Gear Up, Lab Fees, Just a Scratch and Unwanted Attention, so `requires` matches Pipework's. GTABase's own page (https://www.gtabase.com/gta-6/missions/get-shirleys-rum) names the same four missions: Shirley calls Jason near her house once Pipework opens, and the job is gone once Tourist Trap starts. Checked 2026-12-05. `requires` was [m-gone-fishing] until Pipework's unlock was found.

@@ -68,4 +68,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - See m-lab-fees for the order variance among the early errands.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: opens after Gone Fishing; talk to Cal on the beach in north Key Lento (PowerPyx mission page, https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/). Checked 2026-12-04. `requires` was [m-just-a-scratch] from list order until 2026-12-03.
+- Unlock: opens after Gone Fishing; talk to Cal on the beach in north Key Lento (PowerPyx mission page, https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/). GamesFuze agrees: after Gone Fishing, with Cal waiting on the north beach (https://gamesfuze.com/gta-6-wiki/missions/unwanted-attention/). Checked 2026-12-05. `requires` was [m-just-a-scratch] from list order until 2026-12-03.

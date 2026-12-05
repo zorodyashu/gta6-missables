@@ -66,4 +66,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Day Release, Clear Skies and Building a Life, all three (GTABase). Clear Skies comes through Building a Life. Checked 2026-12-03. `requires` was [m-building-a-life], which came from list order.
+- Unlock: Day Release, Clear Skies and Building a Life, all three (GTABase). Clear Skies comes through Building a Life. GamesFuze agrees on all three (https://gamesfuze.com/gta-6-wiki/missions/swamped/). Checked 2026-12-05. `requires` was [m-building-a-life], which came from list order.

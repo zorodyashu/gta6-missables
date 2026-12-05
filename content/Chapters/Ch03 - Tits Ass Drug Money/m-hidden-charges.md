@@ -66,4 +66,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Company Property and Cooties. Karim only calls once most other main missions are done too (GTABase). Checked 2026-12-03. `requires` was [m-south-leonida-real-estate], which came from list order.
+- Unlock: Company Property and Cooties. Karim only calls once most other main missions are done too (GTABase). gta.wiki's infobox names the same two (https://gta.wiki/wiki/Hidden_Charges), and its Company Property page says Hidden Charges follows once Cooties is done. Checked 2026-12-05. `requires` was [m-south-leonida-real-estate], which came from list order.

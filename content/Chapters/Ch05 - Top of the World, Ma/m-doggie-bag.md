@@ -68,4 +68,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - GTABase, PowerPyx, and Tech Nerdiness put Doggie Bag before VC Baby. Red Bull and Gfinity reverse them.
 - Chapter 5 pass (2026-12-02): Optional cash behind the blue Storage door, opened with the Snap Gun (`ms-doggie-bag-storage-room-cash`). Confirmed by PowerPyx and GTABase. No choices.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Taking Liberties: opens together with VC Baby (GTABase). Checked 2026-12-03.
+- Unlock: Taking Liberties: opens together with VC Baby (GTABase). gta.wiki's infobox agrees on Taking Liberties (https://gta.wiki/wiki/Doggie_Bag). Checked 2026-12-05.

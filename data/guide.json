@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "generated":  "2026-12-05T10:27:41",
+    "generated":  "2026-12-05T10:39:22",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -444,7 +444,7 @@
                          "order":  100,
                          "kind":  "story",
                          "requires":  [
-                                          "m-hey-arnold"
+                                          "m-island-dreams"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,

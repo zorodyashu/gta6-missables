@@ -67,4 +67,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - GTABase, PowerPyx, and Tech Nerdiness put Day Release before Clear Skies. VGC, Dexerto, Red Bull, and Gfinity reverse them. GTABase shows both protagonists.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Down to Earth: Kat and Mattia call (GTABase). Opens alongside Clear Skies. Checked 2026-12-03. `requires` was [m-save-for-the-future], which came from list order.
+- Unlock: Down to Earth: Kat and Mattia call (GTABase). Opens alongside Clear Skies. GamesFuze agrees on Down to Earth and a call, naming only Mattia (https://gamesfuze.com/gta-6-wiki/missions/day-release/). Checked 2026-12-05. `requires` was [m-save-for-the-future], which came from list order.

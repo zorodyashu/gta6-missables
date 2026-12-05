@@ -69,4 +69,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: GTABase, Beebom, and PowerPyx all say that after the credits the game returns you to just before this mission, so the finale (this mission plus The End of the Road) can be replayed for other endings. That contradicts `replayable: no` for these two missions. It was left unchanged per the agent brief. Consider `replayable: yes`.
 - GTABase: the opening conversation can end in a break-up if the relationship is bad, which sends the finale to the tower endings. This is driven by the relationship level, not a button choice.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- Unlock check (2026-12-05): gta.wiki's infobox (https://gta.wiki/wiki/Protective_Custody) gives Honest Abe, not Unfinished Business. Unfinished Business starts right after Honest Abe, so `requires` stays as GTABase states it.
 - Unlock: Unfinished Business (GTABase). Pay Abe's Fee doesn't gate it. Checked 2026-12-03.

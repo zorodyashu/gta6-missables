@@ -68,4 +68,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - FinalBoss says it may appear once control returns after Starting From Zero.
 - Chapter 5 pass (2026-12-02): PowerPyx and GTABase both say reaching the roof hatch undetected earns the Professional bonus (`ms-bird-in-the-hand-undetected-bonus`). PowerPyx says it starts right after Starting From Zero, and the penthouse becomes home base from here. No choices.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Starting From Zero: begins right after (GTABase). Checked 2026-12-03.
+- Unlock: Starting From Zero: begins right after (GTABase). gta.wiki agrees and calls it a direct continuation (https://gta.wiki/wiki/Bird_in_the_Hand). Checked 2026-12-05.

@@ -74,4 +74,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - GTABase's money guide and GuruGamer both say pocket cash carried into Recalibration is lost. GuruGamer also calls Tourist Trap the point of no return and doesn't reconcile the two. KeenGamer and KS Gaming Media recommend a separate save before Recalibration. VGC's walkthrough hub puts its point-of-no-return warning right after this mission.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Don Gone, plus Donnie's lost drugs: Lucia calls during or after both (GTABase). Checked 2026-12-03.
+- Unlock: Don Gone, plus Donnie's lost drugs: Lucia calls during or after both (GTABase). GamesFuze agrees on both, without mentioning the call (https://gamesfuze.com/gta-6-wiki/missions/recalibration/). Checked 2026-12-05.
