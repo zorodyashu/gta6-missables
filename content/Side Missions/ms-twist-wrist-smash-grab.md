@@ -3,6 +3,7 @@ created: "2026-12-02T19:00"
 type: gta-missable
 id: ms-twist-wrist-smash-grab
 name: "Twist Wrist, Smash, Grab"
+for_mission: m-twist-wrist-smash-grab
 missable: true
 kind: side-mission
 tracking: checklist

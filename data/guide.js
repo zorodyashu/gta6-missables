@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-04T21:31:33",
+    "generated":  "2026-12-04T22:37:54",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -4962,6 +4962,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-attend-eddie-acostas-party",
                           "name":  "Go to Eddie Acosta\u0027s party when the invite arrives",
+                          "for_mission":  "m-attend-eddie-acostas-party",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
                           "severity":  "permanent",
@@ -5002,6 +5003,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-bad-driver",
                           "name":  "Play Bad Driver! before Power Play",
+                          "for_mission":  "m-bad-driver",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -5420,6 +5422,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-clock-out",
                           "name":  "Lucia\u0027s timed call",
+                          "for_mission":  "m-clock-out",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
                           "severity":  "permanent",
@@ -6180,6 +6183,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-find-the-lost-drugs",
                           "name":  "Lost packages in the county",
+                          "for_mission":  "m-find-the-lost-drugs",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -6402,6 +6406,7 @@ window.GUIDE_DATA = {
                           "id":  "ms-gold-blammer",
                           "name":  "Steal the Gold Blammer",
                           "clue":  "A fence\u0027s tip",
+                          "for_mission":  "m-steal-the-gold-blammer",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -7203,6 +7208,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-race-against-yago",
                           "name":  "Race Against Yago",
+                          "for_mission":  "m-race-against-yago",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
                           "severity":  "permanent",
@@ -7248,6 +7254,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-ring-the-bell",
                           "name":  "Drinks invitation at the bar",
+                          "for_mission":  "m-ring-the-bell",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
                           "severity":  "permanent",
@@ -7353,6 +7360,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-shirleys-rum",
                           "name":  "Shirley\u0027s rum errand",
+                          "for_mission":  "m-get-shirleys-rum",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
                           "severity":  "permanent",
@@ -7395,6 +7403,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-steal-the-scooter",
                           "name":  "Shirley\u0027s second favor",
+                          "for_mission":  "m-steal-the-scooter",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -7434,6 +7443,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-this-is-a-free-call-from",
                           "name":  "Answer Shayna\u0027s ride request (This Is a Free Call From...)",
+                          "for_mission":  "m-this-is-a-free-call-from",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
                           "severity":  "permanent",
@@ -7476,6 +7486,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-thrillbillies",
                           "name":  "Thrillbillies",
+                          "for_mission":  "m-thrillbillies",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -7630,6 +7641,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-twist-wrist-smash-grab",
                           "name":  "Twist Wrist, Smash, Grab",
+                          "for_mission":  "m-twist-wrist-smash-grab",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -7901,6 +7913,7 @@ window.GUIDE_DATA = {
                           "id":  "ms-wymans-classic-cars",
                           "name":  "Wyman\u0027s Classic Car Collection (Ultimate Edition)",
                           "clue":  "Wyman\u0027s project cars",
+                          "for_mission":  "m-wymans-classic-car-collection",
                           "kind":  "vehicle",
                           "tracking":  "checklist",
                           "severity":  "permanent",
@@ -7970,6 +7983,7 @@ window.GUIDE_DATA = {
                       {
                           "id":  "ms-yasmanis-atm-jobs",
                           "name":  "Rob Yasmani\u0027s three ATMs the day he tips you",
+                          "for_mission":  "m-yasmanis-atm-jobs",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
                           "severity":  "permanent",

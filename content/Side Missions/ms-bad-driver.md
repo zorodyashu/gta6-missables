@@ -3,6 +3,7 @@ created: "2026-12-04T12:00"
 type: gta-missable
 id: ms-bad-driver
 name: "Play Bad Driver! before Power Play"
+for_mission: m-bad-driver
 clue:
 missable: true
 kind: side-mission

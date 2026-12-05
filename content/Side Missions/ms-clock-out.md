@@ -3,6 +3,7 @@ created: "2026-12-02T19:00"
 type: gta-missable
 id: ms-clock-out
 name: "Lucia's timed call"
+for_mission: m-clock-out
 missable: true
 kind: side-mission
 tracking: lookout

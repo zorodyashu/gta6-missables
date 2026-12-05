@@ -3,6 +3,7 @@ created: "2026-12-04T18:00"
 type: gta-missable
 id: ms-yasmanis-atm-jobs
 name: "Rob Yasmani's three ATMs the day he tips you"
+for_mission: m-yasmanis-atm-jobs
 clue:
 missable: true
 kind: side-mission

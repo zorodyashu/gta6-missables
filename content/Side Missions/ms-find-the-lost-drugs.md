@@ -3,6 +3,7 @@ created: "2026-12-02T19:00"
 type: gta-missable
 id: ms-find-the-lost-drugs
 name: "Lost packages in the county"
+for_mission: m-find-the-lost-drugs
 missable: true
 kind: side-mission
 tracking: checklist

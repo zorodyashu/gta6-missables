@@ -3,6 +3,7 @@ created: "2026-12-03T00:30"
 type: gta-missable
 id: ms-gold-blammer
 name: "Steal the Gold Blammer"
+for_mission: m-steal-the-gold-blammer
 clue: "A fence's tip"
 missable: true
 kind: side-mission

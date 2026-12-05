@@ -3,6 +3,7 @@ created: "2026-12-02T19:00"
 type: gta-missable
 id: ms-thrillbillies
 name: "Thrillbillies"
+for_mission: m-thrillbillies
 missable: true
 kind: side-mission
 tracking: checklist

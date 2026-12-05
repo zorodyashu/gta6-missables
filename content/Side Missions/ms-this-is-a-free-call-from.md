@@ -3,6 +3,7 @@ created: "2026-12-04T12:00"
 type: gta-missable
 id: ms-this-is-a-free-call-from
 name: "Answer Shayna's ride request (This Is a Free Call From...)"
+for_mission: m-this-is-a-free-call-from
 clue:
 missable: true
 kind: side-mission

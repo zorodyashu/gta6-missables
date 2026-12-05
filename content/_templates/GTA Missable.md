@@ -4,6 +4,7 @@ type: gta-missable
 id: ms-
 name:
 clue:
+for_mission:
 missable: true
 kind:
 tracking: checklist

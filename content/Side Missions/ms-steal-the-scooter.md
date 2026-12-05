@@ -3,6 +3,7 @@ created: "2026-12-02T19:00"
 type: gta-missable
 id: ms-steal-the-scooter
 name: "Shirley's second favor"
+for_mission: m-steal-the-scooter
 missable: true
 kind: side-mission
 tracking: checklist

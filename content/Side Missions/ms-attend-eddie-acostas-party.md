@@ -3,6 +3,7 @@ created: "2026-12-04T18:00"
 type: gta-missable
 id: ms-attend-eddie-acostas-party
 name: "Go to Eddie Acosta's party when the invite arrives"
+for_mission: m-attend-eddie-acostas-party
 clue:
 missable: true
 kind: side-mission

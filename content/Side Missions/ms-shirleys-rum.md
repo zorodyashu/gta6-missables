@@ -3,6 +3,7 @@ created: "2026-12-02T19:00"
 type: gta-missable
 id: ms-shirleys-rum
 name: "Shirley's rum errand"
+for_mission: m-get-shirleys-rum
 missable: true
 kind: side-mission
 tracking: lookout

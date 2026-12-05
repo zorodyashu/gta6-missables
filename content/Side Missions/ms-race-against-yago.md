@@ -3,6 +3,7 @@ created: "2026-12-02T19:00"
 type: gta-missable
 id: ms-race-against-yago
 name: "Race Against Yago"
+for_mission: m-race-against-yago
 missable: true
 kind: side-mission
 tracking: lookout

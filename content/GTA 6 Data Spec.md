@@ -148,6 +148,7 @@ When the condition isn't stated, start with `not stated` and end the statement w
 | `requires` | missable id[] | | Missables that must be done first, such as owning a garage before keeping a vehicle |
 | `reward` | text | | What you get |
 | `garage` | enum | vehicles | For a reward vehicle you keep: does it come with its own garage space? `included`: yes, the reward is a garage with the car in it. `needs-slot`: no, so have a free garage spot before you start (the app should say so). `unknown`: sources don't say. Leave it empty when no vehicle is kept. Added 2026-12-04 |
+| `for_mission` | mission id | missable side missions | The `m-` this record carries the warning for. Required when that mission has `missable: true`: the exporter fails the check if a missable mission has no `ms-` pointing back at it, or if two do. The app gives the mission a "⚠ Missable" chip, shows the record under the mission's name once the mission is on show, and shares one done state between the two. Keep the closing point the same on both (the check warns if they differ). Added 2026-12-04 |
 | `from_event` | encounter id | | The encounter that gives it, when the encounter has its own record (vault only, not exported) |
 | `what` | text | ✅ | What it is, in one or two sentences |
 | `how` | text | ✅ | How to get or do it |
@@ -361,6 +362,7 @@ These are not part of the data model. They're listed here to show the model supp
   - a pinned "Keep an eye out" panel for lookouts
   - one card for each upcoming mission that has items, with what to do before starting it, during it, before finishing it, and what a choice in it can lock
   - **Do first:** when an item is open and something that takes it away can be played now, the item gets a ⚠ DO FIRST flag and a line naming that mission. That covers the mission it closes at, the last mission of the chapter it closes with, or a choice in a mission that locks it (choices get a line but no flag). The mission's Up next row, and its row in Missions, show "⚠ N to do first" and "⚠ choice can lock N". All of this is worked out from `closes`, chapter ends and choice `locks`; nothing extra is entered
+  - **Missable side missions** (an `ms-` with `for_mission`): the mission's Up next row and Missions row get "⚠ Missable · gone when…", and Up next lists them right after the story missions, soonest to close first. Once the window closes, the mission leaves Up next and shows "Missed". Checking off the mission or its `ms-` checks off both
   - "Open, closes later" for everything else
   - "Checked off", collapsed, for items already done
 - **Missions:** grouped by chapter, with each chapter collapsed. Missions stay hidden until their prerequisites are checked. Tracked missions get checkboxes, and there's a "Mark all done" button for each chapter.
@@ -422,13 +424,13 @@ content/                                # In the repo; opens as an Obsidian vaul
 
 ### Where does it go?
 
-`ms-` means **missable** (`type: gta-missable`). The site warns only through `ms-` records. It never reads a mission's own `missable` or `closes`, and `ev-` and `ach-` records aren't exported at all. So anything that can be lost needs an `ms-` record, or the site won't warn about it.
+`ms-` means **missable** (`type: gta-missable`). The site warns only through `ms-` records. It never reads a mission's own `missable` or `closes` (a missable mission reaches the site through its `ms-` and that record's `for_mission`), and `ev-` and `ach-` records aren't exported at all. So anything that can be lost needs an `ms-` record, or the site won't warn about it.
 
 | It is… | Records | `kind` | Folder |
 | --- | --- | --- | --- |
 | A story mission | `m-` | `story` | `Chapters/ChNN - …/` |
 | A named side mission: it appears in a guide's mission or strangers list | `m-` | `side` | Side Missions |
-| …that can close for good | The `m-` (checkbox, decisions, `requires`), plus an `ms-` that carries the warning. Set `missable: true` and the window on the `m-` as well, for the record. | `ms-`: `side-mission` | Side Missions |
+| …that can close for good | The `m-` (checkbox, decisions, `requires`), plus an `ms-` that carries the warning, with `for_mission` pointing at the `m-`. Set `missable: true` and the window on the `m-` as well. The check fails if the link is missing. | `ms-`: `side-mission` | Side Missions |
 | A side job that isn't a named mission: a timed call, an invite, an errand | `ms-` only | `side-mission`, or `character` for a follow-up with a character | Side Missions, or Misc for `character` |
 | A decision | `d-` | — | Next to its mission. Free-roam decisions go in Events & Encounters |
 | Any event: a random event, a world encounter, a secret encounter, a lead-in meeting | An `ev-` (vault only), but only when the event gives something that can be lost (per the owner, 2026-12-04). Otherwise no `ev-`; a unique item it gives still gets its own `ms-` with `missable: false` | `random-event` / `encounter` / `lead-in` | Events & Encounters |
@@ -493,6 +495,8 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 ## Changelog
 
 This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]]. The newest date here is the model date (see **Reviewing Records**).
+
+- 2026-12-04 — Missables gain `for_mission`: the `m-` a side-mission warning belongs to. Missable side missions showed in Up next as plain side missions, because nothing tied the `m-` to its `ms-`. The exporter now fails the check when a `missable: true` mission has no linked `ms-`, and the app flags the mission, sorts it up and shares the done state. All 14 existing pairs linked. Additive; `schema_version` stays 1 and saved progress is unaffected.
 
 - 2026-12-04 — Event rule narrowed, per the owner: an event gets an `ev-` only when it gives something that can be lost. A single activity entry (one race, one pool opponent) gets an `ms-` only if a source says it can close or it has a unique reward. No fields change; the `ev-` notes made earlier stay.
 

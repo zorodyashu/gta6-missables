@@ -3,6 +3,7 @@ created: "2026-12-02T19:00"
 type: gta-missable
 id: ms-ring-the-bell
 name: "Drinks invitation at the bar"
+for_mission: m-ring-the-bell
 missable: true
 kind: side-mission
 tracking: lookout

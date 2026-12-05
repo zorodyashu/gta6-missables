@@ -3,6 +3,7 @@ created: "2026-12-02T22:15"
 type: gta-missable
 id: ms-wymans-classic-cars
 name: "Wyman's Classic Car Collection (Ultimate Edition)"
+for_mission: m-wymans-classic-car-collection
 clue: "Wyman's project cars"
 missable: true
 kind: vehicle
