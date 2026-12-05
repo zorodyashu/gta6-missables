@@ -374,25 +374,65 @@
   }
 
   // ---------- Actions ----------
-  function setMission(id, done) {
-    if (done) {
-      state.missionsDone[id] = true;
-      ancestors(id).forEach((a) => { const m = missionById.get(a); if (m && isTracked(m)) state.missionsDone[a] = true; });
-    } else {
-      delete state.missionsDone[id];
-    }
+  // Every progress change saves, redraws, and offers Undo in a toast (a stray tap is one tap to fix).
+  const snapshot = () => ({ missionsDone: { ...state.missionsDone }, itemsDone: { ...state.itemsDone }, choices: { ...state.choices } });
+  function commit(before, message) {
     save(); render();
+    toast(message, () => { state = { ...state, ...before }; save(); render(); toast("Undone."); });
+  }
+  const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
+  // Ticking a mission ticks everything it needs first. Unticking one also unticks the ticked missions
+  // that need it, since they're what keep it counted as played; otherwise its box would stay ticked.
+  function setMission(id, done) {
+    const m = missionById.get(id);
+    const name = m ? m.name : id;
+    const before = snapshot();
+    if (done) {
+      const added = [id, ...ancestors(id)].filter((x) => { const am = missionById.get(x); return am && isTracked(am) && !state.missionsDone[x]; });
+      added.forEach((x) => { state.missionsDone[x] = true; });
+      return commit(before, added.length > 1 ? `Ticked ${name} and ${plural(added.length - 1, "earlier mission")}.` : `Ticked ${name}.`);
+    }
+    const removed = [];
+    const drop = (x) => { if (state.missionsDone[x]) { delete state.missionsDone[x]; removed.push(x); } };
+    drop(id);
+    Object.keys(state.missionsDone).forEach((x) => { if (ancestors(x).has(id)) drop(x); });
+    computeImplied();
+    if (doneAnc.has(id)) {
+      // Still counted as played: a later chapter has been reached by another route. Change nothing.
+      state = { ...state, ...before };
+      render();
+      return toast(`${name} counts as played because you've reached a later chapter. Untick that chapter's missions first.`);
+    }
+    commit(before, removed.length > 1 ? `Unticked ${name} and ${plural(removed.length - 1, "later mission")} that need it.` : `Unticked ${name}.`);
   }
   function setItem(id, done) {
     const linked = itemById.get(id);
     if (linked && linked.for_mission) { delete state.itemsDone[id]; return setMission(linked.for_mission, done); }
+    const before = snapshot();
     if (done) state.itemsDone[id] = true; else delete state.itemsDone[id];
-    save(); render();
+    const title = linked ? itemTitle(linked) : id;
+    commit(before, done ? `Ticked ${title}.` : `Unticked ${title}.`);
   }
   function setChoice(decisionId, choiceId) {
+    const before = snapshot();
     if (choiceId) state.choices[decisionId] = choiceId; else delete state.choices[decisionId];
-    save(); render();
+    const d = decisionById.get(decisionId);
+    const c = d && (d.choices || []).find((x) => x.id === choiceId);
+    commit(before, choiceId ? `Recorded "${c ? c.label : choiceId}".` : `Cleared your choice${d ? ` in "${decisionTitle(d)}"` : ""}.`);
   }
+
+  // ---------- Toast (with Undo) ----------
+  const toastEl = document.getElementById("toast");
+  let toastTimer = 0;
+  function toast(message, undo) {
+    clearTimeout(toastTimer);
+    toastEl.replaceChildren(...[h("span", { class: "toast-text" }, message),
+      undo ? h("button", { type: "button", class: "toast-undo", onclick: () => { hideToast(); undo(); } }, "Undo") : null].filter(Boolean));
+    toastEl.hidden = false;
+    toastTimer = setTimeout(hideToast, undo ? 6000 : 3500);
+  }
+  function hideToast() { clearTimeout(toastTimer); toastEl.hidden = true; toastEl.replaceChildren(); }
 
   // ---------- Cards ----------
   function itemCard(item, opts = {}) {
@@ -688,7 +728,8 @@
         const reached = chapterReached(ch);
         const ms = missions.filter((m) => m.chapter === ch.id);
         const tracked = ms.filter(isTracked);
-        const doneCount = tracked.filter((m) => mDone(m.id)).length;
+        const doneCount = tracked.filter((m) => mDone(m.id) || doneAnc.has(m.id)).length;
+        const tickedHere = tracked.filter((m) => mDone(m.id));
         const visible = ms.filter(missionVisible);
         const hidden = ms.length - visible.length;
         const saved = state.openChapters[ch.id];
@@ -702,13 +743,15 @@
             h("ul", { class: "missions" }, visible.map(missionRow)),
             hidden ? h("p", { class: "muted pad" }, hidden === 1 ? "1 more mission appears as you progress." : `${hidden} more missions appear as you progress.`) : null,
             reached ? h("div", { class: "chapter-actions" },
-              h("button", { type: "button", class: "btn btn-ghost", onclick: () => {
-                if (!confirm(`Mark every mission in ${ch.name} as done? Items that close at those missions will count as missed if they aren't checked.`)) return;
+              doneCount < tracked.length ? h("button", { type: "button", class: "btn btn-ghost", onclick: () => {
+                const before = snapshot();
                 tracked.forEach((m) => { state.missionsDone[m.id] = true; ancestors(m.id).forEach((a) => { const am = missionById.get(a); if (am && isTracked(am)) state.missionsDone[a] = true; }); });
-                save(); render();
-              } }, "Mark all done"),
-              doneCount ? h("button", { type: "button", class: "btn btn-ghost", onclick: () => {
-                tracked.forEach((m) => delete state.missionsDone[m.id]); save(); render();
+                commit(before, `Marked every mission in ${ch.name} done. Items that close there count as missed unless ticked.`);
+              } }, "Mark all done") : null,
+              tickedHere.length ? h("button", { type: "button", class: "btn btn-ghost", onclick: () => {
+                const before = snapshot();
+                tickedHere.forEach((m) => delete state.missionsDone[m.id]);
+                commit(before, `Cleared ${plural(tickedHere.length, "ticked mission")} in ${ch.name}.`);
               } }, "Clear chapter") : null) : null
           ] : h("p", { class: "muted pad" }, "Finish the previous chapter to unlock.")
         );
@@ -724,9 +767,13 @@
     const decs = decisions.filter((d) => d.mission === m.id).length;
     const risk = avail && tracked ? atRisk(m) : { first: [], locks: [] };
     const id = "mi-" + m.id;
-    return h("li", { class: `mission${done ? " done" : ""}${tracked ? "" : " untracked"}${avail && tracked ? " available" : ""}` },
+    // Counted as played because a later mission is ticked (or a later chapter reached): shown ticked, but dimmed.
+    const implied = done && !mDone(m.id);
+    return h("li", { class: `mission${done ? " done" : ""}${implied ? " implied" : ""}${tracked ? "" : " untracked"}${avail && tracked ? " available" : ""}` },
       tracked
-        ? h("input", { type: "checkbox", id, checked: mDone(m.id), "aria-label": "Mark done: " + m.name, onchange: (e) => setMission(m.id, e.target.checked) })
+        ? h("input", { type: "checkbox", id, checked: done, "aria-label": "Mark done: " + m.name,
+          title: implied ? "Counted as played because a later mission is ticked" : null,
+          onchange: (e) => setMission(m.id, e.target.checked) })
         : h("span", { class: "dot", "aria-hidden": "true" }, "•"),
       h("span", { class: "mission-name" }, m.name),
       missionSummary(m),
@@ -779,22 +826,91 @@
     ];
   }
 
+  // ---------- Search ----------
+  // Behind the magnifier in the header, so it's there when needed and out of the way otherwise.
+  // It only matches what you could already see: names (or clues, above your spoiler level), and
+  // missions you've unlocked. Kind and NOTE/unverified filters don't apply, so nothing is "missing".
+  let searchOpen = false, query = "";
+  const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const SEARCH_CAP = 25;
+  function renderSearch() {
+    const terms = norm(query).split(/\s+/).filter(Boolean);
+    const match = (...texts) => { const hay = norm(texts.flat().filter(Boolean).join(" ")); return terms.every((t) => hay.includes(t)); };
+    const ms = missions.filter((m) => missionVisible(m) && match(m.name, m.kind === "side" ? "side" : "story"));
+    const items = missables.filter((i) => {
+      const red = isRedacted(i);
+      return match(itemTitle(i), KIND_LABEL[i.kind], red ? null : [i.hint, i.location, i.what, i.trigger_hint]);
+    }).sort(byClosing);
+    const decs = decisions.filter((d) => decisionState(d) !== "hidden" || state.spoiler === "full")
+      .filter((d) => match(decisionTitle(d), d.mission && missionLabel(d.mission), isRedacted(d) ? null : (d.choices || []).map((c) => c.label)));
+    const capped = (arr) => arr.length > SEARCH_CAP ? h("p", { class: "muted pad" }, `${arr.length - SEARCH_CAP} more. Add a word to narrow it down.`) : null;
+    const head = (title, n) => h("h2", { class: "search-head" }, title, h("span", { class: "section-sub" }, String(n)));
+    const itemReason = (i) => {
+      const st = status(i);
+      if (st.s === "upcoming") return "Not open yet. Opens: " + pointText(i.opens, "open") + ".";
+      if (st.s === "waiting") return "Depends on a choice you haven't recorded yet.";
+      return null;
+    };
+    if (!ms.length && !items.length && !decs.length) {
+      return h("p", { class: "empty" }, `Nothing matches "${query.trim()}". Missions you haven't unlocked aren't searched, to avoid spoilers.`);
+    }
+    return [
+      ms.length ? [head("Missions", ms.length), h("div", { class: "chapter search-missions" }, h("ul", { class: "missions" }, ms.slice(0, SEARCH_CAP).map(missionRow))), capped(ms)] : null,
+      items.length ? [head("Items", items.length), h("ul", { class: "cards" }, items.slice(0, SEARCH_CAP).map((i) => itemCard(i, { suffix: "-sr", reason: itemReason(i) }))), capped(items)] : null,
+      decs.length ? [head("Decisions", decs.length), h("ul", { class: "cards" }, decs.slice(0, SEARCH_CAP).map((d) => decisionCard(d, { showMission: true, suffix: "-sr" }))), capped(decs)] : null
+    ];
+  }
+
+  const searchBtn = document.getElementById("search-btn");
+  const searchRow = document.getElementById("search-row");
+  const searchInput = document.getElementById("search-input");
+  function setSearch(open) {
+    searchOpen = open;
+    searchRow.hidden = !open;
+    searchBtn.classList.toggle("active", open);
+    searchBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) { settingsEl.open = false; searchInput.focus(); }
+    else { query = ""; searchInput.value = ""; searchInput.blur(); }
+    render();
+  }
+  searchBtn.addEventListener("click", () => setSearch(!searchOpen));
+  document.getElementById("search-close").addEventListener("click", () => setSearch(false));
+  let searchTimer = 0;
+  searchInput.addEventListener("input", () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => { query = searchInput.value; render(); window.scrollTo(0, 0); }, 150);
+  });
+  searchInput.addEventListener("keydown", (e) => { if (e.key === "Escape") setSearch(false); if (e.key === "Enter") searchInput.blur(); });
+
+  // ---------- Tabs ----------
+  // Each tab keeps its own scroll position. Tapping the tab you're already on goes back to the top.
+  const tabScroll = new Map();
+  function switchTab(id) {
+    if (searchOpen) setSearch(false);
+    if (state.tab === id) { window.scrollTo(0, 0); return; }
+    tabScroll.set(state.tab, window.scrollY);
+    state.tab = id; save(); render();
+    window.scrollTo(0, tabScroll.get(id) || 0);
+  }
+
   // ---------- Shell ----------
   const app = document.getElementById("app");
   const tabsEl = document.getElementById("tabs");
   const kindSelect = document.getElementById("kind-select");
 
   function renderTabs() {
-    const openMust = missables.filter((i) => status(i).s === "open" && passesBaseFilters(i) && expires(i)).length;
-    const missedCount = missables.filter((i) => status(i).s === "missed" && passesBaseFilters(i)).length;
+    // Same filters as the lists, so a badge never disagrees with what the tab shows.
+    const openMust = missables.filter((i) => status(i).s === "open" && isShown(i) && expires(i)).length;
+    const missedCount = missables.filter((i) => status(i).s === "missed" && isShown(i)).length;
     const unrecorded = decisions.filter((d) => decisionState(d) === "unrecorded").length;
     const counts = { todo: openMust, decisions: unrecorded, missed: missedCount };
     tabsEl.replaceChildren(...TABS.map(([id, label]) => {
       const icon = h("span", { class: "tab-icon" });
       icon.innerHTML = TAB_ICONS[id];
       if (counts[id]) icon.append(h("span", { class: "tab-count" + (id === "missed" ? " tab-count-bad" : "") }, counts[id]));
-      return h("button", { type: "button", role: "tab", class: "tab" + (state.tab === id ? " active" : ""), "aria-selected": state.tab === id ? "true" : "false",
-        onclick: () => { state.tab = id; save(); render(); window.scrollTo(0, 0); } },
+      const active = state.tab === id && !(searchOpen && query.trim());
+      return h("button", { type: "button", role: "tab", class: "tab" + (active ? " active" : ""), "aria-selected": active ? "true" : "false",
+        onclick: () => switchTab(id) },
         icon, h("span", { class: "tab-label" }, label));
     }));
   }
@@ -809,7 +925,7 @@
     kindSelect.value = state.kind;
   }
 
-  function render() {
+  function computeImplied() {
     doneAnc = new Set();
     Object.keys(state.missionsDone).forEach((id) => ancestors(id, doneAnc));
     // Once a later chapter is reached, an earlier chapter's story missions can't still be open:
@@ -818,14 +934,27 @@
     chapters.forEach((ch, i) => { if (chapterReached(ch)) lastReached = i; });
     const passed = new Set(chapters.slice(0, lastReached).map((ch) => ch.id));
     missions.forEach((m) => { if (passed.has(m.chapter) && m.kind === "story" && !mDone(m.id)) doneAnc.add(m.id); });
+  }
 
+  // The Kind filter lives in Settings, so say on the page when it's hiding things.
+  function filterNote() {
+    if (state.kind === "all" || !["todo", "missed"].includes(state.tab)) return null;
+    return h("p", { class: "filter-note" }, "Showing only: ", h("strong", {}, KIND_LABEL[state.kind] || state.kind), " ",
+      h("button", { type: "button", class: "link-btn", onclick: () => { state.kind = "all"; save(); render(); } }, "Show all"));
+  }
+
+  function render() {
+    computeImplied();
     const focusId = document.activeElement && document.activeElement.id;
 
     renderTabs();
     renderSettings();
-    const view = { todo: renderTodo, missions: renderMissions, decisions: renderDecisions, missed: renderMissed }[state.tab] || renderTodo;
+    const searching = searchOpen && query.trim();
+    const view = searching ? renderSearch
+      : { todo: renderTodo, missions: renderMissions, decisions: renderDecisions, missed: renderMissed }[state.tab] || renderTodo;
     app.replaceChildren(...[
       D.sample ? h("p", { class: "notice notice-sample" }, "Sample data: placeholder entries to test the layout. Not real GTA 6 content.") : null,
+      searching ? null : filterNote(),
       view()
     ].flat(Infinity).filter(Boolean));
 
@@ -842,9 +971,11 @@
   document.getElementById("show-soft").addEventListener("change", (e) => { state.showSoft = e.target.checked; save(); render(); });
   document.getElementById("show-unverified").addEventListener("change", (e) => { state.showUnverified = e.target.checked; save(); render(); });
   document.getElementById("reset-progress").addEventListener("click", () => {
-    if (!confirm("Clear all checked missions, items and recorded choices? This can't be undone.")) return;
+    if (!confirm("Clear all checked missions, items and recorded choices?")) return;
+    const before = snapshot();
     state = { ...state, missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {} };
-    save(); render();
+    settingsEl.open = false;
+    commit(before, "All progress cleared.");
   });
 
   // ---------- Progress backup (move progress between devices) ----------
@@ -894,7 +1025,6 @@
   const backupBox = document.getElementById("backup-code");
   const backupStatus = document.getElementById("backup-status");
   const setBackupStatus = (text, bad) => { backupStatus.textContent = text; backupStatus.classList.toggle("bad", !!bad); };
-  const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
   document.getElementById("backup-copy").addEventListener("click", async () => {
     try {
@@ -925,6 +1055,7 @@
     try { p = await readBackupCode(backupBox.value); } catch (e) { setBackupStatus(e.message, true); return; }
     const summary = `${plural(p.m.length, "mission")}, ${plural(p.i.length, "item")}, ${plural(Object.keys(p.c).length, "choice")}`;
     if (!confirm(`Replace the progress in this browser with the backup (${summary})? What's saved here now will be overwritten.`)) return;
+    const before = snapshot();
     state = {
       ...state,
       missionsDone: Object.fromEntries(p.m.map((id) => [id, true])),
@@ -932,7 +1063,7 @@
       choices: p.c
     };
     mergeLinked(state);
-    save(); render();
+    commit(before, `Restored ${summary}.`);
     backupBox.value = "";
     backupBox.hidden = true;
     setBackupStatus(`Restored ${summary}.`);
@@ -941,6 +1072,8 @@
   // Close the Settings sheet when you tap outside it.
   const settingsEl = document.getElementById("settings");
   document.addEventListener("click", (e) => { if (settingsEl.open && !settingsEl.contains(e.target)) settingsEl.open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && settingsEl.open) { settingsEl.open = false; settingsEl.querySelector("summary").focus(); } });
+  settingsEl.addEventListener("toggle", () => { if (settingsEl.open && searchOpen) setSearch(false); });
 
   // ---------- Install as an app (PWA) ----------
   // Chrome/Edge/Android fire beforeinstallprompt when the site can be installed: show an Install button.

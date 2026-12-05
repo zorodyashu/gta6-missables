@@ -14,7 +14,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="GTA 6 Tracker">
-  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
 </head>
 <body>
   <header class="topbar">
@@ -22,6 +22,9 @@
       <div class="brand-row">
         <h1 class="brand-title">GTA 6 Tracker</h1>
         <button type="button" class="install-btn" id="install-btn" hidden>Install</button>
+        <button type="button" class="top-btn" id="search-btn" aria-label="Search" title="Search" aria-expanded="false" aria-controls="search-row">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </button>
         <details class="settings" id="settings">
           <summary aria-label="Settings" title="Settings"></summary>
           <div class="settings-body">
@@ -40,7 +43,6 @@
             <div class="install-help" id="install-help" hidden>
               <p class="backup-help" id="install-text"></p>
             </div>
-            <button type="button" class="btn btn-ghost" id="reset-progress">Reset all progress</button>
             <div class="backup" id="backup">
               <p class="backup-help">Progress is saved in this browser only. To move it to another device or browser, copy a backup code here and paste it there.</p>
               <div class="backup-actions">
@@ -50,8 +52,13 @@
               <textarea id="backup-code" rows="3" spellcheck="false" autocomplete="off" aria-label="Backup code" placeholder="Paste a backup code here, then tap Restore from code again." hidden></textarea>
               <p class="backup-status" id="backup-status" role="status"></p>
             </div>
+            <button type="button" class="btn btn-ghost btn-danger" id="reset-progress">Reset all progress</button>
           </div>
         </details>
+      </div>
+      <div class="search-row" id="search-row" role="search" hidden>
+        <input type="search" id="search-input" placeholder="Search missions, items, choices" aria-label="Search" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="link-btn" id="search-close">Close</button>
       </div>
     </div>
   </header>
@@ -60,6 +67,8 @@
   <nav class="bottomnav" aria-label="Sections">
     <div class="tabs" id="tabs" role="tablist"></div>
   </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <main id="app" class="container">
     <noscript><p class="notice">This guide needs JavaScript turned on.</p></noscript>
@@ -72,6 +81,6 @@
   <!-- All guide data, exported from the vault (schema v1). The ?v= tags make browsers fetch fresh copies after an update:
        bump the css/js ones when you change those files; tools/publish.ps1 updates the data one. -->
   <script src="data/guide.js?v=202612042241"></script>
-  <script src="assets/js/app.js?v=13"></script>
+  <script src="assets/js/app.js?v=14"></script>
 </body>
 </html>
