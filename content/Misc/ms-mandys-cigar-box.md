@@ -33,6 +33,9 @@ sources:
   - "https://ksgamingmedia.com/gta6/chapters/1/"
   - "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
   - "https://finalboss.io/gta-6-missables"
+  - "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+  - "https://beatcopgame.com/?p=76634"
+  - "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
 tags: [gta6, gta6/item, gta6/other, gta6/missable]
 ---
 
@@ -51,3 +54,4 @@ When the box lands outside, walk over and grab it before getting back in the car
 ## Research
 
 - KS Gaming Media and FinalBoss tie it to the end of Pipework, before you leave the area. Beebom phrases it as "after Pipework" and says it's lost once Chapter 2 starts. The stricter in-mission window is used here. If Beebom is right, it may survive a little longer, so the close could be loosened later.
+- 2026-12-05 article sweep: FinalBoss's chapter checklist keeps the in-mission window (take it before driving off). Of Zen and Computing (end of Chapter 1) and Beatcop (before Tourist Trap) side with Beebom's later deadline. Still kept strict, because the earlier deadline is the safe warning.

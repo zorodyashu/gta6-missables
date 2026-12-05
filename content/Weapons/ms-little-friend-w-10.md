@@ -32,6 +32,7 @@ verified: false
 reviewed: 2026-12-04
 sources:
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/scarface/"
+  - "https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/"
 tags: [gta6, gta6/item, gta6/weapon]
 ---
 
@@ -52,3 +53,4 @@ Trigger the Sunlite Motel scene between 12 PM and 1 PM ([[ev-scarface-motel]]), 
 ## Research
 
 - 2026-12-04: Dexerto only. The C4 ledger had it under world pickups that stay put; nothing says it can be lost, so vault only.
+- 2026-12-05: Playday says to take it during the Sunlite Motel encounter (midday to 1 p.m.), but doesn't say it can be lost. Unchanged.

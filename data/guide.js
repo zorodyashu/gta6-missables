@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-04T22:37:54",
+    "generated":  "2026-12-05T10:27:41",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -928,7 +928,8 @@ window.GUIDE_DATA = {
                                          "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
                                          "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606",
                                          "https://www.gtabase.com/gta-6/missions/tourist-trap",
-                                         "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
+                                         "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/",
+                                         "https://www.gtabase.com/gta-6/missions/pipework"
                                      ]
                      },
                      {
@@ -1650,7 +1651,8 @@ window.GUIDE_DATA = {
                                          "https://finalboss.io/gta-6-chapter-2-walkthrough",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
-                                         "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+                                         "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+                                         "https://gamerch.com/gta6/1034369"
                                      ]
                      },
                      {
@@ -1801,7 +1803,8 @@ window.GUIDE_DATA = {
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
                                          "https://finalboss.io/gta-6-missables",
-                                         "https://www.gtabase.com/gta-6/missions/checking-out"
+                                         "https://www.gtabase.com/gta-6/missions/checking-out",
+                                         "https://www.gtabase.com/gta-6/articles/everything-to-do-before-the-final-mission-of-chapter-2-in-gta-6"
                                      ]
                      },
                      {
@@ -1918,7 +1921,8 @@ window.GUIDE_DATA = {
                          "verified":  false,
                          "sources":  [
                                          "https://www.gtabase.com/gta-6/strangers/missing-person",
-                                         "https://www.powerpyx.com/?p=367985"
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://gamerch.com/gta6/1034369"
                                      ]
                      },
                      {
@@ -4291,7 +4295,8 @@ window.GUIDE_DATA = {
                          "order":  170,
                          "kind":  "story",
                          "requires":  [
-                                          "m-fresh-evidence"
+                                          "m-fresh-evidence",
+                                          "m-party-hard"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -4305,7 +4310,8 @@ window.GUIDE_DATA = {
                                          "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
-                                         "https://www.gtabase.com/gta-6/missions/childs-play"
+                                         "https://www.gtabase.com/gta-6/missions/childs-play",
+                                         "https://www.gtabase.com/gta-6/missions/bad-driver"
                                      ]
                      },
                      {
@@ -5038,7 +5044,10 @@ window.GUIDE_DATA = {
                                           "https://www.gtabase.com/gta-6/strangers/bad-driver",
                                           "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
                                           "https://finalboss.io/gta-6-chapter-4-walkthrough",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/"
+                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/",
+                                          "https://www.mmoso.com/news/gta-6-chapter-4-missables-guide",
+                                          "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5",
+                                          "https://www.gtabase.com/gta-6/missions/bad-driver"
                                       ]
                       },
                       {
@@ -5116,12 +5125,13 @@ window.GUIDE_DATA = {
                           "how":  "After paying the lawyer\u0027s fee, move your remaining cash into Family Savings through BuckMe before you confirm the finale. Aim for the $2,000,000 cap if you\u0027re going for the best ending.",
                           "notes":  "Family Savings can\u0027t be withdrawn, so only move money you won\u0027t need. Reported thresholds are $500,000 for one ending, and $2,000,000 for the best ending and for extra closing scenes in some others. After the credits you\u0027re returned to just before the finale, so you can still top up savings and replay it.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
                                           "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
                                           "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
-                                          "https://leonidatoolkit.com/walkthrough/chapter-5/"
+                                          "https://leonidatoolkit.com/walkthrough/chapter-5/",
+                                          "https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/"
                                       ]
                       },
                       {
@@ -5778,7 +5788,9 @@ window.GUIDE_DATA = {
                                           "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
                                           "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://egamers.io/gta-6-missables-guide-what-disappears-in-each-chapter-and-when-to-save/",
+                                          "https://beatcopgame.com/?p=76634"
                                       ]
                       },
                       {
@@ -5959,7 +5971,8 @@ window.GUIDE_DATA = {
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://beatcopgame.com/?p=76634"
                                       ]
                       },
                       {
@@ -6216,7 +6229,10 @@ window.GUIDE_DATA = {
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/",
+                                          "https://beatcopgame.com/?p=76634",
+                                          "https://skycoach.gg/blog/gta-6/articles/all-missables"
                                       ]
                       },
                       {
@@ -6912,7 +6928,10 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
-                                          "https://finalboss.io/gta-6-missables"
+                                          "https://finalboss.io/gta-6-missables",
+                                          "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/",
+                                          "https://beatcopgame.com/?p=76634",
+                                          "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
                                       ]
                       },
                       {
@@ -7279,7 +7298,7 @@ window.GUIDE_DATA = {
                           "requires":  [
 
                                        ],
-                          "reward":  "Rusty Anchor merchandise unlocked at the bar",
+                          "reward":  "Rusty Anchor T-shirt and cap, unlocked at the bar",
                           "what":  "Ring the Bell!: an optional job at the Rusty Anchor that starts with a text from Cal. Finishing it unlocks bar merchandise you can\u0027t buy anywhere else.",
                           "how":  "When the text arrives, meet Cal at the Rusty Anchor, then drive him home and help him upstairs.",
                           "spoiler":  "minimal",
@@ -7288,7 +7307,10 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://skycoach.gg/blog/gta-6/articles/all-missables",
+                                          "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/",
+                                          "https://beatcopgame.com/?p=76634"
                                       ]
                       },
                       {
@@ -7746,10 +7768,11 @@ window.GUIDE_DATA = {
                           "how":  "Before you check in at the Y Hotel front desk (Sunset), go to the Washington Beach dock, take the crate, and take the boat somewhere you can keep it.",
                           "notes":  "- Also called: the Shitzu Squalo, the Ultimate Edition boat, the Typhoon boat.\r\n- Ultimate Edition only. Standard Edition players can ignore it.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://game-checklists.com/gta6/guides/missables/",
-                                          "https://timesaver.gg/tools/gta-6/cars/shitzu-squalo"
+                                          "https://timesaver.gg/tools/gta-6/cars/shitzu-squalo",
+                                          "https://powerupgaming.co.uk/?p=110696"
                                       ]
                       },
                       {
@@ -7943,7 +7966,8 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://www.gtabase.com/side-missions/gta-6/wyman-s-classic-car-collection",
                                           "https://www.gamerguides.com/grand-theft-auto-vi/guide/getting-started/introduction/all-ultimate-edition-rewards-in-gta-vi",
-                                          "https://www.gtabase.com/gta-6/strangers-missions/"
+                                          "https://www.gtabase.com/gta-6/strangers-missions/",
+                                          "https://gamerch.com/gta6/1034369"
                                       ]
                       },
                       {

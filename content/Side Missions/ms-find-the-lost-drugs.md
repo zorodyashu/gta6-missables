@@ -34,6 +34,9 @@ sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
   - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
+  - "https://beatcopgame.com/?p=76634"
+  - "https://skycoach.gg/blog/gta-6/articles/all-missables"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
 ---
 
@@ -57,3 +60,4 @@ See ms-donnies-fence for the better-paying buyer, who has an earlier deadline.
 - No source gives an exact closing mission, only that it's Chapter 1 content, so just `closes_chapter` is set.
 - The chapter note records that PowerPyx's mission list shows "Donnie's Lost Drugs" after Don Gone. That conflicts with the "after Down to Earth" opening here and wasn't re-checked.
 - 2026-12-03 game-checklists sweep: game-checklists.com: clear all four zones and sell before Clear Skies (Donnie stops paying after it); Brian's Lockup also buys the bag for $1,200; players report the drops can't be collected once Chapter 1 ends. Close moved from chapter-only to the start of Tourist Trap on that report. The same page calls it Donnie's lost drugs, so PowerPyx's Donnie's Lost Drugs is this job, not a separate one.
+- 2026-12-05 article sweep: Of Zen and Computing reports the payout is lost once Swamped is done; Beatcop says before Tourist Trap; Skycoach names no closer. Unchanged: the closes_note already says to sell before Clear Skies.

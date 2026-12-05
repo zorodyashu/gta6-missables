@@ -35,6 +35,8 @@ sources:
   - "https://www.rosenberryrooms.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/"
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
   - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://egamers.io/gta-6-missables-guide-what-disappears-in-each-chapter-and-when-to-save/"
+  - "https://beatcopgame.com/?p=76634"
 tags: [gta6, gta6/item, gta6/activity, gta6/missable]
 ---
 
@@ -62,3 +64,4 @@ Also called: the Delights pool side mission, the strip club pool game.
 - The Harley card on a booth seat in Delights is not recorded: KeenGamer and Rosenberry both say it can still be picked up later.
 - Found in the 2026-12-02 chapter-coverage audit. See [[GTA 6 Coverage Ledger]].
 - 2026-12-03 game-checklists sweep: game-checklists.com says to beat the Delights pool player before Checking Out because the club closes for a while, and that the opponent is gone until the club reopens. That sides with KeenGamer: lost for a stretch, not for good.
+- 2026-12-05: eGamers and Beatcop both say the pool opponent comes back when the club reopens. That supports re-rating it as not missable (Backlog, owner's call).

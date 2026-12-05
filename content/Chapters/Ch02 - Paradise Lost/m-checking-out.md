@@ -34,6 +34,7 @@ sources:
   - "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/"
   - "https://finalboss.io/gta-6-missables"
   - "https://www.gtabase.com/gta-6/missions/checking-out"
+  - "https://www.gtabase.com/gta-6/articles/everything-to-do-before-the-final-mission-of-chapter-2-in-gta-6"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -72,4 +73,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Marked CHAPTER 2 POINT OF NO RETURN on GTABase. Magic Game World and FinalBoss agree. KS Gaming Media says Port Gellhorn can still be visited later.
 - Ch02 research pass (2026-12-02): motel pickups that close here are ms-vicki-card and ms-bryson-powers-card. Billy's two jobs (ms-thrillbillies, ms-twist-wrist-smash-grab) are recorded as closing here on FinalBoss's word only. ibtimes notes a shotgun on Jason's bed at the start of the mission (an in-mission tool, not a missable).
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- 2026-12-05 gating check: GTABase's before-Checking-Out article calls Moses' jobs optional and says to pay Linda first, but neither it nor the mission page names the main missions that must be done. `requires` unchanged.
 - Unlock: $15,000 and all available main missions done, then your partner calls (GTABase). Checked 2026-12-03. `requires` was [m-afternoon-delight], which came from list order.

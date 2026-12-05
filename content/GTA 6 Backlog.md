@@ -21,10 +21,11 @@ Work still to do, in priority order. Questions only the owner can answer stay in
 The 2026-12-04 session cleared items 1–10 (hub History). What's left are its follow-ups.
 
 1. **Second sources for this session's single-source changes.** The 7 `requires` that now rest on PowerPyx alone (hub Open Questions); most of the 52 new side-mission `m-` notes (GTABase only); the stunt-reward vehicles (Black Dragon Maverick and Mallard, Berserker Sanchez); Midlife Crisis VF5 and the Candy Suxxx Bat.
-2. **Second sources for the rest of the old single-source records:** 20 of 85 missables and 24 of 79 decisions are unverified. About 40 already have a `## Research` line from the 2026-12-04 pass.
-3. **Remaining pending ledger rows:** C2 Steal the Coquette D10 and Yasmani's Bank Jobs; C5 the Blazin' Phoenix (delivered to Brian, or tied to Cal's fishing rewards?). PowerPyx now has walkthroughs for the two C2 entries (URLs in the ledger). Log the three garage cars from C3 (Christine, the Eclipse, the Toretto car) under C5.
-4. **Fail states with no source** (2026-12-04 check): do Donnie's Lost Drugs, Pick Up a Gun, Get Your Wheels, Hit Avery Pawn, Impounded Vehicle and Dre's Gift stay open? What closes Eddie Acosta's party? Do random events you drive past come back after a cooldown (one general guide says so)? Do the wounded hunters and Defeat Satan repeat?
-5. **Single questions:**
+2. **Second sources for the rest of the old single-source records:** 20 of 87 missables (run `toolsudit-missables.ps1`, section 3, for the current list) and 24 of 79 decisions are unverified. About 40 already have a `## Research` line from the 2026-12-04 pass.
+3. **Second sources for the unlocks of missions that carry missables** (2026-12-05): 49 of the 68 missions that open, close or carry a tracked missable have an Unlock line naming one site (audit section 4). Use the Coverage Protocol §6 brief, about 10 missions per agent. Start with the chapter-gating Open Questions (Tourist Trap, Checking Out). Also retry thegameswiki's missable-content page (429 on 2026-12-05).
+4. **Remaining pending ledger rows:** C2 Steal the Coquette D10 and Yasmani's Bank Jobs; C5 the Blazin' Phoenix (delivered to Brian, or tied to Cal's fishing rewards?). PowerPyx now has walkthroughs for the two C2 entries (URLs in the ledger). Log the three garage cars from C3 (Christine, the Eclipse, the Toretto car) under C5.
+5. **Fail states with no source** (2026-12-04 check): do Donnie's Lost Drugs, Pick Up a Gun, Get Your Wheels, Hit Avery Pawn, Impounded Vehicle and Dre's Gift stay open? What closes Eddie Acosta's party? Do random events you drive past come back after a cooldown (one general guide says so)? Do the wounded hunters and Defeat Satan repeat?
+6. **Single questions:**
    - Does the drug-plane event come back? Sources are silent, so Midlife Crisis VF5 stays a lookout on GTABase alone; it needs a second source.
    - Can the robot-doll warehouse card or the Scarface motel gun be left behind for good? (Sources silent, 2026-12-04.)
    - Name the second Ultimate Edition robbery, and Sal's quest.

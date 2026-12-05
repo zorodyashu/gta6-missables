@@ -31,6 +31,7 @@ sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"
   - "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+  - "https://gamerch.com/gta6/1034369"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -69,4 +70,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-impounded-vehicle`.
 - Order (2026-12-04, Backlog item 8): PowerPyx's list puts it after Hit Avery Pawn and Hit Kingpin Bowling, before Prepare for Vice City. Moved from 158 to 159 to make room for Hit Kingpin Bowling (158).
 - Fail state (2026-12-04): sources silent. Its GTABase page names no fail state or closing point and doesn't say whether it stays open after the story. No source says what failing it does. GTABase commenters report the car sometimes isn't at the impound; no permanent loss reported.
+- 2026-12-05: Gamerch lists recovering the impounded car among the things to finish before Checking Out. One source; the fail state is still open (Backlog).
 - Unlock: Breakfast Run: the car is impounded and a marker appears by the Port Gellhorn police station (GTABase). GamingProMax says Coffee Break, which comes right after; the earlier anchor is kept so it isn't hidden. Checked 2026-12-04. `requires` was [m-coffee-break].

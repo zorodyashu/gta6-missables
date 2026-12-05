@@ -6,7 +6,7 @@ name: "Child's Play"
 chapter: ch04
 order: 170
 kind: story
-requires: [m-fresh-evidence]
+requires: [m-fresh-evidence, m-party-hard]
 protagonist: any
 point_of_no_return: false
 replayable: no
@@ -32,6 +32,7 @@ sources:
   - "https://www.dexerto.com/wikis/gta-6/mission-list/"
   - "https://finalboss.io/gta-6-chapter-4-walkthrough"
   - "https://www.gtabase.com/gta-6/missions/childs-play"
+  - "https://www.gtabase.com/gta-6/missions/bad-driver"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -67,4 +68,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - PowerPyx, FinalBoss, and Tech Nerdiness put Child's Play before Power Play. GTABase and the lean lists reverse them.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Fresh Evidence: AndrÃ©s calls (GTABase). Checked 2026-12-03.
+- Unlock: Fresh Evidence: Andrés calls (GTABase). GTABase's page also says it comes after every other Jason and Lucia mission before Power Play, and its Bad Driver! page has Party Hard before Power Play, so Party Hard is in `requires` too (added 2026-12-05, so Bad Driver!'s window can't close before it opens). Checked 2026-12-05.

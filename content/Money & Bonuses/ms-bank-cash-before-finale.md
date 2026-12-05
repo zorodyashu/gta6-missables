@@ -26,13 +26,14 @@ location: "BuckMe app, Family Savings"
 requires: []
 reward: "Keeps your money and counts toward the Family Savings total the ending checks"
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
   - "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
   - "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
   - "https://leonidatoolkit.com/walkthrough/chapter-5/"
+  - "https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/"
 tags: [gta6, gta6/item, gta6/economy, gta6/missable]
 ---
 
@@ -58,3 +59,4 @@ Family Savings can't be withdrawn, so only move money you won't need. Reported t
 - `verified: false` because only PowerPyx says pocket cash is lost at the finale. It's also unclear whether that cash comes back when the game returns you to before the finale after the credits, so `severity: permanent` is provisional.
 - Opens at the start of Unfinished Business, the "tie up loose ends" stretch when the law firm's message arrives. Pocket cash is at risk all game. This record covers only the finale deadline. Any Family Savings item in an earlier chapter covers the general savings goal.
 - 2026-12-04 second-source pass: Gameriv (https://gameriv.com/gta-6-all-points-of-no-return/) says to move money into Family Savings before Protective Custody if you want it to count toward the ending, and that the game returns you to before Protective Custody after the credits. FandomWire (https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/) says to have $2 million saved before the final mission for that ending. Neither says pocket cash is lost, so that claim is still PowerPyx-only. Gameriv's note about returning before the finale bears on whether `severity: permanent` is right.
+- 2026-12-05: Playday's Chapter 5 list also says money held outside Family Savings can be lost during the finale, and to move it in first. With PowerPyx that's two sites agreeing, so it's now verified. Whether the cash comes back after the credits is still unknown.

@@ -34,6 +34,9 @@ sources:
   - "https://fandomwire.com/gta-6-important-things-before-finishing-chapter-2/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
   - "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
+  - "https://beatcopgame.com/?p=76634"
+  - "https://powerupgaming.co.uk/?p=110696"
+  - "https://gamerch.com/gta6/1034369"
 tags: [gta6, gta6/item, gta6/collectible]
 ---
 
@@ -56,3 +59,4 @@ The motel copy is the easy one. Grab it while you're home.
 - FandomWire, KS Gaming Media, FinalBoss, and GamingProMax all treat the motel copy as missable after Chapter 2. GamingProMax says it found no alternate location.
 - Two sources give a fallback: FinalBoss's missables page says to check the dugout bench at the baseball field west of Ambrosia, and PowerPyx's Los Santos Corkers page now lists Victor Maravilla (card 2) at Ambrosia, on a bench outside the bathrooms. A search snippet of the same PowerPyx page described the motel fridge copy as missable, so that page appears to have been updated.
 - Because two sources agree on a second copy, severity is `soft`. If the Ambrosia copy turns out to be a different variant, raise this to `permanent` and set `closes_mission: m-checking-out`, `closes_when: start`, `closes_chapter: ch02`.
+- 2026-12-05: Beatcop, PowerUp and Gamerch say the motel copy is lost at Checking Out. PowerUp and Gamerch also give a second copy near Ambrosia, which fits `missable: false`.

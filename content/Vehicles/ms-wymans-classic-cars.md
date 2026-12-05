@@ -35,6 +35,7 @@ sources:
   - "https://www.gtabase.com/side-missions/gta-6/wyman-s-classic-car-collection"
   - "https://www.gamerguides.com/grand-theft-auto-vi/guide/getting-started/introduction/all-ultimate-edition-rewards-in-gta-vi"
   - "https://www.gtabase.com/gta-6/strangers-missions/"
+  - "https://gamerch.com/gta6/1034369"
 tags: [gta6, gta6/item, gta6/vehicle, gta6/missable]
 ---
 
@@ -72,3 +73,4 @@ About a day after a car's last scan, Wyman asks for $1,500 through BuckMe, and t
 - The Deviant's payment is reported as $1,000 to $1,500.
 - This might be what the owner meant by "Statmatic posts for the Ultimation car". The scan spots are the closest match, but that isn't confirmed (see the ledger's Waiting on the owner list).
 - There's no `edition` field yet, so the edition is in the name. See [[GTA 6 Coverage Ledger]] (C10).
+- 2026-12-05: Gamerch lists a Wyman Ultimate Edition job (it calls it Wyman's Mud Club request, likely this one) and says it may stop being offered after Chapter 2. That's earlier than the Chapter 4 reports. One hedged source; deadline unchanged (Open Questions).

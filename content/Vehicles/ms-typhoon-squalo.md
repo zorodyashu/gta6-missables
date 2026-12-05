@@ -28,11 +28,12 @@ requires: []
 reward: "The Shitzu Typhoon Squalo (pink and blue livery) and a crate of explosive weapons on board"
 garage: unknown
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://timesaver.gg/tools/gta-6/cars/shitzu-squalo"
+  - "https://powerupgaming.co.uk/?p=110696"
 tags: [gta6, gta6/item, gta6/vehicle, gta6/missable]
 ---
 
@@ -59,3 +60,4 @@ Before you check in at the Y Hotel front desk (Sunset), go to the Washington Bea
 - Close set to the start of Sunset, the chapter's point of no return, since the source says "before the last Chapter 4 mission".
 - Ledger C10 had it as "out: automatic reward". This sweep found a reported window. See [[GTA 6 Coverage Ledger]].
 - 2026-12-04 second-source pass: GTABase's vehicle page (https://www.gtabase.com/gta-6/vehicles/typhoon-squalo) confirms it's an Ultimate Edition reward (pink and blue livery) but gives no chapter, window or crate. The Chapter 4 window is still from the nettoge chain only.
+- 2026-12-05: PowerUp Gaming also says to collect the Squalo from the Washington Beach dock before Chapter 4 ends. With game-checklists that's two different sites agreeing on the place and the Chapter 4 window, so it's now verified. They may share an upstream source; nothing on PowerUp's page says so.

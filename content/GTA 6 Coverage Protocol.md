@@ -55,6 +55,7 @@ Walk every one. A catalogue counts as covered only when **every entry** on it ha
 | C12 | Random events | GTABase random events | Dexerto |
 | C13 | The in-game 100% Completion checklist (Progress › Stats › 100% Completion, 35 requirements) | Red Bull 100% checklist | PowerPyx or GameLeap 100% guide |
 | C14 | Robberies, crime jobs and fences: Gang Operations, bank jobs, payday loan jobs, Smash 'n' Grabs, stick-ups, bank vaults, and the fences and buyers who take the loot | GTABase robbery and Illegal Operations pages | PowerPyx |
+| C15 | Missables articles: "everything you can miss", "points of no return" and chapter missables lists | The ledger's C15 article list (add new ones as they turn up) | Run through §7, not §3 |
 
 If a new kind of list turns up (on a guide site's menu, or in a player's question the ledger can't answer), add a row here.
 
@@ -119,3 +120,38 @@ grep -l "^- Unlock: not stated" Chapters/*/m-*.md "Side Missions"/m-*.md
 **5. When the owner reports a mission showing up early or late in game,** that's `"in-game"` evidence. It beats a source. Fix `requires`, say so in the Unlock line, and check the missions around it, because a list-order error usually affects its neighbours too.
 
 Last full audit: 2026-12-03. All 130 missions have an Unlock line, 55 `requires` were fixed, and 19 are still `not stated`.
+
+## 7. Missables audit
+
+A cheaper, repeatable check on the tracker itself. It asks: does every missables article's entry have a record, and does every tracked record hold up (window, sources, linked missions)? Run it **when a new missables article appears, after a research session adds or moves missables, and before calling a chapter done.** Last run: 2026-12-05.
+
+**1. Run the audit script** (read-only, a few seconds):
+
+```
+powershell -ExecutionPolicy Bypass -File tools\audit-missables.ps1
+```
+
+It prints four lists. Each is a work queue, and none needs the notes opened to build:
+
+| Section | Means | What to do |
+| --- | --- | --- |
+| 1. Window order | A missable opens at a story mission that its closing mission doesn't require, so the app can close it before it opens | Find what really gates the closing mission (§6 brief). Fix `requires`, or add an Open Question |
+| 2. Verified on one site | `verified: true` without two different sites | Find a second source, or set `verified: false` |
+| 3. Tracked but unverified | The research queue, fewest sites first | Look for a second site in the next article sweep |
+| 4. Linked missions with a weak Unlock | Missions that open, close or carry a missable, whose Unlock line names fewer than two sites | Use the §6 brief, about 10 missions per agent |
+
+**2. Find new articles.** Search for "GTA 6 missables", "points of no return" and "chapter N missables". Check each URL against the C15 list in [[GTA 6 Coverage Ledger]] (`grep -rlF "<domain/path>" content`). Only unread articles go on.
+
+**3. Read them with agents, matched against the vault.** Get the id list with `tools\audit-missables.ps1 -AgentList` and paste it **into** the brief: web-fetch agents can't read files, and an unfilled placeholder wastes the agent. Three articles per agent. Tell the agent to skip Chapter 1 items already confirmed many times (list them), so reports stay short.
+
+> Read <URLs> in full (in parts if cut off) and report the last entry on each. For every entry the article calls missable or lost, give one line: `article# | entry (exact names) | chapter | what closes it | condition (own words) | MATCH`. MATCH is the vault id it matches (by meaning), `NEW`, `CONFLICT <id>: <difference>` (a different deadline, condition or reward, or missable where the id is marked (nm)), or `DECISION` for a choice. Write "not stated" rather than guess. Own words. Report only the lines, the last entries, URLs read and failures. Vault ids: <paste -AgentList output>
+
+**4. Triage.** For each `NEW` or `CONFLICT`, grep the vault by name, reward and place (§5): most turn out to be handled already in a note's `## Research` or a ledger row. What's left:
+- A real gap goes through §1 and becomes a note.
+- A second site that agrees with an unverified record: add the source and a Research line, and set `verified: true`.
+- A conflict from one hedged source: add a Research line and an Open Question. Data stays unchanged.
+- An entry that agrees adds nothing; it gets no edit.
+
+**5. Record it.** Add the articles to the C15 list with what each produced, a changelog row for each field change, and rerun steps 1 and 7 of §3 (`export-vault.ps1 -CheckOnly`).
+
+**Sites that refuse fetches** (don't retry them): MetaForge (403), exitlag (403), thegameswiki (429, try later), KeenGamer Chapter 4 (404), Beebom Chapter 5 (404).

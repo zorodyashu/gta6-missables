@@ -28,6 +28,7 @@ Every entry on every catalogue in [[GTA 6 Coverage Protocol]], with what was dec
 | C12 | Random events | Yes (GTABase's random-events map, 560 locations, read to the end 2026-12-04; many are repeat sightings). Only rewarded or named events are logged so far | 5 | 0 | 2026-12-04 |
 | C13 | 100% Completion checklist | Yes (Red Bull, all 35 requirements, 2026-12-04) | 35 | 0 | 2026-12-04 |
 | C14 | Robberies, crime jobs and fences | Yes (GTABase Strangers and fence pages, PowerPyx, KeenGamer) | ~202 jobs in 6 types, plus ATM tips and 7 fences | 0 | 2026-12-04 |
+| C15 | Missables articles | 10 of 12 new articles read (2026-12-05); 2 refused | ~150 entries | 0 | 2026-12-05 |
 
 **Strangers & Freaks trophy** (8 strands needed). The strands that count are Kirk, Kyle, Yago, Pilot Pete, Papa Audacity, Alvan, Dr Merle and Freddie. Billy, Andy, Yasmani, Tyrone, Eddie Acosta and Shirley don't count. Strands stay open after the story once started, so the trophy itself isn't missable. Only a strand with a timed link (Yago's race) puts it at risk.
 
@@ -420,6 +421,55 @@ Events with a reward or a named character, repeat sightings grouped. "No `ev-`" 
 | Randy's Mamba GTC and Truffade Thrax "before Ch4 ends" | out: GTABase's Dale Mamba, Mansion Thrax and Delivery Day pages give no deadline, and its index says strands stay open. Beebom's line reads as advice, not a loss (2026-12-03) |
 | VC Baby: refuse twice and it never happens (Ch5) | in vault: `d-help-mattia` (Refuse ends the mission). The "twice" detail is meowdb only, noted in its Research |
 | Delights Cabaret pool game (Ch2) | added: `ms-delights-pool-game`, unverified. Beebom, Ofzen, Rosenberry say it closes at Checking Out; KeenGamer says the club reopens in Ch3 |
+
+---
+
+## C15 — Missables articles (2026-12-05)
+
+Articles that list what can be missed, checked entry by entry against the vault with the Missables audit ([[GTA 6 Coverage Protocol]] §7). Articles read in earlier passes are in the Chapter source audit and game-checklists sections above, and in the `sources` of the notes they backed (FinalBoss, game-checklists, KeenGamer, Beebom chapters, FandomWire, VICE, GameSpot, Ofzen Ch2–3, Rosenberry Ch2, Bloxodes, XboxPlay, Playday Ch4, meowdb, Gameriv).
+
+| Article | Read | Last entry seen | Result |
+| --- | --- | --- | --- |
+| Skycoach, Chapter 1 (https://skycoach.gg/blog/gta-6/articles/all-missables) | yes | "Off the Hook" (Jason's house books) | All matched. Named the Ring the Bell! reward |
+| Of Zen and Computing, Chapter 1 (https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/) | yes | Collect Chemicals for Kyle | All matched. Later deadline for the cigar box and lost drugs (noted) |
+| Beatcop, chapters 1–3 (https://beatcopgame.com/?p=76634) | yes | Criminal profile rule | All matched. Donnie's fence closes after Swamped; pool opponent returns (noted) |
+| FinalBoss chapters 1–5 checklist (https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5) | yes | Sunset note at the Y Hotel | All matched. Same site as the FinalBoss pages already cited |
+| eGamers (https://egamers.io/gta-6-missables-guide-what-disappears-in-each-chapter-and-when-to-save/) | yes, two parts | This Is a Free Call From... | All matched |
+| PowerUp Gaming (https://powerupgaming.co.uk/?p=110696) | yes | Pete's KZ-59 | All matched. Second site for `ms-typhoon-squalo` (now verified) |
+| Gamerch, Japanese (https://gamerch.com/gta6/1034369) | yes | Meditation spot | Three one-source conflicts noted: Missing Persons, Impounded Vehicle, Wyman's job |
+| GuruGamer points of no return (https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643) | yes | Protective Custody, Postpone | All matched |
+| MMOSO, Chapter 4 (https://www.mmoso.com/news/gta-6-chapter-4-missables-guide) | yes | Sunset note at the Y Hotel | All matched. Led to the Bad Driver! window fix |
+| Playday, Chapter 5 (https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/) | yes | Family Savings and the endings | Second site for `ms-bank-cash-before-finale` (now verified) |
+| exitlag, missable missions | 403 | — | Not read |
+| thegameswiki, missable content | 429 | — | Not read. Try again later |
+
+Entries that weren't a plain match:
+
+| Entry | Disposition |
+| --- | --- |
+| Ring the Bell! reward: Rusty Anchor T-shirt and cap (Skycoach, Ofzen, Beatcop) | in vault: `ms-ring-the-bell`, reward named |
+| Typhoon (Shitzu) Squalo, before Chapter 4 ends (PowerUp) | in vault: `ms-typhoon-squalo`, now verified |
+| Pocket cash lost in the finale (Playday) | in vault: `ms-bank-cash-before-finale`, now verified |
+| Bad Driver! lost at Power Play (MMOSO, FinalBoss) | in vault: `ms-bad-driver`. The audit found its window could close before it opened; `m-childs-play` now requires Party Hard |
+| Mandy's cigar box until the end of Chapter 1 (Ofzen, Beatcop) | in vault: `ms-mandys-cigar-box`. Strict in-mission deadline kept; conflict noted |
+| Lost drugs payout lost after Swamped (Ofzen) | in vault: `ms-find-the-lost-drugs`. Noted |
+| Donnie's fence closes after Swamped (Beatcop) | in vault: `ms-donnies-fence`. Added to the existing dispute |
+| Delights pool opponent returns when the club reopens (eGamers, Beatcop) | in vault: `ms-delights-pool-game`. Supports the re-rate already in the Backlog |
+| Victor Maravilla card lost at Checking Out (Beatcop, PowerUp, Gamerch) | in vault: `ms-victor-maravilla-card` (vault only). The same articles give a second copy, so it agrees |
+| Kelly County Missing Persons: finish in Chapter 2 (Gamerch) | in vault: `m-missing-persons`. One hedged source; Open Question |
+| Impounded vehicle before Checking Out (Gamerch) | in vault: `m-impounded-vehicle`. Noted; fail state still open |
+| Wyman's Ultimate Edition job may end after Chapter 2 (Gamerch) | in vault: `ms-wymans-classic-cars`. Noted; Open Question |
+| Little Friend W-10 at the Sunlite Motel (Playday) | in vault: `ms-little-friend-w-10` (vault only). Not called lost |
+| Arthur Morgan hat, Port Gellhorn yard sale "may go" after Chapter 2 (Gamerch, unconfirmed) | in vault: `ms-arthur-morgan-hat` (vault only). Unchanged |
+| Kingpin Bowling safe (Gamerch, egamers) | in vault: `ms-lets-go-bowling` (vault only). Both say the safe can be blown later |
+| Brian's fence closes with Chapter 1 (Beatcop, Gamerch) | out: no unique content (already a C14 row) |
+| Dinka Enduro and Crest Kayak (PowerUp, Gamerch, Ofzen) | out: automatic reward (C10) |
+| Home console games, Kenton's diving, Cal's fishing | out: they come back later (the articles say so) |
+| Starlet Motel and Bayside books and magazines | in vault: the Chapter 2 motel copies (soft, copies elsewhere) and `ms-passion-bc-book`, `ms-two-pricks-in-the-bush` |
+| Criminal profile can't be lowered past "Unreformable" (Gamerch, Beatcop) | out: a running stat, not something to collect. The ending decisions cover its effect |
+| Sunset note at the Y Hotel desk (MMOSO, FinalBoss) | in vault: `m-sunset` (its trigger) |
+
+**Prerequisite gating check (same session).** The audit found story missions that no later story mission requires: in Chapter 1 Pipework, Gear Up, Lab Fees, Just a Scratch, Unwanted Attention and Island Dreams; in Chapter 2 Moses, Daily Driver, New Look, How Do I Look?, Ambulance Chaser and Behind on Payments; in Chapter 4 Party Hard, Photo Shoot and Company Cars. GTABase and VGC were read: Child's Play comes after every other mission before Power Play (so Party Hard was added), and nothing states whether the Chapter 1 and 2 missions gate their chapter's finale. Those stay as Open Questions.
 
 ---
 

@@ -37,6 +37,7 @@ sources:
   - "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606"
   - "https://www.gtabase.com/gta-6/missions/tourist-trap"
   - "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
+  - "https://www.gtabase.com/gta-6/missions/pipework"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -74,4 +75,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Marked CHAPTER 1 POINT OF NO RETURN on GTABase. KeenGamer, VGC, and GuruGamer agree. VGC says starting it (not accepting it) is the trigger. FinalBoss says accepting it. GuruGamer says a $5,000 lockbox can be recovered from Jason's old house after Chapter 2 starts.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- 2026-12-05 gating check: neither GTABase (Tourist Trap and Pipework pages) nor VGC says Tourist Trap needs Pipework, Gear Up, Lab Fees, Just a Scratch, Unwanted Attention or Island Dreams, or whether those are lost if undone. GTABase calls it Chapter 1's last free roam, and VGC says you're locked into the following missions. `requires` unchanged (Open Questions).
 - Unlock: marked right after Recalibration; talk to Lucia on the beach in south Key Lento (PowerPyx mission page, https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/). GTABase adds that Kat and Mattia call Lucia first. Checked 2026-12-04.

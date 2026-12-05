@@ -34,6 +34,7 @@ sources:
   - "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
   - "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
   - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://beatcopgame.com/?p=76634"
 tags: [gta6, gta6/item, gta6/economy, gta6/missable]
 ---
 
@@ -56,3 +57,4 @@ Store bags in your trunk and sell everything at Donnie's drop-off while he's sti
 - No source gives an opening mission.
 - 2026-12-03 game-checklists sweep: game-checklists.com says a player reports Donnie stops paying for anything once Clear Skies is done, earlier than the Swamped cutoff other guides give. Agrees with KS on Clear Skies. Still unverified because KeenGamer and Beebom say Swamped.
 - 2026-12-04 second-source pass: **Cutoff still disputed, data not changed.** PowerPyx's fence locations page (https://www.powerpyx.com/?p=370548) says Donnie is unavailable after Swamped, siding with KeenGamer and Beebom (a search summary says Bloxodes agrees; not opened). That's now three opened sites for Swamped against KS and game-checklists for Clear Skies. Every source agrees the fence goes away in Chapter 1. PowerPyx also rates Donnie's prices as low, not higher than other fences, which questions the 'pays more' reward.
+- 2026-12-05: Beatcop also says Donnie's trailer fence closes after Swamped, siding with PowerPyx, KeenGamer and Beebom against the record's Clear Skies. Still listed in Open Questions; data unchanged.
