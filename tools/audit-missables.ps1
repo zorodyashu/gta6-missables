@@ -30,7 +30,7 @@ if (-not $VaultProject) { $VaultProject = Join-Path (Split-Path $here -Parent) "
 $Sites = @("GTABase","PowerPyx","VGC","KS","FinalBoss","Beebom","games.gg","GamingProMax","Dexerto","KeenGamer",
   "game-checklists","GameSpot","VICE","GuruGamer","meowdb","Ofzen","Rosenberry","FandomWire","XboxPlay","Bloxodes",
   "GamesFuze","IGN","GameRant","Gameriv","MagicGameWorld","Magic Game World","TechWiser","Red Bull","GameLeap","egamers",
-  "PowerUp","gamerch","Skycoach","Beatcop","in-game","owner")
+  "PowerUp","gamerch","Skycoach","Beatcop","gta.wiki","in-game","owner")
 
 function Read-Front([string]$path) {
   $text = [IO.File]::ReadAllText($path, [Text.Encoding]::UTF8) -replace "`r`n", "`n"
