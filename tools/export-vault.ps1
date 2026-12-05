@@ -218,6 +218,7 @@ $missions = New-Object System.Collections.ArrayList
 $missables = New-Object System.Collections.ArrayList
 $missableMissions = @{} # mission id -> note path, for missions marked missable: true (checked against for_mission links)
 $decisions = New-Object System.Collections.ArrayList
+$events = New-Object System.Collections.ArrayList
 $where = @{}   # id -> file, for messages
 $allIds = @{}
 # Items marked `missable: false` stay in the vault but are left out of the export:
@@ -226,8 +227,11 @@ $allIds = @{}
 # References to them from decisions and other missables are dropped quietly.
 $hiddenIds = @{}
 foreach ($n in $notes) {
-  if ("$($n.Fm['type'])" -eq "gta-missable" -and ("$($n.Fm['missable'])" -eq "false" -or "$($n.Fm['tracker'])" -eq "false")) { $hid = Get-Id $n.Fm["id"]; if ($hid) { $hiddenIds[$hid] = $true } }
+  if ("$($n.Fm['type'])" -eq "gta-missable" -and -not (Get-Bool $n.Fm["retired"]) -and ("$($n.Fm['missable'])" -eq "false" -or "$($n.Fm['tracker'])" -eq "false")) { $hid = Get-Id $n.Fm["id"]; if ($hid) { $hiddenIds[$hid] = $true } }
 }
+# Every item's name, hidden ones included, so an event can list everything it gives (owner's call, 2026-12-05).
+$itemNames = @{}
+foreach ($n in $notes) { if ("$($n.Fm['type'])" -eq "gta-missable" -and -not (Get-Bool $n.Fm["retired"])) { $iid = Get-Id $n.Fm["id"]; if ($iid) { $itemNames[$iid] = $(if ($n.Fm["name"]) { Get-Text $n.Fm["name"] } else { Get-Text $n.H1 }) } } }
 function Remove-Hidden($list) {
   $out = New-Object System.Collections.ArrayList
   foreach ($x in $list) { if (-not $hiddenIds.ContainsKey($x)) { [void]$out.Add($x) } }
@@ -238,7 +242,7 @@ function Remove-Hidden($list) {
 foreach ($n in $notes) {
   $fm = $n.Fm
   $type = "$($fm['type'])"
-  if ($type -notin @("gta-chapter", "gta-mission", "gta-missable", "gta-decision")) { continue }
+  if ($type -notin @("gta-chapter", "gta-mission", "gta-missable", "gta-decision", "gta-encounter")) { continue }
   if (Get-Bool $fm["retired"]) { continue }
   if ($type -eq "gta-missable" -and $hiddenIds.ContainsKey((Get-Id $fm["id"]))) { continue }
   $id = Get-Id $fm["id"]
@@ -313,6 +317,23 @@ foreach ($n in $notes) {
         recommendation = (Get-Section $n "Recommendation"); notes = $notes_ }
       foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
       [void]$decisions.Add((Compress-Record $rec))
+    }
+    "gta-encounter" {
+      # One-time events show on the site as experiences in their own right (owner's call, 2026-12-05).
+      # Rewards list every item the event gives, by name; `tracked` says the item has its own card.
+      $rw = New-Object System.Collections.ArrayList
+      foreach ($r in (Get-IdList $fm["rewards"])) {
+        if (-not $itemNames.ContainsKey($r)) { Add-Err "$rel`: rewards '$r' isn't an item record"; continue }
+        [void]$rw.Add([ordered]@{ id = $r; name = $itemNames[$r]; tracked = (-not $hiddenIds.ContainsKey($r)) })
+      }
+      $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); kind = (Get-Text $fm["kind"]); missable = (Get-Bool $fm["missable"])
+        trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"]); leads_to = (Get-Id $fm["leads_to"]); rewards = $rw
+        recurs = (Get-Text $fm["recurs"]); protagonist = (Get-Text $fm["protagonist"]); chapter = (Get-Id $fm["opens_chapter"]); opens_note = (Get-Text $fm["opens_note"])
+        time_note = (Get-Text $fm["time_note"]); location = (Get-Text $fm["location"]); fail_note = (Get-Text $fm["fail_note"])
+        what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
+      if (-not $rw.Count) { $rec.Remove("rewards") }
+      foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
+      [void]$events.Add((Compress-Record $rec))
     }
   }
 }
@@ -402,6 +423,14 @@ foreach ($d in $decisions) {
   if ($d.sources.Count -eq 0) { Add-Warn "$w`: no sources" }
 }
 
+foreach ($e in $events) {
+  $w = "event $($e.id)"
+  Test-Required $e @("name", "kind", "spoiler") $w
+  Test-Enum $e "spoiler" "spoiler" $w; Test-Enum $e "protagonist" "protagonist" $w; Test-Enum $e "trigger" "trigger" $w
+  if ($e.chapter -and -not $chapterIds.ContainsKey($e.chapter)) { Add-Err "$w`: opens_chapter '$($e.chapter)' doesn't exist" }
+  if ($e.leads_to -and -not $missionIds.ContainsKey($e.leads_to)) { Add-Err "$w`: leads_to mission '$($e.leads_to)' doesn't exist" }
+}
+
 # ---------------------------------------------------------------- report + write
 
 $chapters = @($chapters | Sort-Object { [int]$_.order })
@@ -409,17 +438,19 @@ $chOrder = @{}; foreach ($c in $chapters) { $chOrder[$c.id] = [int]$c.order }
 $missions = @($missions | Sort-Object { $chOrder[$_.chapter] }, { [int]$_.order })
 $missables = @($missables | Sort-Object { $_.id })
 $decisions = @($decisions | Sort-Object { $_.id })
+$events = @($events | Sort-Object { $_.name })
 
-Write-Host ("Read {0} chapters, {1} missions, {2} missables, {3} decisions" -f $chapters.Count, $missions.Count, $missables.Count, $decisions.Count)
+Write-Host ("Read {0} chapters, {1} missions, {2} missables, {3} decisions, {4} events" -f $chapters.Count, $missions.Count, $missables.Count, $decisions.Count, $events.Count)
 if ($hiddenIds.Count) { Write-Host ("  left out: {0} items marked missable: false (vault only)" -f $hiddenIds.Count) }
 Write-Host ("  verified: {0}/{1} missables, {2}/{3} decisions" -f @($missables | Where-Object { $_.verified }).Count, $missables.Count, @($decisions | Where-Object { $_.verified }).Count, $decisions.Count)
 # Review status (vault only, never exported): a record whose `reviewed` date is blank or older than
-# the newest entry in the Data Spec's own Changelog may not match the current model yet.
+# the newest entry in the Data Spec's own Changelog may not match the current model yet. An entry
+# marked "No review needed." (an optional field old records can do without) doesn't count.
 $specPath = Join-Path $VaultProject "GTA 6 Data Spec.md"
 if (Test-Path $specPath) {
   $specText = [IO.File]::ReadAllText($specPath)
   $cl = $specText.IndexOf("`n## Changelog")
-  $m_ = if ($cl -ge 0) { [regex]::Match($specText.Substring($cl), '(?m)^- (\d{4}-\d{2}-\d{2})') } else { $null }
+  $m_ = if ($cl -ge 0) { @([regex]::Matches($specText.Substring($cl), '(?m)^- (\d{4}-\d{2}-\d{2}).*$') | Where-Object { $_.Value -notmatch 'No review needed\.' })[0] } else { $null }
   if ($m_ -and $m_.Success) {
     $modelDate = $m_.Groups[1].Value
     $due = @{}; $total = 0
@@ -458,6 +489,7 @@ $doc = [ordered]@{
   missions       = $missions
   missables      = $missables
   decisions      = $decisions
+  events         = $events
 }
 $json = ConvertTo-Json -InputObject $doc -Depth 12
 # PowerShell 5.1 escapes some characters as \u00XX; that's valid JSON, so leave it.

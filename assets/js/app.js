@@ -7,7 +7,7 @@
   "use strict";
 
   const STORE_KEY = "gta6-missables:v2";
-  const D = window.GUIDE_DATA || { chapters: [], missions: [], missables: [], decisions: [] };
+  const D = window.GUIDE_DATA || { chapters: [], missions: [], missables: [], decisions: [], events: [] };
 
   const SPOILER_RANK = { minimal: 0, standard: 1, full: 2 };
   const KIND_LABEL = {
@@ -19,13 +19,15 @@
   const IMPACT_LABEL = { none: "No lasting effect", cosmetic: "Cosmetic", minor: "Minor", major: "Major", critical: "Critical" };
   const COMPLETION_LABEL = { trophy: "🏆 Trophy", "100-percent": "100%" };
   const PROTAGONIST_LABEL = { jason: "Jason", lucia: "Lucia", each: "As each" };
-  const TABS = [["todo", "To Do"], ["missions", "Missions"], ["decisions", "Decisions"], ["missed", "Missed"]];
+  const TABS = [["todo", "To Do"], ["missions", "Missions"], ["decisions", "Decisions"], ["events", "Events"], ["missed", "Missed"]];
+  const EVENT_KIND_LABEL = { "random-event": "Random event", encounter: "Encounter", "lead-in": "Leads to a mission" };
   // Bottom-nav icons (24px line icons, currentColor).
   const svg = (body) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
   const TAB_ICONS = {
     todo: svg('<path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1.5 1.5L7.5 5M3.5 12l1.5 1.5L7.5 11M3.5 18l1.5 1.5L7.5 17"/>'),
     missions: svg('<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>'),
     decisions: svg('<path d="M12 21v-7"/><path d="M12 14 6 8M12 14l6-6"/><path d="M6 3v5h5M18 3v5h-5"/>'),
+    events: svg('<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/>'),
     missed: svg('<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/>'),
   };
 
@@ -43,6 +45,10 @@
   const itemForMission = new Map(missables.filter((i) => i.for_mission).map((i) => [i.for_mission, i]));
   const decisions = live(D.decisions);
   const decisionById = new Map(decisions.map((d) => [d.id, d]));
+  // One-time events (owner's call, 2026-12-05): experiences worth not missing, shown on their own tab.
+  // "Seen it" is kept with the item ticks (itemsDone, keyed by ev- id), so backups and reset cover it.
+  const events = live(D.events);
+  const eventById = new Map(events.map((e) => [e.id, e]));
   const posOf = (m) => (m ? chOrder(m.chapter) * 10000 + (m.order || 0) : Infinity);
 
   // Choice effects, stored on choices; the reverse links are worked out here.
@@ -419,7 +425,8 @@
     if (linked && linked.for_mission) { delete state.itemsDone[id]; return setMission(linked.for_mission, done); }
     const before = snapshot();
     if (done) state.itemsDone[id] = true; else delete state.itemsDone[id];
-    const title = linked ? itemTitle(linked) : id;
+    const ev = eventById.get(id);
+    const title = linked ? itemTitle(linked) : ev ? eventTitle(ev) : id;
     commit(before, done ? `Ticked ${title}.` : `Unticked ${title}.`);
   }
   function setChoice(decisionId, choiceId) {
@@ -585,6 +592,56 @@
             d.recommendation ? h("p", { class: "muted" }, describe(d.recommendation)) : null,
             d.consequence_at ? h("p", { class: "muted" }, `The effect shows up at ${missionLabel(d.consequence_at)}.`) : null] },
           sourcesPanel(d.sources)
+        ])
+      )
+    );
+  }
+
+  function eventTitle(e) {
+    if (!isRedacted(e)) return e.name;
+    return e.clue || `A hidden ${(EVENT_KIND_LABEL[e.kind] || "event").toLowerCase()}`;
+  }
+  const eventVisible = (e) => { const ch = e.chapter && chapterById.get(e.chapter); return !ch || chapterVisible(ch); };
+  function rewardText(r) {
+    const i = r.tracked && itemById.get(r.id);
+    if (!i) return r.name;
+    return itemTitle(i) + (itemDone(i) ? " ✓" : "");
+  }
+
+  function eventCard(e, opts = {}) {
+    const seen = !!state.itemsDone[e.id];
+    const red = isRedacted(e);
+    const rewards = e.rewards || [];
+    const when = [e.chapter ? `From ${chapterLabel(e.chapter)}` : null, e.opens_note ? describe(e.opens_note) : null].filter(Boolean).join(". ");
+    return h("li", { class: `card item event ${e.missable ? "sev-hard" : "sev-soft"}${seen ? " done" : ""}${red ? " redacted" : ""}` },
+      h("div", { class: "check" },
+        h("input", { type: "checkbox", id: "ev-" + e.id + (opts.suffix || ""), checked: seen, "aria-label": "Seen it: " + eventTitle(e),
+          onchange: (ev) => setItem(e.id, ev.target.checked) })),
+      h("div", { class: "card-body" },
+        h("div", { class: "card-title" }, h("span", { class: "name" }, eventTitle(e)), red ? revealBtn(e.id) : null),
+        h("div", { class: "chips" },
+          e.missable ? chip("CAN BE MISSED", "flag flag-lookout") : null,
+          chip(EVENT_KIND_LABEL[e.kind] || e.kind),
+          e.recurs === "no" ? chip("One time only", "chip-hard") : e.recurs === "yes" ? chip("Comes back") : null,
+          rewards.length ? chip(rewards.length === 1 ? "1 reward" : `${rewards.length} rewards`, "chip-completion") : null,
+          PROTAGONIST_LABEL[e.protagonist] ? chip(PROTAGONIST_LABEL[e.protagonist]) : null,
+          e.verified === false ? chip("Unverified", "chip-unverified") : null),
+        red ? h("p", { class: "lead muted" }, "Name and hint hidden at your spoiler level.")
+          : e.trigger_hint ? h("p", { class: "lead" }, h("span", { class: "trigger" }, describe(e.trigger_hint))) : null,
+        rewards.length && !red ? h("p", { class: "rewards" }, h("span", { class: "muted" }, "Gives: "), rewards.map(rewardText).join(", ")) : null,
+        panels(e.id + (opts.suffix || ""), [
+          { key: "details", icon: "details", label: "Details", content: () => [
+            e.what ? h("p", {}, describe(e.what)) : null,
+            e.how ? h("p", {}, h("strong", {}, "How: "), describe(e.how)) : null,
+            h("dl", {},
+              e.location ? [h("dt", {}, "Where"), h("dd", {}, describe(e.location))] : null,
+              when ? [h("dt", {}, "When"), h("dd", {}, when)] : null,
+              e.time_note ? [h("dt", {}, "Time"), h("dd", {}, describe(e.time_note))] : null,
+              e.fail_note ? [h("dt", {}, "How it's lost"), h("dd", {}, describe(e.fail_note))] : null,
+              e.leads_to ? [h("dt", {}, "Leads to"), h("dd", {}, missionLabel(e.leads_to))] : null,
+              rewards.length ? [h("dt", {}, "Gives"), h("dd", {}, rewards.map(rewardText).join(", "))] : null,
+              e.notes ? [h("dt", {}, "Notes"), h("dd", {}, describe(e.notes))] : null)] },
+          sourcesPanel(e.sources)
         ])
       )
     );
@@ -823,6 +880,22 @@
     return out;
   }
 
+  function renderEvents() {
+    const shown = events.filter(eventVisible);
+    const later = events.length - shown.length;
+    const byWhen = (a, b) => (b.missable - a.missable) || (chOrder(a.chapter) - chOrder(b.chapter)) || a.name.localeCompare(b.name);
+    const unseen = shown.filter((e) => !state.itemsDone[e.id]).sort(byWhen);
+    const seen = shown.filter((e) => state.itemsDone[e.id]).sort(byWhen);
+    return [
+      h("p", { class: "notice" }, "Random events and encounters you might only get once. Tick them off as you see them. Items they give are listed on each card; the ones that can be lost also have their own card under To Do."),
+      section({ key: "ev-unseen", title: "Not seen yet", sub: `${unseen.length}` },
+        unseen.length ? h("ul", { class: "cards" }, unseen.map((e) => eventCard(e, { suffix: "-u" }))) : h("p", { class: "empty" }, "You've seen every event so far. 👌")),
+      seen.length ? section({ key: "ev-seen", title: "Seen", sub: `${seen.length}`, open: false },
+        h("ul", { class: "cards" }, seen.map((e) => eventCard(e, { suffix: "-s" })))) : null,
+      later ? h("p", { class: "muted section-note" }, `${later} more in later chapters.`) : null
+    ];
+  }
+
   function renderMissed() {
     const missed = missables.map((i) => ({ i, st: status(i) })).filter(({ i, st }) => st.s === "missed" && isShown(i))
       .sort((a, b) => byClosing(a.i, b.i));
@@ -851,6 +924,8 @@
     }).sort(byClosing);
     const decs = decisions.filter((d) => decisionState(d) !== "hidden" || state.spoiler === "full")
       .filter((d) => match(decisionTitle(d), d.mission && missionLabel(d.mission), isRedacted(d) ? null : (d.choices || []).map((c) => c.label)));
+    const evs = events.filter((e) => eventVisible(e) && match(eventTitle(e), EVENT_KIND_LABEL[e.kind], "event",
+      isRedacted(e) ? null : [e.trigger_hint, e.location, e.what, (e.rewards || []).map((r) => r.name)]));
     const capped = (arr) => arr.length > SEARCH_CAP ? h("p", { class: "muted pad" }, `${arr.length - SEARCH_CAP} more. Add a word to narrow it down.`) : null;
     const head = (title, n) => h("h2", { class: "search-head" }, title, h("span", { class: "section-sub" }, String(n)));
     const itemReason = (i) => {
@@ -859,13 +934,14 @@
       if (st.s === "waiting") return "Depends on a choice you haven't recorded yet.";
       return null;
     };
-    if (!ms.length && !items.length && !decs.length) {
+    if (!ms.length && !items.length && !decs.length && !evs.length) {
       return h("p", { class: "empty" }, `Nothing matches "${query.trim()}". Missions you haven't unlocked aren't searched, to avoid spoilers.`);
     }
     return [
       ms.length ? [head("Missions", ms.length), h("div", { class: "chapter search-missions" }, h("ul", { class: "missions" }, ms.slice(0, SEARCH_CAP).map(missionRow))), capped(ms)] : null,
       items.length ? [head("Items", items.length), h("ul", { class: "cards" }, items.slice(0, SEARCH_CAP).map((i) => itemCard(i, { suffix: "-sr", reason: itemReason(i) }))), capped(items)] : null,
-      decs.length ? [head("Decisions", decs.length), h("ul", { class: "cards" }, decs.slice(0, SEARCH_CAP).map((d) => decisionCard(d, { showMission: true, suffix: "-sr" }))), capped(decs)] : null
+      decs.length ? [head("Decisions", decs.length), h("ul", { class: "cards" }, decs.slice(0, SEARCH_CAP).map((d) => decisionCard(d, { showMission: true, suffix: "-sr" }))), capped(decs)] : null,
+      evs.length ? [head("Events", evs.length), h("ul", { class: "cards" }, evs.slice(0, SEARCH_CAP).map((e) => eventCard(e, { suffix: "-sr" }))), capped(evs)] : null
     ];
   }
 
@@ -958,7 +1034,7 @@
     renderSettings();
     const searching = searchOpen && query.trim();
     const view = searching ? renderSearch
-      : { todo: renderTodo, missions: renderMissions, decisions: renderDecisions, missed: renderMissed }[state.tab] || renderTodo;
+      : { todo: renderTodo, missions: renderMissions, decisions: renderDecisions, events: renderEvents, missed: renderMissed }[state.tab] || renderTodo;
     app.replaceChildren(...[
       D.sample ? h("p", { class: "notice notice-sample" }, "Sample data: placeholder entries to test the layout. Not real GTA 6 content.") : null,
       searching ? null : filterNote(),
