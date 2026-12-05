@@ -404,6 +404,15 @@
       render();
       return toast(`${name} counts as played because you've reached a later chapter. Untick that chapter's missions first.`);
     }
+    if (removed.length > 1) {
+      // Warn before unticking more than the one mission tapped (owner's call, 2026-12-05).
+      const later = removed.slice(1).map((x) => missionById.get(x)).filter(Boolean).sort((a, b) => posOf(a) - posOf(b));
+      const LIST_CAP = 8;
+      const lines = later.slice(0, LIST_CAP).map((x) => "• " + x.name);
+      if (later.length > LIST_CAP) lines.push(`• and ${later.length - LIST_CAP} more`);
+      const ok = confirm(`Untick ${name}?\n\n${name} leads into ${later.length === 1 ? "this mission, so it will" : `these ${later.length} missions, so they will`} be unticked too:\n${lines.join("\n")}\n\nTicked items and recorded choices stay as they are.`);
+      if (!ok) { state = { ...state, ...before }; render(); return; }
+    }
     commit(before, removed.length > 1 ? `Unticked ${name} and ${plural(removed.length - 1, "later mission")} that need it.` : `Unticked ${name}.`);
   }
   function setItem(id, done) {
