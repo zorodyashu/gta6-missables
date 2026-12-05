@@ -20,10 +20,11 @@ consequence_at:
 reversible: no
 recommended: d-lex-takedown-timing.a
 spoiler: full
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
+  - "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
 tags: [gta6, gta6/decision]
 ---
 
@@ -53,3 +54,4 @@ The heist has no approach or crew selection. The crew and plan are fixed, and wh
 - Only GTABase covers this: knock Lex out only after he disables security, because doing it earlier sounds the alarm and pays less.
 - The search found no approach or crew choice for The Cartel Heist. GTABase lists a fixed cast (Raul, Karim, Andrea, Nicole, Felipe) and no planning-board picks. GTABase's Heist Planning page says it's just "complete prep work". KS Gaming Media's choices guide and PowerPyx's index don't mention one either. One site that claimed loud/stealth branching looked unreliable and wasn't opened or used.
 - `impact: major` because .b locks a permanent missable (spec rule). Through ms-perfect-heist-bonus, it also decides a crew member's fate.
+- 2026-12-04 second-source pass: VGC's Cartel Heist walkthrough agrees: knocking him out before he disables security triggers the alarm and compromises the robbery; once the security-disabled notice appears you can knock him out at once. `verified: true`.

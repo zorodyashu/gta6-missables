@@ -26,10 +26,11 @@ location: "In a bush across the street from the bar"
 requires: []
 reward:
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/"
+  - "https://gamingpromax.com/gta-6-coming-home-walkthrough/"
 tags: [gta6, gta6/item, gta6/activity, gta6/missable]
 ---
 
@@ -48,3 +49,4 @@ Head outside, use Focus to spot the lizard in a bush across the street, and brin
 ## Research
 
 - Single source (VGC's Coming Home walkthrough), which calls it Rhonda's lizard and lists no reward or consequence. `verified: false`.
+- 2026-12-04 second-source pass: GamingProMax's Coming Home walkthrough also has Rhonda's lizard escaping to a bush across the street, calls it an optional interaction you can skip, and names no reward. Agrees with VGC, so `verified: true`. PowerPyx's Coming Home walkthrough doesn't mention it.

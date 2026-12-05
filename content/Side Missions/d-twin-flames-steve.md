@@ -52,3 +52,4 @@ The next Dodos mission, Dodo, Rise!, comes from someone else in the group either
 
 - GTABase (Twin Flames): the choice and both outcomes as above. No reward or later consequence stated for either.
 - `impact: major` because it decides a character's fate (impact scale). `reversible: unknown`. Single source, `verified: false`.
+- 2026-12-04 second-source pass: **Possible disagreement, data not changed.** PowerPyx's Twin Flames walkthrough (https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/) describes a fixed sequence: Tyler is too high to help, so you lift the pipe off Steve and carry him out to finish. It mentions no choice and no outcome for leaving him. Whether this is a real choice is still GTABase-only.

@@ -50,3 +50,4 @@ No wrong answer. The mission plays out the same and pays the same.
 ## Research
 
 - Only MeowDB lists the Defuse and Threaten options, and the criminal-profile effect. PowerPyx and FinalBoss describe a single punch with no dialogue choice. That's why `verified: false`. Impact is `minor` only because of the possible profile effect. If that's wrong, it's `none`.
+- 2026-12-04 second-source pass: no new source. Beebom's and games.gg's choices guides don't cover the clerk.

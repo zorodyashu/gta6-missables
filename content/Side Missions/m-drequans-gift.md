@@ -11,8 +11,8 @@ requires: [m-photo-shoot]
 protagonist: any
 point_of_no_return: false
 replayable: no
-trigger:
-trigger_hint:
+trigger: text
+trigger_hint: "A few in-game days after the photo shoot, Dre'Quan messages you and marks a spot in La Perle"
 starts_from:
 opens_mission:
 opens_when:
@@ -28,6 +28,7 @@ reviewed: 2026-12-04
 sources:
   - "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.magicgameworld.com/gta-6-drequans-gift-bike-location/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -64,4 +65,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - No source says whether it can be missed, so no window is set.
 - The decision inside it is d-keep-or-sell-the-bike.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: not stated. Neither GTABase nor VGC has a page for it. Unconfirmed. Checked 2026-12-03. Re-checked 2026-12-04: not on GTABase's mission list either.
+- Lead-in (2026-12-04, Backlog item 9): MagicGameWorld says Dre'Quan's "message" points to the gift and adds the map marker, a few in-game days after Photo/Shoot. PowerPyx says he reaches out and marks it on the map. Neither says text or call outright, so `trigger: text` (a message) is the best fit, not confirmed.
+- Unlock: a few in-game days after Photo/Shoot, Dre'Quan gets in touch and marks it on the map (PowerPyx mission page, https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/). Neither GTABase nor VGC has a page for it. Checked 2026-12-04.

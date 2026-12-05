@@ -48,3 +48,4 @@ Either. It's flavor.
 ## Research
 
 - Single source. Leonidex lists the two prompts and Lucia's line for the second one. `impact: none` assumes no source reports an effect, and that the car is kept either way.
+- 2026-12-04 second-source pass: no second source. Search results for the Dragon Gate Furia at the Y Hotel valet stand (games.gg, XboxPlay; not opened) said nothing about the mix-up or Lucia's prompts.

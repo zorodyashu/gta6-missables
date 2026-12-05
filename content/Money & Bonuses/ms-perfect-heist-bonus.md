@@ -27,10 +27,11 @@ location: "The vault"
 requires: [ms-company-property-all-crates, ms-hidden-charges-all-three-towers]
 reward: "$150,000 instead of $100,000, and a much easier escape"
 spoiler: full
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
+  - "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
 tags: [gta6, gta6/item, gta6/economy, gta6/missable]
 ---
 
@@ -54,3 +55,4 @@ On a perfect run, Felipe brings the truck and there's no police fight. Otherwise
 - Other payout figures seen: a search summary gave $120,000, and thegameswiki (via a search snippet, not opened) gave $120,000 at the chapter's end. These conflict with GTABase.
 - FinalBoss lists the Break the Bank trophy for completing The Cartel Heist. Bloxodes says story trophies can't be missed. Nobody ties the perfect run to a trophy.
 - Nicole's fate on the messy path is single-source and a major spoiler, hence `spoiler: full` and `verified: false`. Whether it changes anything later (Chapter 4 onward) isn't stated.
+- 2026-12-04 second-source pass: VGC's Cartel Heist walkthrough matches GTABase: all 10 large bundles before the alarm for the Perfect Heist, $150,000 versus $100,000 for the emergency escape, and Nicole's death is scripted on the escape path. `verified: true`. MeowDB's choices page also says Nicole dies if the vault isn't cleared in time. GTA BOOM's walkthrough frames it differently (a timer bonus, and Nicole dies if the guards are alerted) and gives no dollar figures.

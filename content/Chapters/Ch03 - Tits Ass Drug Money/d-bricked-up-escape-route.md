@@ -51,3 +51,4 @@ Make sure you've grabbed the red bag before leaving the first room (ms-bricked-u
 
 - GTABase: the window is the standard route, the roof and police helicopter is the harder one with no extra reward, and leaving your partner behind hurts the relationship. Single source.
 - Whether the roof route forces you to leave your partner isn't stated. The relationship note is carried over as a caution.
+- 2026-12-04 second-source pass: PowerPyx's Bricked Up walkthrough (https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/) describes only the window route and no relationship effect. Still single-source.

@@ -19,7 +19,7 @@ closes_chapter: ch03
 closes_note: "Reported, not confirmed: from about Chapter 4, Wyman stops taking the first payment, which blocks the collection. Finishing it in Chapters 2–3 is safe."
 hint: "Ultimate Edition: if Wyman texts about project cars, start scanning wrecks soon. Don't leave it until late."
 trigger:
-trigger_hint:
+trigger_hint: "Wyman texts some time after you pick up his Dominator Buggy"
 response:
 time_limit:
 completion: unknown

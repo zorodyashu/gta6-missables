@@ -7,7 +7,7 @@ chapter: ch05
 order: 75
 missable: false
 kind: other
-requires: [m-unfinished-business]
+requires: [m-honest-abe]
 protagonist: any
 point_of_no_return: false
 replayable: no
@@ -68,4 +68,4 @@ Recorded as `kind: other` and kept off the main story chain, so no story mission
 - A cash step. PowerPyx and Beebom put it after Unfinished Business. Tech Nerdiness says between Honest Abe and Protective Custody, and advises bringing cash into the final chapter. GTABase leaves it out. It's kept off the main chain until its exact gate is known.
 - Chapter 5 pass (2026-12-02): PowerPyx says to send $150,000 to the Lucretia Law Group through BuckMe. It requires Honest Abe, is "needed to trigger the ending", and gives nothing back. PowerPyx's Protective Custody page lists Pay Abe's Fee as its requirement. That supports promoting this to a gate before Protective Custody. `requires` was left unchanged for the hub owner to decide.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: not stated. No source lists it as a mission; GTABase's Unfinished Business page has a $150,000 payment to Abe inside that mission. Unconfirmed. Checked 2026-12-03. Re-checked 2026-12-04: GTABase's Unfinished Business page has the $150,000 BuckMe payment as an objective inside that mission, which starts right after Honest Abe.
+- Unlock: added to the story list automatically after Honest Abe, with no marker (PowerPyx mission page, https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/). GTABase instead has the $150,000 payment as an objective inside Unfinished Business, which also starts right after Honest Abe. Checked 2026-12-04. `requires` was [m-unfinished-business], an unsourced anchor.

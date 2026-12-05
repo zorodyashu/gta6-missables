@@ -19,7 +19,7 @@ closes_chapter: ch04
 closes_note:
 hint: "An old crew member is drinking in Millport. Don't put it off."
 trigger: phone-call
-trigger_hint:
+trigger_hint: "Andrea gets in touch: Felipe has been seen in Millport"
 response:
 time_limit:
 completion: none

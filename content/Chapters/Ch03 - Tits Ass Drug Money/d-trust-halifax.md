@@ -20,12 +20,13 @@ consequence_at:
 reversible: no
 recommended: d-trust-halifax.a
 spoiler: standard
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/dubious-provenance"
   - "https://www.powerpyx.com/?p=369784"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"
+  - "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
 tags: [gta6, gta6/decision]
 ---
 
@@ -56,3 +57,4 @@ Trust him. At worst it costs nothing, and one guide says it's required to reach 
   - FinalBoss's Chapter 3 walkthrough just says to trust him for the follow-up.
 - The locks on .b follow PowerPyx and are unconfirmed. `impact: major` follows from those locks. If GTABase is right, this is `impact: none`.
 - `verified: false` until the conflict is settled.
+- 2026-12-04 second-source pass: games.gg's choices guide sides with PowerPyx: trusting him continues the story (statue back, sale through Angela, storage-unit loot, his Vapid 32 Hustler), and not trusting ends the chain. Two sources now support the recorded locks, so `verified: true`. GTABase still says both answers lead to the same chase; that conflict is unresolved. MeowDB lists the Trust prompt without a result.

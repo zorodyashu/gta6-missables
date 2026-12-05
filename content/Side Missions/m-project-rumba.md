@@ -7,7 +7,7 @@ chapter: ch03
 order: 178
 missable: false
 kind: side
-requires: []
+requires: [m-president-russos-bunkers]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
@@ -68,4 +68,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - GTABase's Brainwasher 1922 page: the mission takes place in the Big Pine bunker. The unique pistol is in the brainwashing room (see ms-brainwasher-1922).
 - The mission's own walkthrough hasn't been read. `verified: false` until it is.
 - This record exists so the missable pistol has a mission to close at.
-- Unlock: President Russo's Bunkers, then a new button in the Big Pine bunker (GTABase). The bunkers aren't in the tracker, so `requires` stays empty. Checked 2026-12-03.
+- Unlock: President Russo's Bunkers, then a new button in the bunker's control room (GTABase). Checked 2026-12-04. `requires` was `[]` until the bunkers got a mission note (2026-12-04).

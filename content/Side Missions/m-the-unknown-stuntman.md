@@ -1,0 +1,67 @@
+---
+created: "2026-12-04T18:00"
+type: gta-mission
+id: m-the-unknown-stuntman
+name: "The Unknown Stuntman"
+chapter: ch03
+order: 262
+missable: false
+kind: side
+requires: []
+protagonist: any
+point_of_no_return: false
+replayable: unknown
+trigger: flyer
+trigger_hint: "A stunt show poster in the Bayside Apartments lobby; the stuntman is in the park at the south end of Ocean Beach"
+starts_from:
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman"
+  - "https://www.powerpyx.com/?p=367985"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# The Unknown Stuntman
+
+## Summary
+
+A stunt show poster leads you to Papa Audacity's crew setting up a jump at Ocean Beach.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- Also called: Papa Audacity's first mission. The protagonist who plays it has to play the next one too.
+
+## Research
+
+- Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
+- GTABase: read the poster in the Bayside lobby, then talk to the stuntman in the park. No reward. Papa Audacity's strand counts toward Strangers & Freaks.
+- Unlock: no mission. The poster in the Bayside lobby (GTABase). Bayside is home from Dealer's Choice on, but no source says so outright, so `requires` is empty. Checked 2026-12-04.

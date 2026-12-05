@@ -57,3 +57,4 @@ Take the alley beside Three Sheets Liquor to the broken chain-link fence and cli
 - Other guides found by search (Magic Game World, games.gg, playday) give amounts from about $1,200 to $2,300. Not opened.
 - The closing claim rests on game-checklists alone, so `verified: false`. The site's "Strange Noises" activity is tied to an Illegal Operation; if it turns out to stay open after Chapter 1, set `tracker: false`.
 - Found in the 2026-12-03 game-checklists sweep. See [[GTA 6 Coverage Ledger]].
+- 2026-12-04 second-source pass: Gameriv's parrot guide (https://gameriv.com/gta-6-how-to-find-the-secret-money-stash-revealed-by-a-talking-parrot/) gives the same route and over $2,000 in total, and warns you can miss the vent cash by leaving without checking it, but says nothing about losing access after Chapter 1. Closing claim still game-checklists only.

@@ -13,13 +13,13 @@ opens_mission:
 opens_when:
 opens_chapter: ch03
 opens_note: "After at least one of Yasmani's payday loan jobs, ask him for a new tip"
-closes_mission:
-closes_when:
+closes_mission: m-thats-where-the-money-is
+closes_when: complete
 closes_chapter: ch04
 closes_note: "Yasmani may skip it if you finish That's Where the Money Is… first"
 hint: "Do the fence's smaller jobs in the order he gives them."
 trigger:
-trigger_hint:
+trigger_hint: "Ask Yasmani for a new tip after one of his payday loan jobs"
 response:
 time_limit:
 completion: none
@@ -27,10 +27,11 @@ location: "One of four Rockridge shops; Yasmani's shop in Little Cuba"
 requires: []
 reward: "$15,000 when you sell the necklace to Yasmani"
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
+  - "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
 ---
 
@@ -56,3 +57,4 @@ After at least one payday loan job, ask Yasmani for a new tip at his Little Cuba
 - Single source, so `verified: false`. PowerPyx marks Yasmani's jobs as skippable but doesn't mention the skip.
 - `closes_chapter: ch04` is where That's Where the Money Is… sits, used as the outer limit.
 - Found in the 2026-12-02 fail-state check. See [[GTA 6 Coverage Ledger]].
+- 2026-12-04 second-source pass: PowerPyx's own Steal the Gold Blammer walkthrough says finishing That's Where the Money Is… first may skip straight to Yasmani's last job, that the skip doesn't cost anything completion-related, and that the reward is $15,000. Agrees with GTABase, so `verified: true`.

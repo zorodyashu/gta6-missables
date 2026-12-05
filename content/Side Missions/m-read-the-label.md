@@ -1,0 +1,67 @@
+---
+created: "2026-12-04T18:00"
+type: gta-mission
+id: m-read-the-label
+name: "Read the Label"
+chapter: ch03
+order: 194
+missable: false
+kind: side
+requires: [m-peach]
+protagonist: lucia
+point_of_no_return: false
+replayable: unknown
+trigger: text
+trigger_hint: "Cecilia messages Lucia and marks a spot in North Vice City"
+starts_from:
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/read-the-label"
+  - "https://www.powerpyx.com/?p=367985"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Read the Label
+
+## Summary
+
+Cecilia asks Lucia to get back a van that was stolen from the group.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- Also called: Andy's fourth mission.
+
+## Research
+
+- Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
+- GTABase: after Peach!, Cecilia gets in touch by message, which can take a while. $1,800 through BuckMe.
+- Unlock: Peach!, then Cecilia's message (GTABase). Checked 2026-12-04.

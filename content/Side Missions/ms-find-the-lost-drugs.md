@@ -18,7 +18,7 @@ closes_chapter: ch01
 closes_note: "Players report the drops can't be collected after Chapter 1. Sell before Clear Skies if you want Donnie's price"
 hint: "Some packages went missing north of town. Search the marked areas."
 trigger:
-trigger_hint:
+trigger_hint: "A call after Down to Earth about drugs lost in the swamp; four search zones appear"
 response:
 time_limit:
 completion: unknown

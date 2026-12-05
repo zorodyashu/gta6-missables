@@ -58,3 +58,4 @@ Before you check in at the Y Hotel front desk (Sunset), go to the Washington Bea
 - GTABase and Dexerto list it as an Ultimate Edition boat with a weapons crate, without a time window (search results, pages not opened).
 - Close set to the start of Sunset, the chapter's point of no return, since the source says "before the last Chapter 4 mission".
 - Ledger C10 had it as "out: automatic reward". This sweep found a reported window. See [[GTA 6 Coverage Ledger]].
+- 2026-12-04 second-source pass: GTABase's vehicle page (https://www.gtabase.com/gta-6/vehicles/typhoon-squalo) confirms it's an Ultimate Edition reward (pink and blue livery) but gives no chapter, window or crate. The Chapter 4 window is still from the nettoge chain only.

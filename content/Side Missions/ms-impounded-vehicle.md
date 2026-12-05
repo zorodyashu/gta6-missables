@@ -18,7 +18,7 @@ closes_chapter:
 closes_note: "No source confirms it closes. Guides recommend it before Checking Out."
 hint: "Your own car isn't where you left it. Go get it back."
 trigger:
-trigger_hint:
+trigger_hint: "A car icon near the Port Gellhorn police station after Breakfast Run"
 response:
 time_limit:
 completion: unknown

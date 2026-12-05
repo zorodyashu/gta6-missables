@@ -19,10 +19,11 @@ consequence_at:
 reversible: no
 recommended:
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.powerpyx.com/gta-6-pool-day-walkthrough/"
+  - "https://www.gtabase.com/gta-6/missions/pool-day"
 tags: [gta6, gta6/decision]
 ---
 
@@ -48,3 +49,4 @@ Either answer is fine. The party opens regardless.
 ## Research
 
 - Single source. PowerPyx: "You can accept or decline, but you are being invited anyway."
+- 2026-12-04 second-source pass: GTABase's Pool Day page: accept or decline, you're invited either way, and both lead to the optional Attend Eddie Acosta's Party mission on the map. Agrees with PowerPyx, so `verified: true`.

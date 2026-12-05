@@ -51,3 +51,4 @@ Either. It's a test, and both lead to the same place.
 - Single source. PowerPyx: you can shoot Mattia or let time expire. "The gun isn't actually loaded, it's just a test by Giorgio," and neither choice hurts him.
 - It's not clear which protagonist holds the gun, so `protagonist: any`.
 - `spoiler: full` because it's in the chapter finale.
+- 2026-12-04 second-source pass: **Partial agreement, data not changed.** MeowDB's choices page (https://meowdb.com/gta6/choices) agrees the gun isn't loaded and nobody is hurt, but lists three options (shoot Mattia, turn the gun on Giorgio, shoot no one) and says shooting no one reads as Restrained on the Criminal Profile. That would add a third choice and a profile effect. MeowDB places it in Chapter 5.

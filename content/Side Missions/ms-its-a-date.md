@@ -18,7 +18,7 @@ closes_chapter:
 closes_note: "Best done before Making Gainz. From then until the airport heist, the couple can't be seen together in public."
 hint: "Take your partner out for a drink while you still can be seen together."
 trigger:
-trigger_hint:
+trigger_hint: "Marked on the map after Heavy Lifting"
 response:
 time_limit:
 completion: none

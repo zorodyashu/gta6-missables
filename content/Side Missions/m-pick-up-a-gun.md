@@ -1,0 +1,67 @@
+---
+created: "2026-12-04T18:00"
+type: gta-mission
+id: m-pick-up-a-gun
+name: "Pick Up a Gun"
+chapter: ch02
+order: 65
+missable: false
+kind: side
+requires: [m-girls-trip]
+protagonist: lucia
+point_of_no_return: false
+replayable: unknown
+trigger: story
+trigger_hint: "Marked after Girls' Trip: get a gun from the Port Gellhorn gun store"
+starts_from:
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.gtabase.com/gta-6/missions/pick-up-a-gun"
+  - "https://www.powerpyx.com/?p=367985"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Pick Up a Gun
+
+## Summary
+
+Lucia heads to the Port Gellhorn gun store to buy a weapon or take one out of her locker.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- Also called: buy a gun, the Ammu-Nation errand.
+
+## Research
+
+- Added 2026-12-04 (Backlog item 2). It was ruled out in the ledger as a story step, but GTABase calls it a standalone optional mission that counts toward the 100 optional tasks, so it gets a note like every named side mission. Nothing in it can be lost.
+- GTABase: marked after Girls' Trip, Lucia. Buy a gun or use the weapon locker. Ultimate Edition owners can swap some guns for a gold variant there. PowerPyx lists it straight after Girls' Trip.
+- Unlock: Girls' Trip (GTABase). Checked 2026-12-04.

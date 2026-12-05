@@ -53,3 +53,4 @@ The drink Andres offers afterward must be accepted.
 - PowerPyx: you can accept or decline, but Andres "dosed you with molly whether you accepted it or not."
 - games.gg: accepting adds a tripping effect to the fights, and declining has no visual change.
 - The two disagree on whether declining avoids the effect, so `verified: false`. Neither reports a lasting effect.
+- 2026-12-04 second-source pass: no third source found. MeowDB's and Beebom's choices pages don't cover it.

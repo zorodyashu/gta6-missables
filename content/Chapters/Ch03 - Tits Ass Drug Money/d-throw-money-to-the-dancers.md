@@ -20,10 +20,11 @@ consequence_at:
 reversible: no
 recommended:
 spoiler: standard
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/welcome-to-vice-city"
+  - "https://beebom.com/gta-6-choices-consequences/"
 tags: [gta6, gta6/decision]
 ---
 
@@ -50,3 +51,4 @@ Either is fine. It only changes how long the scene runs.
 
 - Only GTABase describes this choice. No effect beyond mission length is reported, so `impact: none`.
 - `protagonist: jason` because Jason is the one offered the cash.
+- 2026-12-04 second-source pass: Beebom's choices guide: taking the money means spending all of it at the Jack of Hearts before the mission moves on, and declining moves straight on to meeting Boobie. games.gg says the same in outline. No lasting effect in either, so `verified: true`.

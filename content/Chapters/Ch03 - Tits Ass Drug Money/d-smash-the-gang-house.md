@@ -49,3 +49,4 @@ Personal preference.
 
 - GTABase: smashing the property is optional and any damage is permanent. It gives no other effect. Single source.
 - `impact: cosmetic`, `affects: [world]` because the only reported change is the house's appearance.
+- 2026-12-04 second-source pass: **Possible disagreement, data not changed.** PowerPyx's Mami Knows Best walkthrough (https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/) lists wrecking the property with the excavator as a required step (destroy enough, then leave with Mia), not an optional choice. GTABase calls it optional. Neither says what lasting effect, if any, the damage has.

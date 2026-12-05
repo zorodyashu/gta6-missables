@@ -6,7 +6,7 @@ name: "Deposit Cash Into BuckMe"
 chapter: ch01
 order: 150
 kind: story
-requires: [m-down-to-earth]
+requires: [m-buck-me]
 protagonist: jason
 point_of_no_return: false
 replayable: no
@@ -66,4 +66,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - A short banking objective. GTABase, PowerPyx, and Beebom list it as a numbered main mission. Tech Nerdiness calls it a required non-mission step after Buck Me. The lean lists (VGC, Dexerto, Red Bull) leave it out.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: not stated. No marker; it's started from the mission list (GTABase). Unconfirmed. Checked 2026-12-03. Re-checked 2026-12-04 (GTABase mission page, PowerPyx and VGC hubs): still not stated.
+- Unlock: opens once Buck Me is done. It has no map marker; start it from the story list at any ATM (PowerPyx mission page, https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/). Checked 2026-12-04. `requires` was [m-down-to-earth], an unsourced anchor.

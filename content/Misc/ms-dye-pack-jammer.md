@@ -54,3 +54,4 @@ The same desk has optional sticky bombs, which are handy for the bank safes.
 - GTABase, KS Gaming Media, and FinalBoss all say to take the jammer from Karim's desk during Credit Check. GTABase says that without it you can't collect marked bills from banks or Payday Loans stores.
 - No source says whether the pickup is optional or the mission makes you take it. If it's forced, this can't be missed. `verified: false` until that's confirmed.
 - KS lists it as a separate checklist step, which is why it's recorded.
+- 2026-12-04 second-source pass: still open. VGC's Credit Check walkthrough (https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough) says to take it from Karim's desk and lists it as a permanent unlock and mission reward, but doesn't say whether the mission makes you take it. A search summary suggested it's needed to progress (not confirmed on an opened page). If so, it can't be missed.

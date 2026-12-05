@@ -1,0 +1,45 @@
+---
+created: "2026-12-04T20:00"
+type: gta-encounter
+id: ev-scarface-motel
+name: "Sunlite Motel at noon (Scarface)"
+clue: "A motel at midday"
+kind: encounter
+missable: false
+trigger: other
+trigger_hint: "Something happens upstairs at an Ocean Beach motel around midday…"
+leads_to:
+rewards: [ms-little-friend-w-10]
+recurs: unknown
+protagonist: any
+opens_chapter:
+opens_note:
+time_note: "Between 12 PM and 1 PM"
+location: "Sunlite Motel, Shore Drive, Ocean Beach"
+fail_note:
+spoiler: minimal
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.dexerto.com/wikis/gta-6/easter-eggs/scarface/"
+tags: [gta6, gta6/event]
+---
+
+# Sunlite Motel at noon (Scarface)
+
+## What
+
+A scene modelled on Scarface's motel moment. After it plays, the room holds a unique SMG, cash and drugs.
+
+## How
+
+Between 12 PM and 1 PM, go upstairs, try the first room's door, walk along the balcony, then go back to the front of the motel to watch. Afterwards, loot the room.
+
+## Notes
+
+- Also called: the Scarface Easter egg.
+- Reward: [[ms-little-friend-w-10|Little Friend W-10]], plus cash and drugs you can sell.
+
+## Research
+
+- 2026-12-04: Dexerto only. It doesn't say whether the scene or the loot can be missed. The C4 ledger already listed Little Friend W-10 as a world pickup that stays put.

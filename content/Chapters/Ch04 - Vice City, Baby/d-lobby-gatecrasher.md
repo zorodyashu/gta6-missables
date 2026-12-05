@@ -48,3 +48,4 @@ No known difference.
 ## Research
 
 - Single source. PowerPyx mentions that you can boot him or not, but describes no outcome. `impact: none` is an assumption.
+- 2026-12-04 second-source pass: **Disagreement with the assumed impact, data not changed.** GTABase (https://www.gtabase.com/gta-6/missions/headliners) and games.gg (https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-headliners-mission-vip-choices-walkthrough/) both describe throwing him out or letting him stay with no stated effect, matching PowerPyx. MeowDB's choices page (https://meowdb.com/gta6/choices) says letting the guest in adds to the take, which would make it a small money effect.

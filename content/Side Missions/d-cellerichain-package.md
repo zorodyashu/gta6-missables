@@ -20,10 +20,11 @@ consequence_at:
 reversible: unknown
 recommended: d-cellerichain-package.b
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain"
+  - "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
 tags: [gta6, gta6/decision]
 ---
 
@@ -49,3 +50,4 @@ Refuse. It's quicker, and neither option is reported to change the reward.
 ## Research
 
 - GTABase (Climbing the Cellerichain): giving it means a chase to recover it; refusing is the quicker option. No effect on rewards stated, so `impact: none`. Single source, `verified: false`.
+- 2026-12-04 second-source pass: PowerPyx's Climbing the Cellerichain walkthrough: give it and he runs off, so you chase him to get it back; refuse and he walks away (the easier option). Either way the homeowner opens the garage and the delivery finishes, with no change to rewards. Agrees with GTABase, so `verified: true`.

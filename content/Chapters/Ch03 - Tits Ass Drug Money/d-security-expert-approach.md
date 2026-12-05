@@ -50,3 +50,4 @@ Either way, grab the watch in the bedroom before you leave (ms-security-expert-b
 ## Research
 
 - Only GTABase covers this. The main walkthrough is stealth, and a tip describes the loud route. No lasting effect is stated, so `impact: none`.
+- 2026-12-04 second-source pass: PowerPyx's Security Expert walkthrough (https://www.powerpyx.com/gta-6-security-expert-walkthrough/) presents a linear stealth route with no branching choice. Doesn't contradict GTABase's loud-route tip, but doesn't confirm it. Still single-source.

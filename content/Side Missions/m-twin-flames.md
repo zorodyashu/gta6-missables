@@ -7,7 +7,7 @@ chapter: ch03
 order: 178
 missable: false
 kind: side
-requires: []
+requires: [m-bring-out-the-chimp, m-sisters-of-the-sea]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
@@ -64,7 +64,7 @@ WHERE type = "gta-decision" AND mission = this.id
 ## Research
 
 - GTABase: Chapter 3, giver Tyler, either protagonist. Unlocks after both Sisters of the Sea and Bring Out the Chimp. You drive a truck into a fracking site near Watson Bay, set off an alarm, work the valves and pull the drill, which pins a worker. Then you choose who to help (d-twin-flames-steve). Rewards not stated.
-- `requires: []` because the earlier Dodos missions have no notes in the vault (nothing in them can be lost). `order: 178` places it with the other Chapter 3 side content.
+- `order: 178` places it after Sisters of the Sea (165) and Bring Out the Chimp (166).
 - This record exists because the mission contains a decision. Single source, `verified: false`.
 - Found in the 2026-12-03 Strangers & Freaks sweep. See [[GTA 6 Coverage Ledger]].
-- Unlock: Sisters of the Sea and Bring Out the Chimp, then Tyler's message (GTABase). Neither is in the tracker, so `requires` stays empty. Checked 2026-12-03.
+- Unlock: Sisters of the Sea and Bring Out the Chimp, then Tyler's message (GTABase). Checked 2026-12-04. `requires` was `[]` until both got mission notes (2026-12-04).

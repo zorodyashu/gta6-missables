@@ -55,3 +55,4 @@ Haggling with the reseller doesn't work. He refuses and walks off. The same stor
 - GTABase lists all four routes and the prices ($1,580, $250).
 - FinalBoss only says the shoes are used to get past the VIP bouncer.
 - `impact: minor` for the cash difference. No lasting effect reported.
+- 2026-12-04 second-source pass: PowerPyx's Ride or Die walkthrough (https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/) confirms buying for $1,580 and the free basketball trick (plus a failed haggle and bumping into him). It doesn't mention the couple (.c) or bribing the bouncer for $250 (.d), so those stay single-source.

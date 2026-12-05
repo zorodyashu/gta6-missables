@@ -52,3 +52,4 @@ You can't go back for it once you've left with them.
 - Only GTABase mentions it. It says to grab the watch before taking Nicole and implies you can't return for it.
 - FinalBoss's Chapter 3 walkthrough covers the same bedroom without mentioning a watch. No second source.
 - Whether watches are a collectible set that counts toward 100% isn't stated.
+- 2026-12-04 second-source pass: PowerPyx's Security Expert walkthrough (https://www.powerpyx.com/gta-6-security-expert-walkthrough/) covers the northeast bedroom without mentioning a watch. A web search turned up no other source for it.

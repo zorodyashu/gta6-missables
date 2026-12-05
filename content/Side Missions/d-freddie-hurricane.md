@@ -52,3 +52,4 @@ The mission completes and pays $5,000 whichever you pick.
 
 - GTABase (Retest Freddie's Defenses): the mission ends and Freddie pays either way. Recommends Leave. Staying means waiting out the storm, after which your partner calls annoyed, which hurts the relationship.
 - `impact: minor` (a relationship nudge). Single source, `verified: false`. The ledger's fail-state check had this pending; no loss is stated.
+- 2026-12-04 second-source pass: PowerPyx's Retest Freddie's Defenses walkthrough (https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/) agrees you can leave or stay, and that both finish the mission with Freddie's $10,000. It doesn't mention the partner's call or a relationship hit, so that part is still GTABase-only.

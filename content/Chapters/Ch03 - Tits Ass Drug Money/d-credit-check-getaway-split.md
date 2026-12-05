@@ -19,11 +19,12 @@ consequence_at:
 reversible: no
 recommended: d-credit-check-getaway-split.a
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/credit-check"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"
+  - "https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough"
 tags: [gta6, gta6/decision]
 ---
 
@@ -50,3 +51,4 @@ Split up. Both sources suggest it as the easier way out.
 
 - FinalBoss mentions a split-up prompt during the final pursuit. GTABase says to split up with your partner to divide and lose the police.
 - Neither says what happens if you don't. .b's outcome is inferred.
+- 2026-12-04 second-source pass: VGC's Credit Check walkthrough: splitting up is an optional partner command that divides the police response. Agrees with GTABase and FinalBoss, so `verified: true`. What happens if you stay together is still not described.

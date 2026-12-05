@@ -18,7 +18,7 @@ closes_chapter: ch01
 closes_note:
 hint: "Check back with the neighbor a day after her first errand."
 trigger:
-trigger_hint:
+trigger_hint: "Shirley calls out to Jason again about a day after the rum"
 response:
 time_limit:
 completion: none

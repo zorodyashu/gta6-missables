@@ -33,6 +33,8 @@ sources:
   - "https://finalboss.io/gta-6-missables"
   - "https://ksgamingmedia.com/gta6/guides/chapter-4/"
   - "https://www.gtabase.com/gta-6/missions/bad-driver"
+  - "https://thedroidguy.com/gta-6-bad-driver-mission-1294329"
+  - "https://www.magicgameworld.com/?p=151502"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -73,4 +75,5 @@ Either protagonist can take it. It isn't needed for 100% completion, but both of
 - Order 65 places it right after Party Hard. It sits off the story chain, so no story mission requires it.
 - The decision inside it is d-felipes-fate.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- Lead-in (2026-12-04, Backlog item 9): The Droid Guy says Andrea calls you after Party Hard. GTABase only says she "tells you", PowerPyx that she will "contact you", and MagicGameWorld that her message opens the mission. One source names a call and none contradicts it, so `trigger: phone-call` stays. A second source naming the call would settle it.
 - Unlock: Party Hard: Andrea asks about Felipe (GTABase). Checked 2026-12-03.

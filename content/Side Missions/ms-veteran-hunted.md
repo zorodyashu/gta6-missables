@@ -18,7 +18,7 @@ closes_chapter:
 closes_note: "No source confirms it closes. Guides recommend it before Checking Out."
 hint: "A text about hunting is meant for Jason alone."
 trigger: text
-trigger_hint:
+trigger_hint: "Bret texts after Coffee Break"
 response:
 time_limit:
 completion: unknown

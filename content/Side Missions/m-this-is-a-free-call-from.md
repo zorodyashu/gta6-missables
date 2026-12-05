@@ -79,4 +79,4 @@ The request reaches Lucia's phone while she's near Hamlet. When the hourglass ma
 - Recorded as a side mission with a window, not as a separate missable, because it contains decisions.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - 2026-12-02 audit: Beebom's and GuruGamer's Chapter 4 lists both call it permanently lost if the timer runs out. GuruGamer also names Child's Play as a trigger. Rewards per Beebom: about $1,200 by negotiating, $5,000 to $6,500 by fighting.
-- Unlock: not stated as a mission. Shayna texts while Lucia drives near Hamlet. GTABase files it under Chapter 3 but says it can spawn in Chapter 4, and a comment there says it appeared after Lawyer Up. Unconfirmed. Checked 2026-12-03.
+- Unlock: early in Chapter 4, once Lawyer Up is done, Shayna messages Lucia when she drives near Hamlet (PowerPyx mission page, https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/). GTABase files it under Chapter 3 but says it can spawn in Chapter 4. Checked 2026-12-04.

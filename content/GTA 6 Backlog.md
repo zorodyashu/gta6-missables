@@ -18,21 +18,34 @@ Work still to do, in priority order. Questions only the owner can answer stay in
 
 ## Research
 
-1. **Category check.** Skim a few quick "all missables" guides and list the kinds of content they treat as missable. Compare them against the catalogues C1–C12 in [[GTA 6 Coverage Protocol]] §2, and add a catalogue row for any major kind that's missing. Do this first, because it decides what the later sweeps cover.
-2. **Log every side mission.** About 28 C2 entries are `out: not missable`, plus others ruled out as repeatable or as story steps. Under the 2026-12-04 rule every named side mission gets an `m-`. Check each `out:` row, then add notes with Unlock lines. This includes the steps that are only anchors today: Join a Street Race and Bumper to Bumper (Yago), and Yasmani's payday loan jobs.
-3. **Log every event.** Every random event, world encounter and secret encounter gets an `ev-` (the 2026-12-04 rule), missable or not. That means C3 (27 pending, of which about 19 are likely scenery, which stays out) and C12 random events (3 pending). Still no random-events catalogue on 2026-12-04 (GTABase's page is a placeholder, Dexerto's a 404), so search for other lists.
-4. **Clear the other pending ledger rows:** C4 weapons (6), C6 clothing (2), C10 editions (2).
-5. **Finish the remaining catalogues.** All were counted on 2026-12-04 (ledger, **Category counts**). C9 trophies and C11 garages are done except Domestic Timbers (Randy's garage and Tempesta, log as `missable: false`). C8 collectibles: the counts rest on GameLeap alone; get a second source (PowerPyx), and log the categories. C5 vehicles: GTABase counts 281 standout vehicles in 25 sets but no page says how each is obtained; find a list, and for every reward vehicle set `garage`. Finish C7 stat upgrades.
-6. **Second sources** for the single-source records (25 of 81 missables and 36 of 79 decisions unverified), and for the single-source items in the hub's Open Questions.
-7. **Unlocks not stated:** 18 missions have `- Unlock: not stated` (`grep -rl "^- Unlock: not stated" Chapters "Side Missions"`). On 2026-12-04 the 15 story ones were re-checked against their own GTABase pages and the PowerPyx and VGC hubs with no luck. Next try the per-mission walkthroughs on VGC and PowerPyx (for example VGC's Lab Fees page), not the hubs.
-8. **Side missions added 2026-12-04:** confirm the guessed `order` values, and the anchored unlock of Steal the Gold Blammer (at Yasmani's Jewelry Jobs). Get Shirley's Rum is settled: it opens with Pipework (PowerPyx).
-9. **Side mission lead-ins still unknown:** Dre'Quan's Gift has no `trigger` (no source found; not on GTABase's list). Bad Driver! is recorded as a call, but GTABase only says Andrea "tells you". GTABase has separate pages for Find the Lost Drugs and Donnie's Lost Drugs: is the second a mission of its own?
-10. **No Paws Clause** is a random night encounter, so it needs an `ev-` under the every-event rule.
+The 2026-12-04 session cleared items 1–10 (hub History). What's left are its follow-ups.
+
+1. **Second sources for this session's single-source changes.** The 7 `requires` that now rest on PowerPyx alone (hub Open Questions); most of the 52 new side-mission `m-` notes (GTABase only); the stunt-reward vehicles (Black Dragon Maverick and Mallard, Berserker Sanchez); Midlife Crisis VF5 and the Candy Suxxx Bat.
+2. **Second sources for the rest of the old single-source records:** 20 of 85 missables and 24 of 79 decisions are unverified. About 40 already have a `## Research` line from the 2026-12-04 pass.
+3. **Remaining pending ledger rows:** C2 Steal the Coquette D10 and Yasmani's Bank Jobs; C5 the Blazin' Phoenix (delivered to Brian, or tied to Cal's fishing rewards?). Log the three garage cars from C3 (Christine, the Eclipse, the Toretto car) under C5.
+4. **Events still to log** (if the owner agrees on scope, hub Open Questions): Ghost Ship (Cursed Knife), the Arthur Morgan yard sale, the Iguana Bet, and the two extra Wyman scenes at the Starlet Motel. Check whether GTABase's "Satanic Lunatic" is Defeat Satan.
+5. **Single questions:**
+   - Does the drug-plane event come back? If not, Midlife Crisis VF5 is a real missable.
+   - Can the robot-doll warehouse card be left behind for good?
+   - Can Donnie's Lost Drugs be missed?
+   - Name the second Ultimate Edition robbery, and Sal's quest.
+   - The portal bike's name: Biker Angel or Western Malibu Zombie Bobber (game-checklists backs the second).
+   - The Crabshack VF5's source: the crab outpost boathouse or Illegal Operations?
+   - A second source that Bad Driver! starts with a call; whether Dre'Quan's Gift starts with a text.
+   - Registering cars with Moses before Checking Out (Gameriv): does it need its own record? It needs a deadline and a second source.
 
 ## Not research
 
 - **Review the remaining records** against the current Data Spec and set `reviewed` (Data Spec, **Reviewing Records**): missables (96), decisions (79) and the one encounter. Missions and chapters were done 2026-12-04. `export-vault.ps1 -CheckOnly` prints what's left. For missables, also fill the blank `trigger_hint` on the warning `ms-` of side missions, from the matching `m-`.
 
-- **Add `ev-` notes for events already in the vault,** from what their notes already say, linked with `rewards` / `from_event`: UFO Abduction, Defeat Satan, the late-night roadside encounter, the police chase that gives the Furry DW-9, the valet stand (Dragon Gate Furia), and Wyman revving his car at the motel (Thrillbillies). Only the wounded hunters have one so far.
+- **Add `ev-` notes for events already in the vault,** from what their notes already say, linked with `rewards` / `from_event`: UFO Abduction, Defeat Satan, the late-night roadside encounter, the valet stand (Dragon Gate Furia), and Wyman revving his car at the motel (Thrillbillies). Only the wounded hunters have one so far.
 - **Show the `garage` field in the app** (added 2026-12-04, exported but not displayed). For `needs-slot`, show something like "Free a garage spot before you start" on the item and on the mission that gives it; for `included`, "Comes with its own garage". Bump the JS `?v=` tag.
-- Check on the live site that the 13 side missions added 2026-12-04 show in the right places in the mission flow.
+- Check on the live site that the side missions added 2026-12-04 (13, then 52 more) show in the right places in the mission flow, especially the 7 missions whose `requires` changed (hub Open Questions).
+- **Fixes the 2026-12-04 research found, from sources already on the notes:**
+  - Move `d-missing-tourists-warehouse` to `m-missing-persons` (it now has a mission note).
+  - `ms-find-the-lost-drugs`: correct the research line that treats it as the same mission as Donnie's Lost Drugs.
+  - `ms-delights-pool-game`: PowerPyx and KeenGamer both say the club reopens later. Re-rate it, likely `missable: false` (owner's call if it means retiring).
+  - `ms-ganado-retro-build`: GTABase agrees it's Ultimate Edition and Chapter 1 only, so add "(Ultimate Edition)" to its name.
+  - `m-collect-chemicals-for-kyle`: the strawberry's boost is permanent, not temporary.
+  - `ms-race-against-yago`: its reward should say it unlocks Yago's Elegy.
+  - Tyrone's W-10 has no item note.

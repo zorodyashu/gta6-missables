@@ -19,10 +19,11 @@ consequence_at:
 reversible: reload
 recommended:
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://beebom.com/gta-6-choices-consequences/"
+  - "https://www.powerpyx.com/?p=369735"
 tags: [gta6, gta6/decision]
 ---
 
@@ -48,3 +49,4 @@ Flavor only. Pick whichever you like.
 ## Research
 
 - Single source (Beebom choices), which says there's no lasting consequence. VGC's Coming Home walkthrough doesn't mention it. It only says to pick any of the bar interactions until the game moves on.
+- 2026-12-04 second-source pass: PowerPyx's Coming Home walkthrough says helping Cal or not has no consequence. Agrees with Beebom, so `verified: true`. GamingProMax also reports no confirmed effect.

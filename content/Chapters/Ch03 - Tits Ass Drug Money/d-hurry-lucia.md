@@ -48,3 +48,4 @@ Wait. Rushing her has no upside.
 ## Research
 
 - Only GTABase describes this: pushing her too many times hurts the relationship. It doesn't say how many is too many.
+- 2026-12-04 second-source pass: PowerPyx's Meet the Heders walkthrough (https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/) doesn't mention a hurry prompt. Its only relationship note is a bonus for ordering the Surf and Turf. Still single-source.

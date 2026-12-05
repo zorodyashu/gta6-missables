@@ -20,10 +20,11 @@ consequence_at:
 reversible: unknown
 recommended:
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/by-invitation-only"
+  - "https://holdtoreset.com/how-to-find-the-secret-capri-cops-mission-in-gta-6/"
 tags: [gta6, gta6/decision]
 ---
 
@@ -49,3 +50,4 @@ Either. No consequence is reported.
 ## Research
 
 - GTABase only: the trainee can be spared or killed, and no consequence is stated. Single source, so `verified: false`.
+- 2026-12-04 second-source pass: holdtoreset's By Invitation Only guide: a trainee may surrender after the fight, and you can spare or kill him, with no effect on the reward stated. Agrees with GTABase, so `verified: true`.

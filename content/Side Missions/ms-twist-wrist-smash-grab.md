@@ -18,7 +18,7 @@ closes_chapter: ch02
 closes_note:
 hint: "The biker crew will want help with something bigger than a race."
 trigger: text
-trigger_hint:
+trigger_hint: "Billy texts a few in-game hours after Thrillbillies"
 response:
 time_limit:
 completion: unknown
@@ -57,3 +57,4 @@ Detonating too close to the van can kill the crew and fail the job (VGC).
 - Same closing uncertainty as ms-thrillbillies: FinalBoss lists it as a do-before-Checking-Out job, but the Billy strand continues in Chapter 3. Unverified.
 - 2026-12-02: GTABase's EJ's K17 page says that unique pistol only appears after this job, next to dirt racer EJ's body near the railroad tracks in Manifest Canyon. So missing this job may also cost EJ's K17. Single source, so it's not in the reward field yet.
 - FinalBoss's Chapter 2 walkthrough ties it to The Lone Rider trophy chain. That trophy only pops at the strand's end.
+- 2026-12-04 second-source pass: same as ms-thrillbillies: XboxPlay (https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710) says to finish Billy's Port Gellhorn jobs before Checking Out; still conflicts with sources saying the strand continues in Chapter 3.

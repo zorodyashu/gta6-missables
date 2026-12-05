@@ -20,11 +20,12 @@ consequence_at:
 reversible: no
 recommended: d-hidden-charges-split-charges.b
 spoiler: standard
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/hidden-charges"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"
+  - "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
 tags: [gta6, gta6/decision]
 ---
 
@@ -54,3 +55,4 @@ The order of the towers doesn't matter. The east tower is right above the van, a
 - GTABase: using both characters is quicker and raises their relationship. It describes tower order and the parachute too, but with no differing effects.
 - FinalBoss: the route is the player's choice, and the west route has an optional rooftop parachute.
 - The relationship effect is single-source (GTABase), so `verified: false`.
+- 2026-12-04 second-source pass: games.gg's choices guide: asking for help clears all three towers, improves the relationship and gives more time in the bank; going solo lowers the relationship and leaves one tower unfinished. Agrees with GTABase on the relationship effect, so `verified: true`. games.gg's extra claims (a relationship drop and an unfinished tower when solo) aren't in GTABase and aren't recorded.

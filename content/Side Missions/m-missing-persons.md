@@ -1,0 +1,68 @@
+---
+created: "2026-12-04T18:00"
+type: gta-mission
+id: m-missing-persons
+name: "Missing Persons"
+chapter: ch02
+order: 231
+missable: false
+kind: side
+requires: [m-gellhorns-missing-tourists]
+protagonist: any
+point_of_no_return: false
+replayable: unknown
+trigger: other
+trigger_hint: "The tip line asks you to come back alone to the warehouse across from Moses' shop"
+starts_from:
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: standard
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/missing-person"
+  - "https://www.powerpyx.com/?p=367985"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Missing Persons
+
+## Summary
+
+The missing-tourists tip line asks you to return to the Port Gellhorn warehouse.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- Also called: Missing Person, Return to the Trophy Room, Alvan's second mission.
+- The choice about going alone or together is `d-missing-tourists-warehouse`, which still points at `m-gellhorns-missing-tourists`. It's made at the start of this mission.
+
+## Research
+
+- Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
+- GTABase: after Gellhorn's Missing Tourists, return alone to the warehouse (map label "Return to the Trophy Room"). Going with both protagonists ends it early; going alone is the only way to the relationship boost. One unlock, not named. `spoiler: standard` because the mission name and setup hint at a twist.
+- Unlock: Gellhorn's Missing Tourists, then the tip line's request (GTABase). Checked 2026-12-04.

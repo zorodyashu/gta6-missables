@@ -4,9 +4,9 @@ type: gta-mission
 id: m-steal-the-gold-blammer
 name: "Steal the Gold Blammer"
 chapter: ch03
-order: 132
+order: 173
 kind: side
-requires: [m-yasmanis-jewelry-jobs]
+requires: [m-yasmanis-jewelry-jobs, m-credit-check]
 protagonist: any
 point_of_no_return: false
 replayable: unknown
@@ -14,12 +14,12 @@ trigger: other
 trigger_hint: "Ask Yasmani for a new tip after one of his payday loan jobs"
 starts_from:
 missable: true
-opens_mission:
-opens_when:
+opens_mission: m-credit-check
+opens_when: complete
 opens_chapter: ch03
 opens_note: "After at least one of Yasmani's payday loan jobs, ask him for a new tip"
-closes_mission:
-closes_when:
+closes_mission: m-thats-where-the-money-is
+closes_when: complete
 closes_chapter: ch04
 closes_note: "Yasmani may skip it if you finish That's Where the Money Is… first"
 spoiler: minimal
@@ -63,4 +63,6 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-gold-blammer`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-gold-blammer`.
-- Unlock: After at least one of Yasmani's payday loan jobs, ask him for a new tip (GTABase). Those jobs aren't tracked, so it's anchored at Yasmani's Jewelry Jobs, where his strand starts. Checked 2026-12-04.
+- 2026-12-04 (Backlog item 8): the payday loan jobs now have a note (`m-yasmanis-payday-loans-jobs`), and GTABase says they need Yasmani's Jewelry Jobs and Credit Check. This job needs only one of the two payday stores, so it takes the payday job's own prerequisites (Prerequisite Rules: first part of a multi-part mission). Credit Check was missing from the old anchor. Order moved from 132 to 173, after Credit Check (170) and the payday loan jobs (172).
+- Close (2026-12-04): That's Where the Money Is… now has a note, so the close points at its completion instead of only `closes_chapter: ch04`.
+- Unlock: After at least one of Yasmani's payday loan jobs (which need Yasmani's Jewelry Jobs and Credit Check), ask him for a new tip (GTABase). Checked 2026-12-04. `requires` was `[m-yasmanis-jewelry-jobs]`.

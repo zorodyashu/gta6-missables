@@ -1,0 +1,67 @@
+---
+created: "2026-12-04T18:00"
+type: gta-mission
+id: m-collect-moses-gift
+name: "Collect Moses' Gift"
+chapter: ch02
+order: 116
+missable: false
+kind: side
+requires: [m-steal-vehicles-for-moses]
+protagonist: any
+point_of_no_return: false
+replayable: unknown
+trigger: text
+trigger_hint: "Moses texts a couple of in-game days after the sixth car"
+starts_from:
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/collect-moses-gift"
+  - "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Collect Moses' Gift
+
+## Summary
+
+Moses texts that he's left a thank-you in the small garage beside his shop.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- The reward is `ms-moses-sultan` (vault only), Moses' Sultan.
+
+## Research
+
+- Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
+- GTABase: after all six deliveries Moses texts about a gift at his Port Gellhorn shop, a couple of in-game days later (per the Steal Vehicles for Moses page). Either protagonist. Reward: Moses' Sultan, which you can register or sell. A reader comment says the last car needs the Delights robbery done first; not confirmed.
+- Unlock: Steal Vehicles for Moses, then Moses' text (GTABase). Checked 2026-12-04.

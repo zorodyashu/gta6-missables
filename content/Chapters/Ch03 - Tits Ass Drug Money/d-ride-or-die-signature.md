@@ -51,3 +51,4 @@ No firm advice. You get more chances either way.
 - GTABase: answering "For Me" makes the signing too short, missing the first window, with two more chances after. It doesn't list the other answers.
 - FinalBoss: hold the interact button, answer his question, then keep holding to take the keys.
 - No lasting effect, so `impact: none`. .b is a placeholder for the undocumented answers.
+- 2026-12-04 second-source pass: PowerPyx's Ride or Die walkthrough (https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/) confirms he asks who the shoes are for while you go for his keys, but lists neither the answers nor any effect. .b is still a placeholder.

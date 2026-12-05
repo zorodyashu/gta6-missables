@@ -50,3 +50,4 @@ Decline, unless you want to see the extra scene. It's the option that helps the 
 ## Research
 
 - VGC confirms the accept or decline prompt but lists no effect. Only Beebom gives the relationship effect, so `verified: false`.
+- 2026-12-04 second-source pass: **Disagreement, data not changed.** PowerPyx's Coming Home walkthrough (https://www.powerpyx.com/?p=369735) says accepting Donnie's offer only adds a cutscene with no effect on stats, and refusing has no consequence. Beebom says accepting lowers the relationship and declining improves it. GamingProMax (https://gamingpromax.com/gta-6-coming-home-walkthrough/) notes the same split and advises declining to be safe.

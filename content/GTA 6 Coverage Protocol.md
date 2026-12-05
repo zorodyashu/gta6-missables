@@ -52,6 +52,8 @@ Walk every one. A catalogue counts as covered only when **every entry** on it ha
 | C10 | Edition and pre-order content | GamerGuides Ultimate Edition rewards | AllThings.How, Rockstar's edition page |
 | C11 | Properties, garages, businesses | GTABase | — |
 | C12 | Random events | GTABase random events | Dexerto |
+| C13 | The in-game 100% Completion checklist (Progress › Stats › 100% Completion, 35 requirements) | Red Bull 100% checklist | PowerPyx or GameLeap 100% guide |
+| C14 | Robberies, crime jobs and fences: Gang Operations, bank jobs, payday loan jobs, Smash 'n' Grabs, stick-ups, bank vaults, and the fences and buyers who take the loot | GTABase robbery and Illegal Operations pages | PowerPyx |
 
 If a new kind of list turns up (on a guide site's menu, or in a player's question the ledger can't answer), add a row here.
 

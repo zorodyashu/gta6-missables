@@ -1,0 +1,67 @@
+---
+created: "2026-12-04T18:00"
+type: gta-mission
+id: m-delivery-day
+name: "Delivery Day"
+chapter: ch03
+order: 184
+missable: false
+kind: side
+requires: [m-mansion-thrax]
+protagonist: any
+point_of_no_return: false
+replayable: unknown
+trigger:
+trigger_hint: "Randy gets in touch within a day of Mansion Thrax"
+starts_from:
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/delivery-day"
+  - "https://www.powerpyx.com/?p=367985"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Delivery Day
+
+## Summary
+
+Randy needs an escort for a convoy of his cars down to the port.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- You pick the Mamba GT or the Thrax to drive. GTABase gives no effect, so there's no decision record.
+
+## Research
+
+- Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
+- GTABase: after the Wish List, Dale Mamba and Mansion Thrax, Randy gets in touch within a day (method not stated, so `trigger` is blank). $25,000 and the Supply & Demand trophy.
+- Unlock: Mansion Thrax, then Randy's contact (GTABase). Checked 2026-12-04.

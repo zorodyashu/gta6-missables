@@ -15,17 +15,19 @@ Every entry on every catalogue in [[GTA 6 Coverage Protocol]], with what was dec
 | # | Catalogue | Index read to the end? | Entries | Pending | Last swept |
 | --- | --- | --- | --- | --- | --- |
 | C1 | Story missions | Yes (GTABase, 2026-12-04) | 109 | 0 | 2026-12-04 |
-| C2 | Strangers & Freaks and other optional missions | Yes (GTABase, two parts), plus GameSpot's 11 givers | 91 + 15 activities | 0 | 2026-12-03 |
-| C3 | Secret encounters and easter eggs | Yes, names only (Dexerto, 35, last entry "UFO house Easter egg", 2026-12-04) | 35 | 27 | 2026-12-04 |
-| C4 | Unique weapon variants | Yes, across 7 guides plus 24 GTABase weapon pages | ~130 | 6 | 2026-12-03 |
-| C5 | Unique and gift vehicles | Counts only: no list of standouts found | 281 standouts (GTABase) | — | 2026-12-04 |
-| C6 | Clothing, masks, tattoos | Chapter 1–4 missables lists and meowdb (Chapter 5: no missables reported) | 9 | 2 | 2026-12-02 |
-| C7 | Permanent stat upgrades | Partly: found through C2/C3 | 2 | — | 2026-12-02 |
-| C8 | Collectibles and Collections | Counts only (GameLeap) | 11 categories | — | 2026-12-04 |
+| C2 | Strangers & Freaks and other optional missions | Yes (GTABase, two parts, plus the Strangers index), plus GameSpot's 11 givers and a PowerPyx cross-check | 93 + 15 activities | 2 | 2026-12-04 |
+| C3 | Secret encounters and easter eggs | Yes (Dexerto, 35, every entry page read 2026-12-04) | 35 | 0 | 2026-12-04 |
+| C4 | Unique weapon variants | Yes, across 7 guides plus 24 GTABase weapon pages | ~130 | 0 | 2026-12-04 |
+| C5 | Unique and gift vehicles | Yes (game-checklists standouts list, KeenGamer) | 281 standouts (GTABase) | 1 | 2026-12-04 |
+| C6 | Clothing, masks, tattoos | Chapter 1–4 missables lists and meowdb (Chapter 5: no missables reported) | 9 | 0 (2 ask) | 2026-12-04 |
+| C7 | Permanent stat upgrades | Yes (GTABase stat-boost article, gtaboss, Dexerto) | 15 | 0 | 2026-12-04 |
+| C8 | Collectibles and Collections | Counts (GameLeap and PowerPyx) | 11 categories | 0 | 2026-12-04 |
 | C9 | Trophies | Yes (GTABase, all 55; Neon Lights Media) | 55 | 0 | 2026-12-04 |
-| C10 | Edition and pre-order content | Yes (GamerGuides, AllThings.How) | 20 | 2 | 2026-12-02 |
-| C11 | Properties, garages, businesses | Yes (GTABase properties page) | 23 | 1 | 2026-12-04 |
-| C12 | Random events | No catalogue exists: GTABase's page is still a placeholder and Dexerto's still a 404 (rechecked 2026-12-04). 3 found through weapon pages | 3 | 3 | 2026-12-04 |
+| C10 | Edition and pre-order content | Yes (GamerGuides, AllThings.How) | 20 | 0 | 2026-12-04 |
+| C11 | Properties, garages, businesses | Yes (GTABase properties page) | 23 | 0 | 2026-12-04 |
+| C12 | Random events | Yes (GTABase's random-events map, 560 locations, read to the end 2026-12-04; many are repeat sightings). Only rewarded or named events are logged so far | 5 | 0 | 2026-12-04 |
+| C13 | 100% Completion checklist | Yes (Red Bull, all 35 requirements, 2026-12-04) | 35 | 0 | 2026-12-04 |
+| C14 | Robberies, crime jobs and fences | Yes (GTABase Strangers and fence pages, PowerPyx, KeenGamer) | ~202 jobs in 6 types, plus ATM tips and 7 fences | 0 | 2026-12-04 |
 
 **Strangers & Freaks trophy** (8 strands needed). The strands that count are Kirk, Kyle, Yago, Pilot Pete, Papa Audacity, Alvan, Dr Merle and Freddie. Billy, Andy, Yasmani, Tyrone, Eddie Acosta and Shirley don't count. Strands stay open after the story once started, so the trophy itself isn't missable. Only a strand with a timed link (Yago's race) puts it at risk.
 
@@ -35,76 +37,80 @@ Every entry on every catalogue in [[GTA 6 Coverage Protocol]], with what was dec
 
 ## C2 — Strangers & Freaks and other optional missions
 
-Source: GTABase Strangers list, read in full in two parts. The last entry seen was "That's Where the Money Is…".
+Source: GTABase Strangers list, read in full in two parts. The last entry seen was "That's Where the Money Is…". Re-read in full on 2026-12-04: 93 entries (66 Strangers & Freaks, 27 other optional missions), the same last entry. Two entries are new since 2026-12-03 (Collect Tyrone's Gift, Tyrone's Robbery Tips).
+
+**Backlog item 2 (2026-12-04):** every named side mission now has an `m-` note, whatever its disposition was. Each was checked against its own GTABase page for its unlock, rewards and anything that can close. Rows that said `out:` now say `added` with the reason kept in Notes. The no-giver entries (UFO Abduction, Defeat Satan, Manhunt, Mushroom Trip) are left to C3 as encounters (`ev-`), since they have no giver and no lead-in; see the hub's Open Questions.
 
 ### Strangers & Freaks
 
 | Ch | Entry | Giver | Disposition | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | Skunk Apeology 101 | Kirk | out: not missable | GTABase: night only, $1,000. No fail state; Kirk's strand stays open |
-| 1 | Search for Tree Effigies | Kirk | out: no reward | GTABase: find 3 effigies, no reward named, no fail state (2026-12-03) |
-| 1 | Help Kirk Find Mr. Mangrove | Kirk | out: not missable | Reward is the Mister Mangrove Laird 350 (GTABase). Kirk's strand stays open |
-| 1 | Search the Dive Sites | Kenton Rees | out: not missable | GTABase: "nothing here is missable", finishable after the story. Outputlag agrees |
+| 1 | Skunk Apeology 101 | Kirk | added: `m-skunk-apeology-101` | GTABase: night only, $1,000. No fail state; Kirk's strand stays open |
+| 1 | Search for Tree Effigies | Kirk | added: `m-search-for-tree-effigies` | GTABase: find 3 effigies, no reward named, no fail state (2026-12-03) |
+| 1 | Help Kirk Find Mr. Mangrove | Kirk | added: `m-help-kirk-find-mr-mangrove` | Reward is the Mister Mangrove Laird 350 (GTABase). Kirk's strand stays open. The ending choice changes the cash ($10,000 or nothing), not what you keep |
+| 1 | Search the Dive Sites | Kenton Rees | added: `m-search-the-dive-sites` | GTABase: "nothing here is missable", finishable after the story. Outputlag agrees. Opens after Island Dreams, Jason only |
 | 1 | The Final Flush | Dr Merle | added: `m-the-final-flush`, `d-final-flush-chamber` (impact none) | GTABase: QR poster start, night only; permanent max Stamina for one protagonist. Nothing missable; recorded for its decision |
 | 1 | Retest Freddie's Defenses | Freddie | added: `m-retest-freddies-defenses`, `d-freddie-hurricane` (minor) | GTABase: $5,000 and hurricane weather either way; Stay costs relationship. No loss |
-| 1 | Manhunt (Hyde Island) | — | added: `ms-island-poacher-ff-50` | GTABase: pick up the FF-50 before you leave the island, or you lose it. Single source |
-| 1 | Mushroom Trip | — | out: not missable | GTABase: permanent max Stamina and a tattoo, only for whoever eats the package. Give Up walks away with nothing; whether the package stays isn't stated |
-| 1 | Scarlet Sun (Aura Reading) | Scarlet Sun | out: no reward | GTABase: nothing beyond about $30 from her tip jar |
-| 1 | UFO Abduction | — | added (vault only): `ms-ufo-abduction` | Permanent Health/Stamina/Focus upgrade. Trophy The Truth Is Out There. Dexerto says Chapter 2+ |
-| 1 | Defeat Satan | — | in vault: `ms-defeat-satan`, back on the tracker (`hard`, unverified) | The Comshot has to be picked up before you leave, and provoking the metalheads ruins it (GTABase) |
+| 1 | Manhunt (Hyde Island) | — | added: `ms-island-poacher-ff-50` | GTABase: pick up the FF-50 before you leave the island, or you lose it. Single source. No giver: an encounter (C3), not an `m-` |
+| 1 | Mushroom Trip | — | out of C2: encounter, see C3 | GTABase: permanent max Stamina and a tattoo, only for whoever eats the package. No giver and no lead-in, so it's an `ev-` under the every-event rule, not an `m-` |
+| 2 | Scarlet Sun (Aura Reading) | Scarlet Sun | added: `m-scarlet-sun` | GTABase: nothing beyond about $30 from her tip jar. GTABase files it in Chapter 2 (this row said 1) |
+| 2 | UFO Abduction | — | added (vault only): `ms-ufo-abduction` | Permanent Health/Stamina/Focus upgrade. Trophy The Truth Is Out There. Dexerto says Chapter 2+. No giver: an encounter (C3) |
+| 2 | Defeat Satan | — | in vault: `ms-defeat-satan`, back on the tracker (`hard`, unverified) | The Comshot has to be picked up before you leave, and provoking the metalheads ruins it (GTABase). No giver: an encounter (C3) |
 | 2 | Check Out McKittrick Farm | Kyle | in vault: `m-check-out-mckittrick-farm` | |
 | 2 | Collect Chemicals for Kyle | Kyle | in vault: `m-collect-chemicals-for-kyle` | |
 | 2 | Buddy? | Kyle | in vault: `m-buddy` | |
-| 2 | Veteran Hunted | Bret Vogel | in vault: `ms-veteran-hunted` | |
-| 2 | Bret's Hunting Decks | Bret Vogel | out: not missable | GTABase: decks stay available after the story. Rewards: camo outfit, SMS-01, a shirt, Bret's Rebel truck, Fair Game trophy |
-| 2 | Steal Vehicles for Moses | Moses | in vault: `ms-moses-sultan` | |
-| 2 | Collect Moses' Gift | Moses | in vault: `ms-moses-sultan` | |
+| 2 | Veteran Hunted | Bret Vogel | in vault: `m-veteran-hunted`, `ms-veteran-hunted` | |
+| 2 | Bret's Hunting Decks | Bret Vogel | added: `m-brets-hunting-decks` | GTABase: decks stay available after the story. Rewards: camo outfit, SMS-01, a shirt, Bret's Rebel truck, Fair Game trophy |
+| 2 | Steal Vehicles for Moses | Moses | added: `m-steal-vehicles-for-moses`; reward in `ms-moses-sultan` | After Daily Driver; six cars, $18,610. No deadline stated |
+| 2 | Collect Moses' Gift | Moses | added: `m-collect-moses-gift`; reward in `ms-moses-sultan` | Moses texts a couple of days after the sixth car |
 | 2 | Gellhorn's Missing Tourists | Alvan West | in vault: `m-gellhorns-missing-tourists` | |
-| 2 | Missing Persons | Alvan West | in vault: `d-missing-tourists-warehouse`, now verified | GTABase: arriving together ends it at once; the relationship boost is solo only |
-| 2 | Wyman's Classic Car Collection (Ultimate Edition) | Wyman | added: `ms-wymans-classic-cars` | |
-| 3 | Join a Street Race | Yago | in vault: context in `ms-race-against-yago` | No reward of its own reported |
-| 3 | Bumper to Bumper | Yago | in vault: context in `ms-race-against-yago` | |
+| 2 | Missing Persons | Alvan West | added: `m-missing-persons`; decision `d-missing-tourists-warehouse` | GTABase: arriving together ends it at once; the relationship boost is solo only. The decision note still points at `m-gellhorns-missing-tourists` |
+| 2 | Wyman's Classic Car Collection (Ultimate Edition) | Wyman | added: `m-wymans-classic-car-collection` (missable), warning `ms-wymans-classic-cars` | Reported close from about Chapter 4, unconfirmed |
+| 3 | Join a Street Race | Yago | added: `m-join-a-street-race` | After Dealer's Choice, Manuel's text. Up to $3,000. Leads to the timed Race Against Yago |
+| 3 | Bumper to Bumper | Yago | added: `m-bumper-to-bumper` | A few days after the first race. $500. `m-race-against-yago` now requires it |
 | 3 | Brother to Brother | Yago | in vault: `m-brother-to-brother` | |
 | 3 | Mall Rats | Billy | in vault: `m-mall-rats` | |
-| 3 | The Impaler | Billy | out: not missable | GTABase: no reward, no fail state |
-| 3 | Hometown Heroes | Billy | out: not missable | GTABase: $10,000 and The Lone Rider trophy; strand stays open |
+| 3 | The Impaler | Billy | added: `m-the-impaler` | GTABase: no reward, no fail state |
+| 3 | Hometown Heroes | Billy | added: `m-hometown-heroes` | GTABase: $10,000 and The Lone Rider trophy; ends Billy's strand |
 | 3 | Climbing the Cellerichain | Andy | added: `m-climbing-the-cellerichain`, `d-cellerichain-package` (impact none) | GTABase: Pure Manifestick, Cellerica Cap. Nothing missable; recorded for its decision |
-| 3 | Pay the Cellerica Fee | Andy | out: not missable | GTABase: a $5,000 payment, refunded in Puff Puff Pass |
-| 3 | Peach! | Andy | out: no reward | GTABase: no rewards. The vape-stick choices don't change the strand |
-| 3 | Read the Label | Andy | out: not missable | GTABase: $1,800 |
-| 3 | Puff Puff Pass | Andy | out: not missable | GTABase: $10,000 plus the $5,000 fee back, Road to Rehabilitation trophy. Lucia's refusal is scripted, not a choice |
-| 3 | Yasmani's ATM Jobs | Yasmani | out: repeatable cash job | |
-| 3 | Yasmani's Payday Loans Jobs | Yasmani | out: repeatable cash job | |
-| 3 | Steal the Gold Blammer | Yasmani | added: `ms-gold-blammer` | $15,000, lost if That's Where the Money Is… comes first (GTABase, single source) |
-| 3 | Tail the Security Van | Yasmani | out: repeatable | Vaults stay open after the story. Trophies A Classic Blitz Play (automatic) and Maximum Withdrawal (5 vaults) aren't missable |
-| 3 | Randy's Wish List | Randy | out: not missable | GTABase: 15 cars for cash, Capital Offense trophy tip. No deadline stated |
-| 3 | Dale Mamba | Randy | out: not missable | GTABase: $12,110, unlocks registering and selling cars. No Chapter 4 deadline stated |
-| 3 | Mansion Thrax | Randy | out: not missable | GTABase: $31,510. No Chapter 4 deadline stated |
-| 3 | Delivery Day | Randy | out: not missable | GTABase: $25,000, Supply & Demand trophy. You pick the Mamba or the Thrax to drive; no effect stated, so no decision record yet |
-| 3 | Collect the Tempesta | Randy | out: not missable | GTABase: Raul's Tempesta and the Domestic Timbers garage, collected after Delivery Day. Strand stays open |
+| 3 | Pay the Cellerica Fee | Andy | added: `m-pay-the-cellerica-fee` | GTABase: a $5,000 payment, refunded in Puff Puff Pass |
+| 3 | Peach! | Andy | added: `m-peach` | GTABase: a Cloud Manifestick from Cecilia (this row said no reward). The vape-stick choices don't change the strand |
+| 3 | Read the Label | Andy | added: `m-read-the-label` | GTABase: $1,800 |
+| 3 | Puff Puff Pass | Andy | added: `m-puff-puff-pass` | GTABase: $10,000 plus the $5,000 fee back, Road to Rehabilitation trophy. Lucia's refusal is scripted, not a choice |
+| 3 | Yasmani's ATM Jobs | Yasmani | added: `m-yasmanis-atm-jobs` (missable), warning `ms-yasmanis-atm-jobs` | Was out as a repeatable cash job. GTABase and PowerPyx: the three marked ATMs are only full for one in-game day. Needs Jewelry Jobs and Credit Check |
+| 3 | Yasmani's Payday Loans Jobs | Yasmani | added: `m-yasmanis-payday-loans-jobs` | Was out as a repeatable cash job. Two of the 7 payday loan stores (C14). No deadline (GTABase, KeenGamer) |
+| 3 | Steal the Gold Blammer | Yasmani | in vault: `m-steal-the-gold-blammer`, `ms-gold-blammer` | $15,000, lost if That's Where the Money Is… comes first. `requires` now includes Credit Check, and the close points at `m-thats-where-the-money-is` |
+| 4 | Tail the Security Van | Yasmani | added: `m-tail-the-security-van` | Needs That's Where the Money Is…, so it's Chapter 4 (GTABase lists Chapter 3). Vault tips are rebought, so not missable. Trophies A Classic Blitz Play and Maximum Withdrawal aren't missable |
+| 3 | Randy's Wish List | Randy | added: `m-randys-wish-list` | GTABase: 15 cars for cash, Capital Offense trophy tip. One Furia only appears in Chapter 4. No deadline stated |
+| 3 | Dale Mamba | Randy | added: `m-dale-mamba` | GTABase: $12,110, unlocks registering and selling cars. No Chapter 4 deadline stated |
+| 3 | Mansion Thrax | Randy | added: `m-mansion-thrax` | GTABase: $31,510. No Chapter 4 deadline stated |
+| 3 | Delivery Day | Randy | added: `m-delivery-day` | GTABase: $25,000, Supply & Demand trophy. You pick the Mamba or the Thrax to drive; no effect stated, so no decision record |
+| 3 | Collect the Tempesta | Randy | added: `m-collect-the-tempesta` | GTABase: Raul's Tempesta and the Domestic Timbers garage, collected after Delivery Day. Strand stays open |
 | 3 | Capri Cops (By Invitation Only) | — | added: `m-capri-cops`, `ms-cpd-moreland-850`, `d-capri-cops-trainee` | Single source |
-| 3 | Take Out Kitty Litter | Tyrone | out: not missable | GTABase: 13 labs at $2,000â€“$2,500, can be done after the story |
-| 3 | Spin On This | Tyrone | out: not missable | Tyrone's W-10 is the reward for finishing all of Tyrone's missions (GTABase). The strand stays open |
-| 3 | Dunk's Robbery Tips | Dunk | out: no unique reward | GTABase: three stashes sold to Dunk (~$2,160 for two). No deadline stated |
-| 3 | Bring Out the Chimp | Noah | out: not missable | GTABase: starts at the Dodos Rising protest south of VCIA (GameSpot: "Check out the protest"). No reward stated |
-| 3 | Sisters of the Sea | Rosebud | out: not missable | GTABase: you keep a healing crystal, no cash. No fail state |
+| 3 | Take Out Kitty Litter | Tyrone | added: `m-take-out-kitty-litter` | GTABase: 13 labs at $2,000–$2,500, can be done after the story |
+| 3 | Spin On This | Tyrone | added: `m-spin-on-this` | GTABase: $10,000 and the Spin On This! trophy. Ends Tyrone's strand |
+| 3 | Collect Tyrone's Gift | Tyrone | added: `m-collect-tyrones-gift` | New on GTABase's list. Jason collects Tyrone's W-10 (gold SMG) after Spin On This. No item note yet (C4) |
+| 3 | Tyrone's Robbery Tips | Tyrone | added: `m-tyrones-robbery-tips` | New on GTABase's list. Four drug-stash targets after the gift. No deadline stated |
+| 3 | Dunk's Robbery Tips | Dunk | added: `m-dunks-robbery-tips` | GTABase: three stashes sold to Dunk (~$2,160 for two). No deadline stated |
+| 3 | Bring Out the Chimp | Noah | added: `m-bring-out-the-chimp` | GTABase: starts at the Dodos Rising protest south of VCIA (GameSpot: "Check out the protest"). No reward stated. `m-twin-flames` now requires it |
+| 3 | Sisters of the Sea | Rosebud | added: `m-sisters-of-the-sea` | GTABase: you keep a healing crystal, no cash. No fail state. `m-twin-flames` now requires it |
 | 3 | Twin Flames | Tyler | added: `m-twin-flames`, `d-twin-flames-steve` (major) | GTABase: Help Steve or Follow Tyler decides who dies. No reward stated |
-| 3 | Dodo, Rise! | Yvonne | out: not missable | GTABase: $5,000 sent afterwards. Lucia only |
-| 3 | President Russo's Bunkers | Jose Bermudez | added: `ms-cold-war-556` (disputed, unverified) | GTABase lists the Cold War 556, Russo's 1922 and the Ridgway tank and says "don't forget" the rifle, without calling it missable; Rosenberry Rooms says it can't be got again. Shown under the disagreement rule |
+| 3 | Dodo, Rise! | Yvonne | added: `m-dodo-rise` | GTABase: $5,000 sent afterwards. Lucia leads, Jason joins later |
+| 3 | President Russo's Bunkers | Jose Bermudez | added: `m-president-russos-bunkers`; `ms-cold-war-556` (disputed, unverified) | GTABase lists the Cold War 556, Russo's 1922 and the Ridgway tank and says "don't forget" the rifle, without calling it missable; Rosenberry Rooms says it can't be got again. Shown under the disagreement rule. `m-project-rumba` now requires it |
 | 3 | Project Rumba (Brainwashing) | Jose Bermudez | added: `m-project-rumba`, `ms-brainwasher-1922` | The pistol by the TV is flagged Missable (GTABase, single source) |
-| 3 | Maritime Disputes | Kenton Rees | out: not missable | GTABase: unlocks Kenton's last two dive sites, trophy This Was No Boat Accident. Jason only |
+| 3 | Maritime Disputes | Kenton Rees | added: `m-maritime-disputes` | GTABase: unlocks Kenton's last two dive sites, trophy This Was No Boat Accident. Jason only |
 | 3 | No Paws Clause | Chase | added: `m-no-paws-clause`, `d-no-paws-clause-reward`, `ms-furry-dw-9` | |
-| 3 | The Unknown Stuntman | Papa Audacity | out: not missable | GTABase: no reward. Starts from the stunt poster in the Bayside lobby. The strand counts toward Strangers & Freaks and can't be split between Jason and Lucia |
-| 3 | Trial by Tire | Papa Audacity | out: not missable | GTABase: no reward |
-| 3 | Quit Your Job, Sell Your House | Papa Audacity | out: not missable | GTABase: the AudaCity Sandking (keep it or sell it for over $10,000). Both protagonists needed |
-| 3 | AudaCity Stunts | Papa Audacity | out: not missable | GTABase: seven stunts, no reward. Separate from the 250 Cunning Stunts |
-| 3 | Catching a Whale | Papa Audacity | out: not missable | GTABase: no cash reward |
-| 3 | The Audacity | Papa Audacity | added: `ms-dacitycoin-sale` (unverified) | GTABase: about $25,000 in DacityCoin, worthless if not sold before the final jump |
+| 3 | The Unknown Stuntman | Papa Audacity | added: `m-the-unknown-stuntman` | GTABase: no reward. Starts from the stunt poster in the Bayside lobby. The strand counts toward Strangers & Freaks and can't be split between Jason and Lucia |
+| 3 | Trial by Tire | Papa Audacity | added: `m-trial-by-tire` | GTABase: no reward |
+| 3 | Quit Your Job, Sell Your House | Papa Audacity | added: `m-quit-your-job-sell-your-house` | GTABase: the AudaCity Sandking (keep it or sell it for over $10,000). Both protagonists needed |
+| 3 | AudaCity Stunts | Papa Audacity | added: `m-audacity-stunts` | GTABase: seven stunts, no reward. Separate from the 250 Cunning Stunts |
+| 3 | Catching a Whale | Papa Audacity | added: `m-catching-a-whale` | GTABase: no cash reward |
+| 3 | The Audacity | Papa Audacity | added: `m-the-audacity`, `ms-dacitycoin-sale` (unverified) | GTABase: about $25,000 in DacityCoin, worthless if not sold before the final jump |
 | 4 | The Last Mile: Passing the Torch | Pilot Pete | in vault: `m-the-last-mile-passing-the-torch` | |
-| 4 | The Last Mile: Backseat Pilot | Pilot Pete | out: performance pay | GTABase: $20,000 for all seven drops within two in-game hours; skipped drops just pay less. No Chapter 4 deadline stated |
-| 4 | Pete's Deliveries: Southpoint Airfield | Pilot Pete | out: performance pay | GTABase: $20,000 if all seven drops are made by 20:00 |
-| 4 | Pete's Deliveries: Avery Allen & Co. | Pilot Pete | out: performance pay | GTABase: $20,000 if all seven drops are made by 14:00 |
-| 4 | Deliver Packages | Pilot Pete | out: performance pay | GTABase: $20,000 if all seven drops are made by 08:00; completes Pete's strand for Strangers & Freaks |
+| 4 | The Last Mile: Backseat Pilot | Pilot Pete | added: `m-the-last-mile-backseat-pilot` | GTABase: $20,000 for all seven drops within two in-game hours; skipped drops just pay less. No Chapter 4 deadline stated |
+| 4 | Pete's Deliveries: Southpoint Airfield | Pilot Pete | added: `m-petes-deliveries-southpoint-airfield` | GTABase: $20,000 if all seven drops are made by 20:00 |
+| 4 | Pete's Deliveries: Avery Allen & Co. | Pilot Pete | added: `m-petes-deliveries-avery-allen-co` | GTABase: $20,000 if all seven drops are made by 14:00 |
+| 4 | Deliver Packages | Pilot Pete | added: `m-deliver-packages` | GTABase: $20,000 if all seven drops are made by 08:00; completes Pete's strand for Strangers & Freaks |
 
 ### GameSpot's 11 Strangers & Freaks givers (2026-12-03)
 
@@ -128,33 +134,42 @@ Source: GameSpot, "All Missable Missions In GTA 6 And How To Start Them" (25 Nov
 
 | Ch | Entry | Disposition | Notes |
 | --- | --- | --- | --- |
-| 1 | Get Shirley's Rum | in vault: `ms-shirleys-rum` | |
-| 1 | Steal the Scooter | in vault: `ms-steal-the-scooter` | |
-| 1 | Pick Up Groceries | in vault: `ms-homecoming-groceries` | |
-| 1 | Buy Flowers | in vault: `ms-flowers-for-lucia` | |
-| 1 | Buy Lucia a Necklace | in vault: `ms-lucias-necklace` | |
-| 1 | Get The Chop | in vault: `ms-homecoming-haircut` | |
-| 1 | Get Lucia's Clothes | in vault: `ms-lucias-clothes` | |
-| 1 | Catch a Bigger Fish | out: not missable | GTABase: Cal's challenge stays active after Chapter 1 (Jason only, after Feng Shui) |
-| 1 | Meditate with Lucia | in vault: `ms-balcony-meditation` | |
-| 1 | Find the Lost Drugs | in vault: `ms-find-the-lost-drugs` | |
-| 1 | Clock Out | in vault: `ms-clock-out` | |
-| 1 | Ring the Bell! | in vault: `ms-ring-the-bell` | |
-| 1 | Donnie's Lost Drugs | in vault: `ms-find-the-lost-drugs` | Same job: game-checklists uses both names (2026-12-03) |
-| 2 | Pick Up a Gun | out: story step | |
-| 2 | Thrillbillies | in vault: `ms-thrillbillies` | |
-| 2 | Twist Wrist, Smash, Grab | in vault: `ms-twist-wrist-smash-grab` | |
-| 2 | Hit Avery Pawn | in vault: `ms-hit-avery-pawn` | |
-| 2 | Hit Kingpin Bowling | in vault: `ms-lets-go-bowling` | |
-| 2 | Impounded Vehicle | in vault: `ms-impounded-vehicle` | |
-| 3 | Get Your Wheels | out: story step | |
-| 3 | Race Against Yago | in vault: `ms-race-against-yago` | |
+| 1 | Get Shirley's Rum | in vault: `m-get-shirleys-rum`, `ms-shirleys-rum` | Order 75 confirmed: PowerPyx lists it right after Pipework |
+| 1 | Steal the Scooter | in vault: `m-steal-the-scooter`, `ms-steal-the-scooter` | Order 76 confirmed (PowerPyx) |
+| 1 | Pick Up Groceries | in vault: `ms-homecoming-groceries` | An errand inside Coming Home, so `ms-` only (Data Spec, Where does it go?). See the hub's Open Questions |
+| 1 | Buy Flowers | in vault: `ms-flowers-for-lucia` | Errand, as above |
+| 1 | Buy Lucia a Necklace | in vault: `ms-lucias-necklace` | Errand, as above |
+| 1 | Get The Chop | in vault: `ms-homecoming-haircut` | Errand, as above |
+| 1 | Get Lucia's Clothes | in vault: `ms-lucias-clothes` | Errand, as above |
+| 1 | Catch a Bigger Fish | added: `m-catch-a-bigger-fish` | GTABase: Cal's challenge stays active after Chapter 1 (Jason only, after Feng Shui). Not missable |
+| 1 | Meditate with Lucia | in vault: `ms-balcony-meditation` | Errand, as above |
+| 1 | Find the Lost Drugs | in vault: `m-find-the-lost-drugs`, `ms-find-the-lost-drugs` | Order moved 145 → 165 (PowerPyx lists it after Save for the Future) |
+| 1 | Clock Out | in vault: `m-clock-out`, `ms-clock-out` | Order 175 confirmed (PowerPyx: after Day Release) |
+| 1 | Ring the Bell! | in vault: `m-ring-the-bell`, `ms-ring-the-bell` | Not on PowerPyx's list; order 176 kept |
+| 1 | Donnie's Lost Drugs | added: `m-donnies-lost-drugs` | **A separate mission** (2026-12-04): a dive to a sunken boat off Key Lento after Swamped, $1,200 at Brian's Lockup (GTABase, PowerPyx, Of Zen and Computing). The 2026-12-03 merge with Find the Lost Drugs was wrong. No source says it can be missed |
+| 2 | Pick Up a Gun | added: `m-pick-up-a-gun` | Was out as a story step. GTABase: a standalone optional mission after Girls' Trip that counts toward the 100 optional tasks |
+| 2 | Thrillbillies | in vault: `m-thrillbillies`, `ms-thrillbillies` | Order 155 confirmed (PowerPyx: first job after Coffee Break) |
+| 2 | Twist Wrist, Smash, Grab | in vault: `m-twist-wrist-smash-grab`, `ms-twist-wrist-smash-grab` | Order 156 confirmed (PowerPyx) |
+| 2 | Hit Avery Pawn | in vault: `m-hit-avery-pawn`, `ms-hit-avery-pawn` | Order 157 confirmed (PowerPyx) |
+| 2 | Hit Kingpin Bowling | added: `m-hit-kingpin-bowling`; `ms-lets-go-bowling` (vault only) | Respawns in Chapter 3, so not missable |
+| 2 | Impounded Vehicle | in vault: `m-impounded-vehicle`, `ms-impounded-vehicle` | Order 158 → 159 to fit Hit Kingpin Bowling before it (PowerPyx's order) |
+| 2 | Veteran Hunted | see Strangers & Freaks | Order 159 → 165: PowerPyx lists it after Prepare for Vice City |
+| 3 | Get Your Wheels | added: `m-get-your-wheels` | Was out as a story step. GTABase: a standalone optional mission, added on moving into Bayside after Dealer's Choice |
+| 3 | Race Against Yago | in vault: `m-race-against-yago`, `ms-race-against-yago` | `requires` now `[m-bumper-to-bumper]`. Order 134 → 225 (PowerPyx: after Ride or Die); Brother to Brother 135 → 255 to stay after it |
 | 3 | Pick Up Shayna | in vault: `m-this-is-a-free-call-from` | |
 | 4 | Pool Day | in vault: `m-pool-day` | |
 | 4 | Attend Eddie Acosta's Party | in vault: `m-attend-eddie-acostas-party` | |
-| 4 | It's a Date! | in vault: `ms-its-a-date` | |
-| 4 | Bad Driver! | in vault: `m-bad-driver` | |
-| 4 | That's Where the Money Is… | out: repeatable | Vaults stay open after the story (VICE) |
+| 4 | It's a Date! | in vault: `m-its-a-date`, `ms-its-a-date` | Order 55 confirmed (PowerPyx: after Heavy Lifting) |
+| 4 | Bad Driver! | in vault: `m-bad-driver`, `ms-bad-driver` | Lead-in: The Droid Guy says Andrea calls; GTABase, PowerPyx and MagicGameWorld don't say call or text. `trigger: phone-call` kept |
+| 4 | That's Where the Money Is… | added: `m-thats-where-the-money-is` | Was out as repeatable. A named mission after VCIA Takedown; the vaults stay open after it (VICE, GTABase). Not missable itself, but finishing it first can skip Steal the Gold Blammer |
+
+**PowerPyx-only names (2026-12-04).** PowerPyx's all-missions index (https://www.powerpyx.com/?p=367985, read to the end, last entry "Scarlet Sun") lists a few side entries GTABase doesn't:
+
+| Entry | Disposition | Notes |
+| --- | --- | --- |
+| Check in with Kenton | in vault: part of `m-search-the-dive-sites` | GTABase treats it as a scene in that strand |
+| Steal the Coquette D10 (Randy) | pending | No GTABase page. May be one of Randy's Wish List cars or a job of its own |
+| Yasmani's Bank Jobs | pending | No GTABase page. May be another name for Tail the Security Van, or the free-roam bank jobs (C14) |
 
 ### Activities (GTABase Activities guide)
 
@@ -164,27 +179,45 @@ Base jumping, basketball, boxing, fishing, gym, hunting, kayaking, mini golf, of
 
 ## C3 — Secret encounters and easter eggs
 
-Source: Dexerto easter-egg index (35 entries). The index gives names only, with no rewards. Rows marked "likely scenery" are a guess from the name and still need their page checked for a reward.
+Source: Dexerto easter-egg index (35 entries). The index gives names only, with no rewards. On 2026-12-04 every pending entry's own Dexerto page was read. Interactive scenes became `ev-` notes; things you only look at are `out: scenery`.
 
 | Entry | Disposition | Notes |
 | --- | --- | --- |
 | Arthur Morgan's hat | added (vault only): `ms-arthur-morgan-hat` | |
 | Satan | added (vault only): `ms-defeat-satan` | |
 | UFO | added (vault only): `ms-ufo-abduction` | |
-| UFO house | pending | |
+| UFO house | added (vault only): `ev-ufo-house` | Rooftop chair after 2 AM in Ambrosia. No items. Dexerto says it gives The Truth Is Out There, which the vault credits to UFO Abduction (2026-12-04) |
 | Hyde Island hunt | added: `ms-island-poacher-ff-50` | Same as Manhunt (C2) |
 | Mushroom | out: not missable | Same as Mushroom Trip (C2) |
 | Skunk Ape | out: not missable | Kirk's strand (C2). GTABase: starts from a flyer at Skeeter's bar in Hamlet; night only; $1,000 |
 | "Don't Flush" QR code | in vault: `m-the-final-flush` | The QR poster starts Dr Merle's mission (C2, 2026-12-03) |
-| Tommy Vercetti | pending | Caption shows a shirt and a bike. Possibly clothing or a vehicle you can't buy |
-| Final Fantasy 7 shoes | pending | Possibly clothing |
-| Super Mario Bros | pending | Caption shows a hat. Possibly clothing |
-| Haunted Car | pending | Possibly a vehicle |
-| Christine | pending | Possibly a vehicle |
-| Paul Walker's Mitsubishi Eclipse | pending | Possibly a vehicle |
-| Dominic Toretto / Fast and Furious | pending | Possibly a vehicle |
+| Tommy Vercetti | added (vault only): `ev-vice-city-portal`, `ms-tommy-vercetti-shirt`, `ms-vice-city-portal-bike` | Substation puzzle to a portal at Turtle Head (Dexerto, KeenGamer). Failing only resets it. Bike name differs between the two |
+| Final Fantasy 7 shoes | out: scenery | A Snapmatic ad that turns up at random. No item to get (Dexerto) |
+| Super Mario Bros | added (vault only): `ev-super-mario-block`, `ms-j-and-l-baseball-caps` | Paper mill block drops J and L caps, plus $400 (Dexerto, KeenGamer) |
+| Haunted Car | added (vault only): `ev-haunted-car` | Night ghost encounter. No item; the car later explodes (Dexerto) |
+| Christine | out: not an event | A Standout car (Albany Driveshaft Devanity) parked in a farmhouse garage, North Leonard County (Dexerto). Belongs to C5 unique vehicles, not yet logged |
+| Paul Walker's Mitsubishi Eclipse | out: not an event | A Maibatsu '97 Penumbra FF locked in a Vespucci Island villa garage; steal it and register it for $6,750 (Dexerto). Belongs to C5, not yet logged |
+| Dominic Toretto / Fast and Furious | out: not an event | A Declasse '74 Vamos in a west Capri garage; break in and register it (Dexerto). Belongs to C5, not yet logged |
 | Ghost Ship | out: not missable | Gives the Cursed Knife (GTABase, Dexerto). The only condition is time of day (dive at 1:30 AM) |
-| Braithwaite Manor, Dexter, Driscoll Tower, Easter egg nest, Giant Crab, Immortal Man, Jet Ski Dog, Kraken, Looney Tunes, Marbelle Hotel / Silent Hill, Merman, Pennywise, Pet Sematary, Red Hulk, Robot doll warehouse, Scarface, Self-aware NPC, SpongeBob's house, Teenage Mutant Ninja Turtles | pending (likely scenery) | 19 entries. Read each page once to confirm there's no reward, then mark `out: scenery` |
+| Braithwaite Manor | out: scenery | A dog house in Capri. The Collectible Card on its roof is a C8 collectible |
+| Dexter | out: scenery | Set dressing in Washington Island and Key Lento. The knife and $68 are loose pickups |
+| Driscoll Tower | out: scenery | An open tower to climb. The parachute and card on the roof are pickups |
+| Easter egg nest | added (vault only): `ev-easter-egg-nest` | Throw an egg off a Bluegrass radio tower for a hidden scene. No reward |
+| Giant Crab | added (vault only): `ev-giant-crab` | Scripted ambush at the Gullet Marsh outpost. Dexerto puts a Crabshack VF5 in its boathouse, but C4 lists that gun as repeatable Illegal Operations stock, so it has no `ms-` yet |
+| Immortal Man | added (vault only): `ev-immortal-man` | Hostile man on a Key Lento deck. No reward |
+| Jet Ski Dog | added (vault only): `ev-jet-ski-dog` | Cool Dog drops a wallet (about $1,218). No item |
+| Kraken | out: scenery | Static model on a sunken ship. No interaction or reward |
+| Looney Tunes | out: scenery | A painted wall in the Vice Decor District. No reward |
+| Marbelle Hotel / Silent Hill | added (vault only): `ev-marbelle-hotel` | Scripted horror scene. The safe gives cash, a watch and a comic card. No unique item |
+| Merman | added (vault only): `ev-merman` | Shoeless Keys island encounter. No reward |
+| Pennywise | added (vault only): `ev-pennywise-elevator` | Elevator jump scare in the Haymarket. No reward |
+| Pet Sematary | out: scenery | A hidden cemetery. Scanning it gives a C8 Curiosity collectible |
+| Red Hulk | in vault: Kyle's strand (`m-buddy` and later missions, C2) | Dexerto ties it to Kyle McKittrick's last Strangers mission. Not a separate event |
+| Robot doll warehouse | added (vault only): `ev-robot-doll-warehouse` | Night fight with animatronic dolls. Gives a collectible card you can perhaps leave behind (open question) |
+| Scarface | added (vault only): `ev-scarface-motel`, `ms-little-friend-w-10` | Sunlite Motel scene, 12 PM to 1 PM. Little Friend W-10 plus cash and drugs |
+| Self-aware NPC | out: scenery | A conspiracy board in a Belville garage. No trigger or reward |
+| SpongeBob's house | out: scenery | A pineapple bus stop. No interaction |
+| Teenage Mutant Ninja Turtles | out: scenery | A night-time view at a Millport water plant. The scan is a C8 Curiosity, plus a card |
 
 ---
 
@@ -211,13 +244,13 @@ Sources: meowdb (87 listed), Stealthy Gaming, Rosenberry Rooms (74, with a missa
 | Weapon | Question |
 | --- | --- |
 | Cold War 556 | Settled 2026-12-03: added as `ms-cold-war-556`, disputed and unverified (see C2 President Russo's Bunkers) |
-| Killtelligence SM-69 | Given by Bret in Veteran Hunted. Beebom and Ofzen list it among Chapter 3 missables (Ofzen calls it a "soft loss"). GTABase and Dexerto give no deadline. `ms-veteran-hunted` stays vault-only until a deadline is confirmed |
-| EJ's K17 | Next to EJ's body in Manifest Canyon, only after Twist Wrist, Smash, Grab (GTABase). If that job is missed (`ms-twist-wrist-smash-grab`), this may be too. Noted on that record |
+| Killtelligence SM-69 | Settled 2026-12-04: out, strand reward. Given by Bret in Veteran Hunted. Beebom and Ofzen list it among Chapter 3 missables, but Ofzen calls it a "soft loss" that only matters if the job wasn't done earlier. GTABase (weapon page) gives no deadline, and PowerPyx's 100% guide says Bret's questline stays available after the story. `ms-veteran-hunted` stays vault-only |
+| EJ's K17 | Settled 2026-12-04: in vault, noted on `ms-twist-wrist-smash-grab`. GTABase (weapon page, reread) says it lies by EJ's body in Manifest Canyon once that job is done, and doesn't call it missable. It's lost only if the job is, so the job's record carries the warning |
 | Island Poacher FF-50 | Settled: lost if you leave the island without it (GTABase). Added: `ms-island-poacher-ff-50` |
 | Hunter's Laird 350 | Settled 2026-12-04: added as `ms-hunters-laird-350` (lookout, unverified). The owner got it in-game; holdtoreset says refusing to help lets the injured hunter bleed out. No site says whether the event comes back |
-| Midlife Crisis VF5 | **Random event:** a van at a night-time drug-plane landing at a Kelly County airstrip (GTABase only). Does it recur? |
-| Raul's Heist 556 | No acquisition stated anywhere ("taken from Raul's yacht armory") |
-| Candy Suxxx Bat | At Gil Reynolds's home in Peacock Estates. Is it only reachable during a mission? |
+| Midlife Crisis VF5 | Settled 2026-12-04: added as `ms-midlife-crisis-vf5` (lookout, unverified), logged like the Hunter's Laird 350. GTABase (reread): a weapon case in the bikers' van during a night-time drug-plane landing at a Kelly County airstrip. No source says whether it recurs. The drug plane event needs an `ev-` (events sweep) |
+| Raul's Heist 556 | Settled 2026-12-04: out, probably another name for Raul's CQB 556 (automatic story reward, below). GTABase's Heist 556 page (reread) still gives no way to get it, only that it came from Raul's yacht armory; GameTrek's weapons index lists only the CQB 556. Reopen if a source shows a separate pickup |
+| Candy Suxxx Bat | Settled 2026-12-04: added as `ms-candy-suxxx-bat` (unverified). GTABase and gtaboss: a world pickup at Gil Reynolds's mansion in Peacock Estates. allthings.how's Safe Word walkthrough: that mansion, behind a guarded gate, is where Safe Word goes. No source says it can be entered later, so it's shown with Safe Word as the deadline |
 
 ### Not missable (out)
 
@@ -236,6 +269,41 @@ Sources: meowdb (87 listed), Stealthy Gaming, Rosenberry Rooms (74, with a missa
 
 ---
 
+## C5 — Unique and gift vehicles (2026-12-04)
+
+Sources: game-checklists' standout checklist (https://game-checklists.com/gta6/standout-vehicles-checklist/, read to the end: 268 numbered entries, last "Bravado Interdimensional Youga", plus Wyman's 6 and a few unnumbered rewards), KeenGamer's standout guide (https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/), and the mission pages cited on each note. Dexerto's standout index and location pages only loaded their menus; alcasthq and metaforge refused (403).
+
+**How standouts work** (KeenGamer, game-checklists agree): 281 standouts in 25 sets (271 base game, 9 Ultimate Edition, 1 GTA+). They never drive in traffic. One at a fixed spot comes back to it a day or two after you take, wreck or sell it, so those can't be missed. Story and gift standouts have no spawn point: wrecked or sold before they're registered, they're gone. Registering needs a free garage slot and a fee (Moses from Chapter 2, Pay 'n' Spray from Chapter 3); boats can't be registered. That's why every gift vehicle below gets `garage`.
+
+**Counts, no notes:** of game-checklists' 268 numbered entries, all but about 10 sit at fixed spots (its map marks 243 locations): houses, garages, docks, helipads. About 18 of those are inside shipping containers or lockups, and about 13 are held at gang hideouts, operations or compounds (they come back when the hideout resets; KeenGamer). All out: they respawn. Base models (277, 200 to scan for 100%) and shop vehicles are out: not unique.
+
+| Vehicle | How you get it | Disposition | `garage` |
+| --- | --- | --- | --- |
+| Vanessa's Growler (#84) | Laptop code to a lockup, Chapter 3 | in vault: `ms-del-rio-boulevard-garage` | included |
+| 1010 Cheetah | Five 1010 murals, Southside Storage | in vault: `ms-1010-cheetah-garage` | included |
+| Moses' Sultan (#212) | Moses's gift, Chapter 2 | in vault: `ms-moses-sultan` | needs-slot |
+| Dragon Gate Furia (#30) | Valet job, from Chapter 4 | in vault: `ms-valet-dragon-gate-furia` | needs-slot |
+| '32 Hustler | Dubious Provenance, Chapter 3 | in vault: `ms-32-hustler` | needs-slot |
+| Felipe's Impaler | Sparing Felipe, Chapter 4 | in vault: `ms-collect-felipes-gift` | needs-slot |
+| Y Hotel driveway cars | Before the Chapter 4 move | in vault: `ms-y-hotel-driveway-cars` | needs-slot |
+| Raul's Tempesta (#87) | Randy's reward after Delivery Day, Chapter 3 | added (vault only): `ms-domestic-timbers-tempesta` | included |
+| Yago's Elegy | Yago's strand (Bumper to Bumper to Brother to Brother) | added (vault only): `ms-yagos-elegy`. Lost only if Race Against Yago is | needs-slot |
+| KD's SFB 1000 (#86) | Dre'Quan's Gift, Chapter 4 | added (vault only): `ms-kds-sfb-1000` | needs-slot |
+| AudaCity Sandking | Quit Your Job, Sell Your House (Papa Audacity), Chapter 3 | added (vault only): `ms-audacity-sandking` | needs-slot |
+| Sal's Chino (#95) | Sal's gift for fighting the Kolts | added (vault only): `ms-sals-chino` | unknown |
+| Black Dragon Maverick | All 202 Under the Bridge stunts | added (vault only): `ms-black-dragon-maverick` | unknown |
+| Black Dragon Mallard | All 40 Knife Flights | added (vault only): `ms-black-dragon-mallard` | unknown |
+| Berserker Sanchez | The advertised stunt jumps | added (vault only): `ms-berserker-sanchez` | unknown |
+| Western Malibu Zombie Bobber (#79) | Turtle Head Power Station secret, 7 PM to 6 AM | in vault: `ms-vice-city-portal-bike`. game-checklists backs KeenGamer's name for the bike (correction reported) | unknown |
+| Wyman's collection, '95 Cheetah, Typhoon Squalo, Tropical Manchez | Ultimate Edition | see C10 (`ms-wymans-classic-cars`, `ms-typhoon-squalo`) | as noted there |
+| Venturas BLVD Elegy (#94) | GTA+ garage while membership lasts | out: membership content | — |
+| Shirley's Penumbra | Shirley's favours, Chapter 1 | in vault: `ms-steal-the-scooter` Notes | — (lost with Chapter 1) |
+| Imponte Blazin' Phoenix | Taken from the impound in Unwanted Attention (Ch1) | pending: search results for several walkthroughs say the car is delivered to Brian's garage (none opened, so not cited), while game-checklists ties it to Cal's fishing rewards. Read a walkthrough's ending and Cal's fishing rewards | — |
+| Oubliette Coquette (#81), Spiderweb Coquette (#144), Busted Cheater Rebel (#157), Kyle's Mallard (#166), Cellerica Shamal (#246), Andrew Node's Thrax (#8), the Penumbra FF in a Vespucci Island villa (C3) | Fixed spots behind a tool, a code, repeat visits or a character's home | out: fixed spawn, comes back | — |
+| Henshaw Rhode (#237) | Campaign truck | out: can't be registered | — |
+
+---
+
 ## C6 — Clothing, masks, tattoos
 
 Sources: Chapter 1–4 missables lists (Beebom, KS Gaming Media, Ofzen & Computing, Rosenberry Rooms), meowdb's missables page, and FinalBoss. Beebom finds no missable clothing in Chapters 2, 3 or 4. meowdb and FinalBoss report nothing collectible to miss in Chapter 5.
@@ -249,25 +317,49 @@ Sources: Chapter 1–4 missables lists (Beebom, KS Gaming Media, Ofzen & Computi
 | Lucia's necklace | Feng Shui errand, Ch1 | in vault: `ms-lucias-necklace`, `d-necklace-collateral` | Yes: Beebom, PowerPyx and KS. meowdb's "comes back in Chapter 2" is the motel collateral, not a second chance to buy it |
 | Lucia's clothes from Andy | Ch1 errand | in vault: `ms-lucias-clothes` | KS and FinalBoss. Permanence is implied, not stated |
 | Ride or Die sneakers, Nola outfit, Day Release dress | Decisions | in vault: `d-ride-or-die-sneakers`, `d-nola-outfit`, `d-day-release-dress` | — |
-| Captain Jimmy's hat | Ch1 "mission item" | pending | meowdb only. No mission named |
-| Jason's bought clothes lost at the end of Ch1 | — | pending | meowdb only. Beebom and KS confirm the house and cash are lost, but don't mention clothes |
+| Captain Jimmy's hat | Ch1 "mission item" | ask (2026-12-04) | meowdb (reread) lists it with Chapter 1 mission items lost when the chapter ends, but names no mission. game-checklists' missables page and a web search find no such hat. Only the owner's play can say which mission gives it |
+| Jason's bought clothes lost at the end of Ch1 | — | ask (2026-12-04): sources disagree | meowdb (reread): Jason's bought clothes, swimwear included, are lost when Chapter 1 ends. game-checklists' missables page says the opposite: clothes, weapons and tattoos carry over. Nothing can be done to keep them either way, so no record unless the owner confirms the loss in-game |
 | Basketball and mini-golf challenge rewards (VC Narcos cap, headband and outfit; King Gator Cap) | Activities | out: not missable | — |
+
+---
+
+## C7 — Permanent stat upgrades (2026-12-04)
+
+Sources, all read to the end: GTABase's stat-boost article (https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6, last entry Project Rumba), gtaboss's stat upgrades guide (https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades, last entry UFO Abduction) and Dexerto's list (https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/, last entry Mushroom maze). Each one-time boost is kept for the rest of the save. Gym training (Health, Stamina) can slip back if workout windows are missed; Focus and the one-time boosts don't (Dexerto, GTABase gym page).
+
+| Upgrade | Stat | Disposition | Notes |
+| --- | --- | --- | --- |
+| UFO Abduction | Health, Stamina, Focus | in vault: `ms-ufo-abduction` | All three sources |
+| Defeat Satan (Circles of Hell) | Health | in vault: `ms-defeat-satan` | All three sources |
+| The Final Flush | Stamina | in vault: `m-the-final-flush` | All three. The mission note carries the reward |
+| Project Rumba (Secret Bunker) | Focus | in vault: `m-project-rumba` | GTABase and gtaboss. The mission note carries the reward |
+| Kyle's mutated strawberry | Stamina | added: `ms-kyles-strawberry` (shown, unverified) | GTABase and gtaboss both warn that refusing the berry may lose it; the barn tray backup can be empty. The vault's `m-collect-chemicals-for-kyle` calls the boost temporary; all three sources say permanent (correction reported) |
+| Mushroom Trip | Stamina | added (vault only): `ms-mushroom-trip-stamina` | All three. Was out under C2; still needs an `m-` (Backlog item 2) |
+| Iguana Bet | Focus | added (vault only): `ms-iguana-bet-focus` | gtaboss only. Needs an `ev-` |
+| Shooting ranges (Griffin, Rodgers Ranch) | Focus, one each | added (vault only): `ms-shooting-range-focus` | GTABase and gtaboss |
+| Wounded hunters rescue | Focus (+3% reported) | in vault: `ms-hunters-laird-350` | Mentioned in that note's reward |
+| Meditation spots | Focus, gradually | in vault: `ms-balcony-meditation` for the one disputed spot | The rest are C8 collectibles |
+| Lucia's muscle cap | Strength cap 5 or 4 | in vault: `d-nates-offer` | meowdb: taking the injection in Making Gainz lets her reach 5 of 5 |
+| Ajax Gym closes at VCIA Takedown | — | added (vault only): `ms-ajax-gym-closes` | FandomWire only. Nothing unique named; other gyms stay open |
+| Jason's fitness resets at Tourist Trap | — | added (vault only): `ms-jason-fitness-reset` | FandomWire only: a temporary reset. Nothing can prevent it |
+| Gradual Focus (basketball, fishing, takedowns, headshots, Shirley's Rum) | Focus | out: repeatable | gtaboss FAQ. `ms-shirleys-rum` is in vault for its own reasons |
+| Comments: Mill Station radar syringe (Health), Bret's hunting (Focus) | — | out: unconfirmed | Only reader comments on GTABase's article |
 
 ---
 
 ## C12 — Random events
 
-No guide catalogues GTA 6's random events yet: GTABase's page is a placeholder, and Dexerto's returns 404. The drive-by encounters found so far all came from weapon pages:
+**GTABase now has a list (seen 2026-12-04):** `gtabase.com/gta-6/random-events/` is no longer a placeholder. It's a community-submitted map of 560 locations, read to the end (last entry "#560 Zeke Pimple: Target Practice"). Most entries give only a name, an area and a line of description; rewards are rare and nothing is marked missable. Many are duplicate sightings of one event (11 Skunk Ape effigies, about 8 Bud sightings, several UFO believers). Its entries have **not** been copied in here: logging all of them as `ev-` is an owner decision (see the hub's Open Questions). Dexerto also has an NPC-encounters wiki (`dexerto.com/wikis/gta-6/npc-encounters/`), not yet read.
+
+The encounters found so far through weapon pages:
 
 | Encounter | Reward | Disposition |
 | --- | --- | --- |
-| Chase cornered by police (No Paws Clause) | Furry DW-9 | in vault: `ms-furry-dw-9` (lookout) |
-| Wounded hunters, Grassrivers marsh | Hunter's Laird 350 | in vault: `ms-hunters-laird-350` (lookout). The owner played it in-game 2026-12-04 |
-| Night drug-plane landing, Kelly County airstrip | Midlife Crisis VF5 | pending (see C4) |
-| Dumpster Lawyer | Dumpster K17 MCD | out: recurs |
-| Wyman revving his car at the Starlet Motel | The Mud Club invite (Thrillbillies) | in vault: `ms-thrillbillies`. Beebom says it can't be triggered after you leave the motel |
-
-Re-check this catalogue when GTABase or Dexerto publish a random-events list.
+| Chase cornered by police (No Paws Clause) | Furry DW-9 | in vault: `ms-furry-dw-9` (lookout). Event added: `ev-no-paws-clause` (2026-12-04) |
+| Wounded hunters, Grassrivers marsh | Hunter's Laird 350 | in vault: `ev-wounded-hunters`, `ms-hunters-laird-350` (lookout). The owner played it in-game 2026-12-04 |
+| Night drug-plane landing, Kelly County airstrip | Midlife Crisis VF5 | added (vault only): `ev-drug-plane-landing`, `ms-midlife-crisis-vf5`. GTABase only; whether the event recurs isn't stated, so not shown yet |
+| Dumpster Lawyer | Dumpster K17 MCD | added (vault only): `ev-dumpster-lawyer`, `ms-dumpster-k17-mcd`. Recurs in dumpsters around Vice City, so not missable (GTABase, The Nerd Stash) |
+| Wyman revving his car at the Starlet Motel | The Mud Club invite (Thrillbillies) | in vault: `ms-thrillbillies`. Beebom says it can't be triggered after you leave the motel. Its `ev-` is backlog work ("Not research") |
 
 ---
 
@@ -422,14 +514,15 @@ Sources: GamerGuides (Ultimate Edition rewards) and AllThings.How. The GTABase e
 | Entry | Edition | Disposition | Notes |
 | --- | --- | --- | --- |
 | Wyman's Classic Car Collection | Ultimate | added: `ms-wymans-classic-cars` | |
-| Two exclusive robberies | Ultimate | pending | No source names them |
-| PTT Youngin$ illegal goods store (a raid on a gang compound) | Ultimate | pending | AllThings.How. It might be one of the two robberies. A "PTT Youngin$ K17" pistol is in the weapons index |
-| Ganado Retro Build | Ultimate? | check: `ms-ganado-retro-build` | AllThings.How lists it as an Ultimate Edition bonus. The vault records it as a free build anyone can miss. Confirm which it is |
+| Two exclusive robberies | Ultimate | see C14 (2026-12-04) | GamerGuides (reread) confirms two exclusive robberies but still names neither. GTABase names one, the PTT Youngin$ store (next row). The second is unnamed. Whether a robbery can close is C14's question |
+| PTT Youngin$ illegal goods store (a raid on a gang compound) | Ultimate | see C14 (2026-12-04) | GTABase (claiming Ultimate Edition benefits): a compound in Southside, Vice City, that shows up under Robberies in Chapter 1 once you get near it. It doesn't say whether it closes or repeats. Its PTT Youngin$ K17 is already out as a repeatable hideout weapon (C4) |
+| Ganado Retro Build | Ultimate | settled 2026-12-04: correction reported for `ms-ganado-retro-build` | GTABase (claiming Ultimate Edition benefits) agrees with AllThings.How: an Ultimate Edition build for Jason's Ganado at Coastal Auto Care, after Just a Scratch, Chapter 1 only. The note should say "(Ultimate Edition)" in its name and `opens_note` (Data Spec edition rule). Left for the agent that owns that note's facts |
+| Maibatsu Tropical Manchez | Ultimate | out: edition reward at a fixed spot (2026-12-04) | game-checklists' standout list (#15, Vice City): an Ultimate Edition reward. GTABase and GamerGuides don't list it. One of the 9 edition standouts KeenGamer counts |
 | '67 Vapid Dominator Buggy | Ultimate | out: automatic reward | It's also Wyman's starting car |
 | '95 Grotti Cheetah | Ultimate | out: automatic reward | |
 | Shitzu (Shizu) Typhoon Squalo | Ultimate | added: `ms-typhoon-squalo` (unverified) | Reported Chapter 4 only, with a weapons crate (game-checklists, Timesaver). Was out: automatic reward |
 | '55 Vapid Stanier | Ultimate and Vintage Vice City Pack | out: automatic reward | Shore Court garage, Ocean Beach |
-| Jason's safehouse vehicles (Dinka Enduro, Crest Kayak) | Ultimate | out: automatic reward | |
+| Jason's safehouse vehicles (Dinka Enduro, Crest Kayak) | Ultimate | out: automatic reward (rechecked 2026-12-04) | GTABase: at Jason's house, Chapter 1 only. game-checklists: they go with the house when Chapter 1 ends. No garage exists before Chapter 2, so nothing saves them |
 | Stock 305, Sara's Unisex Salon, Electric Fang Tattoo, Rideout Customs, One-Eyed Willie's, Goodtime Gear | Ultimate | out: shops | |
 | 4 outfits (Jason: Hawaiian shirt set, pastel linen suit; Lucia: denim co-ord, sequin mini dress) | Ultimate | out: shop stock | |
 | Duval Signature ES9, Caminos Signature K17, Hawk & Little Morgan | Ultimate | out: Ammu-Nation stock | |
@@ -474,35 +567,36 @@ A quick pass for how big each catalogue is, so the sweeps know what "done" looks
 | --- | --- | --- | --- | --- |
 | C1 | Story missions | 109 (GTABase) | 109 `m-` notes | Prologue 1, Ch1 24, Ch2 18, Ch3 30, Ch4 27, Ch5 9. Other sites count 91 to 119 by different rules |
 | C2 | Optional missions | 27 cards on GTABase's mission index (it says 26) | All matched, see C2 | 8 tagged missable by GTABase. The 91 Strangers & Freaks entries are a separate GTABase list |
-| C3 | Easter eggs | 35 (Dexerto) | 27 still pending | Names only; no rewards on the index |
+| C3 | Easter eggs | 35 (Dexerto) | All resolved (2026-12-04) | 15 events, 8 scenery, 3 garage cars (C5), 1 covered by C2 |
 | C4 | Weapons | 207 total; "over 120" or "130" unique variants (GTABase, both on one page) | ~130 ledger rows | 180 rows marked NEW. 66 standard-issue weapons count for 100% (50 needed) |
-| C5 | Vehicles | 599 or "around 300" (GTABase, both on one page); 281 Standout Vehicles in 25 sets | 8 vehicle `ms-` notes | GameLeap: 277 base models, 200 needed for 100%. No list of how each standout is obtained was found |
-| C8 | Collectibles | See C8 below | Collectible cards and books only | Nothing on the 100% list is called missable, except possibly the Chapter 1 balcony meditation |
+| C5 | Vehicles | 599 or "around 300" (GTABase, both on one page); 281 Standout Vehicles in 25 sets (KeenGamer: 271 base game, 9 Ultimate Edition, 1 GTA+) | 18 vehicle `ms-` notes (2026-12-04) | GameLeap and PowerPyx: 277 base models, 200 needed for 100%. game-checklists lists how each standout is found (see C5) |
+| C7 | Stat upgrades | 10 one-time boosts in 9 places (GTABase stat-boost article, gtaboss, Dexerto), plus training and meditation | All logged, see C7 | Only Kyle's strawberry is reported as missable |
+| C8 | Collectibles | See C8 below | Collectible cards and books only | Nothing on the 100% list is called missable (PowerPyx and Red Bull), except possibly the Chapter 1 balcony meditation |
 | C9 | Trophies | 55 (1 Platinum, 2 Gold, 6 Silver, 46 Bronze; 28 hidden) | `ms-lets-go-bowling` only | Missable: only Positive Mental Attitude is ever named, and it's disputed (`ms-balcony-meditation`) |
 | C11 | Properties | 15 base-game garages (8 bought, 7 free), 3 edition garages, 5 safehouses, 0 businesses | 2 garages | GTABase's own summary says 12 garages and 18 vehicles; its lists add up to more |
-| C12 | Random events | No list exists yet | 3 | Recheck when a site publishes one |
+| C12 | Random events | 560 map locations (GTABase), many repeats | 5 | Logging every distinct event is an open question for the owner |
 
 ### C1 — Story missions (GTABase, read to the end 2026-12-04)
 
 Last entry seen: "109. The End of the Road". Every main mission on the index matches a vault note. Two go by other names in the vault: Play Nurse is `m-take-care-of-jason` and Got Pills? is `m-painkiller-supplier` (both aliases are already in the notes). GTABase's index skips number 76 and shows 26 Chapter 4 cards against its own count of 27. The vault's 27th is `m-blood-sweat-and-gear`, which has its own GTABase page but isn't on the index, so it's probably the missing card. The ledger's earlier figure of 123 mixed in optional entries.
 
-### C8 — Collectibles and Collections (GameLeap, 2026-12-04)
+### C8 — Collectibles and Collections (GameLeap and PowerPyx, 2026-12-04)
 
-Single source, and the article is partly automated, so treat the numbers as a first estimate.
+GameLeap's counts now have a second source: PowerPyx's 100% Completion guide (https://www.powerpyx.com/gta-6-100-completion-checklist-guide/, read to the last entry, "100 of 255 Animals studied") agrees on every total below except WAiNK, where it gives 108. PowerPyx says "Nothing is missable for 100% Completion", and Red Bull says the same (C13). Each category is logged here as a count, not as notes. Single collectibles that a story window can close already have their own notes in Collectibles.
 
-| Collection | Total | Needed for 100% | Missable? |
+| Collection | Total | Needed for 100% | Disposition |
 | --- | --- | --- | --- |
-| Collectible cards | 480 in 18 sets | 15 sets (Don't Touch My Deck needs 3) | No, but see the card notes under Collectibles |
-| WAiNK locations | Over 100 | 100 (You WAiNKer!) | No |
-| Magazines, books and comics | 27 plus 7 book swaps | 30 of 34 | Those inside story buildings reportedly turn up elsewhere later |
-| Cocaine Flamingos | 125 | 100 | No |
-| Unique playlists | 2 | 2 | Not stated |
-| Discovered Styles (tattoo magazines, luxury watches) | 79 | 70 | Not stated |
-| Meditation spots | 18 (10 places, some count for both characters) | 15; the trophy needs 18 | The Chapter 1 balcony spot, disputed |
-| Kenton's underwater discoveries | 7 dive sets, 33 discoveries | 5 sets and all 33 | No: Kenton goes quiet after Chapter 1 and returns later |
-| Vehicle scans | 277 base models | 200 | No |
-| Animals | 255 | 100 | No |
-| Stunts | 397 (GTABase trophy list) | Cunning Stunts needs 250 | No |
+| Collectible cards | 480 in 18 sets (both) | 15 sets (Don't Touch My Deck needs 3) | out: not missable as a set. Cards tied to a window are in vault: `ms-vicki-card`, `ms-bryson-powers-card`, `ms-victor-maravilla-card` and others under Collectibles |
+| WAiNK locations | 108 (PowerPyx: 31 landmarks, 35 curiosities, 23 sculptures, 4 Peewees billboards, 15 no-flusher tags); GameLeap "over 100" | 100 (You WAiNKer!) | out: not missable. The 1010 murals and No Flusher trail are in vault as garages (`ms-1010-cheetah-garage`, `ms-no-flusher-garage`) |
+| Magazines, books and comics | 27 plus 7 book swaps (both) | 30 of 34 | out for 100%. Copies inside story buildings are in vault: `ms-house-books-and-magazines`, `ms-passion-bc-book`, `ms-two-pricks-in-the-bush` and others |
+| Cocaine Flamingos | 125 (both) | 100 | out: not missable |
+| Unique playlists | 2, from 5 poster scans (PowerPyx) | 2 | out: not missable (no timing noted by either) |
+| Discovered Styles | 79 (PowerPyx: 13 Jason magazine styles, 15 Lucia magazine styles, 17 magazine tattoos, 34 luxury watches) | 70 | out: not missable. PowerPyx's watch page (https://www.powerpyx.com/?p=382295): one watch (the Silver Ashore) is a solo, morning-only random event. `ms-security-expert-bedroom-watch` is in vault |
+| Meditation spots | 18 at 10 places, both characters (both) | 15; the trophy needs 18 | in vault: `ms-balcony-meditation` (disputed). PowerPyx notes no timing |
+| Kenton's underwater discoveries | 7 dive sets, 33 discoveries (both) | 5 sets and all 33 | out: not missable. PowerPyx: Kenton comes back between Chapters 2 and 3 and his quests stay after the story |
+| Vehicle scans | 277 base models (both). The 280 standouts don't count | 200 | out: not missable |
+| Animals | 255 (both) | 100, binoculars only | out: not missable |
+| Stunts | 397: 130 jumps, 202 under bridges, 40 knife flights, 25 base jumps (PowerPyx; GTABase trophy list) | 300; Cunning Stunts needs 250 | out: not missable. Three stunt sets give vehicles, logged under C5 |
 
 Also on the 100% list: all robberies, Bret's hunting decks, shooting ranges, drone races, and $100,000 of narcotics fenced. Activities: 9 types (Master of None), 80 challenges (One Last Thing needs 50).
 
@@ -533,7 +627,7 @@ Other permanent things the trophy guides mention: an Irredeemable criminal profi
 | Pegassi Residences Garage | After Operation Savage Glory (Ch5) | 3 | out: automatic reward |
 | Southside Storage | Find all five 1010 murals; 1010 Cheetah inside | 1 | in vault: `ms-1010-cheetah-garage` |
 | Del Rio Boulevard Garage | Vanessa's laptop (Ch3), code 92665; car inside | 1 | in vault: `ms-del-rio-boulevard-garage` |
-| Domestic Timbers | Randy's Wish List (Supply & Demand), with a Tempesta | 1 | pending: log as `missable: false` once a second source says the strand stays open |
+| Domestic Timbers | Randy's Wish List (Supply & Demand), with a Tempesta | 1 | added (vault only, 2026-12-04): `ms-domestic-timbers-tempesta`. GTABase (Collect the Tempesta) and KeenGamer agree on the car and garage after Delivery Day; neither gives a deadline |
 | Caledonia Boulevard Garage | GTA+ members, Chapter 3 | 1 | out: membership content (see C10) |
 | Paradise Garage | Ultimate Edition | 1 | out: automatic reward (see C10) |
 | Shore Court Garage | Pre-order bonus, with the '55 Stanier | 1 | out: automatic reward (see C10) |
@@ -541,6 +635,68 @@ Other permanent things the trophy guides mention: an Irredeemable criminal profi
 | 5 safehouses (Key Lento, Starlet Motel, Bayside, The Y Hotel, Pegassi Towers) | Story | 0 | out: story. They can't be bought and add no spots |
 
 GTABase lists no businesses.
+
+---
+
+## C13 — 100% Completion checklist (Red Bull, 2026-12-04)
+
+Source: https://www.redbull.com/au-en/gta-6-100-percent-checklist, read to the end. The checklist only shows after the story, but earlier progress counts. 35 requirements in three groups (12 Story & Tasks, 20 Exploration & Activities, 3 Discoveries). Red Bull says nothing on it can be missed, and that single optional tasks can expire without hurting the total. That's one source, so each row still points at the catalogue that has to prove it. Reward: the A Long Road trophy (C9).
+
+Second source (2026-12-04): PowerPyx's 100% Completion guide (https://www.powerpyx.com/gta-6-100-completion-checklist-guide/), plus its pool (https://powerpyx.com/gta-6-all-pool-opponent-locations) and video game (https://powerpyx.com/gta-6-all-video-game-locations) pages. It agrees on all 35 targets and says nothing on the list is missable, so the activity rows below are out on two sources.
+
+| Requirement | Target | Disposition | Notes |
+| --- | --- | --- | --- |
+| Complete the story | 91 main missions | see C1 | GTABase counts 109; sites count by different rules |
+| Optional tasks | 100 | see C2 | |
+| Gang Operations | 39 of 39 | see C14 | All needed, so one that closes would block 100% |
+| Bank jobs | 22 of 22 | see C14 | All needed |
+| Payday loan jobs | 7 of 7 | see C14 | All needed |
+| Smash 'n' Grabs | 34 of 35 | see C14 | |
+| Stick-ups | 50 of 91 | see C14 | |
+| Bank vaults | 8 of 8 | see C14 | All needed |
+| Fence sales: drugs $100,000, jewellery $100,000, marked banknotes $250,000, vehicles $200,000 | 4 requirements | see C14 | Totals, so a closed fence only matters if no other buys the same goods |
+| Kenton sets, card sets, WAiNK, underwater discoveries, magazines, meditations, Cocaine Flamingos, playlists, Styles | 9 requirements | see C8 | Targets match GameLeap's |
+| Unique races | 30 of 40 | out: not missable (2026-12-04) | PowerPyx: race icons show up within about 100 m, no timing noted. 10 spare. Whether the timed Race Against Yago (`ms-race-against-yago`) is one of the 40 isn't stated; even so, 30 of 40 leaves room |
+| Race challenge gold medals | 10 of 13 | out: not missable (2026-12-04) | PowerPyx: pick the easiest 10, no timing noted |
+| Shooting range gold medals | 42 of 42 | out: not missable (2026-12-04) | PowerPyx: two ranges, $5 waiver each, no timing noted. Every course's gold at a range also gives a one-time Focus boost (C7, `ms-shooting-range-focus`) |
+| Video games | 4 of 4 | out: not missable (2026-12-04) | PowerPyx (video games page): Tenebrae Lux, Street Trash III and Time Jackers Rewind are on the home TV console; Bang For Your Buck is only on arcade cabinets (one outside Bargain World, Port Gellhorn). The TV games are out of reach in Chapter 2 and come back from Chapter 3 and after the story. Only starting each counts |
+| Pool opponents | 5 of 7 | out: not missable (2026-12-04) | PowerPyx (pool page) lists all 7: The Rusty Anchor (Key Lento), Skeeter's (Hamlet), Zotico's (Balsero), The Thirsty Wolf (Belville), Jacob's Tavern (Milport), Delights Cabaret (Port Gellhorn) and Kowaachobee Cafe & Bar (Buckskin Swamp). **Delights is one of the 7**, and PowerPyx says it reopens later if missed in Chapter 2. That backs KeenGamer and game-checklists against the Chapter 2 deadline on `ms-delights-pool-game` (correction reported). The Rusty Anchor opponent is sometimes absent; come back later |
+| Mini golf | 2 of 3 | out: not missable (2026-12-04) | PowerPyx: King Gator Adventure Golf, Frontier Adventure Golf and Dino Golf Challenge; the two big golf courses don't count |
+| Basketball hoops | 90 of 100 | out: not missable (2026-12-04) | PowerPyx: one score per hoop, filterable on the map |
+| Drone time trials | 42 of 42 | out: not missable (2026-12-04) | PowerPyx: 14 places with 3 races each; beat par on the first two, just finish the third |
+| Stunts | 300 of 397 | see C8 | The Cunning Stunts trophy needs 250 |
+| Challenges | 70 of 80 | out: not missable (2026-12-04) | PowerPyx: all open from the start; it suggests leaving them for last |
+| Bret's target decks | 15 of 15 | see C2 | Decks stay open after the story (fail-state check) |
+| Vehicle scans | 200 of 277 | see C8 | |
+| Standard weapons | 50 of 66 | see C4 | |
+| Animal species | 100 of 255 | see C8 | |
+
+---
+
+## C14 — Robberies, crime jobs and fences
+
+Resolved 2026-12-04 (no per-job lists exist; GTABase's 100% guide says the map's Robberies filter tracks each type). Counts are Red Bull's (C13), confirmed by GTABase's 100% guide (https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist). Fences from GTABase's and PowerPyx's fence guides (https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy, https://www.powerpyx.com/gta-6-all-fence-locations/). Earlier note: The inclusion rule leaves repeatable jobs out, but Steal the Gold Blammer shows a job can vanish if others are done first, and 100% needs every Gang Operation, bank job, payday loan job and vault. So each type needs its list walked to confirm nothing closes. Quick missables guides put this area on their lists too: Stealthy Gaming lists Yasmani's vault jobs, and Gameriv lists registering cars with Moses before Checking Out (https://stealthygaming.com/?p=38442, https://gameriv.com/gta-6-all-points-of-no-return/, both 2026-12-04). Fences that close at a chapter change were found in earlier sweeps (below).
+
+| Entry | Disposition | Notes |
+| --- | --- | --- |
+| Gang Operations (39) | out: repeatable, not missable | GTABase's 100% guide: 19 are marked by the story; if you miss a valuable the location respawns, after a long wait. GTABase and Red Bull (C13) both say nothing on the 100% list can be missed and all of it can be done after the story. No per-location list exists (the map filter tracks them) |
+| Bank jobs (22) | out: repeatable, not missable | GTABase: unlock after Credit Check (Dye Pack Jammer). Small banks need the cash drawer and safe. ATM jobs aren't part of this count. No closure stated by any source |
+| Payday loan jobs (7) | out: free-roam robberies, not missable; Yasmani's tip added: `m-yasmanis-payday-loans-jobs` | GTABase and KeenGamer: unlock after Credit Check. KeenGamer lists all 7 (Hamlet ×2, Southside, Little Cuba, Rockridge, La Perle, Port Gellhorn) and says stores reopen after a robbery. Yasmani's job covers two of them |
+| Smash 'n' Grabs (35) | out: repeatable, not missable | GTABase: pawn shops open after Coffee Break, jewellery stores after Yasmani's Jewelry Jobs; each must be robbed once with its safe and cases. Hit Avery Pawn is one of the pawn shops (C2). Whether the job in `ms-twist-wrist-smash-grab` counts as one isn't stated |
+| Stick-ups (91) | out: repeatable, not missable | Only 50 of 91 needed. No closure stated |
+| Bank vaults (8) | out: repeatable, not missable; missions added: `m-thats-where-the-money-is`, `m-tail-the-security-van` | GTABase: the vaults open with That's Where the Money Is… (after VCIA Takedown); after it, Yasmani's $10,000 van tips can be bought again and again. Steal the Gold Blammer is in vault: `m-steal-the-gold-blammer`, `ms-gold-blammer` |
+| Yasmani's ATM jobs (3 marked ATMs) | added: `m-yasmanis-atm-jobs`, `ms-yasmanis-atm-jobs` | The only job type found that closes: the tip's ATMs are full for one in-game day (GTABase, PowerPyx). Not on the 100% list |
+| Robbery tips: Dunk, Tyrone | added: `m-dunks-robbery-tips`, `m-tyrones-robbery-tips` | See C2 |
+| Hit Avery Pawn, Hit Kingpin Bowling | in vault: `m-hit-avery-pawn`, `ms-hit-avery-pawn`, `m-hit-kingpin-bowling`, `ms-lets-go-bowling` | See C2 |
+| Brian's fence (Key Lento) | out: no unique content | Opens after Lab Fees (GTABase); closes after Chapter 1 (PowerPyx). Fence totals count any fence, so it doesn't matter for 100% |
+| Donnie's fence (Key Lento) | in vault: `ms-donnies-fence` | Closes after Swamped (PowerPyx) |
+| Dunk's fence (Port Gellhorn) | out: no closure | Opens after Slam Dunk (GTABase); paused during part of the story, back afterwards (PowerPyx) |
+| Tyrone's fence (La Perle) | out: no closure | Opens after Here, Kitty Kitty; best for narcotics. Still open after the story (PowerPyx) |
+| Yasmani's fence (Little Cuba) | out: no closure | Opens after Boobie Time; best for jewellery and marked bills. Still open after the story (PowerPyx) |
+| Moses (cars, Port Gellhorn) | out: no closure | Opens after Moses; cars without a tracker only. Still open after the story (PowerPyx) |
+| Randy (cars, Balsero) | out: no closure | Opens after Clonin' Keys, Makin' Gs; high-end cars. Still open after the story (PowerPyx) |
+| Fence sales for 100% (drugs, jewellery, marked bills, vehicles) | out: not missable | Totals, and Tyrone and Yasmani buy all three kinds of loot after the story, while Moses, Randy and the Pay 'n' Sprays take cars. So no closed fence can block them |
+| Moses's car registration | in vault: `ms-moses-sultan` (vault only) | Gameriv lists registering cars before Checking Out as missable; the re-check against Gameriv wasn't done on 2026-12-04 (fetch limit). Backlog |
 
 ---
 

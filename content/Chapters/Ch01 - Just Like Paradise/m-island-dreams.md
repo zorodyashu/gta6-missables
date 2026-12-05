@@ -6,7 +6,7 @@ name: "Island Dreams"
 chapter: ch01
 order: 90
 kind: story
-requires: [m-gone-fishing]
+requires: [m-hey-arnold]
 protagonist: jason
 point_of_no_return: false
 replayable: no
@@ -67,4 +67,4 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: not stated per mission. VGC says several missions open in any order after Prologue and Gone Fishing without naming them, so it's anchored at Gone Fishing. Unconfirmed. Checked 2026-12-03. `requires` was [m-hey-arnold], which came from list order. Re-checked 2026-12-04 (GTABase mission page, PowerPyx and VGC hubs): still not stated.
+- Unlock: opens after Hey Arnold!; talk to Kenton at his beach shop (PowerPyx mission page, https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/). Checked 2026-12-04. `requires` was [m-gone-fishing], an unsourced anchor (before that [m-hey-arnold] from list order, now backed by a source).

@@ -54,3 +54,4 @@ After the program ends (once you've dealt with the president inside it), pick up
 - Whether it can be collected later isn't stated. Recorded as `permanent` because GTABase flags it Missable.
 - **Single source.** `verified: false` until a second source confirms it.
 - Found in the 2026-12-02 unique-weapon sweep. See [[GTA 6 Coverage Ledger]] (C4).
+- 2026-12-04 second-source pass: no second source on missability. Beebom (https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/) says to pick up the Brainwasher 1922 before leaving the bunker after the last loop, and calls the lab pistol the Duke 1922. Critical Hits (https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-completar-project-rumba-brainwashing) instead says the pistol picked up in the ruined lab is the Brainwasher. Neither says whether it can be missed. Unlock agreed: after President Russo's Bunkers, Chapter 3.

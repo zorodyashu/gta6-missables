@@ -50,3 +50,4 @@ Personal preference. Doing the painting at all is what counts. See ms-house-repa
 
 - Single source (Beebom choices). It says leaving the walls unpainted lowers the relationship, but the color itself doesn't matter. The house is lost at the end of the chapter anyway.
 - Not tied to a specific mission, so `mission` is empty and it's treated as a free-roam choice.
+- 2026-12-04 second-source pass: no second source. MeowDB's choices page lists house repairs among things that raise Lucia's relationship before Coming Home, but doesn't mention paint colour or leaving walls unpainted.

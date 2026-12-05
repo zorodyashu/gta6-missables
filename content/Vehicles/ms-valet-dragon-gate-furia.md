@@ -56,3 +56,4 @@ Lucia gets a quick reaction prompt when it happens. See d-valet-reaction.
 - Leonidex confirms Lucia, outside the Y Hotel, night, and the Piccia Dragon Gate Furia. It gives no window.
 - `verified: false`: KS draws on Leonidex, so these aren't two independent sources, and the deadline is unconfirmed. `closes_mission: m-sunset` follows KS's advice to try before the chapter transition.
 - Opening after Ocean Beach is an inference: the couple moves into the hotel in that mission.
+- 2026-12-04 second-source pass: no independent second source. A search found guides placing a Dragon Gate Furia at the Y Hotel valet drop-off from Chapter 4 (games.gg, XboxPlay, not opened), one saying it doesn't show every visit; none described the mix-up or a deadline.

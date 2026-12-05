@@ -4,7 +4,7 @@ type: gta-mission
 id: m-veteran-hunted
 name: "Veteran Hunted"
 chapter: ch02
-order: 159
+order: 165
 kind: side
 requires: [m-coffee-break]
 protagonist: jason
@@ -67,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-veteran-hunted`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-veteran-hunted`.
+- Order (2026-12-04, Backlog item 8): was 159, a guess. PowerPyx's list puts it after Prepare for Vice City (160), so 165.
 - Unlock: Coffee Break: Bret texts afterwards (KS Gaming Media). Checked 2026-12-04.

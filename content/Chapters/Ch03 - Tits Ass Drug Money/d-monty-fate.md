@@ -55,3 +55,4 @@ During the questioning, raise and lower him as asked but don't drop him all the 
 - FinalBoss: keep Monty above the water until the questions are done for the Professional bonus.
 - `impact: major` because the choice decides whether a character lives, per the spec's scale. No later consequence has been reported. If none turns up, this could be downgraded.
 - `spoiler: full` for the life-or-death situation.
+- 2026-12-04 second-source pass: **Disagreement, data not changed.** MeowDB's choices page (https://meowdb.com/gta6/choices) says Monty dies either way: if you pull him back, Andrea shoots him. That contradicts .a (Monty is spared) and would make the choice cosmetic rather than a character's fate. GTABase and FinalBoss don't say he survives .a explicitly either.

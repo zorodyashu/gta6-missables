@@ -48,3 +48,4 @@ Pick whichever you like.
 ## Research
 
 - Single source. PowerPyx says you choose how Jason responds but doesn't list the options or any effect. Labels are placeholders until the real wording is known. `impact: none` assumes no source reports an effect.
+- 2026-12-04 second-source pass: GTABase's Pool Day page (https://www.gtabase.com/gta-6/missions/pool-day) has a People Watching objective where you look at the man on the inflatable flamingo and guess his job. No options or effects listed. Labels are still placeholders.

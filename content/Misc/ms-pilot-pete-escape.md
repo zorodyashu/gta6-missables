@@ -52,3 +52,4 @@ Pilot Pete's questline is one of those that count toward the Strangers & Freaks 
 - Only GTABase says this: abandoning Pilot Pete permanently locks you out of "some optional content later". It doesn't say what.
 - Bloxodes lists Pilot Pete's questline among those counting toward Strangers & Freaks, and says it's Jason-only. Whether the locked content is that questline is unconfirmed, so `completion: unknown`.
 - FinalBoss's Chapter 3 walkthrough has Pete leading Jason through the hangar, which is why `protagonist: jason`.
+- 2026-12-04 second-source pass: PowerPyx's Company Property walkthrough (https://www.powerpyx.com/gta-6-company-property-walkthrough/) has you follow Pete through the escape and into the plane, with no failure or alternate outcome described. A search summary mentioned a "Pete died" mission fail during the ambush (not confirmed on an opened page), which would make this a fail state rather than a missable. Still single-source.

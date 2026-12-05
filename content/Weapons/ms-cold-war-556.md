@@ -55,3 +55,4 @@ Follow Jose's trail to the IAA black site. When you open the vehicle bay, pick u
 - Rosenberry Rooms (weapons list, read in the 2026-12-02 C4 sweep): marks it missable and not re-obtainable.
 - Sources disagree on whether it can be missed, so it's on the tracker (protocol rule), `hard` and `verified: false`. The ledger had it pending for a third source. Dexerto (C4 sweep) places it at the end of the questline without a deadline.
 - Found in the 2026-12-03 Strangers & Freaks sweep. See [[GTA 6 Coverage Ledger]] C4.
+- 2026-12-04 second-source pass: VGC's President's Bunker walkthrough (https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/) puts the rifle in the hangar of the second bunker and says you keep it once picked up, but doesn't say whether it can be missed (it does say the tank can be retrieved again). holdtoreset's bunker guide doesn't mention it. Still disputed.

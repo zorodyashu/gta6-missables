@@ -4,9 +4,9 @@ type: gta-mission
 id: m-race-against-yago
 name: "Race Against Yago"
 chapter: ch03
-order: 134
+order: 225
 kind: side
-requires: [m-dealers-choice]
+requires: [m-bumper-to-bumper]
 protagonist: jason
 point_of_no_return: false
 replayable: unknown
@@ -14,8 +14,8 @@ trigger: invitation
 trigger_hint: "Yago messages about a race; a marker with an hourglass shows on the map"
 starts_from:
 missable: true
-opens_mission:
-opens_when:
+opens_mission: m-bumper-to-bumper
+opens_when: complete
 opens_chapter: ch03
 opens_note: "A few in-game days after Yago's second job (Bumper to Bumper). His street-racing chain starts after Dealer's Choice."
 closes_mission: m-the-cartel-heist
@@ -71,4 +71,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-race-against-yago`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-race-against-yago`.
-- Unlock: A few in-game days after Bumper to Bumper (PowerPyx, GTABase, FinalBoss). Yago's chain starts after Dealer's Choice (FinalBoss), and his earlier races aren't tracked, so Dealer's Choice is the anchor. Checked 2026-12-04.
+- Order (2026-12-04, Backlog item 8): was 134, a guess. PowerPyx's mission list puts it after Ride or Die, so 225.
+- Unlock: A few in-game days after Bumper to Bumper (PowerPyx, GTABase, FinalBoss). Checked 2026-12-04. `requires` was `[m-dealers-choice]` until Join a Street Race and Bumper to Bumper got mission notes (2026-12-04).

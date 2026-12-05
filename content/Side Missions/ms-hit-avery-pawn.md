@@ -18,7 +18,7 @@ closes_chapter:
 closes_note: "No source confirms it closes. Guides recommend it before Checking Out."
 hint: "A local shop full of jewelry looks like an easy score."
 trigger:
-trigger_hint:
+trigger_hint: "One of the jobs marked on the map after Coffee Break"
 response:
 time_limit:
 completion: unknown

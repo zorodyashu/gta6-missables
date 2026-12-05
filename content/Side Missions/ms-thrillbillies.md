@@ -18,7 +18,7 @@ closes_chapter: ch02
 closes_note:
 hint: "Someone working outside your room has a racing invite for you."
 trigger: invitation
-trigger_hint:
+trigger_hint: "Wyman at the motel passes on Billy's invite"
 response:
 time_limit:
 completion: unknown
@@ -69,3 +69,4 @@ Finish it and its follow-up before you leave Port Gellhorn to be safe.
 - Same audit, the strand itself still conflicts: Ofzen says nothing in Billy's Mud Club jobs closes and KeenGamer says the chain carries into Chapter 3, while Rosenberry says it ends with the chapter. KeenGamer says Thrillbillies opens after Coffee Break; Rosenberry says the Wyman encounter opens it. Still `verified: false`.
 - 2026-12-03 game-checklists sweep: game-checklists.com says Thrillbillies is not missable: players played it and the rest of Billy's missions after Chapter 2 once the heat died down. It lists Wyman's Dominator encounter in the motel lot as tied to the motel stay (look out before Checking Out). Adds weight to the 'strand continues' side; still `verified: false`.
 - 2026-12-03 Strangers & Freaks sweep: GameSpot: Billy's questline starts through Wyman in the Starlet Motel lot in Chapter 2 and finishes in Chapter 3. It counts the strand among missable starts but gives no deadline.
+- 2026-12-04 second-source pass: XboxPlay's missables guide (https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710) lists finishing Billy's Port Gellhorn jobs before Checking Out as an extra. Gameriv's and FandomWire's lists don't mention Billy. Adds to the cautious side, but the conflict with the 'strand continues' sources stands.

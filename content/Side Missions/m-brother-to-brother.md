@@ -4,7 +4,7 @@ type: gta-mission
 id: m-brother-to-brother
 name: "Brother to Brother"
 chapter: ch03
-order: 135
+order: 255
 missable: false
 kind: side
 requires: [m-race-against-yago]
@@ -72,4 +72,5 @@ Only reachable if you completed the timed race in ms-race-against-yago. It count
 - `order: 135` is a rough placement. The chain needs several waits of a few in-game days, so it usually finishes mid-chapter.
 - No source says whether Brother to Brother itself expires at the chapter end.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- Order (2026-12-04): was 135. Moved to 255 so it sorts after Race Against Yago (225); PowerPyx's list puts it after Mall Rats, before Cooties.
 - Unlock: Bumper to Bumper and Race Against Yago, then Yago's message (GTABase). Checked 2026-12-04. `requires` was `[m-dealers-choice]` until Race Against Yago got a mission note (2026-12-04).

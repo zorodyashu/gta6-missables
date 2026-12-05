@@ -50,3 +50,4 @@ Personal preference. Both lead to the same reward.
 
 - GTABase (The Final Flush): both options lead to a one-star wanted level and the Stamina notification. Whether either changes anything else isn't stated, so `impact: none`.
 - Recorded because the spec tracks every decision. Single source, `verified: false`.
+- 2026-12-04 second-source pass: PowerPyx's Final Flush walkthrough (https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/) describes one fixed sequence (send Dr. Merle out with the button, then get in yourself before security arrives) and no choice. Doesn't contradict GTABase, but doesn't confirm a choice exists. Reward: permanent stamina boost.

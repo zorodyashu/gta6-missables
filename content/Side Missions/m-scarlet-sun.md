@@ -1,0 +1,67 @@
+---
+created: "2026-12-04T18:00"
+type: gta-mission
+id: m-scarlet-sun
+name: "Scarlet Sun (Aura Reading)"
+chapter: ch02
+order: 240
+missable: false
+kind: side
+requires: []
+protagonist: any
+point_of_no_return: false
+replayable: unknown
+trigger: text
+trigger_hint: "Get an aura reading at Scarlet Sun's roadside stand, then wait a few days for her text"
+starts_from:
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+spoiler: minimal
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.gtabase.com/gta-6/strangers/scarlet-sun"
+  - "https://www.powerpyx.com/?p=367985"
+tags: [gta6, gta6/mission, gta6/side-mission]
+---
+
+# Scarlet Sun (Aura Reading)
+
+## Summary
+
+A roadside psychic invites you back for a free ritual to meet your guardian angel.
+
+## Point of No Return
+
+## Closes at This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Missable", kind, severity, closes_when AS "When", verified
+FROM -"_templates"
+WHERE type = "gta-missable" AND closes_mission = this.id
+SORT severity ASC
+```
+
+## Decisions in This Mission
+
+```dataview
+TABLE WITHOUT ID link(file.link, name) AS "Decision", moment, impact, timed, reversible
+FROM -"_templates"
+WHERE type = "gta-decision" AND mission = this.id
+```
+
+## Notes
+
+- Also called: Scarlet, the aura reading, the psychic.
+
+## Research
+
+- Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
+- GTABase: Chapter 2 (the ledger had Chapter 1), either protagonist. Get a reading at her stand, usually in Grayson, then her text comes a few in-game days later. No reward beyond about $30 from her tip jar.
+- Unlock: no mission. An aura reading at her stand, then her text (GTABase). Checked 2026-12-04.

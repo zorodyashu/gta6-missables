@@ -50,3 +50,4 @@ Later in the mission, a tiger may block the route. Stand still, or throw raw mea
 ## Research
 
 - Single source. PowerPyx describes the rock paper scissors game and the losing outcome, but not the winning one.
+- 2026-12-04 second-source pass: GTABase's Fresh Evidence page (https://www.gtabase.com/gta-6/missions/fresh-evidence) confirms the rock, paper, scissors game and the losing outcome (match the mural symbols, insert the toy, open the door), but also doesn't describe winning. .a is still undocumented.

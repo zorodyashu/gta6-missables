@@ -48,3 +48,4 @@ Accept. It's free relationship progress.
 ## Research
 
 - Single source (VGC's Coming Home walkthrough). The boost is described from the author's own playthrough.
+- 2026-12-04 second-source pass: PowerPyx's Coming Home walkthrough (https://www.powerpyx.com/?p=369735) describes the dance but lists no relationship effect. GamingProMax repeats VGC's boost, citing VGC, so it isn't independent. Still single-source.

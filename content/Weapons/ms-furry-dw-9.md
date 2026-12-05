@@ -25,6 +25,7 @@ time_limit: "Seconds. If you wait or drive off, the police shoot him."
 completion: unknown
 location: "Miramar Drive, Crosstown (also reported in Bayside, east of Jack of Hearts, and on Santiago Ave in Rockridge)"
 requires: []
+from_event: ev-no-paws-clause
 reward: "Furry DW-9, a unique SMG"
 spoiler: minimal
 verified: true

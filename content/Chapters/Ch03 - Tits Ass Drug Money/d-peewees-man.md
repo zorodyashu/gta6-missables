@@ -50,3 +50,4 @@ Personal preference.
 
 - Only GTABase has this. It says the choice only changes the conversation.
 - How much cash .b costs isn't stated.
+- 2026-12-04 second-source pass: PowerPyx's Top Billing walkthrough (https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/) only has you order food from the clerk at Peewees; no stranger or choice. Still single-source.

@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-04T17:50:18",
+    "generated":  "2026-12-04T21:05:40",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -400,7 +400,7 @@ window.GUIDE_DATA = {
                          "order":  90,
                          "kind":  "story",
                          "requires":  [
-                                          "m-gone-fishing"
+                                          "m-hey-arnold"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
@@ -416,6 +416,27 @@ window.GUIDE_DATA = {
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/island-dreams",
                                          "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/"
+                                     ]
+                     },
+                     {
+                         "id":  "m-search-the-dive-sites",
+                         "name":  "Search the Dive Sites",
+                         "chapter":  "ch01",
+                         "order":  95,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-island-dreams"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Kenton Rees, a dive shop owner in the Keys, marks shipwrecks for Jason to search with a metal detector.",
+                         "notes":  "- Also called: Kenton\u0027s dive sites, Check in with Kenton (the scene that adds more sites).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+                                         "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
                      {
@@ -440,6 +461,27 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/feng-shui"
+                                     ]
+                     },
+                     {
+                         "id":  "m-catch-a-bigger-fish",
+                         "name":  "Catch a Bigger Fish",
+                         "chapter":  "ch01",
+                         "order":  105,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-feng-shui"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Cal challenges Jason to catch a big stoplight parrotfish out in Gambit Bay.",
+                         "notes":  "- Also called: Cal\u0027s fishing challenge.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
+                                         "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
                      {
@@ -541,10 +583,56 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-deposit-cash-into-buckme",
+                         "name":  "Deposit Cash Into BuckMe",
+                         "chapter":  "ch01",
+                         "order":  150,
+                         "kind":  "story",
+                         "requires":  [
+                                          "m-buck-me"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "no",
+                         "summary":  "Deposit cash into your BuckMe checking account at any ATM.",
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/missions/gta-6/",
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
+                                         "https://www.gtabase.com/gta-6/missions/deposit-cash-into-buckme"
+                                     ]
+                     },
+                     {
+                         "id":  "m-save-for-the-future",
+                         "name":  "Save for the Future",
+                         "chapter":  "ch01",
+                         "order":  160,
+                         "kind":  "story",
+                         "requires":  [
+                                          "m-buck-me"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "no",
+                         "summary":  "Move money into BuckMe Family Savings to reach the next goal and unlock its perks.",
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/missions/gta-6/",
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
+                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
+                                         "https://www.gtabase.com/gta-6/missions/save-for-the-future"
+                                     ]
+                     },
+                     {
                          "id":  "m-find-the-lost-drugs",
                          "name":  "Find the Lost Drugs",
                          "chapter":  "ch01",
-                         "order":  145,
+                         "order":  165,
                          "kind":  "side",
                          "requires":  [
                                           "m-down-to-earth"
@@ -573,52 +661,6 @@ window.GUIDE_DATA = {
                                          "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
                                          "https://game-checklists.com/gta6/guides/missables/"
-                                     ]
-                     },
-                     {
-                         "id":  "m-deposit-cash-into-buckme",
-                         "name":  "Deposit Cash Into BuckMe",
-                         "chapter":  "ch01",
-                         "order":  150,
-                         "kind":  "story",
-                         "requires":  [
-                                          "m-down-to-earth"
-                                      ],
-                         "protagonist":  "jason",
-                         "point_of_no_return":  false,
-                         "replayable":  "no",
-                         "summary":  "Deposit cash into your BuckMe checking account at any ATM.",
-                         "spoiler":  "minimal",
-                         "verified":  true,
-                         "sources":  [
-                                         "https://www.gtabase.com/missions/gta-6/",
-                                         "https://www.powerpyx.com/?p=367985",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
-                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.gtabase.com/gta-6/missions/deposit-cash-into-buckme"
-                                     ]
-                     },
-                     {
-                         "id":  "m-save-for-the-future",
-                         "name":  "Save for the Future",
-                         "chapter":  "ch01",
-                         "order":  160,
-                         "kind":  "story",
-                         "requires":  [
-                                          "m-deposit-cash-into-buckme"
-                                      ],
-                         "protagonist":  "jason",
-                         "point_of_no_return":  false,
-                         "replayable":  "no",
-                         "summary":  "Move money into BuckMe Family Savings to reach the next goal and unlock its perks.",
-                         "spoiler":  "minimal",
-                         "verified":  true,
-                         "sources":  [
-                                         "https://www.gtabase.com/missions/gta-6/",
-                                         "https://www.powerpyx.com/?p=367985",
-                                         "https://beebom.com/gta-6-missions-list-walkthrough/",
-                                         "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/",
-                                         "https://www.gtabase.com/gta-6/missions/save-for-the-future"
                                      ]
                      },
                      {
@@ -808,6 +850,29 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-donnies-lost-drugs",
+                         "name":  "Donnie\u0027s Lost Drugs",
+                         "chapter":  "ch01",
+                         "order":  215,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-swamped"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Brian sends Jason to dive on a sunken boat off Key Lento for a bag of drugs Donnie lost.",
+                         "notes":  "- Also called: the underwater drugs, the sunken boat job.\r\n- Not the same job as Find the Lost Drugs (`m-find-the-lost-drugs`), the land search across four zones. Both are Chapter 1 and both involve Donnie, which is why they were once merged.",
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/donnies-lost-drugs",
+                                         "https://powerpyx.com/gta-6-donnies-lost-drugs-walkthrough",
+                                         "https://www.ofzenandcomputing.com/gta-6-donnies-lost-drugs-side-mission/",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-recalibration",
                          "name":  "Recalibration",
                          "chapter":  "ch01",
@@ -934,6 +999,69 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-skunk-apeology-101",
+                         "name":  "Skunk Apeology 101",
+                         "chapter":  "ch01",
+                         "order":  241,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A cryptid hunter named Kirk takes you into the Mariana County swamps at night to look for signs of the creature he calls Mr. Mangrove.",
+                         "notes":  "- Also called: Search for the Skunk Ape, Search Skunk Ape, Kirk\u0027s first mission.\r\n- Kirk\u0027s strand counts toward the Strangers \u0026 Freaks trophy (see [[GTA 6 Coverage Ledger]]).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-search-for-tree-effigies",
+                         "name":  "Search for Tree Effigies",
+                         "chapter":  "ch01",
+                         "order":  242,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-skunk-apeology-101"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Kirk sends you back into the swamp to find three carved effigies on the trees.",
+                         "notes":  "- Also called: Kirk\u0027s second mission, the tree carvings.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-help-kirk-find-mr-mangrove",
+                         "name":  "Help Kirk Find Mr. Mangrove",
+                         "chapter":  "ch01",
+                         "order":  243,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-search-for-tree-effigies"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Kirk takes you up in his helicopter with a tranquilizer rifle for a last attempt to catch the swamp creature.",
+                         "notes":  "- Also called: Kirk\u0027s third mission, Mr. Mangrove.\r\n- Kirk\u0027s reward vehicle, the Mister Mangrove Laird 350, is covered in the ledger (C2, not missable).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-discharge-time",
                          "name":  "Discharge Time",
                          "chapter":  "ch01",
@@ -1036,7 +1164,7 @@ window.GUIDE_DATA = {
                          "order":  40,
                          "kind":  "story",
                          "requires":  [
-                                          "m-take-care-of-jason"
+                                          "m-whats-in-the-bag"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -1059,7 +1187,7 @@ window.GUIDE_DATA = {
                          "order":  50,
                          "kind":  "story",
                          "requires":  [
-                                          "m-overnight-charges"
+                                          "m-whats-in-the-bag"
                                       ],
                          "protagonist":  "lucia",
                          "point_of_no_return":  false,
@@ -1100,6 +1228,27 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/girls-trip"
+                                     ]
+                     },
+                     {
+                         "id":  "m-pick-up-a-gun",
+                         "name":  "Pick Up a Gun",
+                         "chapter":  "ch02",
+                         "order":  65,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-girls-trip"
+                                      ],
+                         "protagonist":  "lucia",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Lucia heads to the Port Gellhorn gun store to buy a weapon or take one out of her locker.",
+                         "notes":  "- Also called: buy a gun, the Ammu-Nation errand.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/pick-up-a-gun",
+                                         "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
                      {
@@ -1218,6 +1367,48 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/daily-driver"
+                                     ]
+                     },
+                     {
+                         "id":  "m-steal-vehicles-for-moses",
+                         "name":  "Steal Vehicles for Moses",
+                         "chapter":  "ch02",
+                         "order":  115,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-daily-driver"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Moses, a chop shop owner in Port Gellhorn, sends you a list of six cars to steal and bring in one at a time.",
+                         "notes":  "- Also called: Moses\u0027 list, Moses deliveries.\r\n- The reward car is recorded in `ms-moses-sultan` (vault only).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-collect-moses-gift",
+                         "name":  "Collect Moses\u0027 Gift",
+                         "chapter":  "ch02",
+                         "order":  116,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-steal-vehicles-for-moses"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Moses texts that he\u0027s left a thank-you in the small garage beside his shop.",
+                         "notes":  "- The reward is `ms-moses-sultan` (vault only), Moses\u0027 Sultan.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/collect-moses-gift",
+                                         "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses"
                                      ]
                      },
                      {
@@ -1418,10 +1609,31 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-hit-kingpin-bowling",
+                         "name":  "Hit Kingpin Bowling",
+                         "chapter":  "ch02",
+                         "order":  158,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-coffee-break"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Lucia and Jason rob a bowling alley run by a gang, with three valuables worth taking.",
+                         "notes":  "- Also called: Kingpin Bowling, the bowling alley robbery, Let\u0027s Go Bowling.\r\n- The trophy and the shotgun are in `ms-lets-go-bowling` (vault only, because the alley respawns).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/hit-kingpin-bowling",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-impounded-vehicle",
                          "name":  "Impounded Vehicle",
                          "chapter":  "ch02",
-                         "order":  158,
+                         "order":  159,
                          "kind":  "side",
                          "requires":  [
                                           "m-breakfast-run"
@@ -1439,30 +1651,6 @@ window.GUIDE_DATA = {
                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
                                          "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
-                                     ]
-                     },
-                     {
-                         "id":  "m-veteran-hunted",
-                         "name":  "Veteran Hunted",
-                         "chapter":  "ch02",
-                         "order":  159,
-                         "kind":  "side",
-                         "requires":  [
-                                          "m-coffee-break"
-                                      ],
-                         "protagonist":  "jason",
-                         "point_of_no_return":  false,
-                         "replayable":  "unknown",
-                         "summary":  "A hunter invites Jason on a deer hunt near Mount Kalaga.",
-                         "notes":  "- The item record for this job is `ms-veteran-hunted` (vault only: no source says it closes).",
-                         "spoiler":  "minimal",
-                         "verified":  false,
-                         "sources":  [
-                                         "https://www.powerpyx.com/?p=367985",
-                                         "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
-                                         "https://ksgamingmedia.com/gta6/guides/chapter-2/",
-                                         "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
-                                         "https://finalboss.io/gta-6-chapter-2-walkthrough"
                                      ]
                      },
                      {
@@ -1487,6 +1675,80 @@ window.GUIDE_DATA = {
                                          "https://beebom.com/gta-6-missions-list-walkthrough/",
                                          "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
                                          "https://www.gtabase.com/gta-6/missions/prepare-for-vice-city"
+                                     ]
+                     },
+                     {
+                         "id":  "m-veteran-hunted",
+                         "name":  "Veteran Hunted",
+                         "chapter":  "ch02",
+                         "order":  165,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-coffee-break"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A hunter invites Jason on a deer hunt near Mount Kalaga.",
+                         "notes":  "- The item record for this job is `ms-veteran-hunted` (vault only: no source says it closes).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough",
+                                         "https://ksgamingmedia.com/gta6/guides/chapter-2/",
+                                         "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+                                         "https://finalboss.io/gta-6-chapter-2-walkthrough"
+                                     ]
+                     },
+                     {
+                         "id":  "m-brets-hunting-decks",
+                         "name":  "Bret\u0027s Hunting Decks",
+                         "chapter":  "ch02",
+                         "order":  166,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-veteran-hunted"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Bret Vogel sends Jason decks of animals to hunt and bring back in good condition.",
+                         "notes":  "- Also called: Bret\u0027s Target Decks, the hunting decks.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-wymans-classic-car-collection",
+                         "name":  "Wyman\u0027s Classic Car Collection (Ultimate Edition)",
+                         "chapter":  "ch02",
+                         "order":  167,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-thrillbillies"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Wyman asks you to scan five wrecks so he can restore them, then sells you the finished cars.",
+                         "notes":  "- Also called: Find Cars for Wyman, Wyman\u0027s project cars.\r\n- The warning record is `ms-wymans-classic-cars` (Vehicles). Its window is copied here.",
+                         "opens":  {
+                                       "chapter":  "ch02",
+                                       "note":  "Ultimate Edition only. After Thrillbillies, once you pick up Wyman\u0027s Dominator Buggy at Paradise RV Park"
+                                   },
+                         "closes":  {
+                                        "chapter":  "ch03",
+                                        "note":  "Reported, not confirmed: from about Chapter 4, Wyman stops taking the first payment, which blocks the collection. Finishing it in Chapters 2–3 is safe."
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection",
+                                         "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
                      {
@@ -1639,6 +1901,48 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-missing-persons",
+                         "name":  "Missing Persons",
+                         "chapter":  "ch02",
+                         "order":  231,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-gellhorns-missing-tourists"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "The missing-tourists tip line asks you to return to the Port Gellhorn warehouse.",
+                         "notes":  "- Also called: Missing Person, Return to the Trophy Room, Alvan\u0027s second mission.\r\n- The choice about going alone or together is `d-missing-tourists-warehouse`, which still points at `m-gellhorns-missing-tourists`. It\u0027s made at the start of this mission.",
+                         "spoiler":  "standard",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/missing-person",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-scarlet-sun",
+                         "name":  "Scarlet Sun (Aura Reading)",
+                         "chapter":  "ch02",
+                         "order":  240,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A roadside psychic invites you back for a free ritual to meet your guardian angel.",
+                         "notes":  "- Also called: Scarlet, the aura reading, the psychic.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/scarlet-sun",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-welcome-to-vice-city",
                          "name":  "Welcome to Vice City",
                          "chapter":  "ch03",
@@ -1663,6 +1967,27 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-dunks-robbery-tips",
+                         "name":  "Dunk\u0027s Robbery Tips",
+                         "chapter":  "ch03",
+                         "order":  15,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Dunk, a small-time dealer in Port Gellhorn, points you at three drug stashes to rob and sell back to him.",
+                         "notes":  "- Dunk\u0027s fence (his trailer) opens after Slam Dunk (GTABase fence guide).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips",
+                                         "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy"
+                                     ]
+                     },
+                     {
                          "id":  "m-dealers-choice",
                          "name":  "Dealer\u0027s Choice",
                          "chapter":  "ch03",
@@ -1684,6 +2009,28 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.videogameschronicle.com/guide/gta-6-dealers-choice-walkthrough-should-you-choose-cut-or-pure/"
+                                     ]
+                     },
+                     {
+                         "id":  "m-maritime-disputes",
+                         "name":  "Maritime Disputes",
+                         "chapter":  "ch03",
+                         "order":  25,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-search-the-dive-sites"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Kenton calls Jason about a dispute over sunken crates in Gambit Bay.",
+                         "notes":  "- Also called: Maritime Dispute, Kenton\u0027s last mission.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/maritime-disputes",
+                                         "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+                                         "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
                      {
@@ -1762,6 +2109,48 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-get-your-wheels",
+                         "name":  "Get Your Wheels",
+                         "chapter":  "ch03",
+                         "order":  52,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-dealers-choice"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Once you\u0027re settled in Vice City, you need a car: get one back from the impound or register a new one.",
+                         "notes":  "- Also called: Scooter Bros, get a car in Vice City.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/get-your-wheels",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-join-a-street-race",
+                         "name":  "Join a Street Race",
+                         "chapter":  "ch03",
+                         "order":  54,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-dealers-choice"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Manuel adds Jason to a street-racing group chat, and the first race is in Salton.",
+                         "notes":  "- Also called: Yago\u0027s first race, Manuel\u0027s race.\r\n- It leads to Bumper to Bumper and the timed Race Against Yago (`ms-race-against-yago`), so leaving it late shortens the time to reach the timed race before the Cartel Heist.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/join-a-street-race",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-tyrone",
                          "name":  "Tyrone",
                          "chapter":  "ch03",
@@ -1805,6 +2194,89 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/here-kitty-kitty"
+                                     ]
+                     },
+                     {
+                         "id":  "m-take-out-kitty-litter",
+                         "name":  "Take Out Kitty Litter",
+                         "chapter":  "ch03",
+                         "order":  72,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-here-kitty-kitty"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Tyrone pays you to find and burn down the Kitty Litter drug labs around Vice City.",
+                         "notes":  "- Also called: Tyrone\u0027s Synthetic Labs, the Kitty Litter labs.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-spin-on-this",
+                         "name":  "Spin On This",
+                         "chapter":  "ch03",
+                         "order":  74,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-here-kitty-kitty"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Tyrone\u0027s lab hunt leads to a motel outside Grayson that hides a bigger operation.",
+                         "notes":  "- Also called: Tyrone\u0027s final mission.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/spin-on-this",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-collect-tyrones-gift",
+                         "name":  "Collect Tyrone\u0027s Gift",
+                         "chapter":  "ch03",
+                         "order":  76,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-spin-on-this"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Tyrone leaves a thank-you for Jason at his place.",
+                         "notes":  "- The reward is Tyrone\u0027s W-10, a gold-plated SMG. It has no item note yet (C4).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/collect-tyrones-gift",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-tyrones-robbery-tips",
+                         "name":  "Tyrone\u0027s Robbery Tips",
+                         "chapter":  "ch03",
+                         "order":  78,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-collect-tyrones-gift"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Tyrone tips you off about drug stashes worth robbing around Vice City.",
+                         "notes":  "- Four targets: acid, ecstasy, anabolics and cocaine, then fence the loot (Dook will collect it for a fee).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/tyrones-robbery-tips"
                                      ]
                      },
                      {
@@ -1860,7 +2332,7 @@ window.GUIDE_DATA = {
                          "order":  100,
                          "kind":  "story",
                          "requires":  [
-                                          "m-car-service"
+                                          "m-send-money-to-lorena"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -1947,90 +2419,23 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
-                         "id":  "m-steal-the-gold-blammer",
-                         "name":  "Steal the Gold Blammer",
-                         "chapter":  "ch03",
-                         "order":  132,
-                         "kind":  "side",
-                         "requires":  [
-                                          "m-yasmanis-jewelry-jobs"
-                                      ],
-                         "protagonist":  "any",
-                         "point_of_no_return":  false,
-                         "replayable":  "unknown",
-                         "summary":  "Yasmani tips you off about a gold necklace hidden in a Rockridge shop.",
-                         "notes":  "- The item record for this job is `ms-gold-blammer` (it carries the warning on the site).",
-                         "opens":  {
-                                       "chapter":  "ch03",
-                                       "note":  "After at least one of Yasmani\u0027s payday loan jobs, ask him for a new tip"
-                                   },
-                         "closes":  {
-                                        "chapter":  "ch04",
-                                        "note":  "Yasmani may skip it if you finish That\u0027s Where the Money Is… first"
-                                    },
-                         "spoiler":  "minimal",
-                         "verified":  false,
-                         "sources":  [
-                                         "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
-                                     ]
-                     },
-                     {
-                         "id":  "m-race-against-yago",
-                         "name":  "Race Against Yago",
-                         "chapter":  "ch03",
-                         "order":  134,
-                         "kind":  "side",
-                         "requires":  [
-                                          "m-dealers-choice"
-                                      ],
-                         "protagonist":  "jason",
-                         "point_of_no_return":  false,
-                         "replayable":  "unknown",
-                         "summary":  "Yago invites Jason to a street race meetup in Salton.",
-                         "notes":  "- The item record for this job is `ms-race-against-yago` (it carries the warning on the site).",
-                         "opens":  {
-                                       "chapter":  "ch03",
-                                       "note":  "A few in-game days after Yago\u0027s second job (Bumper to Bumper). His street-racing chain starts after Dealer\u0027s Choice."
-                                   },
-                         "closes":  {
-                                        "mission":  "m-the-cartel-heist",
-                                        "when":  "start",
-                                        "chapter":  "ch03",
-                                        "note":  "Also expires on its own when the hourglass runs out"
-                                    },
-                         "spoiler":  "minimal",
-                         "verified":  true,
-                         "sources":  [
-                                         "https://www.powerpyx.com/?p=367985",
-                                         "https://www.powerpyx.com/?p=369805",
-                                         "https://www.gtabase.com/gta-6/strangers/race-against-yago",
-                                         "https://finalboss.io/gta-6-yago-questline",
-                                         "https://finalboss.io/gta-6-missables",
-                                         "https://ksgamingmedia.com/gta6/chapters/3/",
-                                         "https://ksgamingmedia.com/gta6/guides/chapter-3/",
-                                         "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions",
-                                         "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
-                                     ]
-                     },
-                     {
-                         "id":  "m-brother-to-brother",
-                         "name":  "Brother to Brother",
+                         "id":  "m-bumper-to-bumper",
+                         "name":  "Bumper to Bumper",
                          "chapter":  "ch03",
                          "order":  135,
                          "kind":  "side",
                          "requires":  [
-                                          "m-race-against-yago"
+                                          "m-join-a-street-race"
                                       ],
                          "protagonist":  "jason",
                          "point_of_no_return":  false,
                          "replayable":  "unknown",
-                         "summary":  "The last job in Yago\u0027s street-racing questline: Jason drives Yago to a deal in Little Cuba.",
-                         "notes":  "- The deal goes wrong and it ends in a chase. (Moved from the summary on 2026-12-02.)\r\n\r\nOnly reachable if you completed the timed race in ms-race-against-yago. It counts toward the Strangers \u0026 Freaks trophy. Afterward you can keep Yago\u0027s Elegy.",
+                         "summary":  "Yago meets Jason at his Little Cuba restaurant, pays for upgrades and puts him in a crew race.",
+                         "notes":  "- Also called: Yago\u0027s second race.\r\n- Race Against Yago, the timed one, follows a few in-game days later (`ms-race-against-yago`).",
                          "spoiler":  "minimal",
-                         "verified":  true,
+                         "verified":  false,
                          "sources":  [
-                                         "https://www.gtabase.com/gta-6/strangers/brother-to-brother",
-                                         "https://finalboss.io/gta-6-yago-questline",
+                                         "https://www.gtabase.com/gta-6/strangers/bumper-to-bumper",
                                          "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
@@ -2108,6 +2513,69 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-sisters-of-the-sea",
+                         "name":  "Sisters of the Sea",
+                         "chapter":  "ch03",
+                         "order":  165,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Rosebud, an activist from the Dodos Rising protest at the Oceanarium, plans to free an orca.",
+                         "notes":  "- Also called: the orca mission, Dodos Rising part 1 or 2 (it and Bring Out the Chimp go in either order).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/sisters-of-the-sea",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-bring-out-the-chimp",
+                         "name":  "Bring Out the Chimp",
+                         "chapter":  "ch03",
+                         "order":  166,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Noah, a Dodos Rising protester, wants to sneak into an animal lab and photograph what\u0027s inside.",
+                         "notes":  "- Also called: the chimp mission, the monkey lab. GameSpot calls the start \"Check out the protest\".",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/bring-out-the-chimp",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-president-russos-bunkers",
+                         "name":  "President Russo\u0027s Bunkers",
+                         "chapter":  "ch03",
+                         "order":  167,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A man at a Downtown memorial doubts the official story of a president\u0027s assassination and asks for help digging.",
+                         "notes":  "- Also called: Jose\u0027s bunkers, the Russo conspiracy.\r\n- The Cold War 556 from this strand is `ms-cold-war-556` (disputed as missable, shown). Project Rumba follows (`m-project-rumba`).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-credit-check",
                          "name":  "Credit Check",
                          "chapter":  "ch03",
@@ -2129,6 +2597,95 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/credit-check"
+                                     ]
+                     },
+                     {
+                         "id":  "m-yasmanis-atm-jobs",
+                         "name":  "Yasmani\u0027s ATM Jobs",
+                         "chapter":  "ch03",
+                         "order":  171,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-yasmanis-jewelry-jobs",
+                                          "m-credit-check"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Yasmani\u0027s first free tip: three ATMs, freshly filled, to rip out of the wall and crack open.",
+                         "notes":  "- Also called: the towable ATMs, Yasmani\u0027s first tip.\r\n- The warning record is `ms-yasmanis-atm-jobs`.",
+                         "opens":  {
+                                       "mission":  "m-credit-check",
+                                       "when":  "complete",
+                                       "chapter":  "ch03",
+                                       "note":  "After Yasmani\u0027s Jewelry Jobs and Credit Check, Yasmani gets in touch with a free tip"
+                                   },
+                         "closes":  {
+                                        "chapter":  "ch03",
+                                        "note":  "The three marked ATMs are only full for one in-game day after the tip. Yasmani\u0027s later jobs still open if you miss it."
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs",
+                                         "https://www.powerpyx.com/?p=381219",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-yasmanis-payday-loans-jobs",
+                         "name":  "Yasmani\u0027s Payday Loans Jobs",
+                         "chapter":  "ch03",
+                         "order":  172,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-yasmanis-jewelry-jobs",
+                                          "m-credit-check"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "For a fee, Yasmani tips you off about two payday loan stores worth robbing.",
+                         "notes":  "- Also called: Yasmani\u0027s Payday Loan Jobs, the payday loan tip.\r\n- Two of the seven payday loan stores the 100% list needs (C14). The other five are free-roam robberies.",
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/yasmanis-payday-loans-jobs",
+                                         "https://www.keengamer.com/articles/guides/gta-6-all-7-payday-loan-locations-and-payouts/",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-steal-the-gold-blammer",
+                         "name":  "Steal the Gold Blammer",
+                         "chapter":  "ch03",
+                         "order":  173,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-yasmanis-jewelry-jobs",
+                                          "m-credit-check"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Yasmani tips you off about a gold necklace hidden in a Rockridge shop.",
+                         "notes":  "- The item record for this job is `ms-gold-blammer` (it carries the warning on the site).",
+                         "opens":  {
+                                       "mission":  "m-credit-check",
+                                       "when":  "complete",
+                                       "chapter":  "ch03",
+                                       "note":  "After at least one of Yasmani\u0027s payday loan jobs, ask him for a new tip"
+                                   },
+                         "closes":  {
+                                        "mission":  "m-thats-where-the-money-is",
+                                        "when":  "complete",
+                                        "chapter":  "ch04",
+                                        "note":  "Yasmani may skip it if you finish That\u0027s Where the Money Is… first"
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
                                      ]
                      },
                      {
@@ -2221,13 +2778,35 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-twin-flames",
+                         "name":  "Twin Flames",
+                         "chapter":  "ch03",
+                         "order":  178,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-bring-out-the-chimp",
+                                          "m-sisters-of-the-sea"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "An activist from the Dodos Rising protest group recruits you to shut down a fracking site.",
+                         "notes":  "- Also called: the fracking mission, Tyler\u0027s mission, Dodos Rising part 3, the protesters.\r\n- The Dodos Rising strand starts at the protest by the freeway south of the Vice City airport (GameSpot calls it \"Check out the protest\"). Bring Out the Chimp and Sisters of the Sea come first, in either order; Dodo, Rise! follows.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/twin-flames",
+                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                     ]
+                     },
+                     {
                          "id":  "m-project-rumba",
                          "name":  "Project Rumba (Brainwashing)",
                          "chapter":  "ch03",
                          "order":  178,
                          "kind":  "side",
                          "requires":  [
-
+                                          "m-president-russos-bunkers"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -2243,24 +2822,24 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
-                         "id":  "m-twin-flames",
-                         "name":  "Twin Flames",
+                         "id":  "m-dodo-rise",
+                         "name":  "Dodo, Rise!",
                          "chapter":  "ch03",
-                         "order":  178,
+                         "order":  179,
                          "kind":  "side",
                          "requires":  [
-
+                                          "m-twin-flames"
                                       ],
-                         "protagonist":  "any",
+                         "protagonist":  "lucia",
                          "point_of_no_return":  false,
                          "replayable":  "unknown",
-                         "summary":  "An activist from the Dodos Rising protest group recruits you to shut down a fracking site.",
-                         "notes":  "- Also called: the fracking mission, Tyler\u0027s mission, Dodos Rising part 3, the protesters.\r\n- The Dodos Rising strand starts at the protest by the freeway south of the Vice City airport (GameSpot calls it \"Check out the protest\"). Bring Out the Chimp and Sisters of the Sea come first, in either order; Dodo, Rise! follows.",
+                         "summary":  "An unknown number sends Lucia to Emerald Springs for the protest group\u0027s last and strangest plan.",
+                         "notes":  "- Also called: Dodo Rise, the dodo egg mission, Dodos Rising finale.",
                          "spoiler":  "minimal",
                          "verified":  false,
                          "sources":  [
-                                         "https://www.gtabase.com/gta-6/strangers/twin-flames",
-                                         "https://www.gtabase.com/gta-6/strangers-missions/"
+                                         "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+                                         "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
                      {
@@ -2288,6 +2867,154 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-randys-wish-list",
+                         "name":  "Randy\u0027s Wish List",
+                         "chapter":  "ch03",
+                         "order":  181,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-clonin-keys-makin-gs"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Randy, a car dealer in Balsero, gives you a list of 15 high-end cars to steal for his showroom.",
+                         "notes":  "- Also called: Randy\u0027s list, Randy\u0027s Wish List Jobs.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-dale-mamba",
+                         "name":  "Dale Mamba",
+                         "chapter":  "ch03",
+                         "order":  182,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-clonin-keys-makin-gs"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Randy wants a particular Mamba GT from a mansion at Leaf Links, and the real key is inside.",
+                         "notes":  "- Also called: Randy\u0027s second mission.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/dale-mamba",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-mansion-thrax",
+                         "name":  "Mansion Thrax",
+                         "chapter":  "ch03",
+                         "order":  183,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-randys-wish-list",
+                                          "m-dale-mamba"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Randy calls about a Thrax parked at a spa on Dalton Island.",
+                         "notes":  "- Also called: Randy\u0027s third mission.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-delivery-day",
+                         "name":  "Delivery Day",
+                         "chapter":  "ch03",
+                         "order":  184,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-mansion-thrax"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Randy needs an escort for a convoy of his cars down to the port.",
+                         "notes":  "- You pick the Mamba GT or the Thrax to drive. GTABase gives no effect, so there\u0027s no decision record.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/delivery-day",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-collect-the-tempesta",
+                         "name":  "Collect the Tempesta",
+                         "chapter":  "ch03",
+                         "order":  185,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-delivery-day"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Randy calls to say a thank-you is waiting for you in a garage in Balsero.",
+                         "notes":  "- Reward: Raul\u0027s Tempesta and the Domestic Timbers garage (one space). See C11 in the ledger.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/collect-the-tempesta",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-the-impaler",
+                         "name":  "The Impaler",
+                         "chapter":  "ch03",
+                         "order":  186,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-mall-rats"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Billy\u0027s crew needs a police cruiser, and the only one is in the Ambrosia impound.",
+                         "notes":  "- Also called: Billy\u0027s fourth job, the cop car job.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/the-impaler",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-hometown-heroes",
+                         "name":  "Hometown Heroes",
+                         "chapter":  "ch03",
+                         "order":  187,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-the-impaler"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Billy\u0027s crew plans to hit the safe at a raceway, with both protagonists along.",
+                         "notes":  "- Also called: Billy\u0027s final job.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/hometown-heroes",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-sinfrontera-national-bank",
                          "name":  "Sinfrontera National Bank",
                          "chapter":  "ch03",
@@ -2309,6 +3036,90 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/sinfrontera-national-bank"
+                                     ]
+                     },
+                     {
+                         "id":  "m-pay-the-cellerica-fee",
+                         "name":  "Pay the Cellerica Fee",
+                         "chapter":  "ch03",
+                         "order":  192,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-climbing-the-cellerichain"
+                                      ],
+                         "protagonist":  "lucia",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Andy asks Lucia to send the joining fee for his group through the BuckMe app.",
+                         "notes":  "- The fee comes back in Puff Puff Pass.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/pay-the-cellerica-fee",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-peach",
+                         "name":  "Peach!",
+                         "chapter":  "ch03",
+                         "order":  193,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-pay-the-cellerica-fee"
+                                      ],
+                         "protagonist":  "lucia",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Andy shows Lucia around the Cellerica compound for her initiation.",
+                         "notes":  "- Accepting or refusing the vape sticks doesn\u0027t change the strand (GTABase), so there\u0027s no decision record.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/peach",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-read-the-label",
+                         "name":  "Read the Label",
+                         "chapter":  "ch03",
+                         "order":  194,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-peach"
+                                      ],
+                         "protagonist":  "lucia",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Cecilia asks Lucia to get back a van that was stolen from the group.",
+                         "notes":  "- Also called: Andy\u0027s fourth mission.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/read-the-label",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-puff-puff-pass",
+                         "name":  "Puff Puff Pass",
+                         "chapter":  "ch03",
+                         "order":  195,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-read-the-label"
+                                      ],
+                         "protagonist":  "lucia",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Cecilia calls Lucia to a warehouse in Belville, where things with the group come to a head.",
+                         "notes":  "- Also called: Andy\u0027s final mission.\r\n- Lucia\u0027s refusal partway through is scripted, not a choice.",
+                         "spoiler":  "standard",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/puff-puff-pass",
+                                         "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
                      {
@@ -2379,6 +3190,46 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/ride-or-die"
+                                     ]
+                     },
+                     {
+                         "id":  "m-race-against-yago",
+                         "name":  "Race Against Yago",
+                         "chapter":  "ch03",
+                         "order":  225,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-bumper-to-bumper"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Yago invites Jason to a street race meetup in Salton.",
+                         "notes":  "- The item record for this job is `ms-race-against-yago` (it carries the warning on the site).",
+                         "opens":  {
+                                       "mission":  "m-bumper-to-bumper",
+                                       "when":  "complete",
+                                       "chapter":  "ch03",
+                                       "note":  "A few in-game days after Yago\u0027s second job (Bumper to Bumper). His street-racing chain starts after Dealer\u0027s Choice."
+                                   },
+                         "closes":  {
+                                        "mission":  "m-the-cartel-heist",
+                                        "when":  "start",
+                                        "chapter":  "ch03",
+                                        "note":  "Also expires on its own when the hourglass runs out"
+                                    },
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://www.powerpyx.com/?p=369805",
+                                         "https://www.gtabase.com/gta-6/strangers/race-against-yago",
+                                         "https://finalboss.io/gta-6-yago-questline",
+                                         "https://finalboss.io/gta-6-missables",
+                                         "https://ksgamingmedia.com/gta6/chapters/3/",
+                                         "https://ksgamingmedia.com/gta6/guides/chapter-3/",
+                                         "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions",
+                                         "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
                                      ]
                      },
                      {
@@ -2454,6 +3305,28 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-brother-to-brother",
+                         "name":  "Brother to Brother",
+                         "chapter":  "ch03",
+                         "order":  255,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-race-against-yago"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "The last job in Yago\u0027s street-racing questline: Jason drives Yago to a deal in Little Cuba.",
+                         "notes":  "- The deal goes wrong and it ends in a chase. (Moved from the summary on 2026-12-02.)\r\n\r\nOnly reachable if you completed the timed race in ms-race-against-yago. It counts toward the Strangers \u0026 Freaks trophy. Afterward you can keep Yago\u0027s Elegy.",
+                         "spoiler":  "minimal",
+                         "verified":  true,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/brother-to-brother",
+                                         "https://finalboss.io/gta-6-yago-questline",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-cooties",
                          "name":  "Cooties",
                          "chapter":  "ch03",
@@ -2475,6 +3348,132 @@ window.GUIDE_DATA = {
                                          "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
                                          "https://www.dexerto.com/wikis/gta-6/mission-list/",
                                          "https://www.gtabase.com/gta-6/missions/cooties"
+                                     ]
+                     },
+                     {
+                         "id":  "m-the-unknown-stuntman",
+                         "name":  "The Unknown Stuntman",
+                         "chapter":  "ch03",
+                         "order":  262,
+                         "kind":  "side",
+                         "requires":  [
+
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A stunt show poster leads you to Papa Audacity\u0027s crew setting up a jump at Ocean Beach.",
+                         "notes":  "- Also called: Papa Audacity\u0027s first mission. The protagonist who plays it has to play the next one too.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-trial-by-tire",
+                         "name":  "Trial by Tire",
+                         "chapter":  "ch03",
+                         "order":  263,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-the-unknown-stuntman"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "The AudaCity engineer puts you through dirt-bike trials in a La Perle parking garage.",
+                         "notes":  "- Must be played by the same protagonist who did The Unknown Stuntman.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/trial-by-tire",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-quit-your-job-sell-your-house",
+                         "name":  "Quit Your Job, Sell Your House",
+                         "chapter":  "ch03",
+                         "order":  264,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-trial-by-tire"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Papa Audacity wants Jason and Lucia on a rooftop for his skydive into a stadium.",
+                         "notes":  "- Needs both protagonists together (set up a hangout first).\r\n- Keep or sell the AudaCity Sandking afterwards; no decision record, since nothing is locked.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/quit-your-job-sell-your-house",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-audacity-stunts",
+                         "name":  "AudaCity Stunts",
+                         "chapter":  "ch03",
+                         "order":  265,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-quit-your-job-sell-your-house"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "The AudaCity team sends seven sponsored stunt jumps to do around Vice City.",
+                         "notes":  "- Separate from the map\u0027s 397 stunt jumps (Cunning Stunts, C8).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/audacity-stunts",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-catching-a-whale",
+                         "name":  "Catching a Whale",
+                         "chapter":  "ch03",
+                         "order":  266,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-audacity-stunts"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Papa Audacity takes you flying over Vice City\u0027s landmarks from Sundown Airfield.",
+                         "notes":  "- Leads to The Audacity, where the DacityCoin has to be sold in time (`ms-dacitycoin-sale`).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/catching-a-whale",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-the-audacity",
+                         "name":  "The Audacity",
+                         "chapter":  "ch03",
+                         "order":  267,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-catching-a-whale"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "AudaCity throws a launch party for its coin at the Neo Paloma Apartments, with one last jump planned.",
+                         "notes":  "- Sell the DacityCoin before the final jump: `ms-dacitycoin-sale` carries that warning.\r\n- Also called: the launch party, the DacityCoin mission.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/the-audacity",
+                                         "https://www.powerpyx.com/?p=367985"
                                      ]
                      },
                      {
@@ -2737,6 +3736,91 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-the-last-mile-backseat-pilot",
+                         "name":  "The Last Mile: Backseat Pilot",
+                         "chapter":  "ch04",
+                         "order":  32,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-the-last-mile-passing-the-torch"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Pete has Jason fly a seaplane run, picking up packages on the water and dropping them around the coast.",
+                         "notes":  "- Also called: Pete\u0027s second mission.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-petes-deliveries-southpoint-airfield",
+                         "name":  "Pete\u0027s Deliveries: Southpoint Airfield",
+                         "chapter":  "ch04",
+                         "order":  33,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-the-last-mile-backseat-pilot"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A supply run from a field in Mariana County, with seven packages to deliver before 20:00.",
+                         "notes":  "- Either this or the Avery Allen \u0026 Co. run can come first.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-petes-deliveries-avery-allen-co",
+                         "name":  "Pete\u0027s Deliveries: Avery Allen \u0026 Co.",
+                         "chapter":  "ch04",
+                         "order":  34,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-the-last-mile-backseat-pilot"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "A seaplane run from the Kelly County airstrip, with seven packages to deliver before 14:00.",
+                         "notes":  "- Either this or the Southpoint Airfield run can come first.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/petes-deliveries-avery-allen-co",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-deliver-packages",
+                         "name":  "Deliver Packages",
+                         "chapter":  "ch04",
+                         "order":  35,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-petes-deliveries-southpoint-airfield",
+                                          "m-petes-deliveries-avery-allen-co"
+                                      ],
+                         "protagonist":  "jason",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Pete\u0027s last supply run: seven packages to deliver before 08:00.",
+                         "notes":  "- Also called: Pete\u0027s final delivery. It completes Pete\u0027s strand for Strangers \u0026 Freaks.",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/deliver-packages-pilot-pete",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-lawyer-up",
                          "name":  "Lawyer Up",
                          "chapter":  "ch04",
@@ -2927,7 +4011,9 @@ window.GUIDE_DATA = {
                                          "https://finalboss.io/gta-6-chapter-4-walkthrough",
                                          "https://finalboss.io/gta-6-missables",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/",
-                                         "https://www.gtabase.com/gta-6/missions/bad-driver"
+                                         "https://www.gtabase.com/gta-6/missions/bad-driver",
+                                         "https://thedroidguy.com/gta-6-bad-driver-mission-1294329",
+                                         "https://www.magicgameworld.com/?p=151502"
                                      ]
                      },
                      {
@@ -2971,7 +4057,8 @@ window.GUIDE_DATA = {
                          "verified":  false,
                          "sources":  [
                                          "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/",
-                                         "https://www.powerpyx.com/?p=367985"
+                                         "https://www.powerpyx.com/?p=367985",
+                                         "https://www.magicgameworld.com/gta-6-drequans-gift-bike-location/"
                                      ]
                      },
                      {
@@ -3388,6 +4475,51 @@ window.GUIDE_DATA = {
                                      ]
                      },
                      {
+                         "id":  "m-thats-where-the-money-is",
+                         "name":  "That\u0027s Where the Money Is…",
+                         "chapter":  "ch04",
+                         "order":  245,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-vcia-takedown"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "Yasmani tips you off about a security van, and the plan is to follow it all the way into a bank vault.",
+                         "notes":  "- Also called: Wait at the Cafe, Yasmani\u0027s vault job, the first vault.\r\n- Finishing it first can make Yasmani skip Steal the Gold Blammer (`ms-gold-blammer`).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is",
+                                         "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
+                         "id":  "m-tail-the-security-van",
+                         "name":  "Tail the Security Van",
+                         "chapter":  "ch04",
+                         "order":  246,
+                         "kind":  "side",
+                         "requires":  [
+                                          "m-thats-where-the-money-is",
+                                          "m-yasmanis-payday-loans-jobs"
+                                      ],
+                         "protagonist":  "any",
+                         "point_of_no_return":  false,
+                         "replayable":  "unknown",
+                         "summary":  "For a price, Yasmani sells tips on security vans you can follow to a bank vault.",
+                         "notes":  "- Also called: Yasmani\u0027s van tips, the bank vaults, Yasmani\u0027s Bank Jobs (PowerPyx\u0027s list has that name too; not confirmed to be the same).\r\n- The 100% list needs all 8 vaults (C14).",
+                         "spoiler":  "minimal",
+                         "verified":  false,
+                         "sources":  [
+                                         "https://www.gtabase.com/gta-6/strangers/tail-the-security-van",
+                                         "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+                                         "https://www.powerpyx.com/?p=367985"
+                                     ]
+                     },
+                     {
                          "id":  "m-tie-up-loose-ends",
                          "name":  "Tie Up Loose Ends",
                          "chapter":  "ch04",
@@ -3635,7 +4767,7 @@ window.GUIDE_DATA = {
                          "order":  75,
                          "kind":  "other",
                          "requires":  [
-                                          "m-unfinished-business"
+                                          "m-honest-abe"
                                       ],
                          "protagonist":  "any",
                          "point_of_no_return":  false,
@@ -3712,7 +4844,10 @@ window.GUIDE_DATA = {
                                         "note":  "Chapter 3, in Vice City"
                                     },
                           "closes":  {
-                                         "note":  "One guide says the phone post offering it expires after a while. No other source mentions a deadline"
+                                         "mission":  "m-the-cartel-heist",
+                                         "when":  "start",
+                                         "note":  "FandomWire and XboxPlay both list it as missable at The Cartel Heist. Set to close at its start, to be safe",
+                                         "chapter":  "ch03"
                                      },
                           "hint":  "Keep an eye on the social feed on your phone. Some posts are offers.",
                           "trigger":  "other",
@@ -3729,11 +4864,13 @@ window.GUIDE_DATA = {
                           "how":  "During Chapter 3, check your phone\u0027s social posts. When the free-garage offer turns up, claim it. meowdb describes the route as photographing five secret \"1010\" marks around Vice City and sending them through WhatUp!, then opening the prize garage with keypad code 1010.",
                           "notes":  "- Also called: the 1010 garage, the Snapmatic garage, the Artist 1010 Cheetah, the \"1010\" marks.\r\n- Not the same car as the \u002795 Grotti Cheetah that comes with the Ultimate Edition.\r\n- The Artist 1010 livery is sold at Vice Vinyl (meowdb).",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://game-checklists.com/gta6/guides/missables/",
                                           "https://meowdb.com/gta6/vehicles/grotti-cheetah",
-                                          "https://www.gtabase.com/gta-6/properties"
+                                          "https://www.gtabase.com/gta-6/properties",
+                                          "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/",
+                                          "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
                                       ]
                       },
                       {
@@ -3768,11 +4905,13 @@ window.GUIDE_DATA = {
                           "how":  "Play the antique story through to its end, then drive the Hustler to one of your garages instead of leaving it behind.",
                           "notes":  "You only reach it if the statue ends up with Halifax, on the first offer or through ms-call-halifax-back.",
                           "spoiler":  "standard",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/dubious-provenance",
                                           "https://www.powerpyx.com/?p=369784",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-3/"
+                                          "https://ksgamingmedia.com/gta6/guides/chapter-3/",
+                                          "https://timesaver.gg/tools/gta-6/cars/free/halifax-hustler",
+                                          "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
                                       ]
                       },
                       {
@@ -3834,6 +4973,7 @@ window.GUIDE_DATA = {
                                      },
                           "hint":  "An old crew member is drinking in Millport. Don\u0027t put it off.",
                           "trigger":  "phone-call",
+                          "trigger_hint":  "Andrea gets in touch: Felipe has been seen in Millport",
                           "completion":  "none",
                           "location":  "A bar in Millport",
                           "requires":  [
@@ -4144,11 +5284,13 @@ window.GUIDE_DATA = {
                           "what":  "A third collectible card reported at the Starlet Motel, in the laundry room. One checklist treats it as lost once you move out.",
                           "how":  "Check the top of the washing machine in the motel laundry room and pick up the card.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://ksgamingmedia.com/gta6/guides/chapter-2/",
                                           "https://ksgamingmedia.com/gta6/chapters/2/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://gameriv.com/gta-6-all-points-of-no-return/",
+                                          "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
                                       ]
                       },
                       {
@@ -4189,6 +5331,44 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3-choices/",
                                           "https://game-checklists.com/gta6/guides/missables/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-candy-suxxx-bat",
+                          "name":  "Candy Suxxx Bat",
+                          "clue":  "A signed bat",
+                          "kind":  "weapon",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-safe-word",
+                                        "when":  "start",
+                                        "chapter":  "ch03",
+                                        "note":  "Gil Reynolds\u0027s mansion in Peacock Estates, which Safe Word takes you into"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-safe-word",
+                                         "when":  "complete",
+                                         "chapter":  "ch03",
+                                         "note":  "Not confirmed. The mansion sits behind a guarded gate and is a Safe Word location; no source says whether you can get back in afterward"
+                                     },
+                          "hint":  "The mansion you rob for a practice safe has a souvenir worth grabbing.",
+                          "completion":  "unknown",
+                          "location":  "Gil Reynolds\u0027s mansion, Peacock Estates",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Candy Suxxx Bat, a unique autographed baseball bat (can\u0027t be customised)",
+                          "what":  "A unique baseball bat, signed by a film star, kept at a porn producer\u0027s mansion in Peacock Estates.",
+                          "how":  "While you\u0027re inside Gil Reynolds\u0027s mansion during Safe Word, look for the bat and pick it up before you leave.",
+                          "notes":  "Also called: the signed bat, Gil\u0027s bat.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/weapons/candy-suxxx-bat",
+                                          "https://www.gtaboss.gg/gta-6/weapons/candy-suxxx-bat",
+                                          "https://allthings.how/?p=375272"
                                       ]
                       },
                       {
@@ -4404,10 +5584,11 @@ window.GUIDE_DATA = {
                           "how":  "After you break out of the cage and get the keys, open the police car trunk to recover your gear, and take the shotgun from the same trunk before you leave.",
                           "notes":  "- Also called: the Capri Cops shotgun.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
-                                          "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850"
+                                          "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850",
+                                          "https://holdtoreset.com/how-to-find-the-secret-capri-cops-mission-in-gta-6/"
                                       ]
                       },
                       {
@@ -4436,9 +5617,10 @@ window.GUIDE_DATA = {
                           "how":  "At the top of the ramp, open the sell option and cash out all 5,000 DCTY before you get on the bike. Selling earlier, in the elevator, pays about $3,000 less.",
                           "notes":  "- Also called: DacityCoin, DCTY, the AudaCity crypto, Papa Audacity\u0027s final mission.\r\n- It\u0027s the only cash the strand pays. The other reward is the AudaCity Sandking from Quit Your Job, Sell Your House.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/strangers/the-audacity"
+                                          "https://www.gtabase.com/gta-6/strangers/the-audacity",
+                                          "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit/"
                                       ]
                       },
                       {
@@ -4963,6 +6145,7 @@ window.GUIDE_DATA = {
                                          "note":  "Players report the drops can\u0027t be collected after Chapter 1. Sell before Clear Skies if you want Donnie\u0027s price"
                                      },
                           "hint":  "Some packages went missing north of town. Search the marked areas.",
+                          "trigger_hint":  "A call after Down to Earth about drugs lost in the swamp; four search zones appear",
                           "completion":  "unknown",
                           "location":  "Four search areas in Mariana County, north of Key Lento",
                           "requires":  [
@@ -5177,10 +6360,13 @@ window.GUIDE_DATA = {
                                         "note":  "After at least one of Yasmani\u0027s payday loan jobs, ask him for a new tip"
                                     },
                           "closes":  {
+                                         "mission":  "m-thats-where-the-money-is",
+                                         "when":  "complete",
                                          "chapter":  "ch04",
                                          "note":  "Yasmani may skip it if you finish That\u0027s Where the Money Is… first"
                                      },
                           "hint":  "Do the fence\u0027s smaller jobs in the order he gives them.",
+                          "trigger_hint":  "Ask Yasmani for a new tip after one of his payday loan jobs",
                           "completion":  "none",
                           "location":  "One of four Rockridge shops; Yasmani\u0027s shop in Little Cuba",
                           "requires":  [
@@ -5191,9 +6377,10 @@ window.GUIDE_DATA = {
                           "how":  "After at least one payday loan job, ask Yasmani for a new tip at his Little Cuba shop. Search the four shops he names (Vice City Gun \u0026 Pawn, Dorado Pawn, Emilio\u0027s Auto Center, La Madre Cafeteria) for the necklace, then sell it to him. Police attention makes it harder but doesn\u0027t fail it.",
                           "notes":  "- Also called: the Gold Blammer necklace, Yasmani\u0027s necklace job.\r\n- The necklace can be in a different shop on each playthrough, or after a reload.\r\n- Do it before That\u0027s Where the Money Is… (Chapter 4).",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
+                                          "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer",
+                                          "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/"
                                       ]
                       },
                       {
@@ -5487,6 +6674,43 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-kyles-strawberry",
+                          "name":  "Eat Kyle\u0027s strawberry",
+                          "clue":  "A giant berry",
+                          "kind":  "upgrade",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-collect-chemicals-for-kyle",
+                                        "when":  "start",
+                                        "chapter":  "ch02"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-collect-chemicals-for-kyle",
+                                         "when":  "complete",
+                                         "chapter":  "ch02",
+                                         "note":  "Refusing the offered berry may lose the boost. A tray of berries in Kyle\u0027s barn is a possible second chance, but it can be empty"
+                                     },
+                          "hint":  "If Kyle offers you something strange to eat, say yes.",
+                          "completion":  "none",
+                          "location":  "McKittrick Farm, Kelly County",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A permanent increase to max Stamina, for whoever eats it",
+                          "what":  "At the end of the chemical van job, Kyle offers a mutated strawberry. Eating it permanently raises max Stamina for the character who eats it.",
+                          "how":  "When Kyle offers the strawberry at the end of Collect Chemicals for Kyle, pick Eat, not Refuse. Play the job as the character you want the boost on.",
+                          "notes":  "Also called: the mutated strawberry, Kyle\u0027s berry, Hazardous Materials. Extra berries after the first give only a short boost.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+                                          "https://www.gtaboss.gg/gta-6/guides/gta-6-mutated-strawberries",
+                                          "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/"
+                                      ]
+                      },
+                      {
                           "id":  "ms-lucias-clothes",
                           "name":  "Pick up clothes for Lucia",
                           "kind":  "character",
@@ -5593,6 +6817,40 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://finalboss.io/gta-6-missables"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-midlife-crisis-vf5",
+                          "name":  "Midlife Crisis VF5",
+                          "clue":  "A plane landing at night",
+                          "kind":  "weapon",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "note":  "No source gives a chapter. Night only"
+                                    },
+                          "closes":  {
+                                         "note":  "No source says whether the plane landing happens again"
+                                     },
+                          "hint":  "Keep an eye on Kelly County\u0027s airstrips after dark.",
+                          "trigger":  "world-event",
+                          "trigger_hint":  "If a small plane lands at a Kelly County airstrip at night to meet bikers…",
+                          "response":  "Check the back of the bikers\u0027 van for a weapon case.",
+                          "time_limit":  "Night only",
+                          "completion":  "unknown",
+                          "location":  "An airstrip in Kelly County",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Midlife Crisis VF5, a unique SMG variant (40 rounds, can\u0027t be customised)",
+                          "what":  "A unique SMG in a weapon case in the back of a van, during a night-time drug-plane drop at a Kelly County airstrip.",
+                          "how":  "At night, find the plane landing where the Final Chapter bikers trade, and take the case from the back of their van.",
+                          "notes":  "Also called: the drug plane SMG, the airstrip VF5.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/weapons/midlife-crisis-vf5"
                                       ]
                       },
                       {
@@ -5735,9 +6993,10 @@ window.GUIDE_DATA = {
                           "how":  "Go in with all the prep done. In the vault, let the inside man disable security before you deal with him, and bag all ten big stacks before the alarm goes off.",
                           "notes":  "On a perfect run, Felipe brings the truck and there\u0027s no police fight. Otherwise Felipe never shows, you shoot your way out, and Nicole is killed during the escape. Shooting the lobby guard\u0027s gun out of his hand, rather than killing him, protects your Professional rating. See d-lex-takedown-timing.",
                           "spoiler":  "full",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
+                                          "https://www.gtabase.com/gta-6/missions/the-cartel-heist",
+                                          "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
                                       ]
                       },
                       {
@@ -5960,9 +7219,10 @@ window.GUIDE_DATA = {
                           "what":  "An optional side task during the welcome-home night out: a regular\u0027s pet lizard escapes outside.",
                           "how":  "Head outside, use Focus to spot the lizard in a bush across the street, and bring it back.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/"
+                                          "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/",
+                                          "https://gamingpromax.com/gta-6-coming-home-walkthrough/"
                                       ]
                       },
                       {
@@ -6058,6 +7318,7 @@ window.GUIDE_DATA = {
                                          "chapter":  "ch01"
                                      },
                           "hint":  "Check back with the neighbor a day after her first errand.",
+                          "trigger_hint":  "Shirley calls out to Jason again about a day after the rum",
                           "completion":  "none",
                           "location":  "Peggy\u0027s driveway across the water; deliver to Shirley\u0027s porch",
                           "requires":  [
@@ -6140,6 +7401,7 @@ window.GUIDE_DATA = {
                                      },
                           "hint":  "Someone working outside your room has a racing invite for you.",
                           "trigger":  "invitation",
+                          "trigger_hint":  "Wyman at the motel passes on Billy\u0027s invite",
                           "completion":  "unknown",
                           "location":  "Thrillbilly Mud Club, Kelly County",
                           "requires":  [
@@ -6293,6 +7555,7 @@ window.GUIDE_DATA = {
                                      },
                           "hint":  "The biker crew will want help with something bigger than a race.",
                           "trigger":  "text",
+                          "trigger_hint":  "Billy texts a few in-game hours after Thrillbillies",
                           "completion":  "unknown",
                           "location":  "Near Port Gellhorn",
                           "requires":  [
@@ -6536,7 +7799,9 @@ window.GUIDE_DATA = {
                           "verified":  false,
                           "sources":  [
                                           "https://game-checklists.com/gta6/guides/missables/",
-                                          "https://www.vidaextra.com/guias-y-trucos/gta-6-como-conseguir-baile-especial-vicki-evitar-perderlo"
+                                          "https://www.vidaextra.com/guias-y-trucos/gta-6-como-conseguir-baile-especial-vicki-evitar-perderlo",
+                                          "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/",
+                                          "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
                                       ]
                       },
                       {
@@ -6556,6 +7821,7 @@ window.GUIDE_DATA = {
                                          "note":  "Reported, not confirmed: from about Chapter 4, Wyman stops taking the first payment, which blocks the collection. Finishing it in Chapters 2–3 is safe."
                                      },
                           "hint":  "Ultimate Edition: if Wyman texts about project cars, start scanning wrecks soon. Don\u0027t leave it until late.",
+                          "trigger_hint":  "Wyman texts some time after you pick up his Dominator Buggy",
                           "completion":  "unknown",
                           "location":  "Wrecks across Leonida. Restored cars appear at Wyman\u0027s scrapyard east of Capri",
                           "requires":  [
@@ -6606,6 +7872,44 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-yasmanis-atm-jobs",
+                          "name":  "Rob Yasmani\u0027s three ATMs the day he tips you",
+                          "kind":  "side-mission",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-credit-check",
+                                        "when":  "complete",
+                                        "chapter":  "ch03",
+                                        "note":  "After Yasmani\u0027s Jewelry Jobs and Credit Check, Yasmani gets in touch with a free tip"
+                                    },
+                          "closes":  {
+                                         "chapter":  "ch03",
+                                         "note":  "The three marked ATMs are only full for one in-game day after the tip"
+                                     },
+                          "hint":  "A fence\u0027s first tip doesn\u0027t keep. Act on it the same day.",
+                          "trigger":  "other",
+                          "trigger_hint":  "If Yasmani gets in touch with a free tip about three full ATMs...",
+                          "response":  "Rob all three marked ATMs before the in-game day is out",
+                          "time_limit":  "One in-game day",
+                          "completion":  "none",
+                          "location":  "Three ATMs: the Megamart, the Casino and Xero Gas",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "About $30,000–$40,000 in marked bills",
+                          "what":  "The side mission Yasmani\u0027s ATM Jobs. His first tip marks three ATMs that are only full for one in-game day.",
+                          "how":  "When Yasmani\u0027s tip arrives (after Yasmani\u0027s Jewelry Jobs and Credit Check), go straight out and rip all three ATMs from the wall with a tow truck or winch, or use sticky bombs, then fence the marked bills.",
+                          "notes":  "- Also called: the towable ATMs, Yasmani\u0027s first tip.\r\n- The mission itself is `m-yasmanis-atm-jobs`. Missing it doesn\u0027t block Yasmani\u0027s later jobs.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs",
+                                          "https://www.powerpyx.com/?p=381219"
                                       ]
                       },
                       {
@@ -6830,9 +8134,10 @@ window.GUIDE_DATA = {
                                       ],
                           "recommendation":  "Your call. No effect is known.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/missions/meet-the-heders"
+                                          "https://www.gtabase.com/gta-6/missions/meet-the-heders",
+                                          "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/"
                                       ]
                       },
                       {
@@ -6983,9 +8288,10 @@ window.GUIDE_DATA = {
                                       ],
                           "recommendation":  "Either. No consequence is reported.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/strangers/by-invitation-only"
+                                          "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+                                          "https://holdtoreset.com/how-to-find-the-secret-capri-cops-mission-in-gta-6/"
                                       ]
                       },
                       {
@@ -7093,9 +8399,10 @@ window.GUIDE_DATA = {
                           "recommended":  "d-cellerichain-package.b",
                           "recommendation":  "Refuse. It\u0027s quicker, and neither option is reported to change the reward.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain"
+                                          "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
+                                          "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
                                       ]
                       },
                       {
@@ -7244,9 +8551,10 @@ window.GUIDE_DATA = {
                                       ],
                           "recommendation":  "Flavor only. Pick whichever you like.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://beebom.com/gta-6-choices-consequences/"
+                                          "https://beebom.com/gta-6-choices-consequences/",
+                                          "https://www.powerpyx.com/?p=369735"
                                       ]
                       },
                       {
@@ -7361,10 +8669,11 @@ window.GUIDE_DATA = {
                           "recommended":  "d-credit-check-getaway-split.a",
                           "recommendation":  "Split up. Both sources suggest it as the easier way out.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/credit-check",
-                                          "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                          "https://finalboss.io/gta-6-chapter-3-walkthrough",
+                                          "https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough"
                                       ]
                       },
                       {
@@ -7414,10 +8723,11 @@ window.GUIDE_DATA = {
                           "recommendation":  "Whichever you like.",
                           "notes":  "Equip a mask from the Items wheel before entering each bank.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/credit-check",
-                                          "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                          "https://finalboss.io/gta-6-chapter-3-walkthrough",
+                                          "https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough"
                                       ]
                       },
                       {
@@ -7956,9 +9266,10 @@ window.GUIDE_DATA = {
                                       ],
                           "recommendation":  "Either answer is fine. The party opens regardless.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.powerpyx.com/gta-6-pool-day-walkthrough/"
+                                          "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
+                                          "https://www.gtabase.com/gta-6/missions/pool-day"
                                       ]
                       },
                       {
@@ -8860,10 +10171,11 @@ window.GUIDE_DATA = {
                           "recommendation":  "Split them. It\u0027s quicker and helps the relationship.",
                           "notes":  "The order of the towers doesn\u0027t matter. The east tower is right above the van, and the west tower has a parachute on the roof for the escape. Plant all three if you have them (ms-hidden-charges-all-three-towers).",
                           "spoiler":  "standard",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/hidden-charges",
-                                          "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                          "https://finalboss.io/gta-6-chapter-3-walkthrough",
+                                          "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
                                       ]
                       },
                       {
@@ -9359,9 +10671,10 @@ window.GUIDE_DATA = {
                           "recommendation":  "Wait for him to disable security. Anything else rules out the perfect heist.",
                           "notes":  "The heist has no approach or crew selection. The crew and plan are fixed, and what you control is the prep (crates, charges) and how cleanly you run it.",
                           "spoiler":  "full",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
+                                          "https://www.gtabase.com/gta-6/missions/the-cartel-heist",
+                                          "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
                                       ]
                       },
                       {
@@ -10377,10 +11690,11 @@ window.GUIDE_DATA = {
                           "recommendation":  "Personal preference. The only reported effect is on your Criminal Profile.",
                           "notes":  "Loot the storage container afterward either way (ms-halifax-storage-container-loot).",
                           "spoiler":  "full",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/dubious-provenance",
-                                          "https://www.powerpyx.com/?p=369784"
+                                          "https://www.powerpyx.com/?p=369784",
+                                          "https://meowdb.com/gta6/choices"
                                       ]
                       },
                       {
@@ -10694,9 +12008,10 @@ window.GUIDE_DATA = {
                                       ],
                           "recommendation":  "Either is fine. It only changes how long the scene runs.",
                           "spoiler":  "standard",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/missions/welcome-to-vice-city"
+                                          "https://www.gtabase.com/gta-6/missions/welcome-to-vice-city",
+                                          "https://beebom.com/gta-6-choices-consequences/"
                                       ]
                       },
                       {
@@ -10748,11 +12063,12 @@ window.GUIDE_DATA = {
                           "recommended":  "d-trust-halifax.a",
                           "recommendation":  "Trust him. At worst it costs nothing, and one guide says it\u0027s required to reach the final part.",
                           "spoiler":  "standard",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/dubious-provenance",
                                           "https://www.powerpyx.com/?p=369784",
-                                          "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                          "https://finalboss.io/gta-6-chapter-3-walkthrough",
+                                          "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
                                       ]
                       },
                       {

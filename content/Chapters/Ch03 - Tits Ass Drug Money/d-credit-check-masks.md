@@ -19,11 +19,12 @@ consequence_at:
 reversible: no
 recommended:
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/credit-check"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"
+  - "https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough"
 tags: [gta6, gta6/decision]
 ---
 
@@ -52,3 +53,4 @@ Equip a mask from the Items wheel before entering each bank.
 
 - GTABase: pick one of two pairs of masks. It doesn't say what the choice changes, or whether the other pair can be picked up later. FinalBoss only says to take the masks.
 - `impact: cosmetic` assumed. Neither source describes the masks.
+- 2026-12-04 second-source pass: VGC's Credit Check walkthrough: two mask sets offered by Andrea, and the pick doesn't significantly affect the mission. Agrees with the cosmetic reading, so `verified: true`.

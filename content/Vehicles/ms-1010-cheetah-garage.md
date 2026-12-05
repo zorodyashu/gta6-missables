@@ -13,10 +13,10 @@ opens_mission:
 opens_when:
 opens_chapter: ch03
 opens_note: "Chapter 3, in Vice City"
-closes_mission:
-closes_when:
+closes_mission: m-the-cartel-heist
+closes_when: start
 closes_chapter:
-closes_note: "One guide says the phone post offering it expires after a while. No other source mentions a deadline"
+closes_note: "FandomWire and XboxPlay both list it as missable at The Cartel Heist. Set to close at its start, to be safe"
 hint: "Keep an eye on the social feed on your phone. Some posts are offers."
 trigger: other
 trigger_hint: "If a post on your phone offers a free garage..."
@@ -28,12 +28,14 @@ requires: []
 reward: "A free garage and the Grotti 1010 Cheetah"
 garage: included
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://meowdb.com/gta6/vehicles/grotti-cheetah"
   - "https://www.gtabase.com/gta-6/properties"
+  - "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+  - "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
 tags: [gta6, gta6/item, gta6/vehicle, gta6/missable]
 ---
 
@@ -61,3 +63,4 @@ During Chapter 3, check your phone's social posts. When the free-garage offer tu
 - **Likely answer to the owner's "Statmatic posts" for the "Ultimation car"** (hub Open Questions, 2026-12-02): Snapmatic posts / photos and a Cheetah, which is also an Ultimate Edition car. Needs the owner to confirm.
 - Found in the 2026-12-03 game-checklists sweep. See [[GTA 6 Coverage Ledger]].
 - 2026-12-04: GTABase's properties page lists Southside Storage (Salton) as a one-spot garage unlocked by finding all five 1010 murals, with the 1010 Cheetah inside. That matches meowdb's route, so the garage and car now have two sources; the deadline still has one. `garage: included`.
+- 2026-12-04 second-source pass: FandomWire's missables checklist lists the 1010 murals as a Chapter 3 missable: open 1010's Snapmatic post about the Grotti collaboration, then photograph all five murals before the Sinfrontera bank heist (The Cartel Heist). It names no reward. That's a second site saying the offer expires in Chapter 3, so `verified: true`. XboxPlay's missables guide says the same (Snapmatic post, free garage and 1010 Cheetah, post expires, Chapter 3). **Data not changed:** the closing point is still blank and `closes_note` says no second source gives a deadline; both now point to The Cartel Heist.

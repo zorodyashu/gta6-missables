@@ -1,0 +1,54 @@
+---
+created: "2026-12-04T20:00"
+type: gta-missable
+id: ms-little-friend-w-10
+name: "Little Friend W-10"
+clue: "A motel at midday"
+missable: false
+kind: weapon
+tracking: checklist
+severity: soft
+protagonist: any
+opens_mission:
+opens_when:
+opens_chapter:
+opens_note:
+closes_mission:
+closes_when:
+closes_chapter:
+closes_note:
+hint: "An Ocean Beach motel has a movie moment around noon."
+trigger: other
+trigger_hint: "Something happens upstairs at an Ocean Beach motel around midday…"
+response: "Watch the scene, then search the room."
+time_limit: "Between 12 PM and 1 PM in-game"
+completion: none
+location: "Sunlite Motel, Shore Drive, Ocean Beach"
+requires: []
+from_event: ev-scarface-motel
+reward: "Little Friend W-10, a unique SMG"
+spoiler: minimal
+verified: false
+reviewed: 2026-12-04
+sources:
+  - "https://www.dexerto.com/wikis/gta-6/easter-eggs/scarface/"
+tags: [gta6, gta6/item, gta6/weapon]
+---
+
+# Little Friend W-10
+
+## What
+
+A unique SMG, a Scarface nod, left in a motel room after the Scarface scene plays out.
+
+## How
+
+Trigger the Sunlite Motel scene between 12 PM and 1 PM ([[ev-scarface-motel]]), then pick the gun up from the room.
+
+## Notes
+
+- Also called: the Scarface gun.
+
+## Research
+
+- 2026-12-04: Dexerto only. The C4 ledger had it under world pickups that stay put; nothing says it can be lost, so vault only.

@@ -48,3 +48,4 @@ No known difference.
 ## Research
 
 - Single source. PowerPyx says Dre'Quan asks whether you want to stay or leave but doesn't say how the answer changes anything. `impact: none` is an assumption.
+- 2026-12-04 second-source pass: **Disagreement with the assumed impact, data not changed.** games.gg's Headliners guide (https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-headliners-mission-vip-choices-walkthrough/) says either answer completes the mission, matching PowerPyx. But GTABase's Headliners page (https://www.gtabase.com/gta-6/missions/headliners) says choosing to stay is what lets you grab DWNPLY's K17 (ms-dwnplys-k17). If so, .a should probably unlock or .b lock that missable.
