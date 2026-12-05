@@ -93,10 +93,20 @@
       const s = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
       const out = { ...defaults, ...s };
       ["missionsDone", "itemsDone", "choices", "openChapters", "openSections"].forEach((k) => { out[k] = { ...(s[k] || {}) }; });
-      return out;
+      return mergeLinked(out);
     } catch (e) {
       return { ...defaults, missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {}, openSections: {} };
     }
+  }
+  // A missable side mission and its ms- warning share one done state, kept on the mission. Ticks saved on the
+  // warning (before the two were linked, or from an old backup) move to the mission, so the mission counts as
+  // played and the warning can't stay "done" while the mission sits unchecked.
+  function mergeLinked(st) {
+    Object.keys(st.itemsDone).forEach((id) => {
+      const i = itemById.get(id);
+      if (i && i.for_mission) { st.missionsDone[i.for_mission] = true; delete st.itemsDone[id]; }
+    });
+    return st;
   }
   function save() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* storage blocked */ }
@@ -910,6 +920,7 @@
       itemsDone: Object.fromEntries(p.i.map((id) => [id, true])),
       choices: p.c
     };
+    mergeLinked(state);
     save(); render();
     backupBox.value = "";
     backupBox.hidden = true;
