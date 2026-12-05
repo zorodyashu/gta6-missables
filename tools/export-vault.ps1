@@ -216,6 +216,7 @@ $notes = Get-ChildItem -Path $VaultProject -Recurse -Filter *.md |
 $chapters = New-Object System.Collections.ArrayList
 $missions = New-Object System.Collections.ArrayList
 $missables = New-Object System.Collections.ArrayList
+$missableMissions = @{} # mission id -> note path, for missions marked missable: true (checked against for_mission links)
 $decisions = New-Object System.Collections.ArrayList
 $where = @{}   # id -> file, for messages
 $allIds = @{}
@@ -265,13 +266,14 @@ foreach ($n in $notes) {
         point_of_no_return = (Get-Bool $fm["point_of_no_return"]); pnr_note = (Get-Section $n "Point of No Return")
         replayable = (Get-Text $fm["replayable"]); summary = (Get-Section $n "Summary"); notes = $notes_ }
       $op = New-Point $fm "opens"; $cl = New-Point $fm "closes"
+      if (Get-Bool $fm["missable"]) { $missableMissions[$id] = $rel }
       if ($op.Count) { $rec.opens = $op }
       if ($cl.Count) { $rec.closes = $cl }
       foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
       [void]$missions.Add((Compress-Record $rec))
     }
     "gta-missable" {
-      $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); kind = (Get-Text $fm["kind"]); tracking = (Get-Text $fm["tracking"])
+      $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); for_mission = (Get-Id $fm["for_mission"]); kind = (Get-Text $fm["kind"]); tracking = (Get-Text $fm["tracking"])
         severity = (Get-Text $fm["severity"]); protagonist = (Get-Text $fm["protagonist"])
         opens = (New-Point $fm "opens"); closes = (New-Point $fm "closes")
         hint = (Get-Text $fm["hint"]); trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"])
@@ -357,7 +359,25 @@ foreach ($i in $missables) {
   Resolve-Point $i.closes $w "closes"
   foreach ($r in $i.requires) { if (-not $itemIds.ContainsKey($r)) { Add-Err "$w`: requires unknown missable '$r'" } }
   if ($i.tracking -eq "lookout" -and -not $i.response) { Add-Warn "$w`: lookout without a response" }
+  if ($i.for_mission) {
+    $fmid = $i.for_mission
+    if (-not $missionIds.ContainsKey($fmid)) { Add-Err "$w`: for_mission '$fmid' doesn't exist" }
+    elseif (-not $missableMissions.ContainsKey($fmid)) { Add-Err "$w`: for_mission '$fmid' isn't marked missable: true" }
+    else {
+      $mc = $missionIds[$fmid].closes; $ic = $i.closes
+      $same = ($mc.mission -eq $ic.mission) -and ($mc.when -eq $ic.when) -and ($mc.mission -or $mc.chapter -eq $ic.chapter)
+      if (-not $same) { Add-Warn "$w`: closing point doesn't match its mission $fmid" }
+    }
+  }
   if ($i.sources.Count -eq 0) { Add-Warn "$w`: no sources" }
+}
+
+# A mission marked missable: true needs exactly one ms- record pointing back at it with for_mission:
+# the app only warns through ms- records, so without one the mission shows as an ordinary side mission.
+$linked = @{}
+foreach ($i in $missables) { if ($i.for_mission) { if ($linked.ContainsKey($i.for_mission)) { Add-Err "missable $($i.id): $($i.for_mission) already has a warning record ($($linked[$i.for_mission]))" } else { $linked[$i.for_mission] = $i.id } } }
+foreach ($mid in $missableMissions.Keys) {
+  if (-not $linked.ContainsKey($mid)) { Add-Err "mission $mid`: marked missable: true but no ms- record has for_mission: $mid, so the site won't warn about it" }
 }
 
 foreach ($d in $decisions) {

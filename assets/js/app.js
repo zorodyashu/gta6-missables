@@ -38,6 +38,9 @@
   const missionById = new Map(missions.map((m) => [m.id, m]));
   const missables = live(D.missables);
   const itemById = new Map(missables.map((i) => [i.id, i]));
+  // A side mission that can close for good has an ms- record that carries its warning, linked by for_mission.
+  // The two share one done state: checking either off checks off both.
+  const itemForMission = new Map(missables.filter((i) => i.for_mission).map((i) => [i.for_mission, i]));
   const decisions = live(D.decisions);
   const decisionById = new Map(decisions.map((d) => [d.id, d]));
   const posOf = (m) => (m ? chOrder(m.chapter) * 10000 + (m.order || 0) : Infinity);
@@ -158,6 +161,7 @@
   // ---------- Position rules ----------
   let doneAnc = new Set(); // missions implied done because a later mission is checked (recomputed each render)
   const mDone = (id) => !!state.missionsDone[id];
+  const itemDone = (i) => !!state.itemsDone[i.id] || !!(i.for_mission && (mDone(i.for_mission) || doneAnc.has(i.for_mission)));
 
   function chapterEnd(ch) {
     const ms = missions.filter((m) => m.chapter === ch.id);
@@ -274,7 +278,7 @@
 
   // { s: open | upcoming | done | missed | waiting, reason }
   function status(item) {
-    if (state.itemsDone[item.id]) return { s: "done" };
+    if (itemDone(item)) return { s: "done" };
     const lock = (lockedBy.get(item.id) || []).find(({ d, c }) => state.choices[d.id] === c.id);
     if (lock) return { s: "missed", reason: `Your choice in "${decisionTitle(lock.d)}" (${lock.c.label}) locked it.` };
     const gate = unlockedBy.get(item.id);
@@ -332,6 +336,19 @@
   }
   const byClosing = (a, b) => closingPos(a) - closingPos(b);
 
+  // Missable side missions: the warning comes from the linked ms- record.
+  const missionItem = (m) => itemForMission.get(m.id);
+  const missionMissed = (m) => { const i = missionItem(m); return !!i && status(i).s === "missed"; };
+  function missableChip(m) {
+    const i = missionItem(m);
+    if (!i || !passesBaseFilters(i) || !expires(i) || status(i).s !== "open") return null;
+    const p = i.closes;
+    const cm = p.mission && missionById.get(p.mission);
+    const when = cm && missionVisible(cm) ? `gone when you ${p.when === "complete" ? "finish" : "start"} ${cm.name}`
+      : cm ? `gone partway through ${chapterLabel(cm.chapter)}` : `gone after ${chapterLabel(p.chapter)}`;
+    return chip(`⚠ Missable · ${when}`, "flag flag-must");
+  }
+
   // ---------- Decision rules ----------
   function decisionState(d) {
     if (d.verified === false && !state.showUnverified) return "hidden";
@@ -357,6 +374,8 @@
     save(); render();
   }
   function setItem(id, done) {
+    const linked = itemById.get(id);
+    if (linked && linked.for_mission) { delete state.itemsDone[id]; return setMission(linked.for_mission, done); }
     if (done) state.itemsDone[id] = true; else delete state.itemsDone[id];
     save(); render();
   }
@@ -367,7 +386,7 @@
 
   // ---------- Cards ----------
   function itemCard(item, opts = {}) {
-    const done = !!state.itemsDone[item.id];
+    const done = itemDone(item);
     const red = isRedacted(item);
     const st = opts.status || status(item);
     const checkId = "it-" + item.id + (opts.suffix || "");
@@ -432,6 +451,9 @@
   // Spoiler level hides names and hints, never the detail panels (those are already behind a tap).
   // A hidden name is replaced by its clue, a short spoiler-safe label, so you can still tell entries apart.
   function itemTitle(item) {
+    // A missable side mission's warning goes by the mission's name once the mission itself is on show.
+    const m = item.for_mission && missionById.get(item.for_mission);
+    if (m && !isRedacted(item) && missionVisible(m)) return m.name;
     if (!isRedacted(item)) return item.name;
     return item.clue || `A hidden ${(KIND_LABEL[item.kind] || "item").toLowerCase()}`;
   }
@@ -525,10 +547,12 @@
     const freeDecisions = decisions.filter((d) => !d.mission && decisionState(d) === "ahead");
     const unrecorded = decisions.filter((d) => decisionState(d) === "unrecorded");
 
-    // Story missions first, then side missions, each in play order.
-    const storyFirst = (m) => (m.kind === "story" ? 0 : 1);
-    const avail = missions.filter((m) => isTracked(m) && missionAvailable(m))
-      .sort((a, b) => storyFirst(a) - storyFirst(b) || posOf(a) - posOf(b));
+    // Story missions first, then missable side missions (soonest to close first), then the rest, each in play order.
+    // A missable side mission whose window has closed drops out.
+    const rank = (m) => (m.kind === "story" ? 0 : missableChip(m) ? 1 : 2);
+    const closeKey = (m) => (rank(m) === 1 ? closingPos(missionItem(m)) : 0);
+    const avail = missions.filter((m) => isTracked(m) && missionAvailable(m) && !missionMissed(m))
+      .sort((a, b) => rank(a) - rank(b) || closeKey(a) - closeKey(b) || posOf(a) - posOf(b));
     const used = new Set();
     const groups = avail.map((m) => {
       const here = (i) => threats(i).filter((t) => t.m.id === m.id);
@@ -543,7 +567,7 @@
     const counts = new Map(groups.map((g) => [g.m.id, { first: g.beforeStart.length + g.beforeEnd.length, locks: g.lockable.length, during: g.during.length }]));
     const itemGroups = groups.filter((g) => g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length || g.m.point_of_no_return);
     const later = openItems.filter((i) => i.tracking !== "lookout" && !used.has(i.id)).sort(byClosing);
-    const doneItems = missables.filter((i) => state.itemsDone[i.id] && isShown(i)).sort(byClosing);
+    const doneItems = missables.filter((i) => itemDone(i) && isShown(i)).sort(byClosing);
 
     const endings = chapters.filter((ch) => ch.transition && chapterReached(ch)).filter((ch) => {
       const end = chapterEnd(ch);
@@ -600,6 +624,7 @@
       missionSummary(m),
       h("span", { class: "chips" },
         m.kind === "side" ? chip("Side") : chip("Story"),
+        missableChip(m),
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
         PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null,
         ...riskChips(n)));
@@ -686,7 +711,9 @@
       missionSummary(m),
       h("span", { class: "chips" },
         m.kind === "side" ? chip("Side") : null,
-        avail && tracked ? chip("Do next", "chip-next") : null,
+        avail && tracked && !missionMissed(m) ? chip("Do next", "chip-next") : null,
+        missableChip(m),
+        !done && missionMissed(m) ? chip("Missed") : null,
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
         ...riskChips({ first: risk.first.length, locks: risk.locks.length }),
         closesHere ? chip(`${closesHere} close here`) : null,
