@@ -127,3 +127,5 @@ Every change to the guide data gets one row here: something added, removed or ad
 | 2026-12-05 | ch01 | m-hey-arnold, m-feng-shui | adjusted | `requires`: Hey Arnold! needs Unwanted Attention (was Gone Fishing); Feng Shui also needs Gear Up and Just a Scratch | gta.wiki, GamesFuze | ✅ 2026-12-05 16ef835 |
 | 2026-12-05 | ch02, ch03 | ms-wymans-classic-cars, m-wymans-classic-car-collection | adjusted | Close back to the end of Chapter 3, and the warning now names the first car's payment. Corrects today's earlier move to Chapter 2, which misread Gamerch | PowerPyx, GTABase | ✅ 2026-12-05 a10ea40 |
 | 2026-12-05 | ch02 | ms-thrillbillies | adjusted | Gamerch added as a fourth site for the Checking Out close | Gamerch | ✅ 2026-12-05 a10ea40 |
+| 2026-12-05 | ch02, ch04 | ms-hit-avery-pawn, ms-its-a-date, ms-veteran-hunted | removed | Retired, per the owner: old `missable: false` warnings for side missions with no deadline. They never reached the site; the missions stay | — | pending |
+| 2026-12-05 | all | all `ev-` records (21) | added | Events now reach the site, on a new Events tab with a seen-it tick and the items each one gives (per the owner) | — | pending |

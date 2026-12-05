@@ -7,6 +7,7 @@ kind: side-mission
 tracking: checklist
 severity: soft
 missable: false
+retired: true
 protagonist: any
 opens_mission: m-coffee-break
 opens_when: complete
@@ -55,3 +56,4 @@ Smashing a case sets off the alarm, so move quickly.
 - GTABase: Chapter 2 optional side mission, one of four jobs marked after Coffee Break, playable by both. Fencing at Dunk's trailer isn't required but is how you get paid. FinalBoss describes the same flow. PowerPyx's Prepare for Vice City page recommends it before the move.
 - FinalBoss's first summary mentioned paying the clerk or forcing the cases, but its detailed text and GTABase only describe threatening the staff. Not recorded as a decision.
 - No source confirms it disappears at Checking Out, so it is `soft` with no closing mission. Unverified closing.
+- 2026-12-05: retired, per the owner. A warning for a side mission with no deadline; it was `missable: false` and never reached the site. The mission itself stays on the site as a side mission.

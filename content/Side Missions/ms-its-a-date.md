@@ -7,6 +7,7 @@ kind: side-mission
 tracking: checklist
 severity: soft
 missable: false
+retired: true
 protagonist: any
 opens_mission: m-heavy-lifting
 opens_when: complete
@@ -55,3 +56,4 @@ If the marker doesn't show up, KS Gaming Media says a title update fixes it.
 - KS Gaming Media: do it before Making Gainz "if you want to go out together before the heist."
 - PowerPyx's Making Gainz page says the couple can't be together in public from that mission until VCIA Takedown.
 - No source says it closes for good, so it's `severity: soft` with no close. `verified: false` because the window after Making Gainz is unconfirmed.
+- 2026-12-05: retired, per the owner. A warning for a side mission with no deadline; it was `missable: false` and never reached the site. The mission itself stays on the site as a side mission.

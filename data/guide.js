@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-05T12:05:51",
+    "generated":  "2026-12-05T12:23:19",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -12765,5 +12765,576 @@ window.GUIDE_DATA = {
                                           "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/"
                                       ]
                       }
-                  ]
+                  ],
+    "events":  [
+                   {
+                       "id":  "ev-pennywise-elevator",
+                       "name":  "Clown in the elevator (Pennywise)",
+                       "clue":  "A red balloon",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "other",
+                       "trigger_hint":  "If you see a red balloon by an elevator, try the other one…",
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "location":  "Haymarket building, Ocean Beach: the elevators left of reception",
+                       "what":  "A jump scare. After you spot a red balloon by one elevator and call the other, the lights go out once the doors close and a clown appears for a moment.",
+                       "how":  "Go left from the Haymarket\u0027s reception to the elevators, note the red balloon on the left one, call the right one, step in and close the doors.",
+                       "notes":  "- Also called: the Pennywise Easter egg, the killer clown, Killer Clown (elevator).\r\n- No reward.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+                                       "https://www.gtabase.com/gta-6/random-events/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-jet-ski-dog",
+                       "name":  "Cool Dog on a jet ski",
+                       "clue":  "Alone at sea",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "If you swim far from your boat in open water and wait…",
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "location":  "Gambit Bay (Dexerto). GTABase\u0027s list places Cool Dog on a Jet Ski in Key Lento",
+                       "what":  "Out at sea, a dog called Cool Dog rides up on a jet ski, carries you to a beach, and drops a wallet full of cash.",
+                       "how":  "Take a boat out, swim away from it, and keep clear of other boats and islands. It can take a few minutes for Cool Dog to appear. Follow him on the beach until he drops the wallet.",
+                       "notes":  "- Also called: the Jet Ski Dog Easter egg, Cool Dog.\r\n- Reward: a wallet with about $1,218. No unique item.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.gtabase.com/gta-6/random-events/",
+                                       "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/cool-dog/",
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/",
+                                       "https://www.gtabase.com/gta-6/random-events/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-dumpster-lawyer",
+                       "name":  "Dumpster Lawyer",
+                       "clue":  "A man in a dumpster",
+                       "kind":  "random-event",
+                       "missable":  false,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "If a man living in a dumpster asks you for something…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-dumpster-k17-mcd",
+                                           "name":  "Dumpster K17 MCD",
+                                           "tracked":  false
+                                       }
+                                   ],
+                       "recurs":  "yes",
+                       "protagonist":  "any",
+                       "opens_note":  "No source gives a chapter",
+                       "location":  "Dumpsters around Vice City. The Nerd Stash: behind an apartment near Uncle Jack\u0027s Liquor in Bayside, then the alley behind Casa De Empeno in Ocean Beach",
+                       "what":  "A recurring street character who lives in dumpsters around Vice City and offers legal advice. Give him drugs over a few meetings and he hands over a unique pistol.",
+                       "how":  "Carry Zombix pills. At the first meeting give him a pill. Later he asks for weed (The Nerd Stash took two packs from an unlocked warehouse near Casa De Empeno in Ocean Beach). Give him some and he gives you the gun.",
+                       "notes":  "- Also called: the dumpster guy, the homeless lawyer.\r\n- Reward: [[ms-dumpster-k17-mcd|Dumpster K17 MCD]].",
+                       "spoiler":  "minimal",
+                       "verified":  true,
+                       "sources":  [
+                                       "https://www.gtabase.com/gta-6/weapons/dumpster-k17-mcd",
+                                       "https://thenerdstash.com/gta-6-how-to-unlock-the-dumpster-k17-mcd-auto-pistol/",
+                                       "https://www.gtabase.com/gta-6/random-events/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-easter-egg-nest",
+                       "name":  "Egg in the radio-tower nest",
+                       "clue":  "A nest up high",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "pickup",
+                       "trigger_hint":  "There\u0027s a bird\u0027s nest at the very top of a radio tower…",
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "location":  "Top platform of a radio tower in Bluegrass, southern Vice-Dale County, just north of Hamlet",
+                       "what":  "A hidden cutscene. Take an egg from a nest at the top of a radio tower and throw it off; when it lands, a short surprise scene plays.",
+                       "how":  "Climb to the highest platform, pick up one egg, and throw it over the edge. One egg is enough.",
+                       "notes":  "- Also called: the Easter egg nest Easter egg.\r\n- No reward is reported.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-super-mario-block",
+                       "name":  "Floating block at the paper mill (Super Mario)",
+                       "clue":  "Ruins by a river",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "pickup",
+                       "trigger_hint":  "A bong on a tarp in some riverside ruins shows you something overhead…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-j-and-l-baseball-caps",
+                                           "name":  "J and L baseball caps (Mario hats)",
+                                           "tracked":  false
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "opens_note":  "Neither source gives a chapter",
+                       "location":  "Lawton Co. Paper Mill ruins, southern Moreau, Lummox County, north of Mount Kalaga National Park",
+                       "what":  "A secret Easter egg: smoking a bong at the paper mill ruins reveals a floating block. Hitting it plays a jingle and drops two caps styled after Mario and Luigi.",
+                       "how":  "On foot, use the bong on the purple tarp (open the lockbox beside it first: $400). Look up for the see-through cube over a brick pillar, climb to the ledge under it, and jump into it or shoot it. Pick up both caps.",
+                       "notes":  "- Also called: the Mario hats, the Mario and Luigi Easter egg, the question block.\r\n- Reward: [[ms-j-and-l-baseball-caps|J and L baseball caps]], plus $400 from the lockbox.",
+                       "spoiler":  "minimal",
+                       "verified":  true,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/super-mario-bros/",
+                                       "https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-mario-and-luigi-hats/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-no-paws-clause",
+                       "name":  "Fox costume cornered by police (No Paws Clause)",
+                       "clue":  "A costumed man in trouble",
+                       "kind":  "random-event",
+                       "missable":  true,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "If police have a man in a fox costume cornered at night…",
+                       "leads_to":  "m-no-paws-clause",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-furry-dw-9",
+                                           "name":  "Furry DW-9",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "no",
+                       "protagonist":  "any",
+                       "chapter":  "ch03",
+                       "opens_note":  "From Chapter 3 on. One guide met it in Chapter 5 as Jason alone",
+                       "time_note":  "Night, roughly 9 PM to 4 AM",
+                       "location":  "Miramar Drive, Crosstown, opposite the Chapter 3 apartment. Also reported in Bayside, east of Jack of Hearts",
+                       "fail_note":  "Wait or drive off and the police shoot Chase. The mission is then gone (GTABase, Gfinity)",
+                       "what":  "A random night encounter: police have Chase, a man in a fox costume, surrounded. Offering him a ride starts the side mission [[m-no-paws-clause|No Paws Clause]]. Found in the world; nothing calls you to it.",
+                       "how":  "Drive up and choose Offer Ride straight away. You get three stars; lose them in a nearby parking garage, then drive the group\u0027s van to their Starfish Island hideout. At the end, choose the gun or the cash ([[d-no-paws-clause-reward]]).",
+                       "notes":  "- Also called: the furry mission, Chase, the fox-costume guy, Fox Furry Cornered by Police (GTABase\u0027s random-event list).\r\n- Reward: [[ms-furry-dw-9|Furry DW-9]] or cash. The hideout armory stays open afterwards.\r\n- It isn\u0027t there every night. Keep checking the area after dark.",
+                       "spoiler":  "minimal",
+                       "verified":  true,
+                       "sources":  [
+                                       "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+                                       "https://www.gfinityesports.com/article/gta-6-how-to-find-the-furry-side-mission-location-rewards",
+                                       "https://www.gtabase.com/gta-6/random-events/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-giant-crab",
+                       "name":  "Giant crab at the research outpost",
+                       "clue":  "An abandoned outpost",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "other",
+                       "trigger_hint":  "An abandoned research outpost in the marsh has a journal on its terminal…",
+                       "recurs":  "no",
+                       "protagonist":  "any",
+                       "location":  "Abandoned Pelican Valley research outpost, Gullet Marsh (easiest by boat)",
+                       "what":  "A scripted ambush. Restore the outpost\u0027s power and read the researcher\u0027s journal, and a mutant crab grabs you. You can\u0027t kill it; you break free with button prompts.",
+                       "how":  "Reach the outpost by boat, turn the power back on, read the journal on the terminal, then follow the on-screen prompts to escape.",
+                       "notes":  "- Also called: the Giant Crab Easter egg, the mutant crab.\r\n- The facility also holds a Crabshack VF5 SMG in the boathouse and two jet skis.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-haunted-car",
+                       "name":  "Haunted car (ghost lady)",
+                       "clue":  "Fog on a night road",
+                       "kind":  "random-event",
+                       "missable":  false,
+                       "trigger":  "world-event",
+                       "trigger_hint":  "If fog rolls in on a quiet road at night and someone appears by your car…",
+                       "recurs":  "yes",
+                       "protagonist":  "any",
+                       "time_note":  "Night",
+                       "location":  "One of six roads shown on Dexerto\u0027s map",
+                       "what":  "A night-time ghost encounter. A woman appears at your car and vanishes; after you call out, the radio plays ghostly sounds and the car becomes haunted. Later she can show up in the back seat or trunk, and the car eventually bursts into flames and explodes.",
+                       "how":  "Drive one of the listed roads at night until fog appears. Get out and use the Call Out prompt.",
+                       "notes":  "- Also called: the ghost lady, the haunted car Easter egg, the Ghost of Rockledge Rd.\r\n- No item reward. Players report that shooting the ghost before the car blows up gives positive Criminal Profile points.\r\n- Don\u0027t use a car you want to keep.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/haunted-car/",
+                                       "https://www.gtabase.com/gta-6/random-events/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-manhunt-hyde-island",
+                       "name":  "Hyde Island manhunt",
+                       "clue":  "An island hunt",
+                       "kind":  "encounter",
+                       "missable":  true,
+                       "trigger":  "other",
+                       "trigger_hint":  "If you take a boat from the Moreau River docks south of Hyde Island, or help a woman load a couch into a pickup in Vice City…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-island-poacher-ff-50",
+                                           "name":  "Island Poacher FF-50",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "chapter":  "ch02",
+                       "opens_note":  "GTABase says Chapter 2; game-checklists says players also did it in Chapter 3",
+                       "location":  "Hyde Island, north Lummox County",
+                       "fail_note":  "Leave the island without taking the hunter\u0027s rifle and it\u0027s gone (GTABase, game-checklists). Dying only costs some cash; you can go back and try again",
+                       "what":  "A secret Strangers encounter with no giver: you\u0027re taken to Hyde Island with an explosive collar and hunted by a man with a sniper rifle. Beat him, take his rifle and escape through the boathouse.",
+                       "how":  "Get taken to the island (a boat from the docks south of it, or the couch job in Vice City). After the speech, run to the tent with the pistol, survive the hunt and take down the hunter. Pick up his rifle, then grab the duffel bag in the boathouse before you leave.",
+                       "notes":  "- Also called: Manhunt, the most dangerous game, the Hyde Island hunt.\r\n- Reward: [[ms-island-poacher-ff-50|Island Poacher FF-50]], plus about $15,000 in the boathouse.\r\n- It\u0027s a named Strangers mission on GTABase, so it should also get an `m-` (side missions). It has none yet.",
+                       "spoiler":  "standard",
+                       "verified":  true,
+                       "sources":  [
+                                       "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island",
+                                       "https://game-checklists.com/gta6/guides/missables/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-marbelle-hotel",
+                       "name":  "Marbelle Hotel (Silent Hill)",
+                       "clue":  "An empty hotel",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "other",
+                       "trigger_hint":  "An old hotel\u0027s back door is open, and the stairs lead somewhere strange…",
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "location":  "Southern Crosstown, NW 8th Street, near the Nine1Nine nightclub",
+                       "what":  "A horror-themed secret. Climbing the hotel stairs brings flickering lights, red symbols and whispers, and the roof looks out on a fog-covered city. A safe downstairs holds loot.",
+                       "how":  "Go in by the back door and climb to the roof. Find the Old Note for the ground-floor safe\u0027s code (Dexerto gives 955214) and open it.",
+                       "notes":  "- Also called: the Silent Hill Easter egg, the Marbelle.\r\n- Safe contents: cash, a watch and a comic collectible card. No unique item.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/marbelle-hotel--silent-hill-easter-egg/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-merman",
+                       "name":  "Merman",
+                       "clue":  "A secluded island",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "Someone on a remote island in the Keys needs his tail kept wet…",
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "location":  "A secluded island in the Shoeless Keys, northwest of Key Lento (boat or jet ski)",
+                       "what":  "A man in a merman tail on a lonely island asks you to spray water on his tail. Interrupt his shoot and he turns hostile.",
+                       "how":  "Take a boat or jet ski to the island and talk to him.",
+                       "notes":  "- Also called: the Merman Easter egg, Merman Encounter.\r\n- No reward: killing him gives nothing.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/merman-easter-egg/",
+                                       "https://www.gtabase.com/gta-6/random-events/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-defeat-satan",
+                       "name":  "Metalheads\u0027 garage party (Defeat Satan)",
+                       "clue":  "A late-night metal party",
+                       "kind":  "encounter",
+                       "missable":  true,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "If a garage in north Port Gellhorn is open late at night, red-lit and blasting metal…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-defeat-satan",
+                                           "name":  "Defeat Satan (Circles of Hell)",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "chapter":  "ch02",
+                       "opens_note":  "From Chapter 2 on",
+                       "time_note":  "Late at night: about 10 PM to 1 AM (GTABase) or midnight to 4 AM (Dexerto\u0027s window overlaps around midnight). Alone",
+                       "location":  "The \"Welcome to the Hellhole\" corner house on Gellhorn Avenue, north Port Gellhorn, by Draper Bay",
+                       "fail_note":  "Provoking the hosts or throwing things \"ruins\" it, and the shotgun must be picked up by the throne before you leave (GTABase). Neither source says whether a ruined party or a left shotgun comes back",
+                       "what":  "A secret encounter: two metalheads, Dave and Beelzebub, throw a garage party late at night. Be friendly and they take you to their camp, where a vision turns into a boss fight with Satan.",
+                       "how":  "Go alone at night from Chapter 2. If the garage is open and glowing red, go in, say their music is good, ride to the camp and look into the fire. Only shoot Satan while his health bar is red. Afterwards, pick up the Hellspawn Comshot 12 beside the throne.",
+                       "notes":  "- Also called: Defeat Satan, Circles of Hell, the hellhole party.\r\n- Reward: [[ms-defeat-satan]] (max Health, the Hellspawn Comshot 12, a top and a tattoo).\r\n- If the garage is shut, come back later. Bringing your partner keeps it shut (GTABase stat-boost article).\r\n- Dying in the fight sends you back to the throne to retry, not home.",
+                       "spoiler":  "standard",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+                                       "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+                                       "https://www.gtabase.com/gta-6/random-events/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-naked-gene",
+                       "name":  "Naked Gene",
+                       "clue":  "A man with nothing on",
+                       "kind":  "random-event",
+                       "missable":  true,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "If a naked man on the Vice Beach seafront flags you down for a lift…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-haute-grandeur-watch",
+                                           "name":  "Novak Laurent Haute Grandeur watch",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "opens_note":  "No source read gives a chapter. One guide, citing Game Rant, says it usually turns up in Chapter 3 or 4",
+                       "time_note":  "Evening, per the same guide",
+                       "location":  "Ocean Beach, Vice Beach",
+                       "fail_note":  "Telling Gene\u0027s wife the truth gives no watch. Driving past or failing the chase isn\u0027t covered by any source",
+                       "what":  "A random event: Gene, robbed of his clothes by two women he spent the night with, asks for a ride home. The women chase your car. At his house his wife is waiting, and you either back his cover story or tell her the truth.",
+                       "how":  "Give Gene the lift, lose the chase car, and at the house choose to cover for him. He pays you with a luxury watch.",
+                       "notes":  "- Also called: Robbed Naked Man (GTABase\u0027s random-events list), the naked man event.\r\n- Reward: [[ms-haute-grandeur-watch|Novak Laurent Haute Grandeur watch]]. Only the cover-story choice gives it.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.gtabase.com/gta-6/random-events/",
+                                       "https://timesaver.gg/blog/gta-6-random-events",
+                                       "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/naked-gene/",
+                                       "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide",
+                                       "https://www.powerpyx.com/?p=382295"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-drug-plane-landing",
+                       "name":  "Night drug-plane landing",
+                       "clue":  "A plane at night",
+                       "kind":  "random-event",
+                       "missable":  true,
+                       "trigger":  "world-event",
+                       "trigger_hint":  "If a small plane comes down at a remote airstrip after dark…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-midlife-crisis-vf5",
+                                           "name":  "Midlife Crisis VF5",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "opens_note":  "No source gives a chapter",
+                       "time_note":  "Night only",
+                       "location":  "An airstrip in Kelly County",
+                       "fail_note":  "Not stated. The van holding the weapon case only appears during this event",
+                       "what":  "A night-time random event: a plane lands at a Kelly County airstrip to trade with the Final Chapter bikers. A van at the scene carries a weapon case.",
+                       "how":  "Go to the airstrip at night and wait for the plane. Deal with the trade and open the weapon case in the back of the van.",
+                       "notes":  "- Also called: the drug plane, the airstrip deal.\r\n- Reward: [[ms-midlife-crisis-vf5|Midlife Crisis VF5]].",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.gtabase.com/gta-6/weapons/midlife-crisis-vf5",
+                                       "https://www.gtabase.com/gta-6/random-events/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-robot-doll-warehouse",
+                       "name":  "Robot doll warehouse",
+                       "clue":  "A warehouse at night",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "other",
+                       "trigger_hint":  "A warehouse in the Decoy District is open after dark…",
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "time_note":  "Night only",
+                       "location":  "Decoy District, north Vice City, northeast of Stockyard Speedshop",
+                       "fail_note":  "Dexerto says to take the collectible card by the exit before leaving. Whether it stays there if you don\u0027t isn\u0027t stated",
+                       "what":  "A night-only horror encounter: you\u0027re trapped in a warehouse with animatronic dolls that attack. Fight them off and escape a grab at the exit.",
+                       "how":  "Go in at night. Fight with fists or the hammers and crowbars on the floor, then mash the prompt to break free at the exit. Take the card on the desk beside the exit before you leave.",
+                       "notes":  "- Also called: the robot doll Easter egg, the animatronic dolls.\r\n- Reward: the collectible card America\u0027s Next Top Hooker: Chastity.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/robot-doll-warehouse/",
+                                       "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/sex-robot-warehouse/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-scarface-motel",
+                       "name":  "Sunlite Motel at noon (Scarface)",
+                       "clue":  "A motel at midday",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "other",
+                       "trigger_hint":  "Something happens upstairs at an Ocean Beach motel around midday…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-little-friend-w-10",
+                                           "name":  "Little Friend W-10",
+                                           "tracked":  false
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "time_note":  "Between 12 PM and 1 PM",
+                       "location":  "Sunlite Motel, Shore Drive, Ocean Beach",
+                       "what":  "A scene modelled on Scarface\u0027s motel moment. After it plays, the room holds a unique SMG, cash and drugs.",
+                       "how":  "Between 12 PM and 1 PM, go upstairs, try the first room\u0027s door, walk along the balcony, then go back to the front of the motel to watch. Afterwards, loot the room.",
+                       "notes":  "- Also called: the Scarface Easter egg.\r\n- Reward: [[ms-little-friend-w-10|Little Friend W-10]], plus cash and drugs you can sell.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://holdtoreset.com/where-to-find-the-scarface-easter-eggs-in-gta-6/",
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/scarface/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-immortal-man",
+                       "name":  "The Immortal Man",
+                       "clue":  "A man on a deck",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "If you scope the house decks in southern Key Lento, someone may look back…",
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "location":  "A house deck near Donnie\u0027s Caravan, southern Key Lento. Players report him elsewhere too",
+                       "what":  "A creepy encounter: a man on a house deck notices you, makes a throat-slitting gesture, and starts following you, seemingly to kill you.",
+                       "how":  "Climb a nearby tower and scan the house decks through a sniper scope until you spot him.",
+                       "notes":  "- Also called: the Immortal Man Easter egg.\r\n- No reward is reported.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/immortal-man-easter-egg/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-ufo-house",
+                       "name":  "UFO house rooftop",
+                       "clue":  "A rooftop chair",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "other",
+                       "trigger_hint":  "A house with a homemade rocket on its roof has a chair with a view…",
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "opens_note":  "No source gives a chapter",
+                       "time_note":  "Night, after 2 AM",
+                       "location":  "West side of Ambrosia, near the liquor store: a house with a makeshift space shuttle on the roof and a UFO drawing in the garden",
+                       "what":  "A secret encounter: sit on a UFO fan\u0027s roof late at night and the town\u0027s lights cut out as a UFO flies past. Separate from [[ms-ufo-abduction|UFO Abduction]].",
+                       "how":  "After 2 AM, climb the ladder at the back of the house, sit in the rooftop chair, and wait a few seconds.",
+                       "notes":  "- Also called: the UFO house Easter egg, the space shuttle house.\r\n- Dexerto says it gives no items or money.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-house-easter-egg/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-valet-mix-up",
+                       "name":  "Valet mix-up at the Y Hotel",
+                       "clue":  "A guest in a hurry",
+                       "kind":  "encounter",
+                       "missable":  true,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "If a guest at the hotel entrance mistakes Lucia for staff…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-valet-dragon-gate-furia",
+                                           "name":  "The Valet Mix-Up",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "lucia",
+                       "chapter":  "ch04",
+                       "opens_note":  "During the stay at the Y Hotel in Chapter 4",
+                       "time_note":  "Night (Leonidex, KS Gaming Media)",
+                       "location":  "Y Hotel entrance, Ocean Beach",
+                       "fail_note":  "No source says how it\u0027s lost. KS Gaming Media isn\u0027t sure it stays available after Chapter 4, which is when the couple leave the hotel",
+                       "what":  "A hotel encounter: a wealthy guest takes Lucia for the valet and hands her the keys to his sports car. She gets a quick reaction prompt ([[d-valet-reaction]], flavor only) and keeps the car.",
+                       "how":  "As Lucia, spend time around the Y Hotel entrance at night during the hotel stay, rather than heading straight up to the suite.",
+                       "notes":  "- Also called: the valet\u0027s mistake, the valet stand.\r\n- Reward: [[ms-valet-dragon-gate-furia|the car]]. Car name differs: Piccia Dragon Gate Furia (Leonidex, KS) or Grotti Furia (PlayDay).",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "https://leonidex.com/wiki/discoveries/the-valets-mistake",
+                                       "https://ksgamingmedia.com/gta6/guides/chapter-4/",
+                                       "https://playday.one/2026/11/26/gta-6-chapter-4-things-not-to-miss/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-vice-city-portal",
+                       "name":  "Vice City portal (Tommy Vercetti)",
+                       "clue":  "A TV in a tower",
+                       "kind":  "encounter",
+                       "missable":  false,
+                       "trigger":  "other",
+                       "trigger_hint":  "A TV in a Key Lento radio tower shows an old club\u0027s logo…",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-tommy-vercetti-shirt",
+                                           "name":  "Tommy Vercetti\u0027s shirt",
+                                           "tracked":  false
+                                       },
+                                       {
+                                           "id":  "ms-vice-city-portal-bike",
+                                           "name":  "Tommy Vercetti\u0027s bike (Vice City portal)",
+                                           "tracked":  false
+                                       }
+                                   ],
+                       "recurs":  "yes",
+                       "protagonist":  "jason",
+                       "opens_note":  "Neither source gives a chapter",
+                       "time_note":  "Reactor 2 at the power station is only open 7 PM to 6 AM",
+                       "location":  "Starts at the Badger R\u0026D radio tower in Key Lento. Ends at Reactor 2, LPL Turtle Head Power Station, east of Hamlet",
+                       "fail_note":  "Dying, getting caught, fast travel or switching character mid-sequence resets the switch puzzle. Start it again",
+                       "what":  "A secret puzzle chain. A TV in a radio tower sets off a hunt across Leonida\u0027s power substations, ending in a portal to a recreation of the Malibu Club, where Kent Paul gives you Tommy Vercetti\u0027s shirt and bike.",
+                       "how":  "In the Badger R\u0026D tower, pull the lever and press the button by the TV. Visit the 12 LPL substations in the order the guides give and set each switch. A text then points you to Reactor 2 at Turtle Head; go between 7 PM and 6 AM and walk through the portal. Leave the club by the back stairs to Kent Paul, then take the second portal home.",
+                       "notes":  "- Also called: the Tommy Vercetti Easter egg, the Malibu Club portal, the Kent Paul secret.\r\n- Rewards: [[ms-tommy-vercetti-shirt|Tommy Vercetti\u0027s shirt]] and [[ms-vice-city-portal-bike|Tommy\u0027s bike]]. KeenGamer also mentions a livery unlocked to buy at Vice Vinyl.\r\n- Do it as Jason and don\u0027t switch character partway.",
+                       "spoiler":  "minimal",
+                       "verified":  true,
+                       "sources":  [
+                                       "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+                                       "https://www.keengamer.com/articles/guides/how-to-open-the-vice-city-portal-in-gta-6-and-get-tommy-vercettis-shirt/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-wounded-hunters",
+                       "name":  "Wounded hunters",
+                       "clue":  "Hunters in the marsh",
+                       "kind":  "random-event",
+                       "missable":  true,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "A gunshot on a dirt road in the marsh, then two hunters flag you down",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-hunters-laird-350",
+                                           "name":  "Hunter\u0027s Laird 350",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "opens_note":  "No source gives a chapter. Grassrivers is on the map from Chapter 1",
+                       "location":  "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide also found it in Manifest Canyon)",
+                       "fail_note":  "Refuse to help and the injured hunter bleeds out (holdtoreset). Killing the hunters may still drop the rifle but doesn\u0027t complete the rescue",
+                       "what":  "A random roadside event: one of two hunters (Todd) has been shot by his friend (Paul), who mistook him for a deer. You get them to the hospital. Found in the world. Nothing calls or texts you to it.",
+                       "how":  "Agree to help, fetch the hunters\u0027 pickup, drive it back so Todd can get in, and take him to the hospital\u0027s emergency entrance. The pair argue on the way. Todd hands over his rifle at the hospital.",
+                       "notes":  "- Also called: the injured hunter rescue, Todd and Paul, the hunters\u0027 sniper event.\r\n- Reward: [[ms-hunters-laird-350|Hunter\u0027s Laird 350]], plus a reported +3% Focus.\r\n- It\u0027s random, so the hunters aren\u0027t always there.",
+                       "spoiler":  "minimal",
+                       "verified":  false,
+                       "sources":  [
+                                       "in-game",
+                                       "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/hunter-in-a-deer-costume/",
+                                       "https://www.gtabase.com/gta-6/random-events/",
+                                       "https://timesaver.gg/blog/gta-6-random-events",
+                                       "https://www.gtabase.com/gta-6/weapons/hunters-laird-350",
+                                       "https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/",
+                                       "https://holdtoreset.com/how-to-get-the-hunters-laird-350-sniper-rifle-in-gta-6/",
+                                       "https://www.magicgameworld.com/gta-6-hunters-laird-350-rescue-rifle-guide/"
+                                   ]
+                   }
+               ]
 };

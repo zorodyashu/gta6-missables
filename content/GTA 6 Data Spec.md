@@ -29,7 +29,7 @@ Schema version: **1**
 | **Missable** | Anything that can be missed, either a checklist item or something to watch for | `ms-<slug>` | `ms-<item-name>` |
 | **Decision** | A choice the player makes, in a mission or in free roam | `d-<slug>` | `d-<decision-name>` |
 | **Choice** | One option within a decision. Stored inside its decision. | `<decision id>.<letter>` | `d-<decision-name>.a` |
-| **Encounter** | A random event, a world encounter, or a meeting that leads into a named mission. Vault only for now (not exported). | `ev-<slug>` | `ev-wounded-hunters` |
+| **Encounter** | A random event, a world encounter, or a meeting that leads into a named mission. Exported since 2026-12-05 and shown on the site's Events tab. | `ev-<slug>` | `ev-wounded-hunters` |
 | **Achievement** | A trophy or achievement, whether or not it can be missed. Vault only for now (not exported). | `ach-<slug>` | `ach-<trophy-name>` |
 
 A slug is lowercase kebab-case, made from the name when the record is created. It isn't changed later, even if the name is.
@@ -273,7 +273,7 @@ The site lists missed items in their own tab, with the reason. The player can st
 
 ## Encounter
 
-Vault only for now: the exporter skips `gta-encounter`. An encounter is the research record for the event itself. Its rewards are separate item records, linked both ways (`rewards` here, `from_event` on the item), so the tracker can keep showing the item.
+Exported to `events` in the site data (2026-12-05, per the owner: a one-time event is an experience worth not missing, even with nothing to collect). The app lists each on the Events tab with a "seen it" tick, and lists every item in `rewards` by name, hidden (`missable: false`) items included. An item that can be lost still needs its own `ms-`, which keeps its warning in To Do; link the two both ways (`rewards` here, `from_event` on the item).
 
 | Field | Type | Required | Notes |
 | --- | --- | --- | --- |
@@ -350,7 +350,7 @@ Every change to the model, rules or filing gets a dated entry in this note's **C
 
 ### Reviewing Records
 
-`reviewed` says when a record was last checked against this spec. The newest date in the Changelog below is the **model date**. A record with `reviewed` blank or older than the model date may not match the current rules, and `export-vault.ps1 -CheckOnly` prints how many of each type are due.
+`reviewed` says when a record was last checked against this spec. The newest date in the Changelog below is the **model date**, skipping entries that end "No review needed.": an optional field that old records can do without doesn't make them out of date. A record with `reviewed` blank or older than the model date may not match the current rules, and `export-vault.ps1 -CheckOnly` prints how many of each type are due.
 
 A review checks the record against the spec as it stands: required fields filled for its type and kind, the right folder and tags, sections named as the template has them, the `- Unlock:` line on missions, windows that agree with `requires`, and a warning `ms-` for any missable side mission. Fix what's wrong, research what's missing where a source can settle it, log any data change in [[GTA 6 Changelog]], then set `reviewed` to the day. A gap no source settles stays open (an `Unconfirmed` Unlock line, `verified: false`) and goes in [[GTA 6 Backlog]]; it doesn't stop the record counting as reviewed.
 
@@ -428,7 +428,7 @@ content/                                # In the repo; opens as an Obsidian vaul
 
 ### Where does it go?
 
-`ms-` means **missable** (`type: gta-missable`). The site warns only through `ms-` records. It never reads a mission's own `missable` or `closes` (a missable mission reaches the site through its `ms-` and that record's `for_mission`), and `ev-` and `ach-` records aren't exported at all. So anything that can be lost needs an `ms-` record, or the site won't warn about it.
+`ms-` means **missable** (`type: gta-missable`). The site warns only through `ms-` records. It never reads a mission's own `missable` or `closes` (a missable mission reaches the site through its `ms-` and that record's `for_mission`), `ev-` records show only on the Events tab, which never warns, and `ach-` records aren't exported at all. So anything that can be lost needs an `ms-` record, or the site won't warn about it.
 
 | It is… | Records | `kind` | Folder |
 | --- | --- | --- | --- |
@@ -500,7 +500,11 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 
 This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]]. The newest date here is the model date (see **Reviewing Records**).
 
-- 2026-12-05 — Missables gain `closes_by` and `closes_alt` (vault only, optional). Per the owner: when sources disagree on a deadline, use the earliest claim as a placeholder, say so in `closes_note`, and record the other claim and its sources for re-checking. No version bump (optional fields).
+- 2026-12-05 — Encounters (`ev-`) are exported, per the owner, as a new `events` list in the site data: name, clue, kind, missable, trigger, rewards (id, name, and whether the item has its own card), recurs, chapter, notes and the What and How sections. The app shows them on a new Events tab. Seen-it ticks are stored with item ticks, so saved progress and backup codes are unaffected. No field changes; `schema_version` stays 1. No review needed.
+
+- 2026-12-05 — Changelog entries that end "No review needed." no longer move the model date, per the owner. Adding an optional field shouldn't put every record back in the review queue. The `closes_by` / `closes_alt` entry is marked so. No review needed.
+
+- 2026-12-05 — Missables gain `closes_by` and `closes_alt` (vault only, optional). Per the owner: when sources disagree on a deadline, use the earliest claim as a placeholder, say so in `closes_note`, and record the other claim and its sources for re-checking. No version bump (optional fields). No review needed.
 - 2026-12-04 — Missables gain `for_mission`: the `m-` a side-mission warning belongs to. Missable side missions showed in Up next as plain side missions, because nothing tied the `m-` to its `ms-`. The exporter now fails the check when a `missable: true` mission has no linked `ms-`, and the app flags the mission, sorts it up and shares the done state. All 14 existing pairs linked. Additive; `schema_version` stays 1 and saved progress is unaffected.
 
 - 2026-12-04 — Event rule narrowed, per the owner: an event gets an `ev-` only when it gives something that can be lost. A single activity entry (one race, one pool opponent) gets an `ms-` only if a source says it can close or it has a unique reward. No fields change; the `ev-` notes made earlier stay.

@@ -7,6 +7,7 @@ kind: side-mission
 tracking: checklist
 severity: soft
 missable: false
+retired: true
 protagonist: jason
 opens_mission: m-coffee-break
 opens_when: complete
@@ -55,3 +56,4 @@ Go alone. The job won't start with Lucia along.
 
 - PowerPyx (walkthrough list and Prepare for Vice City) marks it Jason only. KS: Bret's text arrives after Coffee Break, and the reward is the Killtelligence SM-69 plus $500. GamingProMax gives the same reward. FinalBoss ties it to the Fair Game trophy chain. Search snippets disagree on whether Fair Game needs this hunt or all of Bret's target decks.
 - No source says it vanishes at Checking Out, and Bret's strand continues with target decks. `soft`, unverified closing.
+- 2026-12-05: retired, per the owner. A warning for a side mission with no deadline; it was `missable: false` and never reached the site. The mission itself stays on the site as a side mission.
