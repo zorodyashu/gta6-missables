@@ -11,6 +11,8 @@
     3. Research queue: tracked missables still unverified, with how many sites back them.
     4. Linked missions: every mission a tracked missable opens or closes at, or warns for, whose
        Unlock line is "not stated" or names fewer than two sites.
+    5. Disputed deadlines: tracked missables whose sources disagree on when they close (closes_alt).
+       The record uses the earliest claim as a placeholder; re-check these when the sources update.
   Used by the Missables Audit in content/GTA 6 Coverage Protocol.md (section 7).
 
 .EXAMPLE
@@ -135,6 +137,14 @@ foreach ($mid in ($linked.Keys | Sort-Object)) {
   elseif ($named -lt 2) { Say "  $mid`: one site ($(($missions[$mid].fm.requires) -join ', '))"; $n4++ }
 }
 if (-not $n4) { Say "  ok" }
+
+Say "== 5. Disputed deadlines (placeholder close; re-check against the sources)"
+$n5 = 0
+foreach ($i in ($tracked | Where-Object { "$($_.fm.closes_alt)" } | Sort-Object { $_.fm.id })) {
+  $c = if ($i.fm.closes_mission) { "$($i.fm.closes_mission)" } else { "end of $($i.fm.closes_chapter)" }
+  Say "  $($i.fm.id): $c ($($i.fm.closes_by)) | other claim: $($i.fm.closes_alt)"; $n5++
+}
+if (-not $n5) { Say "  none" }
 
 Say ("Tracked missables: {0}, linked missions: {1}" -f $tracked.Count, $linked.Count)
 $out | ForEach-Object { Write-Host $_ }
