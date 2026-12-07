@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/hometown-heroes"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: a few in-game days after The Impaler, Billy texts. Both protagonists take part. You keep $10,000; The Lone Rider trophy. Ends Billy's strand.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. PowerPyx (https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/) is silent too. Reached only through Twist Wrist, Smash, Grab, and whether Billy's strand closes at Checking Out is disputed (`ms-thrillbillies`).
-- Unlock: The Impaler, then Billy's text (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's walkthrough agrees: a few in-game days after The Impaler Billy texts, starts at the Thrillbilly Mud Club, needs both protagonists (the partner is called in if you go alone), $10,000 and the bronze trophy The Lone Rider for finishing Billy's strand. Nothing on missing it. Verified on GTABase + PowerPyx.
+- Unlock: The Impaler, then Billy's text (GTABase; PowerPyx agrees). Checked 2026-12-07.

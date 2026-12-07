@@ -30,6 +30,7 @@ sources:
   - "https://www.powerpyx.com/?p=367985"
   - "https://beebom.com/gta-6-missions-list-walkthrough/"
   - "https://www.gtabase.com/gta-6/missions/send-more-money-to-lorena"
+  - "https://www.magicgameworld.com/?p=151711"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - A cash step. GTABase and PowerPyx both put it right after Car Service.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: a few in-game days after Send Money to Lorena, Lorena sends photos of Tommy and the mission joins the story list (PowerPyx mission page, https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/). Checked 2026-12-04. `requires` was [m-car-service], an unsourced anchor taken from where the lists place it.
+- 2026-12-07: Magic Game World's Lorena guide agrees: a few in-game days after the first transfer, Lorena messages a photo of Tommy and the mission joins the story list; Lucia; $5,000 through BuckMe.
+- Unlock: a few in-game days after Send Money to Lorena, Lorena sends photos of Tommy and the mission joins the story list (PowerPyx, Magic Game World). Checked 2026-12-07. `requires` was [m-car-service], an unsourced anchor taken from where the lists place it.

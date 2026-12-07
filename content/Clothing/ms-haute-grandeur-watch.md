@@ -16,7 +16,7 @@ opens_note: "No source read gives a chapter. One guide, citing Game Rant, says C
 closes_mission:
 closes_when:
 closes_chapter:
-closes_note: "Lost if you tell Gene's wife the truth. No source says the event comes back"
+closes_note: "Lost if you tell Gene's wife the truth. Two guides say a random event you finish never comes back"
 hint: "If someone asks you to back up their story, back it up."
 trigger: encounter
 trigger_hint: "If a naked man on the Vice Beach seafront flags you down for a lift…"
@@ -29,13 +29,15 @@ from_event: ev-naked-gene
 reward: "Novak Laurent Haute Grandeur, a luxury watch (one of the 34 watch Styles)"
 garage:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/random-events/"
   - "https://www.dexerto.com/wikis/gta-6/npc-encounters/romance-and-nudity/naked-gene/"
   - "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide"
   - "https://www.powerpyx.com/?p=382295"
+  - "https://game8.jp/gta6/845208"
+  - "https://timesaver.gg/blog/gta-6-random-events"
 tags: [gta6, gta6/item, gta6/clothing, gta6/missable]
 ---
 
@@ -60,3 +62,4 @@ When Gene flags you down, give him a lift, shake off the women chasing you, and 
 - PowerPyx lists it among the 34 luxury watches with no location text, so no other way to get it is known.
 - Logged like `ms-hunters-laird-350`: a random event with a unique reward and no source saying it comes back. `verified: false` because nobody confirms the loss is permanent.
 - 2026-12-05: the cover-or-tell choice now has its own decision note, `d-naked-gene-cover-story` (.a unlocks this watch, .b locks it).
+- 2026-12-07: The missing piece was whether the event comes back after you tell the truth. Two independent guides say finished random events don't recur: Game8 Japan (https://game8.jp/gta6/845208) says an event you see through to the end never happens again, and Timesaver (https://timesaver.gg/blog/gta-6-random-events) calls finished interactive encounters "one-and-done" and advises saving before a cover-or-snitch choice. Neither names Gene, but with GTABase (calls the watch otherwise missable) and Dexerto (only covering earns it) agreeing on the item, the reward and the losing choice, this now meets the two-source rule. `verified: true`. Both also say driving past or walking away only puts the event on a cooldown, so ignoring Gene doesn't lose it.

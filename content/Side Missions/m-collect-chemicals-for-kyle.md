@@ -31,6 +31,7 @@ sources:
   - "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
   - "https://www.powerpyx.com/?p=367985"
   - "https://www.gtabase.com/gta-6/strangers/collect-chemicals-for-kyle"
+  - "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -69,4 +70,5 @@ Pays $1,000. Kyle also offers a mutated strawberry that gives a temporary stat b
 - Contains d-kyle-chemicals-payment.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Refusing or haggling too hard starts a gunfight and a chase, not a failure (GTABase, PowerPyx https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/). The strawberry is the one loss, already in `ms-kyles-strawberry`.
-- Unlock: Check Out McKittrick Farm, then Kyle texts about a day later (GTABase). Checked 2026-12-03.
+- 2026-12-07: PowerPyx's mission page agrees: finish Check Out McKittrick Farm, then Kyle texts about an in-game day later; either protagonist; pays $1,000 plus the strawberries.
+- Unlock: Check Out McKittrick Farm, then Kyle texts about a day later (GTABase, PowerPyx). Checked 2026-12-07.

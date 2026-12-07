@@ -19,7 +19,7 @@ location: "Starts at the Badger R&D radio tower in Key Lento. Ends at Reactor 2,
 fail_note: "Dying, getting caught, fast travel or switching character mid-sequence resets the switch puzzle. Start it again"
 spoiler: minimal
 verified: true
-reviewed: 2026-12-04
+reviewed: 2026-12-07
 sources:
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/"
   - "https://www.keengamer.com/articles/guides/how-to-open-the-vice-city-portal-in-gta-6-and-get-tommy-vercettis-shirt/"
@@ -39,10 +39,11 @@ In the Badger R&D tower, pull the lever and press the button by the TV. Visit th
 ## Notes
 
 - Also called: the Tommy Vercetti Easter egg, the Malibu Club portal, the Kent Paul secret.
-- Rewards: [[ms-tommy-vercetti-shirt|Tommy Vercetti's shirt]] and [[ms-vice-city-portal-bike|Tommy's bike]]. KeenGamer also mentions a livery unlocked to buy at Vice Vinyl.
+- Rewards: [[ms-tommy-vercetti-shirt|Tommy Vercetti's shirt]] and [[ms-vice-city-portal-bike|Tommy's bike]], the Western Malibu Zombie Bobber. KeenGamer also mentions a livery unlocked to buy at Vice Vinyl.
 - Do it as Jason and don't switch character partway.
 
 ## Research
 
 - 2026-12-04: Dexerto and KeenGamer agree on the chain, the 7 PM to 6 AM window and the shirt. KeenGamer says Jason must do it; Dexerto only warns against switching, so `protagonist: jason` rests on KeenGamer.
 - Neither says it can be lost for good; failures only reset the puzzle, so `missable: false`, `recurs: yes`.
+- 2026-12-07: the bike's name is settled as the Western Malibu Zombie Bobber (KeenGamer and game-checklists agree; Dexerto's "Biker Angel" stands alone). See `ms-vice-city-portal-bike`.

@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -67,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - GTABase: Chapter 1, either protagonist, night only (sleep to skip ahead). Reading a Skunk Ape flyer adds Kirk as a contact; calling him puts a marker near Pelican River. Reward: $1,000 from Kirk (comments report $500 in some runs). A few dialogue picks, with no stated effect. Nothing said about it being missable.
 - PowerPyx lists it as Search for the Skunk Ape, first in Kirk's strand. The order 241 puts it with the other free-roam Chapter 1 strands.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. GTABase commenters say the pay is $500 if you're caught and $1,000 if you escape; unconfirmed, cash only.
-- Unlock: no mission. Read one of Kirk's flyers and call him, then play at night (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's own walkthrough (it gives both names) agrees with GTABase: read a Skunk Ape flyer such as the one at Skeeter's bar in Hamlet, call Kirk, then meet him near Pelican River at night (sleep to skip); Chapter 1, either protagonist; $1,000 from Kirk. It doesn't mention a lower pay if caught. Nothing said about missing it. Two sources agree, so `verified: true`.
+- Unlock: no mission. Read one of Kirk's flyers and call him, then play at night (GTABase, PowerPyx). Checked 2026-12-07.

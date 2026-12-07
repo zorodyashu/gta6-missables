@@ -23,12 +23,13 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/weapons/brainwasher-1992"
   - "https://www.gtabase.com/gta-6/strangers-missions/"
   - "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing"
+  - "https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -66,7 +67,8 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - GTABase Strangers list: Chapter 3, giver Jose Bermudez, either protagonist. Files in the IAA bunker point to a secret program.
 - GTABase's Brainwasher 1922 page: the mission takes place in the Big Pine bunker. The unique pistol is in the brainwashing room (see ms-brainwasher-1922).
-- The mission's own walkthrough hasn't been read. `verified: false` until it is.
+- The mission's own walkthrough wasn't read at first; see 2026-12-07 below.
 - This record exists so the missable pistol has a mission to close at.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. GTABase: Russo has to die from one fatal shot; wounding him or letting him go doesn't count. The pistol by the TV is the loss, already in `ms-brainwasher-1922`.
-- Unlock: President Russo's Bunkers, then a new button in the bunker's control room (GTABase). Checked 2026-12-04. `requires` was `[]` until the bunkers got a mission note (2026-12-04).
+- 2026-12-07: Beebom's mission guide agrees: it opens after President Russo's Bunkers, from the red button on the control panel by the main bunker door (right of the tank), then the chair in the TV room; giver Jose Bermudez; either protagonist. Rewards: a permanent Focus increase, the Brainwash tattoos and the Brainwasher 1922 pistol, matching GTABase. Two sites agree on the unlock and content, so `verified: true`.
+- Unlock: President Russo's Bunkers, then a new button on the bunker's control panel (GTABase, Beebom). Checked 2026-12-07. `requires` was `[]` until the bunkers got a mission note (2026-12-04).

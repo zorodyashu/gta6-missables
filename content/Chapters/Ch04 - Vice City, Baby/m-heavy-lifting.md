@@ -23,7 +23,7 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/missions/gta-6/"
@@ -31,6 +31,7 @@ sources:
   - "https://www.dexerto.com/wikis/gta-6/mission-list/"
   - "https://finalboss.io/gta-6-chapter-4-walkthrough"
   - "https://www.gtabase.com/gta-6/missions/heavy-lifting"
+  - "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -66,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Position conflict. PowerPyx and FinalBoss put it before Party Hard. GTABase, Dexerto, Red Bull, and Gfinity put it after. Tech Nerdiness and Beebom leave it out. GTABase shows both protagonists. FinalBoss says it's mostly Jason.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Lawyer Up, then Raul asks for the hard drive (GTABase). Checked 2026-12-03.
+- 2026-12-07: PowerPyx's walkthrough agrees with GTABase on the unlock: Raul gets in touch about the hard drive shortly after Lawyer Up (call or text not stated). Either protagonist starts it and both play parts: collect the drive from a Crosstown storage locker, take it to Raul's houseboat, scout Kordell Grant's crew at Ajax Gym, then tail the bodybuilders to a hotel roof. No reward, nothing missable or timed mentioned. Its walkthrough links It's a Date! as the next one. Verified on GTABase + PowerPyx.
+- Unlock: Lawyer Up, then Raul asks for the hard drive (GTABase; PowerPyx agrees). Checked 2026-12-07.

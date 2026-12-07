@@ -169,10 +169,10 @@ Source: GameSpot, "All Missable Missions In GTA 6 And How To Start Them" (25 Nov
 | Entry | Disposition | Notes |
 | --- | --- | --- |
 | Check in with Kenton | in vault: part of `m-search-the-dive-sites` | GTABase treats it as a scene in that strand |
-| Steal the Coquette D10 (Randy) | pending | No GTABase page. May be one of Randy's Wish List cars or a job of its own |
-| Yasmani's Bank Jobs | pending | No GTABase page. May be another name for Tail the Security Van, or the free-roam bank jobs (C14) |
+| Steal the Coquette D10 (Randy) | in vault: part of `m-randys-wish-list` (2026-12-07) | A guarded Wish List pickup: the gold Coquette D10 at Chatfield Storage & Logistics on Waxman Island, delivered to Randy for about $8,500 plus a condition bonus. games.gg and gtaboom call it a Wish List entry (its map card is named "Steal the Coquette D10"); PowerPyx's walkthrough calls it a Chapter 4 Randy job after some deliveries. Cash only, the car goes to Randy, and no site says it can close, so no note of its own. The Chapter 4 timing is for the Wish List note |
+| Yasmani's Bank Jobs | added: `m-yasmanis-bank-jobs`, `ms-yasmanis-bank-jobs` (2026-12-07) | A paid Chapter 4 tip from Yasmani for small banks, safe codes included (PowerPyx walkthrough, games.gg). Not Tail the Security Van (a later job in the strand) and not the free-roam bank jobs (C14). Both sites say finishing That's Where the Money Is… first may skip it, like the Gold Blammer, so it gets a warning; nothing completion-related is lost |
 
-PowerPyx now has walkthroughs for both pending entries (seen in its index 2026-12-04, not read): https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/ and https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/. Read them in a research session.
+Both PowerPyx walkthroughs were read on 2026-12-07: https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/ and https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/.
 
 ### Side-mission fail-state check (2026-12-04)
 
@@ -207,15 +207,15 @@ Source: Dexerto easter-egg index (35 entries). The index gives names only, with 
 | Final Fantasy 7 shoes | out: scenery | A Snapmatic ad that turns up at random. No item to get (Dexerto) |
 | Super Mario Bros | added (vault only): `ev-super-mario-block`, `ms-j-and-l-baseball-caps` | Paper mill block drops J and L caps, plus $400 (Dexerto, KeenGamer) |
 | Haunted Car | added (vault only): `ev-haunted-car` | Night ghost encounter. No item; the car later explodes (Dexerto) |
-| Christine | out: not an event | A Standout car (Albany Driveshaft Devanity) parked in a farmhouse garage, North Leonard County (Dexerto). Belongs to C5 unique vehicles, not yet logged |
-| Paul Walker's Mitsubishi Eclipse | out: not an event | A Maibatsu '97 Penumbra FF locked in a Vespucci Island villa garage; steal it and register it for $6,750 (Dexerto). Belongs to C5, not yet logged |
-| Dominic Toretto / Fast and Furious | out: not an event | A Declasse '74 Vamos in a west Capri garage; break in and register it (Dexerto). Belongs to C5, not yet logged |
+| Christine | out: not an event | A Standout car (Albany Driveshaft Devanity) parked in a farmhouse garage, North Leonard County (Dexerto). Logged under C5 (2026-12-07) |
+| Paul Walker's Mitsubishi Eclipse | out: not an event | A Maibatsu '97 Penumbra FF locked in a Vespucci Island villa garage; steal it and register it for $6,750 (Dexerto). Logged under C5 (2026-12-07) |
+| Dominic Toretto / Fast and Furious | out: not an event | A Declasse '74 Vamos in a west Capri garage; break in and register it (Dexerto). Logged under C5 (2026-12-07) |
 | Ghost Ship | out: not missable | Gives the Cursed Knife (GTABase, Dexerto). The only condition is time of day (dive at 1:30 AM). 2026-12-04: holdtoreset says a missed ship "sails by again" the next night, from Chapter 1. Knife logged as `ms-cursed-knife` (`missable: false`) |
 | Braithwaite Manor | out: scenery | A dog house in Capri. The Collectible Card on its roof is a C8 collectible |
 | Dexter | out: scenery | Set dressing in Washington Island and Key Lento. The knife and $68 are loose pickups |
 | Driscoll Tower | out: scenery | An open tower to climb. The parachute and card on the roof are pickups |
 | Easter egg nest | added (vault only): `ev-easter-egg-nest` | Throw an egg off a Bluegrass radio tower for a hidden scene. No reward |
-| Giant Crab | added (vault only): `ev-giant-crab` | Scripted ambush at the Gullet Marsh outpost. Dexerto puts a Crabshack VF5 in its boathouse, but C4 lists that gun as repeatable Illegal Operations stock, so it has no `ms-` yet |
+| Giant Crab | added (vault only): `ev-giant-crab`, `ms-crabshack-vf5` | Scripted ambush at the Gullet Marsh outpost. The Crabshack VF5 is a pickup in the outpost's locked boathouse (Dexerto, KeenGamer, GamesFuze, 2026-12-07), not Illegal Operations stock |
 | Immortal Man | added (vault only): `ev-immortal-man` | Hostile man on a Key Lento deck. No reward |
 | Jet Ski Dog | added (vault only): `ev-jet-ski-dog` | Cool Dog drops a wallet (about $1,218). No item. 2026-12-04: Dexerto's NPC page says the ride happens once, but only cash is at stake; the Cool Glasses are at the dogs' night camp |
 | Kraken | out: scenery | Static model on a sunken ship. No interaction or reward |
@@ -253,7 +253,7 @@ Sources: meowdb (87 listed), Stealthy Gaming, Rosenberry Rooms (74, with a missa
 | DWNPLY's K17 | Club storage room, Headliners (Ch4) | Leaving the club. A replay reportedly works | `ms-dwnplys-k17` (unverified) | GTABase only (flagged Missable) |
 | Brainwasher 1922 | Next to the TV, Project Rumba (Ch3) | Leaving the room | `ms-brainwasher-1922` (unverified) | GTABase only (flagged Missable) |
 
-### Contested or unresolved (pending)
+### Contested or unresolved (all settled)
 
 | Weapon | Question |
 | --- | --- |
@@ -273,7 +273,7 @@ Sources: meowdb (87 listed), Stealthy Gaming, Rosenberry Rooms (74, with a missa
 | Automatic story rewards | Bae-Luxe's Bat (Cooties), Bae-Luxe's W-10 and Roxy's W-10 (Photo/Shoot), Raul's CQB 556 (given from Raul's locker in Sunset) | Can't be missed |
 | Strand rewards (strands stay open) | Mister Mangrove Laird 350 (Kirk), Tyrone's W-10 (all of Tyrone's missions), and formerly the Hellspawn Comshot 12 | Not missable. The Comshot moved to `ms-defeat-satan`, back on the tracker |
 | Available after the story | Raul's 1922 (Raul's garage in Stockyard, Ch5 and after), Brian's 1922 (Hamlet garage, after the story) | Not missable |
-| Repeatable Illegal Operations (Rosenberry says hideouts can be cleared again; meowdb says the weapon locker returns them) | Gutterball Moreland 850, Kingfishers W-22, Kingfishers Akulus, Kingfishers Laird 350, Scrapper VF5C, Crabshack VF5, Quarter Mile ES9, Zodiac Nipper .38, Chromium W-10, GRX 556, Kingpin Heathen, Guardia Brothers FRA and VF5, San4San K17 / KZ-59 / Gorse 425, Kolt & Associates 556 and Vatra, Marabunta Grande KZ-59 and Type 9, Chronic Vatra, PTT Youngin$ K17, Eris Fresh DSG, Hostile Super400, Final Chapter KVGA-12 and Shortstraw, Throttler Verro, Ride Free H&L .38, Clunker 556, La Polilla Negra KZ-59 | Can be repeated |
+| Repeatable Illegal Operations (Rosenberry says hideouts can be cleared again; meowdb says the weapon locker returns them) | Gutterball Moreland 850, Kingfishers W-22, Kingfishers Akulus, Kingfishers Laird 350, Scrapper VF5C, Quarter Mile ES9, Zodiac Nipper .38, Chromium W-10, GRX 556, Kingpin Heathen, Guardia Brothers FRA and VF5, San4San K17 / KZ-59 / Gorse 425, Kolt & Associates 556 and Vatra, Marabunta Grande KZ-59 and Type 9, Chronic Vatra, PTT Youngin$ K17, Eris Fresh DSG, Hostile Super400, Final Chapter KVGA-12 and Shortstraw, Throttler Verro, Ride Free H&L .38, Clunker 556, La Polilla Negra KZ-59 | Can be repeated |
 | Shop stock | Mahi Nipper .38, Nite Raptor K17, Sand Storm ES9, The Silver 1922, Honky Tonk Mustang .357, Iron & Oak WCR-1, Jack Sheepe H&L .38 (Beebom lists it "before Ch4 ends", but it's a shop item), Dazzler DW-9, Moneymaker W-10, Neon Sunset Type 9, Pocketblast DSG, Spangled Vatra, Backdoor Hobo, Bruiser Super400, Darknite Drifter, Nitepower AZ1200, Watcher Pro Moreland 850, Woodhatch Longshot, Fincredible Laird 350, Little Cuba Hind, Mossy Mediator, Nightmare KZ-59 (unlocked by golds at Rodgers Ranch), Shack Attack W-14, Star Spangled 556, Vice City Heathen, Firebreak SM-69, Basher Gorse 425 | Can be bought any time |
 | World pickups that stay put | Assassin Nipper .38, Smuggler Gorse 425, Drug Mule KZ-59, Unpacked Comshot 12, Gun Nut SMS-01, Black Eagle Import Kalinga and M306 TMR, Russo's 1922, Stoner K17 MCD, The Guardian ES18, Turnt Nipper .38, Cargo H&L .38, Couch Potato Mustang .357, Lyle's H&L .38, Swamp Bait Akulus, Conspiracist Type 9, Double Cross Vatra, Dirty Drifter, Marabunta Grande Hobo, Cockroach Xtreme 556, Cruel Huntsman's SM-69, Twin's Laird 350 (the Hunter's Laird 350 was listed here by mistake: it comes from the hunters' random event, `ms-hunters-laird-350`), Redneck W-22, Martha's / Money Bag / Deadringer 1922, The Patriarch DRX, Convict Kalinga .50, Little Friend W-10, Mercenary LMG 6, FIB SM-69, Internal Affairs FF-SR, IAA SMS-01, Copperheads W-14 (needs the Ch3 cutting tool), Low Point Nipper .38, Cursed Knife (Ghost Ship), knives and bats | Not missable |
 | Dumpster Lawyer gift | Dumpster K17 MCD | A random encounter that recurs in dumpsters around Vice City. Not called missable |
@@ -312,8 +312,11 @@ Sources: game-checklists' standout checklist (https://game-checklists.com/gta6/s
 | Wyman's collection, '95 Cheetah, Typhoon Squalo, Tropical Manchez | Ultimate Edition | see C10 (`ms-wymans-classic-cars`, `ms-typhoon-squalo`) | as noted there |
 | Venturas BLVD Elegy (#94) | GTA+ garage while membership lasts | out: membership content | — |
 | Shirley's Penumbra | Shirley's favours, Chapter 1 | in vault: `ms-steal-the-scooter` Notes | — (lost with Chapter 1) |
-| Imponte Blazin' Phoenix | Taken from the impound in Unwanted Attention (Ch1) | pending: search results for several walkthroughs say the car is delivered to Brian's garage (none opened, so not cited), while game-checklists ties it to Cal's fishing rewards. Read a walkthrough's ending and Cal's fishing rewards | — |
-| Oubliette Coquette (#81), Spiderweb Coquette (#144), Busted Cheater Rebel (#157), Kyle's Mallard (#166), Cellerica Shamal (#246), Andrew Node's Thrax (#8), the Penumbra FF in a Vespucci Island villa (C3) | Fixed spots behind a tool, a code, repeat visits or a character's home | out: fixed spawn, comes back | — |
+| Imponte Blazin' Phoenix | Taken from the impound in Unwanted Attention (Ch1) | added (vault only, 2026-12-07): `ms-blazin-phoenix`, unverified. Both, in a way: KeenGamer's walkthrough has it resprayed and parked at Brian's garage ($150, no word on keeping it); game-checklists (#90) also ties it to Cal's fishing rewards. games.gg and KeenGamer's fishing guides name no car for the first challenge, and the later challenges aren't listed anywhere read. Cal's challenges stay open after Chapter 1, so not missable | unknown |
+| Oubliette Coquette (#81), Spiderweb Coquette (#144), Busted Cheater Rebel (#157), Kyle's Mallard (#166), Cellerica Shamal (#246), Andrew Node's Thrax (#8) | Fixed spots behind a tool, a code, repeat visits or a character's home | out: fixed spawn, comes back | — |
+| Christine: Albany Driveshaft Devanity (#221) (C3) | Parked at a widow's farmhouse in North Leonard County (game-checklists; Dexerto puts it in the farmhouse garage) | out: fixed spawn, comes back (2026-12-07). A standout at a fixed spot, so KeenGamer's respawn rule applies. No source says it can be lost | — |
+| Paul Walker's Eclipse: Maibatsu '97 Penumbra FF (C3) | Locked in a Vespucci Island villa garage; steal it and register it for $6,750 (Dexerto) | out: fixed spot, no loss stated (2026-12-07). Not on game-checklists' standout list under this name (its #190 Blue Drake Penumbra is a different car at Ambrosia Raceway), so whether it respawns like a standout isn't confirmed. No source says it can be lost | — |
+| Toretto's car: Declasse '74 Vamos (C3) | In a west Capri garage; break in and register it (Dexerto) | out: fixed spot, no loss stated (2026-12-07). Not on game-checklists' standout list under this name (its #252 Martha's Vamos is a different car in Lummox County). No source says it can be lost | — |
 | Henshaw Rhode (#237) | Campaign truck | out: can't be registered | — |
 
 ---
@@ -611,7 +614,7 @@ Sources: GamerGuides (Ultimate Edition rewards) and AllThings.How. The GTABase e
 | Entry | Edition | Disposition | Notes |
 | --- | --- | --- | --- |
 | Wyman's Classic Car Collection | Ultimate | added: `ms-wymans-classic-cars` | |
-| Two exclusive robberies | Ultimate | see C14 (2026-12-04) | GamerGuides (reread) confirms two exclusive robberies but still names neither. GTABase names one, the PTT Youngin$ store (next row). The second is unnamed. Whether a robbery can close is C14's question |
+| Two exclusive robberies | Ultimate | see C14 (2026-12-04) | GamerGuides (reread) confirms two exclusive robberies but still names neither. GTABase names one, the PTT Youngin$ store (next row). The second is still unnamed after a 2026-12-07 search (GamerGuides, PowerPyx, KeenGamer, Vice, Dexerto). KeenGamer says the PTT store refills and doesn't count for 100%, so `out: repeatable` |
 | PTT Youngin$ illegal goods store (a raid on a gang compound) | Ultimate | see C14 (2026-12-04) | GTABase (claiming Ultimate Edition benefits): a compound in Southside, Vice City, that shows up under Robberies in Chapter 1 once you get near it. It doesn't say whether it closes or repeats. Its PTT Youngin$ K17 is already out as a repeatable hideout weapon (C4) |
 | Ganado Retro Build | Ultimate | settled 2026-12-04: correction reported for `ms-ganado-retro-build` | GTABase (claiming Ultimate Edition benefits) agrees with AllThings.How: an Ultimate Edition build for Jason's Ganado at Coastal Auto Care, after Just a Scratch, Chapter 1 only. The note should say "(Ultimate Edition)" in its name and `opens_note` (Data Spec edition rule). Left for the agent that owns that note's facts |
 | Maibatsu Tropical Manchez | Ultimate | out: edition reward at a fixed spot (2026-12-04) | game-checklists' standout list (#15, Vice City): an Ultimate Edition reward. GTABase and GamerGuides don't list it. One of the 9 edition standouts KeenGamer counts |

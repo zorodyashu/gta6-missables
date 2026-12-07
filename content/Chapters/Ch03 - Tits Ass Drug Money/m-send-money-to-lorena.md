@@ -7,7 +7,7 @@ chapter: ch03
 order: 80
 kind: story
 requires: [m-mami-knows-best]
-protagonist: any
+protagonist: lucia
 point_of_no_return: false
 replayable: no
 trigger:
@@ -23,13 +23,14 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/missions/gta-6/"
   - "https://www.powerpyx.com/?p=367985"
   - "https://beebom.com/gta-6-missions-list-walkthrough/"
   - "https://www.gtabase.com/gta-6/missions/mami-knows-best"
+  - "https://www.powerpyx.com/?p=369789"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -66,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - A cash step. GTABase puts it after Here, Kitty Kitty. PowerPyx puts it after Mami Knows Best. No source says who sends it, so the protagonist is any. PowerPyx and Beebom also list Encrypted Hard Drive near here. GTABase doesn't, so it has no record.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - 2026-12-03 prerequisite fix: GTABase's Mami Knows Best page: right after that mission, Lucia's call to Lorena unlocks sending her the money through BuckMe. The old value (Here, Kitty Kitty) was list order.
-- Unlock: Mami Knows Best: Lucia's call to Lorena right after it (GTABase). Checked 2026-12-03.
+- 2026-12-07: PowerPyx's walkthrough (Send Money to Lorena) agrees: after Mami Knows Best Lorena and Lucia speak by phone, the job shows in the map's story list with no marker, send $5,000 through BuckMe from anywhere, no reward. It says Lucia only, so `protagonist` is now `lucia` (was `any`, set when no source said). Nothing on missing it. Verified on GTABase + PowerPyx.
+- Unlock: Mami Knows Best: Lucia's call to Lorena right after it (GTABase; PowerPyx agrees). Checked 2026-12-07.

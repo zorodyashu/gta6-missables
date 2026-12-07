@@ -3,8 +3,8 @@ created: "2026-12-04T18:00"
 type: gta-mission
 id: m-collect-the-tempesta
 name: "Collect the Tempesta"
-chapter: ch03
-order: 185
+chapter: ch04
+order: 23
 missable: false
 kind: side
 requires: [m-delivery-day]
@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/collect-the-tempesta"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: after Delivery Day, Randy calls. Pick up Raul's Tempesta from the marked garage; it comes with the Domestic Timbers garage. Nothing said about missing it.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Randy's fence stays open after the story (PowerPyx fence guide, ledger C14).
-- Unlock: Delivery Day, then Randy's call (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's walkthrough agrees: shortly after Delivery Day Randy gets in touch about an extra reward (call or text not stated), either protagonist, collect Raul's Tempesta from a marked garage in Balsero, which comes with the Domestic Timbers garage (one space). No cash or trophy. Nothing on missing it. Chapter corrected to ch04 (was ch03, order 185): PowerPyx says Chapter 4, and it follows Delivery Day, which needs the full Wish List (not finishable before Chapter 4, per GTABase). Verified on GTABase + PowerPyx.
+- Unlock: Delivery Day, then Randy's call (GTABase; PowerPyx agrees). Checked 2026-12-07.

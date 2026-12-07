@@ -31,6 +31,7 @@ sources:
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
   - "https://beebom.com/gta-6-missions-list-walkthrough/"
   - "https://www.gtabase.com/gta-6/missions/unfinished-business"
+  - "https://www.powerpyx.com/?p=369863"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -71,4 +72,5 @@ Recorded as `kind: other` and kept off the main story chain, so no story mission
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Fail state (2026-12-04): no loss found. PowerPyx says the payment is needed to trigger the ending, so the story can't pass it.
 - 2026-12-05, per the owner: retired. No source lists the fee as a mission of its own; GTABase treats the $150,000 payment as part of `m-unfinished-business`, so it's folded into that mission.
-- Unlock: added to the story list automatically after Honest Abe, with no marker (PowerPyx mission page, https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/). GTABase instead has the $150,000 payment as an objective inside Unfinished Business, which also starts right after Honest Abe. Checked 2026-12-04. `requires` was [m-unfinished-business], an unsourced anchor.
+- 2026-12-07: PowerPyx's Unfinished Business page (https://www.powerpyx.com/?p=369863) now agrees with GTABase that the $150,000 payment is Unfinished Business's only objective, after Honest Abe and before Protective Custody. Retired record; `requires` unchanged.
+- Unlock: after Honest Abe, as the payment step of Unfinished Business (GTABase, PowerPyx). PowerPyx's own fee page has it join the story list automatically after Honest Abe, with no marker. Checked 2026-12-07. `requires` was [m-unfinished-business], an unsourced anchor.

@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/trial-by-tire"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: a few in-game days after The Unknown Stuntman the crew gets back in touch (method not stated, so `trigger` is blank). One trial is timed (about a minute), but failing it just means a retry. No reward.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Play it with the same protagonist as the first mission (GTABase).
-- Unlock: The Unknown Stuntman, then a few in-game days (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's own walkthrough agrees with GTABase: a few in-game days after The Unknown Stuntman you're contacted again (how isn't said, so `trigger` stays blank) and go to a La Perle parking garage; same protagonist as the first mission; a bike course, a rooftop jump trial with just over a minute, then a jump into the water; no reward. It doesn't say what failing the timed trial does. Nothing said about missing it. Two sources agree, so `verified: true`.
+- Unlock: The Unknown Stuntman, then a few in-game days (GTABase, PowerPyx). Checked 2026-12-07.

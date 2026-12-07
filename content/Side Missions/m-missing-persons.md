@@ -29,6 +29,7 @@ sources:
   - "https://www.gtabase.com/gta-6/strangers/missing-person"
   - "https://www.powerpyx.com/?p=367985"
   - "https://gamerch.com/gta6/1034369"
+  - "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -69,4 +70,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Going in with both protagonists ends it at once and loses the relationship boost (GTABase, PowerPyx https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/), already in `d-missing-tourists-warehouse`. meowdb (https://meowdb.com/gta6/missables) advises a manual save first, as some players found Jason greyed out; unconfirmed.
 - 2026-12-05: Gamerch's missables list (Japanese) says to finish it in Chapter 2, and that starting it in Chapter 3 may soft-lock it. One hedged source, so nothing changed (Open Questions).
 - 2026-12-05: now `missable: true`, closing at Checking Out as a placeholder (Gamerch's earlier claim). The warning is `ms-missing-persons`.
-- Unlock: Gellhorn's Missing Tourists, then the tip line's request (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's mission page agrees: after Gellhorn's Missing Tourists, the tip line operator asks you back to the building where you found the clues; either protagonist; no delay or call named. Reward is a relationship boost. `verified` stays false because the Chapter 2 close is still one hedged source.
+- Unlock: Gellhorn's Missing Tourists, then the tip line's request (GTABase, PowerPyx). Checked 2026-12-07.

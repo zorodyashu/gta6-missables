@@ -16,7 +16,9 @@ opens_note: "No source gives a chapter. Grassrivers is on the map from Chapter 1
 closes_mission:
 closes_when:
 closes_chapter:
-closes_note: "Gone if you refuse to help, or kill the hunters: the injured one bleeds out and the rescue is lost. No source says whether the event comes back"
+closes_note: "Refuse to help and the injured hunter bleeds out, losing the rescue. Two guides say the rifle can still be taken from his friend by force. Driving past is probably safe, as passed events come back after a cooldown; no source says a failed rescue returns"
+closes_by: "holdtoreset (refusing loses the rescue); the owner's in-game flag"
+closes_alt: "may not be lost: killing or subduing the uninjured hunter still gives the rifle (holdtoreset; gameriv, from player reports). MagicGameWorld advises against relying on it"
 hint: "If you hear a gunshot out in the marsh, go and see who needs help."
 trigger: encounter
 trigger_hint: "If two hunters flag you down on a dirt road in the marsh, one of them hurt…"
@@ -37,6 +39,9 @@ sources:
   - "https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/"
   - "https://holdtoreset.com/how-to-get-the-hunters-laird-350-sniper-rifle-in-gta-6/"
   - "https://www.magicgameworld.com/gta-6-hunters-laird-350-rescue-rifle-guide/"
+  - "https://www.giga.de/games/gta-6-alle-welt-events-und-zufallsereignisse-in-leonida-uebersicht-tipps--01M844KZW20P8SS992JT95XVBY"
+  - "https://timesaver.gg/blog/gta-6-random-events"
+  - "https://shazoo.ru/2026/11/27/194767/bolee-1000-slucainyx-vstrec-v-gta-6-podstraivaiutsia-pod-deistviia-igroka"
 tags: [gta6, gta6/item, gta6/weapon, gta6/missable]
 ---
 
@@ -69,3 +74,5 @@ Drive the dirt roads of the Grassrivers marsh southwest of Hamlet and listen for
 - **Window:** no source gives a chapter, so `opens_chapter` is blank (from game start) and the note is filed in Ch01, where Grassrivers is first on the map. Protagonist isn't stated, so `any`.
 - Ledger: clears the pending C4 "Hunter's Laird 350" row and the C12 "Wounded hunters" row. The C4 "World pickups that stay put" row listed "Hunter's Laird / Twin's Laird 350" as not missable. That was wrong for this rifle and is corrected there. See [[GTA 6 Coverage Ledger]].
 - 2026-12-04 (events sweep): Dexerto's "Hunter in a Deer Costume" page is a further source for the event and the unique Laird 350 reward (seven possible spawn points). It doesn't cover refusing, failing or a repeat, so the loss still rests on holdtoreset and the owner's flag. Details on `ev-wounded-hunters`.
+- 2026-12-07 (fail-state check): repeat. timesaver.gg, GIGA and Shazoo agree on the general rule: an event you only drive past returns after a short cooldown, one you watch and then leave takes much longer and may not return, and a finished one never repeats. None covers a started-then-failed event or names this one, so whether a refused rescue comes back is still unknown. A drive-past is probably not a loss.
+- 2026-12-07: rifle by killing. holdtoreset (re-read) says you can take the rifle from the uninjured hunter by killing or subduing him; gameriv reports the same from players. Two sites agree, so the gun itself likely isn't lost by a failed rescue, only the rescue and the reported +3% Focus. MagicGameWorld (re-read) advises against trying for a drop. Recorded in `closes_alt` as a "may not be lost" claim, with `closes_by` naming the sources behind the loss. `missable` and `severity` unchanged; `verified: false`.

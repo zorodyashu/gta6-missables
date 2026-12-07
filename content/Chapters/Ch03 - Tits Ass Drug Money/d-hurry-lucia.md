@@ -19,10 +19,11 @@ consequence_at:
 reversible: no
 recommended: d-hurry-lucia.a
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/missions/meet-the-heders"
+  - "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-meet-the-heders"
 tags: [gta6, gta6/decision]
 ---
 
@@ -49,3 +50,4 @@ Wait. Rushing her has no upside.
 
 - Only GTABase describes this: pushing her too many times hurts the relationship. It doesn't say how many is too many.
 - 2026-12-04 second-source pass: PowerPyx's Meet the Heders walkthrough (https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/) doesn't mention a hurry prompt. Its only relationship note is a bonus for ordering the Surf and Turf. Still single-source.
+- 2026-12-07: GTABoss's Meet the Heders walkthrough agrees: wait for Lucia to get ready, and telling her to hurry too many times hurts the relationship. It doesn't say how many is too many either. Verified.

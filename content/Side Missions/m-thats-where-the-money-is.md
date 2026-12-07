@@ -23,12 +23,13 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is"
   - "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.magicgameworld.com/gta-6-thats-where-the-money-is-walkthrough-how-to-unlock-bank-vault-robberies/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -68,4 +69,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - GTABase: Chapter 4, after VCIA Takedown Yasmani gets in touch with a van tip. Tail the van, rob the vault, escape a four-star wanted level and sell the bills to Yasmani (about $80,000). Trophy: A Classic Blitz Play. Afterwards his van tips let you rob vaults whenever you like.
 - GTABase's 100% guide: the 8 vaults unlock with this mission. PowerPyx lists it after Tie Up Loose Ends.
 - Fail state (2026-12-04): no loss found. The vaults stay open after it (VICE, GTABase, see above). Doing it first can skip Steal the Gold Blammer, already in `ms-gold-blammer`. No source says what failing it does.
-- Unlock: VCIA Takedown, then Yasmani's tip (GTABase). Checked 2026-12-04.
+- 2026-12-07: Magic Game World's walkthrough agrees: after VCIA Takedown, wait for Yasmani's message, then meet at Cafe Orquidea in Ocean Beach; either protagonist; a full haul of marked bills is about $80,000; it leads to A Classic Blitz Play and the repeat van tips. Unlock and content agree across two sites, so `verified: true`.
+- Unlock: VCIA Takedown, then Yasmani's tip (GTABase, Magic Game World). Checked 2026-12-07.

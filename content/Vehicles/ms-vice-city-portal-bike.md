@@ -27,13 +27,14 @@ location: "Puzzle starts at the Badger R&D tower, Key Lento; ends at the Turtle 
 requires: []
 garage: unknown
 from_event: ev-vice-city-portal
-reward: "A chopper-style motorcycle: Biker Angel (Dexerto) or Western Malibu Zombie Bobber (KeenGamer)"
+reward: "Western Malibu Zombie Bobber, a chopper-style motorcycle (Throwback standout)"
 spoiler: minimal
-verified: false
-reviewed: 2026-12-04
+verified: true
+reviewed: 2026-12-07
 sources:
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/"
   - "https://www.keengamer.com/articles/guides/how-to-open-the-vice-city-portal-in-gta-6-and-get-tommy-vercettis-shirt/"
+  - "https://game-checklists.com/gta6/standout-vehicles-checklist/"
 tags: [gta6, gta6/item, gta6/vehicle]
 ---
 
@@ -54,3 +55,4 @@ Complete the radio-tower and substation puzzle and go through the portal at Turt
 ## Research
 
 - 2026-12-04: both sources give a bike, but name it differently: Dexerto says Biker Angel, KeenGamer says the game calls it the Western Malibu Zombie Bobber. Unverified until the name is settled. Neither says where it's stored, so `garage: unknown`.
+- 2026-12-07: game-checklists' standout list (#79, Throwback set) names it the Malibu Zombie Bobber, the reward for the Reactor 2 secret at Turtle Head Power Station, and doesn't flag it as missable. That backs KeenGamer's name (Western is the maker), so the reward now reads Western Malibu Zombie Bobber and `verified: true`. Dexerto's "Biker Angel" matches no other site found. A search also showed GTABoss mapping a Western Malibu Zombie Bobber as a standout in Vice Beach (not read in full, so not cited); where it's kept after the reward is still not stated, so `garage: unknown` stays.

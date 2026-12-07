@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/deliver-packages-pilot-pete"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: a couple of in-game days after both Pete's Deliveries runs, Pete messages and a marker appears in Leonard County. $20,000 only if all seven land by 08:00.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Late drops only cut the pay; the mission still completes Pete's strand.
-- Unlock: both Pete's Deliveries runs, then Pete's message (GTABase names only the Avery Allen run; the other is implied by "both"). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's walkthrough agrees: a couple of days after both delivery runs Pete sends a message that marks it in Leonard County, Jason only, seven packages before 08:00, $20,000 only if all arrive in time, and it ends Pete's strand. Nothing on missing it. Verified on GTABase + PowerPyx.
+- Unlock: both Pete's Deliveries runs, then Pete's message (GTABase names only the Avery Allen run; PowerPyx says after both of Pete's previous missions). Checked 2026-12-07.

@@ -28,6 +28,7 @@ reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/dale-mamba"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: after about five Wish List deliveries Randy gets in touch. $12,110 plus a condition bonus; unlocks registering and selling cars with an Advanced Tracker.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Being spotted brings the guards and police, with no stated loss. Randy's fence stays open after the story (ledger C14).
-- Unlock: about five cars into Randy's Wish List, then Randy's contact (GTABase). It needs only part of the Wish List, so it's anchored at the list's own prerequisite. Checked 2026-12-04.
+- 2026-12-07: PowerPyx's walkthrough agrees on the job: about five Wish List cars, then Randy gets in touch, either protagonist, the key inside the Leaf Links mansion, $12,110 plus a condition bonus, and Randy then unlocks registering and selling Advanced Tracker cars. Nothing on missing it. Disagreement on the chapter: PowerPyx's info box says Chapter 4 and its text says Randy calls after about five cars "and reaching Chapter 4"; the note has Chapter 3 from GTABase's listing. GTABase refused fetches today, so it couldn't be re-checked. Chapter left at ch03 (anchoring early hides nothing) and `verified` left false until the chapter gate is settled. PowerPyx also lists Steal the Coquette D10 as the step before it, without calling it required.
+- Unlock: about five cars into Randy's Wish List, then Randy's contact (GTABase; PowerPyx agrees on about five cars, but adds reaching Chapter 4, see above). It needs only part of the Wish List, so it's anchored at the list's own prerequisite. Checked 2026-12-07.

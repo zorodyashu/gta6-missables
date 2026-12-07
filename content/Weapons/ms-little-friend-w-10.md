@@ -28,11 +28,12 @@ requires: []
 from_event: ev-scarface-motel
 reward: "Little Friend W-10, a unique SMG"
 spoiler: minimal
-verified: false
-reviewed: 2026-12-04
+verified: true
+reviewed: 2026-12-07
 sources:
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/scarface/"
   - "https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/"
+  - "https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00"
 tags: [gta6, gta6/item, gta6/weapon]
 ---
 
@@ -54,3 +55,4 @@ Trigger the Sunlite Motel scene between 12 PM and 1 PM ([[ev-scarface-motel]]), 
 
 - 2026-12-04: Dexerto only. The C4 ledger had it under world pickups that stay put; nothing says it can be lost, so vault only.
 - 2026-12-05: Playday says to take it during the Sunlite Motel encounter (midday to 1 p.m.), but doesn't say it can be lost. Unchanged.
+- 2026-12-07: GTABoom agrees (on the floor just inside the upstairs room after the scene, noon to 2 p.m.). Dexerto, Playday and GTABoom agree on where it is, so `verified: true`. None says it can be lost or left behind; stays `missable: false`.

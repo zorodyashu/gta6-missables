@@ -16,26 +16,29 @@ opens_note:
 closes_mission: m-afternoon-delight
 closes_when: start
 closes_chapter: ch02
-closes_note: "Afternoon Delight ends it for sure. One guide says it's lost if you do other jobs first, so go straight back after Girls' Trip"
-closes_by: "VidaExtra"
-closes_alt: "earlier: right after Girls' Trip, if you do other jobs first (game-checklists, FandomWire, XboxPlay)"
+closes_note: "Vicki leaves the club for good in Afternoon Delight. The show itself is reported to run once, on the afternoon of the day Girls' Trip ends, so go straight there"
+closes_by: "VidaExtra, Critical Hits, GameWave"
+closes_alt: "earlier: right after Girls' Trip, if you do other jobs first or let time pass (game-checklists, FandomWire, XboxPlay, NiaDB; Critical Hits and GameWave say same day is safest, though Critical Hits notes some players saw her on later visits)"
 hint: "After meeting someone new at the club, head back there before anything else."
 trigger:
 trigger_hint:
 response:
-time_limit:
+time_limit: "Same in-game day as Girls' Trip, about 3 to 6 p.m. Don't sleep or start another mission first"
 completion: none
 location: "Delights Cabaret, Port Gellhorn"
 requires: []
 reward: "A one-off stage performance (no item or trophy reported)"
 spoiler: standard
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://www.vidaextra.com/guias-y-trucos/gta-6-como-conseguir-baile-especial-vicki-evitar-perderlo"
   - "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
   - "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+  - "https://criticalhits.com.br/dicas/gta-6-guia-de-como-ver-a-danca-da-vicki-no-cabaret-delights"
+  - "https://gamewave.fr/gta-6/gta-6-comment-assister-au-spectacle-secret-de-vicki-au-club-de-strip-tease/"
+  - "https://meowdb.com/gta6/missables"
 tags: [gta6, gta6/item, gta6/activity, gta6/missable]
 ---
 
@@ -47,7 +50,7 @@ A one-off dance by Vicki at Delights Cabaret, only on while she still works at t
 
 ## How
 
-Drive back to Delights right after Girls' Trip. If she's behind the bar, wait inside until it's her turn, then stand near the stage to watch. You can throw money during the show.
+Drive back to Delights right after Girls' Trip, the same in-game day, without sleeping or starting another mission. The DJ calls her on stage in the late afternoon (around 5:30 p.m. is reported). If she's behind the bar, wait inside until it's her turn, then stand near the stage to watch. You can throw money during the show.
 
 ## Notes
 
@@ -63,3 +66,4 @@ Drive back to Delights right after Girls' Trip. If she's behind the bar, wait in
 - The ledger had "Vicki's strip show" as out (no closing point). This sweep found one. See [[GTA 6 Coverage Ledger]].
 - 2026-12-04 second-source pass: **Disagreement on the cutoff, data not changed.** FandomWire's checklist says to visit Delights right after Girl's Trip for Vicki's special performance, a limited-time encounter that disappears later. XboxPlay says go promptly after Girl's Trip, since delaying or passing Checking Out misses it. With game-checklists, that's three sites for an early cutoff (right after Girls' Trip) against VidaExtra's Afternoon Delight. All four agree it opens after Girls' Trip and can be missed. Kept `verified: false` because the record closes at the later point; the owner may want the earlier one.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check. Here the other claim is the earlier one, but it names no mission ("right after Girls' Trip"), so it stays in `closes_note` as advice.
+- 2026-12-07: Cutoff question looked at again. Critical Hits (Portuguese, https://criticalhits.com.br/dicas/gta-6-guia-de-como-ver-a-danca-da-vicki-no-cabaret-delights) and GameWave (French, https://gamewave.fr/gta-6/gta-6-comment-assister-au-spectacle-secret-de-vicki-au-club-de-strip-tease/) both say Vicki leaves the club for good in Afternoon Delight (GameWave calls it a definitive point of no return), and both say the show most likely runs once, on the day Girls' Trip ends, between about 3 and 6 p.m., so don't sleep or start another mission. Critical Hits adds that some guides report seeing her on stage on other visits. NiaDB's missables list (https://meowdb.com/gta6/missables) says go right after Girls' Trip, any later and you miss it. So the two claims fit together: the show is a same-day window, and Afternoon Delight is the hard end. The same-day window is now in `time_limit`; the close stays at Afternoon Delight (three independent sites); the stricter claim stays in `closes_alt`. All sources agree on what it is (a stage show) and that there's no item reward, so `verified: true`.

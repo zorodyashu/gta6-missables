@@ -32,6 +32,7 @@ sources:
   - "https://www.redbull.com/au-en/gta-6-complete-mission-list"
   - "https://www.gtabase.com/gta-6/missions/protective-custody"
   - "https://gta.wiki/wiki/Protective_Custody"
+  - "https://www.powerpyx.com/?p=370021"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -72,4 +73,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Unlock check (2026-12-05): gta.wiki's infobox (https://gta.wiki/wiki/Protective_Custody) gives Honest Abe, not Unfinished Business. Unfinished Business starts right after Honest Abe, so `requires` stays as GTABase states it.
 - 2026-12-05: no conflict. The order is Honest Abe, Unfinished Business, Protective Custody; gta.wiki names Honest Abe, the step before (GTABase, gta.wiki).
-- Unlock: Unfinished Business (GTABase). Pay Abe's Fee doesn't gate it. Checked 2026-12-03.
+- 2026-12-07: PowerPyx's mission page (https://www.powerpyx.com/?p=370021) names Pay Abe's Fee as the requirement: return to Abe after sending $150,000. That payment is the only objective of Unfinished Business on both PowerPyx and GTABase (the separate fee record is retired), so the two sites agree and `requires` stays.
+- Unlock: Unfinished Business, once Abe's $150,000 fee is paid (GTABase; PowerPyx names the fee step). Pay Abe's Fee isn't a separate gate in the tracker. Checked 2026-12-07.

@@ -23,11 +23,13 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+  - "https://finalboss.io/gta-6-kitty-litter-labs"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: right after Here, Kitty Kitty, either protagonist. 13 labs at $2,000 or $2,500 each; they can still be done after the story.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. GTABase: labs can still be done after the story; a fight can burn a lab, with no stated loss.
-- Unlock: Here, Kitty Kitty (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's lab guide agrees with GTABase: the hunt starts from Here, Kitty Kitty; labs pay $2,000 or $2,500 via BuckMe; PowerPyx says labs aren't missable and can be done after the story. Lab counts differ: PowerPyx says 14 but lists 13, GTABase 13, FinalBoss 20. FinalBoss says Jason plays it; GTABase says either, so `protagonist` left as any. Two sources agree on start, pay and no deadline, so `verified: true`.
+- Unlock: Here, Kitty Kitty (GTABase, PowerPyx, FinalBoss). Checked 2026-12-07.

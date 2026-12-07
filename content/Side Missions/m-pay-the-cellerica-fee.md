@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/pay-the-cellerica-fee"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: Andy calls Lucia some time after Climbing the Cellerichain; it then shows in the Story list with no location. Pay $5,000 through BuckMe. No reward.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. It's a single payment with no fail condition (GTABase).
-- Unlock: Climbing the Cellerichain, then Andy's call (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's walkthrough agrees: a while after Climbing the Cellerichain Andy calls Lucia, the job shows under Story on the map with no location, pay $5,000 through BuckMe, no reward. Lucia only. Nothing on missing it. Verified on GTABase + PowerPyx.
+- Unlock: Climbing the Cellerichain, then Andy's call (GTABase; PowerPyx agrees). Checked 2026-12-07.

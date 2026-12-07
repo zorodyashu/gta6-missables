@@ -30,6 +30,7 @@ sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-2/"
   - "https://www.powerpyx.com/?p=367985"
   - "https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists"
+  - "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -72,4 +73,5 @@ The motel reception posters are the easiest start, but other starts exist, so mo
 - `requires: []` because the posters are available from the chapter start. Contains d-missing-tourists-warehouse.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. PowerPyx (https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/): the start can be found in many places around Port Gellhorn, so it can't be driven past for good.
-- Unlock: no mission. Inspect a Missing Persons poster, such as the one in the Starlet Motel office (GTABase). Checked 2026-12-03.
+- 2026-12-07: PowerPyx's mission page agrees: inspect any Missing Persons poster (the Starlet Motel office, or others such as outside the 24/7 south of Delights); either protagonist; no reward of its own.
+- Unlock: no mission. Inspect a Missing Persons poster, such as the one in the Starlet Motel office (GTABase, PowerPyx). Checked 2026-12-07.

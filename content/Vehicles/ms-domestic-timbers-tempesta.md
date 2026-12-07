@@ -11,7 +11,7 @@ severity: soft
 protagonist: any
 opens_mission:
 opens_when:
-opens_chapter: ch03
+opens_chapter: ch04
 opens_note: "After Delivery Day in Randy's questline, when Randy calls about a reward (Collect the Tempesta)"
 closes_mission:
 closes_when:
@@ -59,3 +59,4 @@ Also called: Collect the Tempesta, Randy's reward, the free Tempesta. It's a sta
 - game-checklists (standout #87): Randy's gift in Chapter 3, collected from a marked Balsero garage. It never spawns in traffic.
 - `missable: false`: none of the three gives a deadline, and the ledger's earlier reads (Chapter 3 note) found Randy's questline isn't time-limited. Strands stay open after the story once started (C2).
 - `garage: included`, because the reward is the garage with the car in it.
+- 2026-12-07: opens in Chapter 4, not 3. PowerPyx labels Mansion Thrax, Delivery Day and Collect the Tempesta Chapter 4, and the full Wish List they need includes a car that only appears in Chapter 4 (see `m-collect-the-tempesta`). Sources that say Chapter 3 give the strand's start.

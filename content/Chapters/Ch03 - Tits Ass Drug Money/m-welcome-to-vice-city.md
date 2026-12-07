@@ -32,6 +32,7 @@ sources:
   - "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/"
   - "https://www.dexerto.com/wikis/gta-6/mission-list/"
   - "https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/"
+  - "https://powerpyx.com/gta-6-welcome-to-vice-city-walkthrough"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -66,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Checking Out: VGC says it follows the end of Chapter 2. Checked 2026-12-03.
+- 2026-12-07: PowerPyx's mission page agrees: it needs Checking Out and starts automatically right after it.
+- Unlock: Checking Out: starts automatically right after the end of Chapter 2 (VGC, PowerPyx). Checked 2026-12-07.

@@ -23,7 +23,7 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/missions/gta-6/"
@@ -32,6 +32,7 @@ sources:
   - "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/"
   - "https://www.dexerto.com/wikis/gta-6/mission-list/"
   - "https://www.gtabase.com/gta-6/missions/south-leonida-real-estate"
+  - "https://www.powerpyx.com/?p=369818"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -68,4 +69,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Big position conflict. GTABase, PowerPyx, Beebom, and Tech Nerdiness put it near the end of the chapter. VGC, Dexerto, Red Bull, and Gfinity put it sixth. Red Bull calls it South Leonida Estate. VGC has no walkthrough for it.
 - 2026-12-02 missables pass: GTABase's mission page says it unlocks after Mami Knows Best, once Mia contacts Lucia again (can take several in-game days). It starts from the note on Mia's office door in Hamlet. That supports the early position in the lean lists. Mia sends $2,000 many in-game days later. No missables or choices.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Mami Knows Best, then Mia gets back in touch, which can take several in-game days (GTABase). Checked 2026-12-03. `requires` was [m-cooties], which came from list order.
+- 2026-12-07: PowerPyx's walkthrough (South Leonida Real Estate (Meet Mia)) agrees: needs Mami Knows Best, Mia gets back in touch with Lucia, which can take many in-game days but should come in Chapter 3, starts from the note on Mia's office door in Hamlet, Lucia only, and Mia sends $2,000 many in-game days after. No missables, choices or timers mentioned. Verified on GTABase + PowerPyx.
+- Unlock: Mami Knows Best, then Mia gets back in touch, which can take several in-game days (GTABase; PowerPyx agrees). Checked 2026-12-07. `requires` was [m-cooties], which came from list order.

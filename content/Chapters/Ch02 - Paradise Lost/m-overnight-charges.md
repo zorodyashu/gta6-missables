@@ -31,6 +31,7 @@ sources:
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
   - "https://beebom.com/gta-6-missions-list-walkthrough/"
   - "https://www.gtabase.com/gta-6/missions/overnight-charges"
+  - "https://gamingpromax.com/gta-6-overnight-charges-walkthrough/"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: marked on the map after What's in the Bag? (PowerPyx mission page, https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/). Checked 2026-12-04. `requires` was [m-take-care-of-jason], an unsourced anchor.
+- 2026-12-07: GamingProMax's walkthrough agrees: it becomes available after What's in the Bag?, and Take Care of Jason doesn't need to be finished first; Lucia; see Linda at the motel reception.
+- Unlock: marked on the map after What's in the Bag? (PowerPyx, GamingProMax). Take Care of Jason doesn't gate it (GamingProMax). Checked 2026-12-07. `requires` was [m-take-care-of-jason], an unsourced anchor.

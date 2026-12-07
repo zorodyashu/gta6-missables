@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/dodo-rise"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: after Twin Flames, a text from an unknown number. Lucia plays the main part and Jason joins later. $5,000 from Yvonne, sent some time after.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does.
-- Unlock: Twin Flames, then the text (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's walkthrough agrees: after Twin Flames a message sends Lucia to meet a contact in Emerald Springs park, Lucia starts it, $5,000. It credits the message to the Dodos leader rather than an unknown number, doesn't say who sends the pay, and doesn't mention Jason joining. Nothing on missing it. Verified on GTABase + PowerPyx.
+- Unlock: Twin Flames, then the text (GTABase; PowerPyx agrees). Checked 2026-12-07.

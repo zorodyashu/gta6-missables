@@ -49,3 +49,4 @@ Accept. It's free relationship progress.
 
 - Single source (VGC's Coming Home walkthrough). The boost is described from the author's own playthrough.
 - 2026-12-04 second-source pass: PowerPyx's Coming Home walkthrough (https://www.powerpyx.com/?p=369735) describes the dance but lists no relationship effect. GamingProMax repeats VGC's boost, citing VGC, so it isn't independent. Still single-source.
+- 2026-12-07 second-source pass: still VGC-only for the boost. Nerdschalk's dance guide (https://nerdschalk.com/dance-with-lucia-coming-home-gta-6/) confirms the prompt (Dance or Decline) but gives no relationship effect. Beebom's Coming Home guide (https://beebom.com/gta-6-coming-home-mission/) covers the dance with no effect listed. TheDroidGuy's walkthrough (https://thedroidguy.com/gta-6-coming-home-mission-1296296) repeats VGC's boost, citing VGC, so it isn't independent.

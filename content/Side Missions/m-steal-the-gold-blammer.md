@@ -23,10 +23,11 @@ closes_when: complete
 closes_chapter: ch04
 closes_note: "Yasmani may skip it if you finish That's Where the Money Is… first"
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
+  - "https://www.powerpyx.com/?p=381221"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-gold-blammer`.
 - 2026-12-04 (Backlog item 8): the payday loan jobs now have a note (`m-yasmanis-payday-loans-jobs`), and GTABase says they need Yasmani's Jewelry Jobs and Credit Check. This job needs only one of the two payday stores, so it takes the payday job's own prerequisites (Prerequisite Rules: first part of a multi-part mission). Credit Check was missing from the old anchor. Order moved from 132 to 173, after Credit Check (170) and the payday loan jobs (172).
 - Close (2026-12-04): That's Where the Money Is… now has a note, so the close points at its completion instead of only `closes_chapter: ch04`.
-- Unlock: After at least one of Yasmani's payday loan jobs (which need Yasmani's Jewelry Jobs and Credit Check), ask him for a new tip (GTABase). Checked 2026-12-04. `requires` was `[m-yasmanis-jewelry-jobs]`.
+- 2026-12-07: PowerPyx's mission page (https://www.powerpyx.com/?p=381221) agrees: finish Yasmani's Payday Loan Jobs at least once, then ask him for more tips; either protagonist; $15,000; may be skipped if That's Where the Money Is… is done first. Unlock and content agree across two sites, so `verified: true`.
+- Unlock: After at least one of Yasmani's payday loan jobs (which need Yasmani's Jewelry Jobs and Credit Check), ask him for a new tip (GTABase, PowerPyx). Checked 2026-12-07. `requires` was `[m-yasmanis-jewelry-jobs]`.

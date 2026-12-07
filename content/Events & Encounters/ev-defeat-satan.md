@@ -10,13 +10,13 @@ trigger: encounter
 trigger_hint: "If a garage in north Port Gellhorn is open late at night, red-lit and blasting metal…"
 leads_to:
 rewards: [ms-defeat-satan]
-recurs: unknown
+recurs: yes
 protagonist: any
 opens_chapter: ch02
 opens_note: "From Chapter 2 on"
 time_note: "Late at night: about 10 PM to 1 AM (GTABase) or midnight to 4 AM (Dexerto's window overlaps around midnight). Alone"
 location: "The \"Welcome to the Hellhole\" corner house on Gellhorn Avenue, north Port Gellhorn, by Draper Bay"
-fail_note: "Provoking the hosts or throwing things \"ruins\" it, and the shotgun must be picked up by the throne before you leave (GTABase). Neither source says whether a ruined party or a left shotgun comes back"
+fail_note: "Dying in the fight can be retried (back to the hosts after 8 PM, or the mushrooms at the bonfire), and a shotgun left behind is recovered by replaying (Beatcop). Provoking the hosts or throwing things \"ruins\" it (GTABase); no source says whether a ruined party comes back. One guide says some players couldn't start it in Chapter 3"
 spoiler: standard
 verified: false
 reviewed: 2026-12-04
@@ -25,6 +25,10 @@ sources:
   - "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/"
   - "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6"
   - "https://www.gtabase.com/gta-6/random-events/"
+  - "https://www.pushsquare.com/guides/gta-6-satan-walkthrough"
+  - "https://beatcopgame.com/?p=79006"
+  - "https://www.noobfeed.com/articles/gta-6-satan-easter-egg"
+  - "https://thedroidguy.com/gta-6-satan-hell-mission-1306507"
 tags: [gta6, gta6/event, gta6/missable]
 ---
 
@@ -49,3 +53,4 @@ Go alone at night from Chapter 2. If the garage is open and glowing red, go in, 
 
 - 2026-12-04 (events sweep): split out under the owner's event rule, because the shotgun can be left behind and the party can be "ruined". GTABase's encounter page has both warnings but doesn't say what "ruin" means or whether the party returns another night. Dexerto's page doesn't mention either risk. Sources silent on recurrence, so `recurs: unknown` and `verified: false`.
 - GTABase's random-events list has a "Satanic Lunatic" entry (Key Lento, a man who shoots you if you rob his trunk). That's a different event, not this one.
+- 2026-12-07 (fail-state check): it repeats after a failed fight. Push Square, Beatcop and NoobFeed all say dying lets you try again (Push Square: return to the hosts after 8 PM or eat the mushrooms at the North Kelly County bonfire). Beatcop also says leaving without the shotgun means replaying the mission to get it, and Push Square says it isn't missable and can be done any time. So `recurs: yes`. Exceptions: no source covers a party ruined by provoking the hosts, and NoobFeed says some players couldn't start it in Chapter 3 (see `ms-defeat-satan`). `missable` left as is; `verified: false` while NoobFeed disagrees.

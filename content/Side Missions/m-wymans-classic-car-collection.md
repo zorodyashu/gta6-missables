@@ -23,7 +23,7 @@ closes_when:
 closes_chapter: ch03
 closes_note: "Pay Wyman for the first car (the Transgressor) by the end of Chapter 3. Player reports say that from about Chapter 4 he stops accepting that payment, which blocks the whole collection. No deadline is reported for the other four cars"
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/wymans-classic-car-collection"
@@ -68,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - GTABase: Ultimate Edition only. After Thrillbillies and picking up Wyman's Dominator Buggy, Wyman texts. Scan 15 spots on five wrecks and pay $1,500 per car. The fifth car needs the other four, a few days and a call. A community tip there says Wyman may stop taking the first payment from about Chapter 4.
 - 2026-12-05: close moved to the end of Chapter 2, the earliest claim (Gamerch), as a placeholder. See `ms-wymans-classic-cars`.
 - 2026-12-05 correction: back to closing at the end of Chapter 3. The Chapter 2 claim was a misreading of Gamerch, whose warning is about Thrillbillies. See `ms-wymans-classic-cars`.
-- Unlock: Thrillbillies, then the Buggy pickup and Wyman's text (GTABase). The pickup isn't tracked, so Thrillbillies is the anchor. Checked 2026-12-04.
+- 2026-12-07: PowerPyx's mission page agrees on the unlock: after Thrillbillies comes Wyman's Dominator Buggy pickup, then Wyman gets in touch about the cars; Ultimate Edition only; either protagonist. It agrees on the five rebuilt cars and the late-start bug (from about Chapter 4 he may not take the first payment). Fees differ slightly: PowerPyx gives $1,500 for the first car and $1,000 for the last, GTABase $1,500 each. Unlock and content agree, so `verified: true`.
+- Unlock: Thrillbillies, then the Buggy pickup and Wyman's message (GTABase, PowerPyx). The pickup isn't tracked, so Thrillbillies is the anchor. Checked 2026-12-07.

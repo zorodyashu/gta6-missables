@@ -16,7 +16,7 @@ opens_chapter:
 opens_note: "No source gives a chapter. Grassrivers is on the map from Chapter 1"
 time_note:
 location: "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide also found it in Manifest Canyon)"
-fail_note: "Refuse to help and the injured hunter bleeds out (holdtoreset). Killing the hunters may still drop the rifle but doesn't complete the rescue"
+fail_note: "Refuse to help and the injured hunter bleeds out (holdtoreset). Two guides say the rifle can still be taken by killing or subduing his friend, but that doesn't complete the rescue. Driving past is probably safe: events you only pass come back after a short cooldown (general rule, three sites). No source says a refused or failed rescue returns"
 spoiler: minimal
 verified: false
 reviewed: 2026-12-04
@@ -29,6 +29,8 @@ sources:
   - "https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/"
   - "https://holdtoreset.com/how-to-get-the-hunters-laird-350-sniper-rifle-in-gta-6/"
   - "https://www.magicgameworld.com/gta-6-hunters-laird-350-rescue-rifle-guide/"
+  - "https://www.giga.de/games/gta-6-alle-welt-events-und-zufallsereignisse-in-leonida-uebersicht-tipps--01M844KZW20P8SS992JT95XVBY"
+  - "https://shazoo.ru/2026/11/27/194767/bolee-1000-slucainyx-vstrec-v-gta-6-podstraivaiutsia-pod-deistviia-igroka"
 tags: [gta6, gta6/event, gta6/missable]
 ---
 
@@ -53,3 +55,5 @@ Agree to help, fetch the hunters' pickup, drive it back so Todd can get in, and 
 - 2026-12-04: the owner played it in-game. Event record split out of `ms-hunters-laird-350` in the vault restructure (event page + linked item). Full source notes are on the item.
 - 2026-12-04 (events sweep): Dexerto's "Hunter in a Deer Costume" is this event: follow a gunshot to a hunter shot by his friend, drive both to hospital, and get a unique Laird 350 if he arrives alive. It says the event can happen at any of seven map pins (southern Watson Bay swamps among them), but not whether it comes back after you refuse or fail. GTABase's random-events list has three sightings (Hunters, Millport; Hunting Accident, Emerald Springs, "needs a four-door car"; Wounded Hunter, Emerald Springs). Several spawn points make a drive-past less risky, but no source says a failed rescue returns. Still `recurs: unknown`, `verified: false`.
 - timesaver.gg's general summary of how events respawn: a drive-by puts an unfinished event on a short cooldown; a finished event never returns.
+- 2026-12-07 (fail-state check): the general respawn rule now has three sites that agree. timesaver.gg, GIGA's world-events overview and Shazoo's news report (all citing Rockstar) say an event you only drive past comes back after a short cooldown; watching it for a while and then leaving makes the wait much longer and it may not return; finishing it means it never repeats; and a few highly unique scenes happen only once. None of them covers an event you start and then fail, and none names this event. So a drive-past is probably safe, but refusing or failing the rescue is still unanswered. MagicGameWorld (re-read) gives no fixed spawn wait and says nothing about failing. `recurs` stays `unknown`, `verified: false`.
+- 2026-12-07: can the rifle be had by killing them? holdtoreset says you can take it from the friend by killing or subduing him, and gameriv reports the same from players; MagicGameWorld advises against gambling on a drop and only confirms the hospital route. So two sites say the gun itself survives a failed rescue (the rescue and the reported Focus boost don't).

@@ -19,7 +19,7 @@ closes_when: start
 closes_chapter: ch02
 closes_note: "One guide says finish it in Chapter 2, because starting it in Chapter 3 may soft-lock it. Others give no deadline, so it may stay open"
 closes_by: "Gamerch (one source, hedged)"
-closes_alt: "never: no deadline given (GTABase)"
+closes_alt: "later: can be finished after the move to Chapter 3, with a manual save first (NiaDB / meowdb). never: no deadline given (GTABase, GamesFuze, VGC, Kotaku, Playday; KeenGamer says it can be started in Chapter 2 or later)"
 hint: "If the tip line asks for a follow-up, do it before you leave Port Gellhorn."
 trigger: other
 trigger_hint: "The tip line asks you to come back alone to the warehouse across from Moses' shop"
@@ -54,3 +54,5 @@ Once the tip line calls you back, go to the warehouse across from Moses' shop be
 ## Research
 
 - 2026-12-05: Gamerch's missables list (Japanese) says to finish it in Chapter 2, and that starting it in Chapter 3 may soft-lock it. No other source gives a deadline (GTABase's mission page doesn't). Per the owner, the earliest claimed close is used as a placeholder, and the other claim is kept in `closes_alt`. One hedged source, so `verified: false`.
+- 2026-12-07: Looked for a second source on the deadline. GamesFuze, VGC, KeenGamer, Kotaku and Playday all cover the tip line quest (poster at the Starlet Motel, warehouse across from Moses' garage, call-back after the third body) but none gives a deadline; KeenGamer says it can be begun "during Chapter 2 or later". So the Chapter 3 soft-lock warning still rests on Gamerch alone; placeholder kept, `verified: false`. Sources read: https://gamesfuze.com/guides/gta-6-strangers-freaks-missing-persons-mission-guide/ , https://www.videogameschronicle.com/guide/gta-6-serial-killer-missing-persons-locations/ , https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/ , https://kotaku.com/one-of-gta-6s-best-and-creepiest-side-quests-is-easy-to-miss-2001003290 , https://playday.one/2026/11/24/gta-6-missing-persons-guide/
+- 2026-12-07: NiaDB's missables page (https://meowdb.com/gta6/missables, player reports) files it under what stays open at the end of Chapter 2: it can be finished after the move, but make a manual save first because some players found Jason greyed out afterwards. That contradicts Gamerch's soft-lock claim only partly (both point at a risk around the move). Added as a `later:` claim in `closes_alt`; placeholder unchanged.

@@ -31,6 +31,7 @@ sources:
   - "https://finalboss.io/gta-6-billy-questline"
   - "https://finalboss.io/gta-6-missables"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -67,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-twist-wrist-smash-grab`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-twist-wrist-smash-grab`.
-- Unlock: Thrillbillies: Billy texts a few in-game hours later (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's own walkthrough agrees with GTABase and VGC on the mission itself: Billy messages a few in-game hours after Thrillbillies, marking a bench in Port Gellhorn; either protagonist; rob an armoured truck with Billy's crew by dirt bike; $2,000. It gives no deadline or missable warning. The window is still disputed (see `ms-twist-wrist-smash-grab`), so `verified` stays false.
+- Unlock: Thrillbillies: Billy texts a few in-game hours later (GTABase, PowerPyx). Checked 2026-12-07.

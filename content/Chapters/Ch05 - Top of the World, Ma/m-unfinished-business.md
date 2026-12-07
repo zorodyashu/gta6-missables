@@ -31,6 +31,7 @@ sources:
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
   - "https://beebom.com/gta-6-missions-list-walkthrough/"
   - "https://www.gtabase.com/gta-6/missions/unfinished-business"
+  - "https://www.powerpyx.com/?p=369863"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -71,4 +72,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - PNR conflict: GTABase puts the point of no return here (signing Abe's deal). PowerPyx labels both this page and Protective Custody as the Chapter 5 point of no return. Both describe the Postpone prompt as the real commitment.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - 2026-12-05: Pay Abe's Fee ($150,000) is part of this mission. The separate record `m-pay-abes-fee-ch5` was retired, per the owner.
-- Unlock: Honest Abe: starts right after (GTABase). Checked 2026-12-03.
+- 2026-12-07: PowerPyx's mission page (https://www.powerpyx.com/?p=369863) agrees: it needs Honest Abe and joins the story list automatically afterwards. Its only objective is sending Abe's firm $150,000 through BuckMe, which matches GTABase putting the fee inside this mission. PowerPyx also calls it the last free roam before the ending.
+- Unlock: Honest Abe: starts right after (GTABase, PowerPyx). Checked 2026-12-07.

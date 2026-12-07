@@ -18,24 +18,19 @@ Work still to do, in priority order. Questions only the owner can answer stay in
 
 ## Research
 
-The 2026-12-04 session cleared items 1–10 (hub History). What's left are its follow-ups.
+The 2026-12-07 session ran items 1–6 of the old list with eight parallel agents (hub History). Their progress logs aren't kept; what's left is below.
 
-1. **Second sources for this session's single-source changes.** The 7 `requires` that now rest on PowerPyx alone (hub Open Questions); most of the 52 new side-mission `m-` notes (GTABase only); the stunt-reward vehicles (Black Dragon Maverick and Mallard, Berserker Sanchez); Midlife Crisis VF5 and the Candy Suxxx Bat.
-2. **Second sources for the rest of the old single-source records:** 20 of 87 missables (run `toolsudit-missables.ps1`, section 3, for the current list) and 24 of 79 decisions are unverified. About 40 already have a `## Research` line from the 2026-12-04 pass.
-3. **Second sources for the last 12 single-site unlocks** (audit section 4, 2026-12-05): Steal the Scooter, Collect Chemicals for Kyle, Wyman's Classic Car Collection, Welcome to Vice City, Capri Cops, Project Rumba, Steal the Gold Blammer, That's Where the Money Is…, Attend Eddie Acosta's Party, Sunset, Unfinished Business, Protective Custody. GamesFuze, gta.wiki and VGC have no page for most of them (404 on 2026-12-05), so try PowerPyx mission pages found by search, KS and FinalBoss. The Chapter 1 and 2 gating questions went to the owner (hub Open Questions). Also retry thegameswiki's missable-content page (429 on 2026-12-05).
-4. **Remaining pending ledger rows:** C2 Steal the Coquette D10 and Yasmani's Bank Jobs; C5 the Blazin' Phoenix (delivered to Brian, or tied to Cal's fishing rewards?). PowerPyx now has walkthroughs for the two C2 entries (URLs in the ledger). Log the three garage cars from C3 (Christine, the Eclipse, the Toretto car) under C5.
-5. **Fail states with no source** (2026-12-04 check): do Donnie's Lost Drugs, Pick Up a Gun, Get Your Wheels, Hit Avery Pawn, Impounded Vehicle and Dre's Gift stay open? What closes Eddie Acosta's party? Do random events you drive past come back after a cooldown (one general guide says so)? Do the wounded hunters and Defeat Satan repeat?
-6. **Single questions:**
-   - Does the drug-plane event come back? Sources are silent, so Midlife Crisis VF5 stays a lookout on GTABase alone; it needs a second source.
-   - Can the robot-doll warehouse card or the Scarface motel gun be left behind for good? (Sources silent, 2026-12-04.)
-   - Name the second Ultimate Edition robbery, and Sal's quest.
-   - The portal bike's name: Biker Angel or Western Malibu Zombie Bobber (game-checklists backs the second).
-   - The Crabshack VF5's source: the crab outpost boathouse or Illegal Operations?
-   - A second source that Bad Driver! starts with a call; whether Dre'Quan's Gift starts with a text.
-   - Registering cars with Moses before Checking Out (Gameriv): does it need its own record? It needs a deadline and a second source.
+**Running research in parallel:** give each agent a fixed set of notes it alone edits, have it save each note as soon as it's done and append its changelog row with a single `printf ... >>`, and keep the hub, backlog and ledger for one owner. Agents can stall on a hung fetch; the saved work survives, and a resume message picks up from the agent's log.
+
+1. **Second sources still missing.** Missables at 1–3 sites (audit section 3): Missing Persons, DWNPLY's K17, Pilot Pete, the bedroom watch, the Brainwasher, Cold War 556, the parrot stash, the dye pack jammer, the valet Furia, the Candy Suxxx Bat, Kyle's strawberry. Missions: Tyrone's Robbery Tips, Collect Tyrone's Gift (only GTABase treats it as a step), Peach (who gets the Cloud Manifestick), Dale Mamba (does it need Chapter 4?). Decision claims on one site: the finale exit prompt, the Security Expert loud route, the Bricked Up roof route, the autograph answers, the $250 bouncer bribe, Tyler surviving in Twin Flames, the Coming Home dance boost, the gatecrasher money, staying for the K17, the flamingo answers, Fresh Evidence's win branch, skipping the studio session.
+2. **GTABase returned 403 on 2026-12-07.** Retry it for Dale Mamba, Delivery Day, Sal's Chino, Impounded Vehicle, Twin Flames and Retest Freddie's Defenses ($5,000 or $10,000?).
+3. **Open single questions:** does the drug-plane event come back? Can the robot-doll card or the Scarface motel gun be left behind? Name the second Ultimate Edition robbery and Sal's job. Bad Driver!: a call or a message? Which of Cal's challenges gives the Blazin' Phoenix? Does a refused hunters' rescue, or a ruined Satan party, come back?
+4. **Leads from 2026-12-07 to check:** "Got Pills?" may be a separate step from Painkiller Supplier. The Dodos Rising missions may open in Chapter 1–2 (PowerPyx: any chapter; xboxplay puts Twin Flames in Chapter 2), not Chapter 3. Dexerto: Freddie's reward includes his Dubsta (not in the vault), and dropping Monty during the questioning in The Missing Link loses the lockbox codes. Kitty Litter's lab count (13, 14, 15 or 20). Wyman's Deviant pays $1,000 (PowerPyx) or $1,500 (GTABase), and PowerPyx reports a bug when the job starts in Chapter 4 or later.
+5. Retry thegameswiki's missable-content page (429 again on 2026-12-07).
 
 ## Not research
 
+- **Place the random-event rule** (2026-12-07, three sites): an event you drive past comes back after a cooldown, one you watch then leave may not, and a finished one never repeats. Decide whether it belongs in the Data Spec's Encounter `recurs` guidance or the Coverage Protocol.
 - **Review the remaining records** against the current Data Spec and set `reviewed` (Data Spec, **Reviewing Records**): missables (96), decisions (79) and the one encounter. Missions and chapters were done 2026-12-04. `export-vault.ps1 -CheckOnly` prints what's left. For missables, also fill the blank `trigger_hint` on the warning `ms-` of side missions, from the matching `m-`.
 
 - **Show the `garage` field in the app** (added 2026-12-04, exported but not displayed). For `needs-slot`, show something like "Free a garage spot before you start" on the item and on the mission that gives it; for `included`, "Comes with its own garage". Bump the JS `?v=` tag.

@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -59,10 +60,12 @@ WHERE type = "gta-decision" AND mission = this.id
 ## Notes
 
 - Also called: Cal's fishing challenge.
+- Rewards: a Focus increase and the Baited My Tackle trophy (PowerPyx).
 
 ## Research
 
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: Cal texts Jason after Feng Shui. Anchor a boat at the marked spot and catch a stoplight parrotfish over 2 lb. GTABase says the challenge stays active after Chapter 1; only the boat at Jason's house goes, and any boat will do.
 - Fail state (2026-12-04): no loss found. GTABase says the challenge stays active after Chapter 1. The boat moored at Jason's house is Chapter 1 only, but the page doesn't say the mission needs it. No source says what failing it does.
-- Unlock: Feng Shui, then Cal's text (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's walkthrough agrees: Cal texts Jason after Feng Shui, catch a stoplight parrotfish over 2 lb at the marked Gambit Bay spot from an anchored boat, and any stolen boat will do. It gives the rewards as a Focus increase and the bronze trophy Baited My Tackle, with no cash. The guide itself says nothing on missing it; the author's reply in its comments, from memory, says the challenge vanishes for a while in the story, comes back, and can be finished after the story. That fits GTABase's "stays active". Verified on GTABase + PowerPyx.
+- Unlock: Feng Shui, then Cal's text (GTABase; PowerPyx agrees). Checked 2026-12-07.

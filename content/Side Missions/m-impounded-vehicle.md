@@ -35,6 +35,8 @@ sources:
   - "https://powerpyx.com/gta-6-impounded-vehicle-walkthrough"
   - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-impounded-vehicle-mission/"
   - "https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/"
+  - "https://www.ofzenandcomputing.com/gta-6-guide-how-to-get-your-impounded-car-back/"
+  - "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,7 +67,7 @@ WHERE type = "gta-decision" AND mission = this.id
 
 ## Notes
 
-- The item record for this job is `ms-impounded-vehicle` (vault only: no source says it closes).
+- The warning for this job is `ms-impounded-vehicle`.
 
 ## Research
 
@@ -76,4 +78,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - 2026-12-05: Gamerch lists recovering the impounded car among the things to finish before Checking Out. One source; the fail state is still open (Backlog).
 - 2026-12-05: now `missable: true`, closing at Checking Out as a placeholder (Gamerch's earlier claim). The warning is `ms-impounded-vehicle`.
 - 2026-12-05: the car is impounded after Breakfast Run (GTABase, games.gg), but the job appears after Coffee Break (games.gg, PowerPyx), so `requires` moved to Coffee Break. KeenGamer's Prepare for Vice City walkthrough says it must be done before Checking Out; if so it can't actually be missed, and the placeholder close is harmless.
+- 2026-12-07 (fail-state check): still one source for a close. Gamerch's irreversible-elements list says to recover the car before Checking Out, without saying the job goes. KeenGamer's Prepare for Vice City walkthrough lists it as a main job and says Checking Out stays locked until every main job on its list is done, which would make it impossible to skip. PowerPyx calls it an optional main mission, and its Checking Out page asks for all Chapter 2 main quests without saying whether this one counts. PowerPyx's walkthrough and Of Zen and Computing's impound guide both say impounded cars can be retrieved later through the Scooter Bros app (Of Zen and Computing also names a call to Joey, and breaking into a lot). Of Zen and Computing doesn't say whether Lucia's car qualifies. So even if the job closed, the car itself likely isn't lost. No source describes a fail state. `missable: true` and the Checking Out placeholder kept as they are; see For the owner in the session report.
 - Unlock: Coffee Break: the job is marked after it (games.gg, PowerPyx). The car itself is impounded after Breakfast Run (GTABase, games.gg). Changed from Breakfast Run 2026-12-05. Checked 2026-12-05.

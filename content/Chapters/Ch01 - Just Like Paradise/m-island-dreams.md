@@ -33,6 +33,7 @@ sources:
   - "https://www.dexerto.com/wikis/gta-6/mission-list/"
   - "https://www.gtabase.com/gta-6/missions/island-dreams"
   - "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/"
+  - "https://gamingpromax.com/gta-6-island-dreams-walkthrough/"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -67,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: opens after Hey Arnold!; talk to Kenton at his beach shop (PowerPyx mission page, https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/). Checked 2026-12-04. `requires` was [m-gone-fishing], an unsourced anchor (before that [m-hey-arnold] from list order, now backed by a source).
+- 2026-12-07: GamingProMax's walkthrough agrees: Hey Arnold! must be finished before Kenton's diving mission opens; it doesn't mention Gone Fishing; Jason; $400 and Kenton's diving and treasure-selling services.
+- Unlock: opens after Hey Arnold!; talk to Kenton at his beach shop (PowerPyx, GamingProMax). Checked 2026-12-07. `requires` was [m-gone-fishing], an unsourced anchor (before that [m-hey-arnold] from list order, now backed by two sources).

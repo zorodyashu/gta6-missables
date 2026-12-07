@@ -18,7 +18,7 @@ closes_when: start
 closes_chapter: ch02
 closes_note: "Sources disagree. One guide lists it among the things to finish before Checking Out; others give no deadline. Treated as closing at Checking Out to be safe; it may stay open"
 closes_by: "Gamerch"
-closes_alt: "never: no deadline given (GTABase, FinalBoss, KS Gaming Media, PowerPyx)"
+closes_alt: "never: no deadline given (GTABase, FinalBoss, KS Gaming Media, PowerPyx). may not be lost: KeenGamer says Checking Out stays locked until it's done, and PowerPyx and Of Zen and Computing say impounded cars can be retrieved later through the Scooter Bros app"
 hint: "Your own car isn't where you left it. Go get it back."
 trigger:
 trigger_hint: "A car icon near the Port Gellhorn police station after Breakfast Run"
@@ -38,6 +38,9 @@ sources:
   - "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"
   - "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/"
   - "https://gamerch.com/gta6/1034369"
+  - "https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/"
+  - "https://powerpyx.com/gta-6-impounded-vehicle-walkthrough"
+  - "https://www.ofzenandcomputing.com/gta-6-guide-how-to-get-your-impounded-car-back/"
 tags: [gta6, gta6/item, gta6/side-mission]
 ---
 
@@ -59,3 +62,4 @@ Head to the green car icon by the Port Gellhorn police station, drive through th
 - No source says it disappears at Checking Out. `soft`, unverified closing.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check. It was `missable: false` (no deadline); it's now a missable placeholder.
 - 2026-12-05: opens after Coffee Break, when the job is marked (games.gg, PowerPyx). KeenGamer's walkthrough says it's required before Checking Out, which would make it unmissable.
+- 2026-12-07 (fail-state check): re-read Gamerch: it says to recover the car before Checking Out but not that the job disappears, and it's still the only site giving a deadline. KeenGamer says Checking Out stays locked until every main job on its list, this one included, is done. PowerPyx's walkthrough and Of Zen and Computing's impound guide say impounded cars can be retrieved later through the Scooter Bros app, so the car itself is probably not lost even if the job is skipped. No source describes failing it. Both "may not be lost" claims added to `closes_alt`. Placeholder close kept; `verified: false`.

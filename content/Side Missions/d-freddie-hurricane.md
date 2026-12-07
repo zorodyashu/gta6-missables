@@ -20,10 +20,11 @@ consequence_at:
 reversible: unknown
 recommended: d-freddie-hurricane.b
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses"
+  - "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/"
 tags: [gta6, gta6/decision]
 ---
 
@@ -46,10 +47,11 @@ Leave. Freddie pays either way, and staying costs relationship with your partner
 
 ## Notes
 
-The mission completes and pays $5,000 whichever you pick.
+The mission completes and pays whichever you pick. GTABase says $5,000; PowerPyx, MagicGameWorld and games.gg say $10,000.
 
 ## Research
 
 - GTABase (Retest Freddie's Defenses): the mission ends and Freddie pays either way. Recommends Leave. Staying means waiting out the storm, after which your partner calls annoyed, which hurts the relationship.
 - `impact: minor` (a relationship nudge). Single source, `verified: false`. The ledger's fail-state check had this pending; no loss is stated.
 - 2026-12-04 second-source pass: PowerPyx's Retest Freddie's Defenses walkthrough (https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/) agrees you can leave or stay, and that both finish the mission with Freddie's $10,000. It doesn't mention the partner's call or a relationship hit, so that part is still GTABase-only.
+- 2026-12-07: Dexerto's hurricanes guide (https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/) agrees with GTABase: staying means several in-game days sheltering with Freddie and an upset partner who couldn't reach you, which hurts the relationship; leaving through his garage puts you straight into the hurricane with no penalty. Both complete the mission and unlock hurricanes, and it recommends leaving. Verified. MagicGameWorld's walkthrough (https://www.magicgameworld.com/?p=151203) and games.gg's walkthrough confirm the stay-or-leave split and give $10,000 as the payout, against GTABase's $5,000; the Notes line now gives both.

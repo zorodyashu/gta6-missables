@@ -33,6 +33,7 @@ sources:
   - "https://finalboss.io/gta-6-missables"
   - "https://beebom.com/gta-6-choices-consequences/"
   - "https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/"
+  - "https://powerpyx.com/gta-6-steal-the-scooter-walkthrough"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -69,4 +70,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-steal-the-scooter`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-steal-the-scooter`.
-- Unlock: Get Shirley's Rum: Shirley calls out to Jason again about a day later, and the job is gone once Tourist Trap starts (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's mission page agrees: about a day after Get Shirley's Rum, Shirley calls Jason over again; Jason only; gone once Tourist Trap (Take Up Mattia's Offer) starts; no reward.
+- Unlock: Get Shirley's Rum: Shirley calls out to Jason again about a day later, and the job is gone once Tourist Trap starts (GTABase, PowerPyx). Checked 2026-12-07.

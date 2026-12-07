@@ -33,6 +33,7 @@ sources:
   - "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
   - "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
   - "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party"
+  - "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -76,4 +77,5 @@ It's a one-off and doesn't count toward the Strangers & Freaks trophy.
 - 2026-12-02 fail-state check: Game Rant calls the party missable but gives no trigger. Outputlag says it isn't. Recorded here; no window set.
 - 2026-12-03 Strangers & Freaks sweep: GameSpot lists Eddie Acosta among its missable Strangers questlines: met at the Y Hotel pool bar in Chapter 4, and the party only happens if you agree to go. It gives no closing point. Sides with Game Rant against Outputlag.
 - Fail state (2026-12-04): can be lost. GTABase's page (now loading) calls it time-sensitive, playable only at one point in the story, without naming the close. PowerPyx's walkthrough (https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/) is silent. Warning added: `ms-attend-eddie-acostas-party`, closing at Sunset as the latest point.
-- Unlock: Pool Day: Eddie texts an invitation a few days later (GTABase). Checked 2026-12-03.
+- 2026-12-07: PowerPyx's mission page agrees on the unlock: it starts during Pool Day, then Eddie texts a few days later; solo, either protagonist. It also gives the optional $50,000 payment and no reward.
+- Unlock: Pool Day: Eddie texts an invitation a few days later (GTABase, PowerPyx). Checked 2026-12-07.

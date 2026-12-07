@@ -33,6 +33,7 @@ sources:
   - "https://www.dexerto.com/wikis/gta-6/mission-list/"
   - "https://www.gtabase.com/gta-6/missions/just-moved-in"
   - "https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/"
+  - "https://gamingpromax.com/gta-6-just-moved-in-walkthrough/"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -67,4 +68,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: marked on the map right after What's in the Bag? (PowerPyx mission page, https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/). That fits VGC placing it while Jason is still recovering. Checked 2026-12-04. `requires` was [m-overnight-charges], an unsourced anchor.
+- 2026-12-07: GamingProMax's walkthrough agrees: it opens after What's in the Bag?, and Overnight Charges isn't needed first (either order works, though the rent amount changes); Lucia; a relationship boost, no cash.
+- Unlock: marked on the map right after What's in the Bag? (PowerPyx, GamingProMax). Overnight Charges doesn't gate it (GamingProMax). Checked 2026-12-07. `requires` was [m-overnight-charges], an unsourced anchor.

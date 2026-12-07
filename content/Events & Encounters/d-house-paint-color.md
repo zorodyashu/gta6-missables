@@ -19,10 +19,11 @@ consequence_at:
 reversible: unknown
 recommended:
 spoiler: minimal
-verified: false
+verified: true
 reviewed:
 sources:
   - "https://beebom.com/gta-6-choices-consequences/"
+  - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-what-color-to-paint-jasons-bedroom-wall/"
 tags: [gta6, gta6/decision]
 ---
 
@@ -51,3 +52,4 @@ Personal preference. Doing the painting at all is what counts. See ms-house-repa
 - Single source (Beebom choices). It says leaving the walls unpainted lowers the relationship, but the color itself doesn't matter. The house is lost at the end of the chapter anyway.
 - Not tied to a specific mission, so `mission` is empty and it's treated as a free-roam choice.
 - 2026-12-04 second-source pass: no second source. MeowDB's choices page lists house repairs among things that raise Lucia's relationship before Coming Home, but doesn't mention paint colour or leaving walls unpainted.
+- 2026-12-07: games.gg's paint-colour guide agrees: the same three colours (Tropical Green, Stormy Blue, Pastel Peach) for the bedroom wall, the choice is cosmetic, and Lucia reacts to the finished repairs, not the colour. It also says the repair job only completes once the wall is painted. Two independent sources agree, so verified.

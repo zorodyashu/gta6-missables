@@ -31,6 +31,7 @@ sources:
   - "https://beebom.com/gta-6-missions-list-walkthrough/"
   - "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/"
   - "https://www.gtabase.com/gta-6/missions/save-for-the-future"
+  - "https://www.ofzenandcomputing.com/gta-6-save-for-the-future-mission-guide/"
 tags: [gta6, gta6/mission, gta6/story-mission]
 ---
 
@@ -66,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Same sourcing as m-deposit-cash-into-buckme. Family Savings is the only money that survives the Chapter 1 reset (GTABase money guide, GuruGamer).
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: opens once Buck Me is done. It has no map marker; start it from the story list (PowerPyx mission page, https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/). Checked 2026-12-04. `requires` was [m-deposit-cash-into-buckme], an unsourced anchor.
+- 2026-12-07: Ofzen and Computing's guide agrees: it only becomes available once Buck Me is finished, has no map marker and starts from the quest list; Jason; the goal is $5,000 in Family Savings, rewarded with higher BuckMe limits.
+- Unlock: opens once Buck Me is done. It has no map marker; start it from the story list (PowerPyx, Ofzen). Checked 2026-12-07. `requires` was [m-deposit-cash-into-buckme], an unsourced anchor.

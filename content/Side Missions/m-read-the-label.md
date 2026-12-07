@@ -23,11 +23,13 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/read-the-label"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough"
+  - "https://finalboss.io/gta-6-andy-cellerica"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: after Peach!, Cecilia gets in touch by message, which can take a while. $1,800 through BuckMe.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does.
-- Unlock: Peach!, then Cecilia's message (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's own walkthrough agrees with GTABase: after Peach!, Cecilia gets in touch (it can take a while) and marks the van in north Vice City, Lucia only; drive it to the Belville warehouse's yellow bay for $1,800 via BuckMe. Nothing said about missing it. FinalBoss's Andy questline page agrees on the start and route (no reward given). Two sources agree, so `verified: true`.
+- Unlock: Peach!, then Cecilia's message (GTABase, PowerPyx). Checked 2026-12-07.

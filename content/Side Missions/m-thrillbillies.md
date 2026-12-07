@@ -39,6 +39,7 @@ sources:
   - "https://techwiser.com/gta-6-chapter-2-before-you-finish/"
   - "https://game-checklists.com/gta6/guides/missables/"
   - "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+  - "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -75,4 +76,5 @@ WHERE type = "gta-decision" AND mission = this.id
 
 - Added 2026-12-04, per the owner: every named side mission gets a mission note, including jobs first recorded only as `ms-`. The window, sources and verification are carried over from `ms-thrillbillies`. See that note for the evidence.
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-thrillbillies`.
-- Unlock: Coffee Break (FinalBoss Billy questline, PowerPyx Prepare for Vice City). KS says the invite comes through Wyman at the motel. Checked 2026-12-04.
+- 2026-12-07: PowerPyx's own walkthrough agrees with the existing sources on the mission itself: Wyman mentions the races at the Scarlet Motel during Coffee Break and it's marked straight after; either protagonist; race at the Thrillbilly Mud Club in Kelly County and don't finish last; up to $2,500 for first. It gives no deadline or missable warning. The window is still disputed (see `ms-thrillbillies`: Checking Out vs carrying on into Chapter 3), so `verified` stays false.
+- Unlock: Coffee Break (FinalBoss Billy questline, PowerPyx Prepare for Vice City and Thrillbillies walkthrough). KS and PowerPyx say the invite comes through Wyman at the motel. Checked 2026-12-07.

@@ -30,6 +30,11 @@ sources:
   - "https://powerpyx.com/gta-6-donnies-lost-drugs-walkthrough"
   - "https://www.ofzenandcomputing.com/gta-6-donnies-lost-drugs-side-mission/"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://beatcopgame.com/?p=77084"
+  - "https://www.rosenberryrooms.com/gta-6-donnies-lost-drugs-side-mission/"
+  - "https://beebom.com/gta-6-fence-locations/"
+  - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
+  - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -71,4 +76,6 @@ WHERE type = "gta-decision" AND mission = this.id
 - Can it be missed? No source says so. Of Zen and Computing advises clearing it before Chapter 2, and PowerPyx's fence guide says Brian's Lockup closes after Chapter 1, but nobody says the job itself goes. Left `missable: false`; open question in the Backlog.
 - Order 215 follows PowerPyx's list, which puts it between Don Gone and Recalibration.
 - Fail state (2026-12-04): sources silent. Its GTABase page names no fail state or closing point and doesn't say whether it stays open after the story. No source says what failing it does. PowerPyx's walkthrough (https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough) is silent too. Risk: the bag is sold at Brian's Lockup, which PowerPyx's fence guide says closes after Chapter 1, so the sale may not be possible later. game-checklists says a job it calls Clean Up After Donnie reportedly can't start after Chapter 1's point of no return (unverified, and it may not be this job). Listed in the report.
+- 2026-12-07 (fail-state check): Beatcop's page for this job says outright that it's missable: it is Chapter 1 only and goes once Tourist Trap's point of no return passes. It also warns that unspent Chapter 1 cash is gone at Chapter 2. Rosenberry Rooms says only Brian's drop-off completes the job; selling the bag anywhere else doesn't. Beebom's fence guide lists Brian's Lockup under "Unavailable After Chapter 1", agreeing with PowerPyx's fence guide. Together these point the same way: the job can only be finished at a fence that shuts with Chapter 1, so it is lost at Tourist Trap. Only Beatcop states the loss directly; PowerPyx's walkthrough, Of Zen and Computing, KeenGamer's and games.gg's Chapter 1 missables lists, VGC's Chapter 1 warning and gameriv's points-of-no-return list don't mention it. No source describes a fail state inside the job. Left `missable: false` (only the owner flips it); recommended closing at the start of Tourist Trap, `verified: false` for the close.
+- 2026-12-07: even if the job were finished late, the $1,200 is paid as cash, and KeenGamer and games.gg both say pocket cash is lost at the end of Chapter 1 (only Family Savings survives). Bank it before Tourist Trap.
 - Unlock: Swamped: Brian offers the job straight after (PowerPyx, Of Zen and Computing). Checked 2026-12-04.

@@ -23,11 +23,12 @@ closes_when:
 closes_chapter:
 closes_note:
 spoiler: minimal
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://www.gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.powerpyx.com/gta-6-the-last-mile-backseat-pilot-deliver-packages-walkthrough/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -65,4 +66,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-04 (Backlog item 2): every named side mission gets a mission note, missable or not. Nothing in it can be lost unless said below, so it stays off the warnings.
 - GTABase: about half an in-game day after Passing the Torch, Pete texts. Jason. $20,000 if all seven drops are made within two in-game hours; skipped drops only lower the pay.
 - Fail state (2026-12-04): no loss found. Its GTABase page names no fail state, deadline or rule about harming the giver; GTABase's Strangers index (https://www.gtabase.com/gta-6/strangers-missions/) says a started strand stays open after the story, and PowerPyx's strand list (https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/) gives it no missable note. No source says what failing it does. Skipped or late drops only cut the pay (GTABase).
-- Unlock: The Last Mile: Passing the Torch, then Pete's text (GTABase). Checked 2026-12-04.
+- 2026-12-07: PowerPyx's own walkthrough agrees with GTABase: Pete texts about half a day after Passing the Torch; Jason only; seaplane pickup on the water, seven drops within two hours, $20,000 only if all are made in time. PowerPyx doesn't mention partial pay. Neither says it can be missed. Two sources agree, so `verified: true`.
+- Unlock: The Last Mile: Passing the Torch, then Pete's text about half a day later (GTABase, PowerPyx). Checked 2026-12-07.
