@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "generated":  "2026-12-09T16:02:22",
+    "generated":  "2026-12-09T16:07:46",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -7447,6 +7447,44 @@
                                       ]
                       },
                       {
+                          "id":  "ms-mushroom-trip-stamina",
+                          "name":  "Mushroom Trip Stamina boost",
+                          "clue":  "A package at a lakeside camp",
+                          "kind":  "upgrade",
+                          "tracking":  "checklist",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "note":  "No story progress needed: Jason once free roam opens, Lucia once she\u0027s out of prison"
+                                    },
+                          "closes":  {
+                                         "note":  "Lost if you press Give Up in the maze (two guides). One guide calls the package a one-shot trigger, so it may not come back"
+                                     },
+                          "hint":  "Something growing at a camp by the big lake is worth a taste. Decide who eats it first.",
+                          "trigger":  "pickup",
+                          "completion":  "none",
+                          "location":  "An unmarked camp on the east shore of Lake Tallaloko",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A permanent increase to max Stamina and a tattoo, for whoever eats the package",
+                          "lost_on":  "fail",
+                          "what":  "Eating a package at a lakeside camp starts a trippy maze. Escaping it permanently raises max Stamina.",
+                          "how":  "Go to the camp on Lake Tallaloko\u0027s east shore, eat the package in the middle shipping container, and get through the maze.",
+                          "notes":  "Also called: Mushroom Trip, the mushroom maze, Obstacle Course.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://www.gtabase.com/gta-6/random-events/",
+                                          "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+                                          "https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades",
+                                          "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/",
+                                          "https://beebom.com/gta-6-mushroom-trip-side-mission/",
+                                          "https://beatcopgame.com/?p=78976",
+                                          "https://www.gtaboss.gg/gta-6/guides/gta-6-mushroom-trip"
+                                      ]
+                      },
+                      {
                           "id":  "ms-parrot-stash",
                           "name":  "Parrot stash behind the liquor store",
                           "clue":  "A talking bird",
@@ -7784,6 +7822,43 @@
                           "sources":  [
                                           "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/",
                                           "https://gamingpromax.com/gta-6-coming-home-walkthrough/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-sals-chino",
+                          "name":  "Sal\u0027s Chino",
+                          "clue":  "An old vigilante\u0027s car",
+                          "kind":  "vehicle",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "note":  "After helping Sal against the Kolts. No source names the mission or chapter"
+                                    },
+                          "closes":  {
+                                         "note":  "GTABoss says the gift may depend on a dialogue choice in a courtyard. No source says whether failing the job or Sal dying loses it"
+                                     },
+                          "hint":  "An old man in Port Gellhorn has a grudge against a gang, and a car to give away.",
+                          "trigger":  "encounter",
+                          "trigger_hint":  "If you find a wounded old man in Port Gellhorn who wants to take on a gang…",
+                          "response":  "Help him all the way and drive him home. Save before the courtyard talk: one guide says the car may hinge on what you say.",
+                          "completion":  "none",
+                          "location":  "Port Gellhorn, Kelly County",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Dundreary Sal\u0027s Chino, a custom \u002765 Chino (Retro standout)",
+                          "garage":  "unknown",
+                          "lost_on":  "fail",
+                          "what":  "A custom \u002765 Dundreary Chino that Sal, an elderly vigilante, gives you for helping in his fight with the Kolts.",
+                          "how":  "Find Sal wounded in Port Gellhorn, buy him a gun at Ammu-Nation, fight the Kolts with him at Kingpin Bowling, lose the police and drive him home. He gives you the Chino at the end, kept in his garage.",
+                          "notes":  "Also called: Sal\u0027s car, the Chino.",
+                          "spoiler":  "minimal",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+                                          "https://libertycity.net/map/gta6/3436-sals-chino.html",
+                                          "https://www.gtaboss.gg/gta-6/vehicles/dundreary-sals-chino"
                                       ]
                       },
                       {
