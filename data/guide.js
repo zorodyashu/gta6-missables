@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-09T15:34:41",
+    "generated":  "2026-12-09T16:02:22",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -7038,21 +7038,21 @@ window.GUIDE_DATA = {
                                         "note":  "One guide puts it in Chapter 2"
                                     },
                           "closes":  {
-                                         "note":  "Lost if you lose the bet. Declining the wager gives no boost either; no source says whether the contest comes back"
+                                         "note":  "Lost if you lose the bet, or if the ecologists turn on you or won\u0027t pay. No guide says it comes back after a loss, and the owner hasn\u0027t seen it return"
                                      },
                           "hint":  "If ecologists in the woods bet you can\u0027t outshoot them, save first and take the bet.",
                           "trigger":  "encounter",
                           "trigger_hint":  "If you hear gunshots in the woods of Kelly County and find ecologists culling iguanas…",
-                          "response":  "Save, then accept the wager after the warm-up and win it. Losing loses the boost for good.",
+                          "response":  "Save, then accept the wager after the warm-up and win it. Don\u0027t shoot or throw anything near them. Losing loses the boost for good.",
                           "completion":  "none",
                           "location":  "Woods east of Port Gellhorn, Kelly County",
                           "requires":  [
 
                                        ],
-                          "reward":  "Double your stake (bets of $100 or $250 are reported) and a permanent increase to max Focus",
+                          "reward":  "A permanent increase to max Focus, double your stake (bets of $100 or $250 are reported), and the Duke 556 rifle they lend you",
                           "lost_on":  "fail",
                           "what":  "A group of ecologists culling iguanas bet you can\u0027t outshoot them. Winning the bet permanently raises max Focus. Losing it loses the boost for good.",
-                          "how":  "Follow the gunshots to the clearing and do the warm-up round. Make a manual save, then accept the wager and shoot more iguanas than the ecologists before the timer ends. If you lose, reload the save.",
+                          "how":  "Follow the gunshots to the clearing and do the warm-up round. Make a manual save, then accept the wager and shoot more iguanas than the ecologists before the timer ends. Don\u0027t fire or throw anything near them, which can turn them hostile. If you lose, reload the save: no guide says the contest comes back after a loss.",
                           "notes":  "Also called: the iguana contest, the iguana cull, Iguana Target Practice, Ecology 101. The warm-up round alone doesn\u0027t give the boost.",
                           "spoiler":  "minimal",
                           "verified":  true,
@@ -7063,7 +7063,12 @@ window.GUIDE_DATA = {
                                           "https://www.ezg.com/blog/gta-6-permanent-stat-boosts-locations-checklist",
                                           "https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades",
                                           "https://www.gtabase.com/gta-6/random-events/",
-                                          "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/"
+                                          "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/",
+                                          "https://beatcopgame.com/how-to-the-iguana-shooting-challenge-gta-6-permanent-focus/",
+                                          "https://www.noobfeed.com/articles/gta-6-iguana-shooting-contest-easter-egg",
+                                          "https://www.theclick.gg/gta-6-iguana-shooting-challenge/",
+                                          "https://gta6.house/guides/gta-6-iguana-shooting-challenge",
+                                          "https://gta6.house/library/activities/iguana-contest"
                                       ]
                       },
                       {
@@ -13332,7 +13337,7 @@ window.GUIDE_DATA = {
                        "chapter":  "ch02",
                        "opens_note":  "One guide puts it in Chapter 2",
                        "location":  "Woods east of Port Gellhorn, Kelly County (one guide says southeast of the Gellhorn Roadhouse; Dexerto says it can be at any of three spots)",
-                       "fail_note":  "Losing the bet loses the Focus boost for good (the owner\u0027s report). Declining the wager gives no boost. No source says whether the contest comes back after a loss or a refusal",
+                       "fail_note":  "Losing the bet loses the Focus boost for good (the owner, first-hand; beatcopgame calls it a one-shot run). Shooting or throwing near the ecologists can turn them hostile, ending it unpaid (NoobFeed). Declining the wager gives no boost. No guide says the contest comes back after a loss, and the owner hasn\u0027t seen it again",
                        "what":  "A random event in the woods: ecologists culling iguanas give you a rifle for a warm-up round, then bet you can\u0027t outshoot them. Win and you double your stake and permanently raise max Focus. Found in the world. Nothing calls or texts you to it.",
                        "how":  "Follow the gunshots (Focus helps find them by ear). Do the warm-up, accept the wager, and shoot more iguanas than the ecologists in the timed round. Make a manual save before you accept, so a loss can be undone by reloading.",
                        "notes":  "- Also called: the iguana bet, the iguana cull, Iguana Target Practice, Ecology 101.\r\n- Reward: [[ms-iguana-bet-focus|Iguana bet Focus boost]].\r\n- Guides give the wager as $100 or $250.",
@@ -13345,7 +13350,11 @@ window.GUIDE_DATA = {
                                        "https://www.ezg.com/blog/gta-6-permanent-stat-boosts-locations-checklist",
                                        "https://games.gg/grand-theft-auto-vi/guides/how-to-complete-iguana-shooting-challenge-gta-6/",
                                        "https://www.gtabase.com/gta-6/random-events/",
-                                       "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/"
+                                       "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/",
+                                       "https://beatcopgame.com/how-to-the-iguana-shooting-challenge-gta-6-permanent-focus/",
+                                       "https://www.noobfeed.com/articles/gta-6-iguana-shooting-contest-easter-egg",
+                                       "https://www.theclick.gg/gta-6-iguana-shooting-challenge/",
+                                       "https://gta6.house/guides/gta-6-iguana-shooting-challenge"
                                    ]
                    },
                    {

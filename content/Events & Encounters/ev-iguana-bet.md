@@ -16,7 +16,7 @@ opens_chapter: ch02
 opens_note: "One guide puts it in Chapter 2"
 time_note:
 location: "Woods east of Port Gellhorn, Kelly County (one guide says southeast of the Gellhorn Roadhouse; Dexerto says it can be at any of three spots)"
-fail_note: "Losing the bet loses the Focus boost for good (the owner's report). Declining the wager gives no boost. No source says whether the contest comes back after a loss or a refusal"
+fail_note: "Losing the bet loses the Focus boost for good (the owner, first-hand; beatcopgame calls it a one-shot run). Shooting or throwing near the ecologists can turn them hostile, ending it unpaid (NoobFeed). Declining the wager gives no boost. No guide says the contest comes back after a loss, and the owner hasn't seen it again"
 spoiler: minimal
 verified: true
 reviewed: 2026-12-09
@@ -28,6 +28,10 @@ sources:
   - "https://games.gg/grand-theft-auto-vi/guides/how-to-complete-iguana-shooting-challenge-gta-6/"
   - "https://www.gtabase.com/gta-6/random-events/"
   - "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/"
+  - "https://beatcopgame.com/how-to-the-iguana-shooting-challenge-gta-6-permanent-focus/"
+  - "https://www.noobfeed.com/articles/gta-6-iguana-shooting-contest-easter-egg"
+  - "https://www.theclick.gg/gta-6-iguana-shooting-challenge/"
+  - "https://gta6.house/guides/gta-6-iguana-shooting-challenge"
 tags: [gta6, gta6/event, gta6/missable]
 ---
 
@@ -50,3 +54,4 @@ Follow the gunshots (Focus helps find them by ear). Do the warm-up, accept the w
 ## Research
 
 - 2026-12-09: the owner lost the contest in their own game and the Focus boost was gone for good (first-hand). Event record split out of `ms-iguana-bet-focus`, since it now gives something that can be lost (owner's event rule). Full source notes are on the item.
+- 2026-12-09: whether it returns after a loss: no guide says so (six read), and the owner hasn't seen it again. Details on the item.
