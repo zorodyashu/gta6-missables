@@ -184,6 +184,7 @@ $Enums = @{
   trigger     = @("phone-call", "text", "invitation", "flyer", "story", "encounter", "world-event", "pickup", "other")
   completion  = @("trophy", "100-percent", "none", "unknown")
   garage      = @("included", "needs-slot", "unknown")
+  lostOn      = @("fail", "pass")
   when        = @("start", "complete")
   decisionKind = @("dialogue", "action", "approach", "crew", "target", "other")
   impact      = @("none", "cosmetic", "minor", "major", "critical")
@@ -283,7 +284,7 @@ foreach ($n in $notes) {
         hint = (Get-Text $fm["hint"]); trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"])
         response = (Get-Text $fm["response"]); time_limit = (Get-Text $fm["time_limit"]); completion = (Get-Text $fm["completion"])
         location = (Get-Text $fm["location"]); requires = (Remove-Hidden (Get-IdList $fm["requires"])); reward = (Get-Text $fm["reward"])
-        garage = (Get-Text $fm["garage"]); what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
+        garage = (Get-Text $fm["garage"]); lost_on = (Get-Text $fm["lost_on"]); what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
       foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
       [void]$missables.Add((Compress-Record $rec))
     }
@@ -375,7 +376,9 @@ foreach ($i in $missables) {
   Test-Required $i @("name", "kind", "tracking", "severity", "protagonist", "what", "how", "spoiler") $w
   Test-Enum $i "kind" "itemKind" $w; Test-Enum $i "tracking" "tracking" $w; Test-Enum $i "severity" "severity" $w
   Test-Enum $i "protagonist" "protagonist" $w; Test-Enum $i "trigger" "trigger" $w; Test-Enum $i "completion" "completion" $w
-  Test-Enum $i "spoiler" "spoiler" $w; Test-Enum $i "garage" "garage" $w
+  Test-Enum $i "spoiler" "spoiler" $w; Test-Enum $i "garage" "garage" $w; Test-Enum $i "lost_on" "lostOn" $w
+  # The app's Passed/Failed selector keeps its own done state, which a for_mission record hands to its mission.
+  if ($i.lost_on -and $i.for_mission) { Add-Err "$w`: lost_on can't be used with for_mission" }
   Resolve-Point $i.opens $w "opens"
   Resolve-Point $i.closes $w "closes"
   foreach ($r in $i.requires) { if (-not $itemIds.ContainsKey($r)) { Add-Err "$w`: requires unknown missable '$r'" } }

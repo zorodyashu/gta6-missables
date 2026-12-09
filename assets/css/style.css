@@ -373,3 +373,9 @@ main { padding-top: 14px; padding-bottom: 24px; }
 
 /* Leaves room under the page for the fixed bottom nav (58px plus the home-indicator inset). */
 .footer { color: var(--faint); font-size: 0.75rem; padding-bottom: calc(80px + env(safe-area-inset-bottom)); text-align: center; }
+
+/* Passed / Failed selector on pass/fail items (lost_on) */
+.outcome-pick { grid-template-columns: 1fr 1fr auto; align-items: center; margin: 6px 0; }
+.outcome-pick legend { padding: 0; margin-bottom: 4px; font-size: 0.85rem; color: var(--muted); }
+.outcome-pick .choice:not(.is-losing):has(input:checked) { border-color: var(--ok); }
+.outcome-pick .choice.is-losing:has(input:checked) { border-color: var(--must); }

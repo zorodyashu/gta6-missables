@@ -327,6 +327,9 @@
   // { s: open | upcoming | done | missed | waiting, reason }
   function status(item) {
     if (itemDone(item)) return { s: "done" };
+    if (item.lost_on && state.choices[item.id] === item.lost_on) {
+      return { s: "missed", reason: item.lost_on === "fail" ? "You recorded that you failed it." : "You recorded that you passed it, which loses this." };
+    }
     const lock = (lockedBy.get(item.id) || []).find(({ d, c }) => state.choices[d.id] === c.id);
     if (lock) return { s: "missed", reason: `Your choice in "${decisionTitle(lock.d)}" (${lock.c.label}) locked it.` };
     const gate = unlockedBy.get(item.id);
@@ -457,9 +460,31 @@
     if (linked && linked.for_mission) { delete state.itemsDone[id]; return setMission(linked.for_mission, done); }
     const before = snapshot();
     if (done) state.itemsDone[id] = true; else delete state.itemsDone[id];
+    if (linked && linked.lost_on && state.choices[id]) delete state.choices[id]; // a tick or untick overrides a recorded result
     const ev = eventById.get(id);
     const title = linked ? itemTitle(linked) : ev ? eventTitle(ev) : id;
     commit(before, done ? `Ticked ${title}.` : `Unticked ${title}.`);
+  }
+  // Pass/fail items (lost_on) record the result in state.choices under the item's own id ("pass" | "fail"),
+  // so saving, Undo, backups and reset carry it like a decision. The result that doesn't lose it counts as done.
+  function setOutcome(id, outcome) {
+    const item = itemById.get(id);
+    if (!item) return;
+    const before = snapshot();
+    if (outcome) state.choices[id] = outcome; else delete state.choices[id];
+    if (outcome && outcome !== item.lost_on) state.itemsDone[id] = true; else delete state.itemsDone[id];
+    commit(before, outcome ? `Recorded: ${OUTCOME_LABEL[outcome].toLowerCase()} ${itemTitle(item)}.` : `Cleared the result for ${itemTitle(item)}.`);
+  }
+  const OUTCOME_LABEL = { pass: "Passed", fail: "Failed" };
+  function outcomePicker(item, suffix) {
+    const picked = state.choices[item.id];
+    const name = "oc-" + item.id + (suffix || "");
+    return h("fieldset", { class: "choices outcome-pick" },
+      h("legend", {}, "How did it go?"),
+      ["pass", "fail"].map((o) => h("label", { class: "choice" + (o === item.lost_on ? " is-losing" : "") },
+        h("input", { type: "radio", name, value: o, checked: picked === o, onchange: () => setOutcome(item.id, o) }),
+        h("span", {}, OUTCOME_LABEL[o]))),
+      picked ? h("button", { type: "button", class: "link-btn", onclick: () => setOutcome(item.id, null) }, "Clear") : null);
   }
   function setChoice(decisionId, choiceId) {
     const before = snapshot();
@@ -526,6 +551,7 @@
         opts.reason || (st.s === "missed" && st.reason) ? h("p", { class: "reason" }, opts.reason || st.reason) : null,
         th.map((t) => h("p", { class: "do-first" + (isFirst(t) ? "" : " is-choice") }, "⚠ " + threatText(item, t))),
         lead,
+        item.lost_on ? outcomePicker(item, opts.suffix) : null,
         panels(item.id + (opts.suffix || ""), [
           { key: "details", icon: "details", label: "Details", content: () => [
             item.what ? h("p", {}, describe(item.what)) : null,
