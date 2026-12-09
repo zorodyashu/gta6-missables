@@ -49,4 +49,4 @@ Follow the gunshots (Focus helps find them by ear). Do the warm-up, accept the w
 
 ## Research
 
-- 2026-12-09: the owner reports that losing the contest loses the Focus boost for good. Event record split out of `ms-iguana-bet-focus`, since it now gives something that can be lost (owner's event rule). Full source notes are on the item.
+- 2026-12-09: the owner lost the contest in their own game and the Focus boost was gone for good (first-hand). Event record split out of `ms-iguana-bet-focus`, since it now gives something that can be lost (owner's event rule). Full source notes are on the item.
