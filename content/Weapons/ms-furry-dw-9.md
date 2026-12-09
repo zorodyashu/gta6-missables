@@ -27,6 +27,7 @@ location: "Miramar Drive, Crosstown (also reported in Bayside, east of Jack of H
 requires: []
 from_event: ev-no-paws-clause
 reward: "Furry DW-9, a unique SMG"
+lost_on: fail
 spoiler: minimal
 verified: true
 reviewed:
@@ -67,3 +68,4 @@ Drive around Crosstown between about 9 PM and 4 AM. When you see police surround
 - No page says whether a missed encounter respawns on another night. Gfinity and gta6.house only say it isn't there every night, so keep checking.
 - RareThief found it in Chapter 5, as Jason alone, so the window doesn't close at the end of Chapter 3. RareThief also reports a bug where the diversion never leaves; Retry Checkpoint fixed it.
 - Cash option amount conflicts: $12,500 (Beebom, Gfinity, gta6.house), $15,000 (GTABase, gta6.house Chase page), $20,000 (RareThief). All recommend the gun.
+- 2026-12-09 (pass/fail sweep): `lost_on: fail`, so the app shows a Passed / Failed selector. The reward hangs on how one attempt goes, and the failure cases are the ones recorded above.

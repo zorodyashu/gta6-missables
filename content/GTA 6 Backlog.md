@@ -27,6 +27,7 @@ The 2026-12-07 session ran items 1–6 of the old list with eight parallel agent
 3. **Open single questions:** does the drug-plane event come back? Can the robot-doll card or the Scarface motel gun be left behind? Name the second Ultimate Edition robbery and Sal's job. Bad Driver!: a call or a message? Which of Cal's challenges gives the Blazin' Phoenix? Does a refused hunters' rescue, or a ruined Satan party, come back?
 4. **Leads from 2026-12-07 to check:** "Got Pills?" may be a separate step from Painkiller Supplier. The Dodos Rising missions may open in Chapter 1–2 (PowerPyx: any chapter; xboxplay puts Twin Flames in Chapter 2), not Chapter 3. Dexerto: Freddie's reward includes his Dubsta (not in the vault), and dropping Monty during the questioning in The Missing Link loses the lockbox codes. Kitty Litter's lab count (13, 14, 15 or 20). Wyman's Deviant pays $1,000 (PowerPyx) or $1,500 (GTABase), and PowerPyx reports a bug when the job starts in Chapter 4 or later.
 5. Retry thegameswiki's missable-content page (429 again on 2026-12-07).
+6. **Pass/fail leads (2026-12-09).** The owner found the iguana bet's Focus boost is lost if you lose, and no guide said so. Guides rarely say what losing does, so read silence as unknown, not safe. Check what a loss or a failure does for: the backyard wrestling match in Hamlet (the Gentrifier's Luchador Mask; one guide says a missed QTE kills you), the Tractor Revenge roadside event (Stanley Engines Cap; gta6ops says the driver can be lost after a crash), the $10,000 for three golds on one course (gta6ops calls it Jackson Strap), the bear-container event, and whether Pilot Pete can die in the escape. Any that can be lost gets an `ms-` with `lost_on`. Also look for any source on whether a lost, declined or failed event comes back.
 
 ## Not research
 
@@ -43,5 +44,4 @@ The 2026-12-07 session ran items 1–6 of the old list with eight parallel agent
   - `m-collect-chemicals-for-kyle`: the strawberry's boost is permanent, not temporary.
   - `ms-race-against-yago`: its reward should say it unlocks Yago's Elegy.
   - Tyrone's W-10 has no item note.
-  - `ms-iguana-bet-focus`: GTABase and Dexerto both say the prize is $250 with no stat boost. Correct or retire it (retiring needs the owner's OK).
   - Manhunt (Hyde Island) has an `ev-` and a warning but no `m-` note. Add one if it's a named Stranger.

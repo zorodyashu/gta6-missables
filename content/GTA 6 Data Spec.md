@@ -149,6 +149,7 @@ When the condition isn't stated, start with `not stated` and end the statement w
 | `reward` | text | | What you get |
 | `garage` | enum | vehicles | For a reward vehicle you keep: does it come with its own garage space? `included`: yes, the reward is a garage with the car in it. `needs-slot`: no, so have a free garage spot before you start (the app should say so). `unknown`: sources don't say. Leave it empty when no vehicle is kept. Added 2026-12-04 |
 | `for_mission` | mission id | missable side missions | The `m-` this record carries the warning for. Required when that mission has `missable: true`: the exporter fails the check if a missable mission has no `ms-` pointing back at it, or if two do. The app gives the mission a "⚠ Missable" chip, shows the record under the mission's name once the mission is on show, and shares one done state between the two. Keep the closing point the same on both (the check warns if they differ). Added 2026-12-04 |
+| `lost_on` | enum | | For something that hangs on how an attempt goes: `fail` when losing, failing or running out of time loses it (a bet, a fight, a timed bonus), `pass` when succeeding is what loses it. The app shows a Passed / Failed selector on the card so the player can record the result: the losing result marks it missed, the other marks it done. Leave it empty when there's nothing to pass or fail. Not allowed with `for_mission` (the export check fails). Added 2026-12-09 |
 | `from_event` | encounter id | | The encounter that gives it, when the encounter has its own record (vault only, not exported) |
 | `closes_by` | text | | Vault only. The sites behind the recorded `closes`, when sources disagree on the deadline. Added 2026-12-05 |
 | `closes_alt` | text | | Vault only. The other deadline sources claim, with who claims it, starting with `earlier:`, `later:`, `never:` or `may not be lost:`. **When sources disagree, the record uses the earliest claimed close as a placeholder**, says in `closes_note` that it may stay open longer, and keeps the other claim here so later research knows what to re-check (per the owner, 2026-12-05). `tools/audit-missables.ps1` section 5 lists every record that has one. Added 2026-12-05 |
@@ -190,6 +191,7 @@ A lookout that also expires gets both LOOK OUT and MUST DO. Any `time_limit` is 
 A missable counts as **missed** when either:
 - its `closes` mission is checked while the item isn't, or
 - the player recorded a choice that locks it, or didn't pick the choice that unlocks it.
+- it has `lost_on` and the player recorded that result (Failed for `fail`, Passed for `pass`).
 
 The site lists missed items in their own tab, with the reason. The player can still check one off, if they got it after all.
 
@@ -499,6 +501,8 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 ## Changelog
 
 This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]]. The newest date here is the model date (see **Reviewing Records**).
+
+- 2026-12-09 — Missables gain an optional `lost_on` (`fail` / `pass`), per the owner: for items that hang on winning or losing an attempt, such as the iguana bet, the app shows a Passed / Failed selector so the result is on record, and the losing result counts as missed. The exporter validates and exports it, and fails the check if it's used with `for_mission`. No version bump (optional field). No review needed.
 
 - 2026-12-05 — Encounters (`ev-`) are exported, per the owner, as a new `events` list in the site data: name, clue, kind, missable, trigger, rewards (id, name, and whether the item has its own card), recurs, chapter, notes and the What and How sections. The app shows them on a new Events tab. Seen-it ticks are stored with item ticks, so saved progress and backup codes are unaffected. No field changes; `schema_version` stays 1. No review needed.
 

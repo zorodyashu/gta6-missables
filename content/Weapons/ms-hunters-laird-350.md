@@ -29,6 +29,7 @@ location: "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide a
 requires: []
 from_event: ev-wounded-hunters
 reward: "Hunter's Laird 350, a unique sniper rifle (5 rounds, can't be customized). Two guides also report a +3% Focus boost"
+lost_on: fail
 spoiler: minimal
 verified: false
 reviewed: 2026-12-04
@@ -76,3 +77,4 @@ Drive the dirt roads of the Grassrivers marsh southwest of Hamlet and listen for
 - 2026-12-04 (events sweep): Dexerto's "Hunter in a Deer Costume" page is a further source for the event and the unique Laird 350 reward (seven possible spawn points). It doesn't cover refusing, failing or a repeat, so the loss still rests on holdtoreset and the owner's flag. Details on `ev-wounded-hunters`.
 - 2026-12-07 (fail-state check): repeat. timesaver.gg, GIGA and Shazoo agree on the general rule: an event you only drive past returns after a short cooldown, one you watch and then leave takes much longer and may not return, and a finished one never repeats. None covers a started-then-failed event or names this one, so whether a refused rescue comes back is still unknown. A drive-past is probably not a loss.
 - 2026-12-07: rifle by killing. holdtoreset (re-read) says you can take the rifle from the uninjured hunter by killing or subduing him; gameriv reports the same from players. Two sites agree, so the gun itself likely isn't lost by a failed rescue, only the rescue and the reported +3% Focus. MagicGameWorld (re-read) advises against trying for a drop. Recorded in `closes_alt` as a "may not be lost" claim, with `closes_by` naming the sources behind the loss. `missable` and `severity` unchanged; `verified: false`.
+- 2026-12-09 (pass/fail sweep): `lost_on: fail`, so the app shows a Passed / Failed selector. The reward hangs on how one attempt goes, and the failure cases are the ones recorded above.

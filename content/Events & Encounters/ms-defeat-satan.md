@@ -29,6 +29,7 @@ location: "The \"Welcome to the Hellhole\" house in north Port Gellhorn, near th
 requires: []
 from_event: ev-defeat-satan
 reward: "A permanent max Health boost, the Hellspawn Comshot 12 (unique shotgun), the Circles of Hell top, and a tattoo design"
+lost_on: fail
 spoiler: standard
 verified: false
 reviewed: 2026-12-04
@@ -68,3 +69,4 @@ From Chapter 2, go alone to the house with "Welcome to the Hellhole" painted on 
 - 2026-12-02 (the owner's fail-state check): back on the tracker as `hard`, `verified: false`. GTABase's encounter page says you have to pick the Comshot up yourself before leaving, and that provoking Dave and Beelzebub or throwing things "ruins" it, without saying whether it can be tried again. That's a way to lose the reward, so it's shown. Unverified because no source confirms the loss is permanent. The encounter itself (and the Health boost) isn't reported as missable.
 - 2026-12-04 (events sweep): now a `lookout` linked to its event, `ev-defeat-satan`, because the risk is in how you respond inside the encounter. Re-read GTABase and Dexerto: still nothing on whether a ruined party or a left-behind shotgun comes back. GTABase's stat-boost article adds that the house stays shut if your partner is with you. Still `hard` and `verified: false`.
 - 2026-12-07 (fail-state check): Push Square says the Satan mission "is not missable" and can be visited at any time; dying lets you retry, either by going back to the hosts after 8 PM or by eating the mushrooms at the bonfire in North Kelly County. Beatcop agrees it's never missable, says death lets you retry as often as needed, and says walking away without the Comshot means replaying the mission to get it. NoobFeed disagrees: it "may be missable", as some players couldn't start it in Chapter 3; it also confirms the retry after dying. The Droid Guy summarises Push Square and VGC and adds nothing new. Nobody says what provoking the hosts does beyond "ruin" it. Per the earliest-close rule, the close is now Checking Out (start) as a placeholder, with NoobFeed in `closes_by` and the "never" claim in `closes_alt`. `severity` left `hard`. Still `verified: false`.
+- 2026-12-09 (pass/fail sweep): `lost_on: fail`, so the app shows a Passed / Failed selector. The reward hangs on how one attempt goes, and the failure cases are the ones recorded above.

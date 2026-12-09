@@ -26,6 +26,7 @@ completion: none
 location: "The drive across Vice City to the hospital in the northeast"
 requires: []
 reward: "The mission's top bonus, one tier above Professional"
+lost_on: fail
 spoiler: standard
 verified: true
 reviewed:
@@ -54,3 +55,4 @@ Refusing to help ends the mission at once and skips the drive, so this bonus dep
 
 - PowerPyx says the timer is just under 4 minutes and arriving in time earns a bonus one level above Professional. GTABase says arriving in time earns the mission's top bonus. That's two independent sources in agreement.
 - KS Gaming Media lists a timed drive after taking a key fob as time-sensitive, without naming the mission. Leonida Toolkit matches but cites PowerPyx, so it isn't counted as independent.
+- 2026-12-09 (pass/fail sweep): `lost_on: fail`, so the app shows a Passed / Failed selector. The reward hangs on how one attempt goes, and the failure cases are the ones recorded above.

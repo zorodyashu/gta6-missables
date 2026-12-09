@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-07T14:21:48",
+    "generated":  "2026-12-09T15:34:41",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -6036,6 +6036,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "A permanent max Health boost, the Hellspawn Comshot 12 (unique shotgun), the Circles of Hell top, and a tattoo design",
+                          "lost_on":  "fail",
                           "what":  "A secret encounter at a metalheads\u0027 garage party. It ends in a boss fight, and it rewards a permanent health boost, a unique shotgun, a top and a tattoo.",
                           "how":  "From Chapter 2, go alone to the house with \"Welcome to the Hellhole\" painted on it, late at night. If the garage is open with red light and music inside, the party\u0027s on. Talk to Dave and Beelzebub and give friendly answers about their music. Provoking them or throwing things ruins it. Ride with them to their camp and look into the fire. In the fight, only shoot Satan while his health bar is red. **After the fight, pick up the Hellspawn Comshot 12 beside the throne.** The one you fight with doesn\u0027t carry over.",
                           "notes":  "- Also called: the Satan mission, the hellhole party, the metal party.\r\n- If you die, sit on the throne at the camp to retry without going back to the garage.\r\n- If the garage is shut, a random event nearby may be blocking it. Leave, or sleep until the next night.",
@@ -6634,6 +6635,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "Furry DW-9, a unique SMG",
+                          "lost_on":  "fail",
                           "what":  "A unique SMG, the reward for helping Chase (No Paws Clause). The encounter is random, and it can fail in seconds, and at the end you choose between the gun and cash.",
                           "how":  "Drive around Crosstown between about 9 PM and 4 AM. When you see police surrounding a man in a fox costume, pull up and choose Offer Ride immediately. That gives you three stars. Follow his directions to a parking garage to lose them, then drive the group\u0027s van to their hideout on Starfish Island without drawing police. At the end, take the gun (d-no-paws-clause-reward).",
                           "notes":  "- Also called: the furry gun, the furry mission\u0027s gun.\r\n- If it doesn\u0027t show up, keep checking on other nights.\r\n- If the police get him first, it\u0027s gone. One guide also found it on Santiago Ave in Rockridge. If the van\u0027s diversion stalls, Retry Checkpoint fixes it.\r\n- Like other unique variants, it can\u0027t be modified.",
@@ -7005,6 +7007,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "Hunter\u0027s Laird 350, a unique sniper rifle (5 rounds, can\u0027t be customized). Two guides also report a +3% Focus boost",
+                          "lost_on":  "fail",
                           "what":  "A unique sniper rifle from a random roadside encounter. Two hunters in the marsh need help after one is accidentally shot, and the rifle is your thanks for getting him to the hospital.",
                           "how":  "Drive the dirt roads of the Grassrivers marsh southwest of Hamlet and listen for a gunshot. When you find the two hunters, agree to help. Follow the marker to their pickup truck, drive it back so the injured hunter can get in, then follow the route to the hospital and stop at the emergency entrance. He hands over the rifle there.",
                           "notes":  "- Also called: the hunter\u0027s rifle, the hunters\u0027 sniper, the injured hunter rescue, Todd and Paul.\r\n- It\u0027s random, so the hunters aren\u0027t always there. If they\u0027re missing, leave and come back later.\r\n- The two argue in the truck on the way. Keep driving to the hospital.\r\n- Separate from the other Laird 350 variants: the Mister Mangrove Laird 350 (Kirk) and the Kingfishers Laird 350 (hideout loot).",
@@ -7020,6 +7023,47 @@ window.GUIDE_DATA = {
                                           "https://www.giga.de/games/gta-6-alle-welt-events-und-zufallsereignisse-in-leonida-uebersicht-tipps--01M844KZW20P8SS992JT95XVBY",
                                           "https://timesaver.gg/blog/gta-6-random-events",
                                           "https://shazoo.ru/2026/11/27/194767/bolee-1000-slucainyx-vstrec-v-gta-6-podstraivaiutsia-pod-deistviia-igroka"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-iguana-bet-focus",
+                          "name":  "Iguana bet Focus boost",
+                          "clue":  "Gunshots in the woods",
+                          "kind":  "upgrade",
+                          "tracking":  "lookout",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch02",
+                                        "note":  "One guide puts it in Chapter 2"
+                                    },
+                          "closes":  {
+                                         "note":  "Lost if you lose the bet. Declining the wager gives no boost either; no source says whether the contest comes back"
+                                     },
+                          "hint":  "If ecologists in the woods bet you can\u0027t outshoot them, save first and take the bet.",
+                          "trigger":  "encounter",
+                          "trigger_hint":  "If you hear gunshots in the woods of Kelly County and find ecologists culling iguanas…",
+                          "response":  "Save, then accept the wager after the warm-up and win it. Losing loses the boost for good.",
+                          "completion":  "none",
+                          "location":  "Woods east of Port Gellhorn, Kelly County",
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Double your stake (bets of $100 or $250 are reported) and a permanent increase to max Focus",
+                          "lost_on":  "fail",
+                          "what":  "A group of ecologists culling iguanas bet you can\u0027t outshoot them. Winning the bet permanently raises max Focus. Losing it loses the boost for good.",
+                          "how":  "Follow the gunshots to the clearing and do the warm-up round. Make a manual save, then accept the wager and shoot more iguanas than the ecologists before the timer ends. If you lose, reload the save.",
+                          "notes":  "Also called: the iguana contest, the iguana cull, Iguana Target Practice, Ecology 101. The warm-up round alone doesn\u0027t give the boost.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "in-game",
+                                          "https://beebom.com/gta-6-iguana-shooting-challenge/",
+                                          "https://gta6ops.com/guides/random-encounters/",
+                                          "https://www.ezg.com/blog/gta-6-permanent-stat-boosts-locations-checklist",
+                                          "https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades",
+                                          "https://www.gtabase.com/gta-6/random-events/",
+                                          "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/"
                                       ]
                       },
                       {
@@ -7497,6 +7541,7 @@ window.GUIDE_DATA = {
                                            "ms-hidden-charges-all-three-towers"
                                        ],
                           "reward":  "$150,000 instead of $100,000, and a much easier escape",
+                          "lost_on":  "fail",
                           "what":  "A perfect run of the chapter\u0027s bank heist pays half again as much and gives you a clean getaway. A messy run means a long fight out, and a crew member doesn\u0027t survive it.",
                           "how":  "Go in with all the prep done. In the vault, let the inside man disable security before you deal with him, and bag all ten big stacks before the alarm goes off.",
                           "notes":  "On a perfect run, Felipe brings the truck and there\u0027s no police fight. Otherwise Felipe never shows, you shoot your way out, and Nicole is killed during the escape. Shooting the lobby guard\u0027s gun out of his hand, rather than killing him, protects your Professional rating. See d-lex-takedown-timing.",
@@ -8240,6 +8285,7 @@ window.GUIDE_DATA = {
 
                                        ],
                           "reward":  "The mission\u0027s top bonus, one tier above Professional",
+                          "lost_on":  "fail",
                           "what":  "This mission\u0027s top bonus, earned by getting Mattia to the hospital before the birth. It only exists if you agree to help him.",
                           "how":  "Agree to help, take the key fob once Lucia has distracted Dardan, pick any of Giorgio\u0027s cars, and reach the hospital in the northeast before the timer runs out. Avoid crashing. The limit is generous if you drive cleanly.",
                           "notes":  "Refusing to help ends the mission at once and skips the drive, so this bonus depends on the choice in `d-help-mattia`. No trophy or 100% item depends on it.",
@@ -13264,6 +13310,42 @@ window.GUIDE_DATA = {
                        "sources":  [
                                        "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island",
                                        "https://game-checklists.com/gta6/guides/missables/"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-iguana-bet",
+                       "name":  "Iguana shooting contest",
+                       "clue":  "Gunshots in the woods",
+                       "kind":  "random-event",
+                       "missable":  true,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "Gunshots in the woods of Kelly County, then a group of ecologists culling iguanas",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-iguana-bet-focus",
+                                           "name":  "Iguana bet Focus boost",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "unknown",
+                       "protagonist":  "any",
+                       "chapter":  "ch02",
+                       "opens_note":  "One guide puts it in Chapter 2",
+                       "location":  "Woods east of Port Gellhorn, Kelly County (one guide says southeast of the Gellhorn Roadhouse; Dexerto says it can be at any of three spots)",
+                       "fail_note":  "Losing the bet loses the Focus boost for good (the owner\u0027s report). Declining the wager gives no boost. No source says whether the contest comes back after a loss or a refusal",
+                       "what":  "A random event in the woods: ecologists culling iguanas give you a rifle for a warm-up round, then bet you can\u0027t outshoot them. Win and you double your stake and permanently raise max Focus. Found in the world. Nothing calls or texts you to it.",
+                       "how":  "Follow the gunshots (Focus helps find them by ear). Do the warm-up, accept the wager, and shoot more iguanas than the ecologists in the timed round. Make a manual save before you accept, so a loss can be undone by reloading.",
+                       "notes":  "- Also called: the iguana bet, the iguana cull, Iguana Target Practice, Ecology 101.\r\n- Reward: [[ms-iguana-bet-focus|Iguana bet Focus boost]].\r\n- Guides give the wager as $100 or $250.",
+                       "spoiler":  "minimal",
+                       "verified":  true,
+                       "sources":  [
+                                       "in-game",
+                                       "https://beebom.com/gta-6-iguana-shooting-challenge/",
+                                       "https://gta6ops.com/guides/random-encounters/",
+                                       "https://www.ezg.com/blog/gta-6-permanent-stat-boosts-locations-checklist",
+                                       "https://games.gg/grand-theft-auto-vi/guides/how-to-complete-iguana-shooting-challenge-gta-6/",
+                                       "https://www.gtabase.com/gta-6/random-events/",
+                                       "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/iguana-shooting-contest/"
                                    ]
                    },
                    {

@@ -31,6 +31,7 @@ requires: []
 from_event:
 reward:
 garage:
+lost_on:
 spoiler: minimal
 verified: false
 reviewed:
