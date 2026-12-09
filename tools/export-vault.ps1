@@ -185,6 +185,8 @@ $Enums = @{
   completion  = @("trophy", "100-percent", "none", "unknown")
   garage      = @("included", "needs-slot", "unknown")
   lostOn      = @("fail", "pass")
+  start       = @("wild", "contact", "you", "mission")
+  region      = @("vice-city", "leonida-keys", "grassrivers", "port-gellhorn", "ambrosia", "mount-kalaga")
   when        = @("start", "complete")
   decisionKind = @("dialogue", "action", "approach", "crew", "target", "other")
   impact      = @("none", "cosmetic", "minor", "major", "critical")
@@ -278,12 +280,12 @@ foreach ($n in $notes) {
       [void]$missions.Add((Compress-Record $rec))
     }
     "gta-missable" {
-      $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); for_mission = (Get-Id $fm["for_mission"]); kind = (Get-Text $fm["kind"]); tracking = (Get-Text $fm["tracking"])
+      $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); for_mission = (Get-Id $fm["for_mission"]); kind = (Get-Text $fm["kind"]); tracking = (Get-Text $fm["tracking"]); start = (Get-Text $fm["start"])
         severity = (Get-Text $fm["severity"]); protagonist = (Get-Text $fm["protagonist"])
         opens = (New-Point $fm "opens"); closes = (New-Point $fm "closes")
         hint = (Get-Text $fm["hint"]); trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"])
         response = (Get-Text $fm["response"]); time_limit = (Get-Text $fm["time_limit"]); completion = (Get-Text $fm["completion"])
-        location = (Get-Text $fm["location"]); requires = (Remove-Hidden (Get-IdList $fm["requires"])); reward = (Get-Text $fm["reward"])
+        location = (Get-Text $fm["location"]); region = (Get-IdList $fm["region"]); requires = (Remove-Hidden (Get-IdList $fm["requires"])); reward = (Get-Text $fm["reward"])
         garage = (Get-Text $fm["garage"]); lost_on = (Get-Text $fm["lost_on"]); what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
       foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
       [void]$missables.Add((Compress-Record $rec))
@@ -330,7 +332,7 @@ foreach ($n in $notes) {
       $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); kind = (Get-Text $fm["kind"]); missable = (Get-Bool $fm["missable"])
         trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"]); leads_to = (Get-Id $fm["leads_to"]); rewards = $rw
         recurs = (Get-Text $fm["recurs"]); protagonist = (Get-Text $fm["protagonist"]); chapter = (Get-Id $fm["opens_chapter"]); opens_note = (Get-Text $fm["opens_note"])
-        time_note = (Get-Text $fm["time_note"]); location = (Get-Text $fm["location"]); fail_note = (Get-Text $fm["fail_note"])
+        time_note = (Get-Text $fm["time_note"]); location = (Get-Text $fm["location"]); region = (Get-IdList $fm["region"]); fail_note = (Get-Text $fm["fail_note"])
         what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
       if (-not $rw.Count) { $rec.Remove("rewards") }
       foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
@@ -379,6 +381,13 @@ foreach ($i in $missables) {
   Test-Enum $i "spoiler" "spoiler" $w; Test-Enum $i "garage" "garage" $w; Test-Enum $i "lost_on" "lostOn" $w
   # The app's Passed/Failed selector keeps its own done state, which a for_mission record hands to its mission.
   if ($i.lost_on -and $i.for_mission) { Add-Err "$w`: lost_on can't be used with for_mission" }
+  # start says how it begins; the app sections To Do by it (owner's call, 2026-12-09).
+  Test-Enum $i "start" "start" $w; Test-Enum $i "region" "region" $w
+  if (-not $i.start) { Add-Warn "$w`: no start (wild, contact, you or mission)" }
+  elseif ($i.start -eq "wild" -and -not $i.region) { Add-Warn "$w`: found in the world but no region, so it shows whatever region you pick" }
+  $isIn = $i.opens -and $i.closes -and $i.opens.mission -and ($i.opens.mission -eq $i.closes.mission)
+  if ($i.start -and (($i.start -eq "mission") -ne [bool]$isIn)) { Add-Warn "$w`: start '$($i.start)' doesn't match its window (in-mission items open and close at the same mission)" }
+  if ($i.start -and (($i.tracking -eq "lookout") -ne ($i.start -in @("wild", "contact")))) { Add-Warn "$w`: tracking '$($i.tracking)' doesn't match start '$($i.start)' (lookouts are wild or contact)" }
   Resolve-Point $i.opens $w "opens"
   Resolve-Point $i.closes $w "closes"
   foreach ($r in $i.requires) { if (-not $itemIds.ContainsKey($r)) { Add-Err "$w`: requires unknown missable '$r'" } }
@@ -429,7 +438,7 @@ foreach ($d in $decisions) {
 foreach ($e in $events) {
   $w = "event $($e.id)"
   Test-Required $e @("name", "kind", "spoiler") $w
-  Test-Enum $e "spoiler" "spoiler" $w; Test-Enum $e "protagonist" "protagonist" $w; Test-Enum $e "trigger" "trigger" $w
+  Test-Enum $e "spoiler" "spoiler" $w; Test-Enum $e "protagonist" "protagonist" $w; Test-Enum $e "trigger" "trigger" $w; Test-Enum $e "region" "region" $w
   if ($e.chapter -and -not $chapterIds.ContainsKey($e.chapter)) { Add-Err "$w`: opens_chapter '$($e.chapter)' doesn't exist" }
   if ($e.leads_to -and -not $missionIds.ContainsKey($e.leads_to)) { Add-Err "$w`: leads_to mission '$($e.leads_to)' doesn't exist" }
 }

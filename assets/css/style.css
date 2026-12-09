@@ -379,3 +379,15 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .outcome-pick legend { padding: 0; margin-bottom: 4px; font-size: 0.85rem; color: var(--muted); }
 .outcome-pick .choice:not(.is-losing):has(input:checked) { border-color: var(--ok); }
 .outcome-pick .choice.is-losing:has(input:checked) { border-color: var(--must); }
+
+/* Keep an eye out: sub-lists and the region picker */
+.sub-head { font-size: 0.95rem; margin: 10px 0 6px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.region-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; font-size: 0.85rem; }
+.region-btn {
+  min-height: 34px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font: inherit; font-size: 0.82rem; cursor: pointer;
+}
+.region-btn.is-on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.region-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chip-region { color: var(--text); }
+.chip-start { color: var(--lookout); }

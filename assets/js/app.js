@@ -19,6 +19,12 @@
   const IMPACT_LABEL = { none: "No lasting effect", cosmetic: "Cosmetic", minor: "Minor", major: "Major", critical: "Critical" };
   const COMPLETION_LABEL = { trophy: "🏆 Trophy", "100-percent": "100%" };
   const PROTAGONIST_LABEL = { jason: "Jason", lucia: "Lucia", each: "As each" };
+  // The map's six regions (Kelly County sits with Port Gellhorn, Lummox County with Mount Kalaga).
+  const REGIONS = [["vice-city", "Vice City"], ["leonida-keys", "Leonida Keys"], ["grassrivers", "Grassrivers"],
+    ["port-gellhorn", "Port Gellhorn"], ["ambrosia", "Ambrosia"], ["mount-kalaga", "Mount Kalaga"]];
+  const REGION_LABEL = Object.fromEntries(REGIONS);
+  // How an item begins (start). "mission" reuses the existing "During a mission" chip.
+  const START_LABEL = { wild: "🌴 Found in the world", contact: "📱 Comes to you", you: "You start it" };
   const TABS = [["todo", "To Do"], ["missions", "Missions"], ["decisions", "Decisions"], ["events", "Events"], ["missed", "Missed"]];
   const EVENT_KIND_LABEL = { "random-event": "Random event", encounter: "Encounter", "lead-in": "Leads to a mission" };
   // Bottom-nav icons (24px line icons, currentColor).
@@ -88,7 +94,7 @@
   // ---------- State ----------
   const defaults = {
     missionsDone: {}, itemsDone: {}, choices: {}, openChapters: {}, openSections: {},
-    tab: "todo", spoiler: "minimal", showUnverified: false, kind: "all", showDone: false
+    tab: "todo", spoiler: "minimal", showUnverified: false, kind: "all", showDone: false, region: "all"
   };
   let state = load();
   const revealed = new Set(); // ids revealed this session only
@@ -506,6 +512,25 @@
   }
   function hideToast() { clearTimeout(toastTimer); toastEl.hidden = true; toastEl.replaceChildren(); }
 
+  // ---------- Regions ----------
+  // Picking the region you're in hides found-in-the-world items and events placed elsewhere.
+  // Anything with no region shows everywhere, since no source places it.
+  const regionsOf = (x) => x.region || [];
+  const inRegion = (x) => state.region === "all" || !regionsOf(x).length || regionsOf(x).includes(state.region);
+  const regionChip = (x) => regionsOf(x).length ? chip("📍 " + regionsOf(x).map((r) => REGION_LABEL[r] || r).join(" · "), "chip-region") : null;
+  function regionPicker() {
+    return h("div", { class: "region-pick", role: "group", "aria-label": "Where are you?" },
+      h("span", { class: "muted" }, "Where are you?"),
+      [["all", "Anywhere"], ...REGIONS].map(([id, label]) => h("button", { type: "button",
+        class: "region-btn" + (state.region === id ? " is-on" : ""), "aria-pressed": state.region === id ? "true" : "false",
+        onclick: () => { state.region = id; save(); render(); } }, label)));
+  }
+  function elsewhereNote(n) {
+    if (!n) return null;
+    return h("p", { class: "muted section-note" }, `${n} more in other regions. `,
+      h("button", { type: "button", class: "link-btn", onclick: () => { state.region = "all"; save(); render(); } }, "Show all"));
+  }
+
   // ---------- Cards ----------
   function itemCard(item, opts = {}) {
     const done = itemDone(item);
@@ -523,7 +548,8 @@
       item.time_limit && !red ? chip("⏱ " + item.time_limit, "chip-time") : null,
       COMPLETION_LABEL[item.completion] ? chip(COMPLETION_LABEL[item.completion], "chip-completion") : null,
       item.severity === "hard" ? chip("Hard to get later", "chip-hard") : null,
-      inMission(item) ? chip("During a mission", "") : null,
+      inMission(item) ? chip("During a mission", "") : START_LABEL[item.start] ? chip(START_LABEL[item.start], "chip-start") : null,
+      regionChip(item),
       chip(KIND_LABEL[item.kind] || item.kind),
       PROTAGONIST_LABEL[item.protagonist] ? chip(PROTAGONIST_LABEL[item.protagonist]) : null,
       item.verified === false ? chip("Unverified", "chip-unverified") : null
@@ -680,6 +706,7 @@
         h("div", { class: "chips" },
           e.missable ? chip("CAN BE MISSED", "flag flag-lookout") : null,
           chip(EVENT_KIND_LABEL[e.kind] || e.kind),
+          regionChip(e),
           e.recurs === "no" ? chip("One time only", "chip-hard") : e.recurs === "yes" ? chip("Comes back") : null,
           rewards.length ? chip(rewards.length === 1 ? "1 reward" : `${rewards.length} rewards`, "chip-completion") : null,
           PROTAGONIST_LABEL[e.protagonist] ? chip(PROTAGONIST_LABEL[e.protagonist]) : null,
@@ -717,14 +744,24 @@
   // To Do is sorted by urgency (owner's call, 2026-12-04):
   //   Story: the next story missions, whose checkboxes move your position on.
   //   Closing soon: whatever a mission you could play now would close or lock.
-  //   Keep an eye out: calls, texts and events you can't schedule, only react to.
-  //   Do eventually: open now, gone at a later deadline (soonest first), or kept for the record.
+  //   Keep an eye out: things that come to you, only to react to (owner's call, 2026-12-09):
+  //     Out in the world: encounters you stumble on while free-roaming (start: wild), filtered by the region you're in,
+  //       your region's first, then soonest deadline, then earliest chapter.
+  //     Calls, texts and invites: they reach you wherever you are (start: contact).
+  //   Do eventually: things you start yourself, open now, gone at a later deadline (soonest first), or kept for the record.
   //   Anytime: side missions that never close.
   // A missable side mission appears once, as its ms- card, which shares the mission's checkbox.
   function renderTodo() {
     const openItems = missables.filter((i) => status(i).s === "open" && isShown(i));
-    const isLookout = (i) => i.tracking === "lookout" && !i.for_mission;
-    const lookouts = openItems.filter(isLookout).sort(byClosing);
+    // Items without a start fall back to the old rule: a lookout that isn't a side mission's warning.
+    const isLookout = (i) => i.start ? i.start === "wild" || i.start === "contact" : i.tracking === "lookout" && !i.for_mission;
+    const lookouts = openItems.filter(isLookout);
+    const contacts = lookouts.filter((i) => i.start === "contact").sort(byClosing);
+    const wildAll = lookouts.filter((i) => i.start !== "contact");
+    const here = (i) => state.region !== "all" && regionsOf(i).includes(state.region) ? 0 : 1;
+    const wild = wildAll.filter(inRegion).sort((a, b) => (here(a) - here(b)) || byClosing(a, b)
+      || (chOrder(a.opens && a.opens.chapter) - chOrder(b.opens && b.opens.chapter)));
+    const wildElsewhere = wildAll.length - wild.length;
     const freeDecisions = decisions.filter((d) => !d.mission && decisionState(d) === "ahead");
     const unrecorded = decisions.filter((d) => decisionState(d) === "unrecorded");
 
@@ -760,7 +797,7 @@
 
     const nothingChecked = !Object.keys(state.missionsDone).length;
     const soonCount = itemGroups.reduce((n, g) => n + g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length, 0);
-    const empty = !story.length && !lookouts.length && !freeDecisions.length && !itemGroups.length && !eventually.length && !unrecorded.length && !endings.length && !anytime.length;
+    const empty = !story.length && !wild.length && !contacts.length && !freeDecisions.length && !itemGroups.length && !eventually.length && !unrecorded.length && !endings.length && !anytime.length;
 
     return [
       nothingChecked ? h("p", { class: "notice" }, "Check off story missions under Story (or anything in the Missions tab) as you finish them. Everything below updates to match.") : null,
@@ -770,9 +807,15 @@
         h("strong", {}, `MUST DO before ${chapterLabel(ch.id)} ends: `), describe(ch.transition))),
       itemGroups.length ? section({ key: "todo-soon", title: "⚠️ Closing soon", sub: `${soonCount} · do before your next missions`, cls: "sec-next" },
         itemGroups.map((g) => missionGroup(g))) : null,
-      lookouts.length || freeDecisions.length ? section({ key: "todo-lookout", title: "👀 Keep an eye out", sub: `${lookouts.length + freeDecisions.length} · can happen any time now`, cls: "sec-lookout" },
-        h("ul", { class: "cards" }, lookouts.map((i) => itemCard(i, { suffix: "-lo" })), freeDecisions.map((d) => decisionCard(d, { suffix: "-fr" })))) : null,
-      eventually.length ? section({ key: "todo-eventually", title: "📋 Do eventually", sub: `${eventually.length} · open now, soonest deadline first`, cls: "sec-later" },
+      wildAll.length || contacts.length || freeDecisions.length ? section({ key: "todo-lookout", title: "👀 Keep an eye out", sub: `${wild.length + contacts.length + freeDecisions.length} · comes to you while you play`, cls: "sec-lookout" },
+        wildAll.length || freeDecisions.length ? [h("h3", { class: "sub-head" }, "🌴 Out in the world", h("span", { class: "section-sub" }, "stumbled on while free-roaming")),
+          regionPicker(),
+          wild.length || freeDecisions.length ? h("ul", { class: "cards" }, wild.map((i) => itemCard(i, { suffix: "-lo" })), freeDecisions.map((d) => decisionCard(d, { suffix: "-fr" })))
+            : h("p", { class: "empty" }, "Nothing to watch for in this region right now."),
+          elsewhereNote(wildElsewhere)] : null,
+        contacts.length ? [h("h3", { class: "sub-head" }, "📱 Calls, texts and invites", h("span", { class: "section-sub" }, "reach you anywhere; answer them")),
+          h("ul", { class: "cards" }, contacts.map((i) => itemCard(i, { suffix: "-ct" })))] : null) : null,
+      eventually.length ? section({ key: "todo-eventually", title: "📋 Do eventually", sub: `${eventually.length} · you start these · soonest deadline first`, cls: "sec-later" },
         h("ul", { class: "cards" }, eventually.map((i) => itemCard(i, { suffix: "-ev" })))) : null,
       unrecorded.length ? section({ key: "todo-record", title: "📝 Record your choices", sub: `${unrecorded.length} · you've played these` },
         h("ul", { class: "cards" }, unrecorded.map((d) => decisionCard(d, { showMission: true, suffix: "-un",
@@ -951,13 +994,17 @@
   }
 
   function renderEvents() {
-    const shown = events.filter(eventVisible);
-    const later = events.length - shown.length;
+    const visible = events.filter(eventVisible);
+    const shown = visible.filter(inRegion);
+    const elsewhere = visible.length - shown.length;
+    const later = events.length - visible.length;
     const byWhen = (a, b) => (b.missable - a.missable) || (chOrder(a.chapter) - chOrder(b.chapter)) || a.name.localeCompare(b.name);
     const unseen = shown.filter((e) => !state.itemsDone[e.id]).sort(byWhen);
     const seen = shown.filter((e) => state.itemsDone[e.id]).sort(byWhen);
     return [
       h("p", { class: "notice" }, "Random events and encounters you might only get once. Tick them off as you see them. Items they give are listed on each card; the ones that can be lost also have their own card under To Do."),
+      regionPicker(),
+      elsewhereNote(elsewhere),
       section({ key: "ev-unseen", title: "Not seen yet", sub: `${unseen.length}` },
         unseen.length ? h("ul", { class: "cards" }, unseen.map((e) => eventCard(e, { suffix: "-u" }))) : h("p", { class: "empty" }, "You've seen every event so far. 👌")),
       seen.length ? section({ key: "ev-seen", title: "Seen", sub: `${seen.length}`, open: false },
