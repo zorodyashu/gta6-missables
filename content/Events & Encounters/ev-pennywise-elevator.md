@@ -16,6 +16,7 @@ opens_chapter:
 opens_note:
 time_note:
 location: "Haymarket building, Ocean Beach: the elevators left of reception"
+region: [vice-city]
 fail_note:
 spoiler: minimal
 verified: false

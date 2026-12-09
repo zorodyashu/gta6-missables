@@ -7,6 +7,7 @@ clue: "Gunshots in the woods"
 missable: true
 kind: upgrade
 tracking: lookout
+start: wild
 severity: permanent
 protagonist: any
 opens_mission:
@@ -24,6 +25,7 @@ response: "Save, then accept the wager after the warm-up and win it. Don't shoot
 time_limit:
 completion: none
 location: "Woods east of Port Gellhorn, Kelly County"
+region: [port-gellhorn]
 requires: []
 from_event: ev-iguana-bet
 reward: "A permanent increase to max Focus, double your stake (bets of $100 or $250 are reported), and the Duke 556 rifle they lend you"

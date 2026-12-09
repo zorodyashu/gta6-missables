@@ -16,6 +16,7 @@ opens_chapter:
 opens_note: "Neither source gives a chapter"
 time_note: "Reactor 2 at the power station is only open 7 PM to 6 AM"
 location: "Starts at the Badger R&D radio tower in Key Lento. Ends at Reactor 2, LPL Turtle Head Power Station, east of Hamlet"
+region: [leonida-keys]
 fail_note: "Dying, getting caught, fast travel or switching character mid-sequence resets the switch puzzle. Start it again"
 spoiler: minimal
 verified: true

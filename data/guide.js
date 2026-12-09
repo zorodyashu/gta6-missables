@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-09T16:07:46",
+    "generated":  "2026-12-09T16:14:43",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -5133,6 +5133,7 @@ window.GUIDE_DATA = {
                           "clue":  "A phone post",
                           "kind":  "vehicle",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "hard",
                           "protagonist":  "any",
                           "opens":  {
@@ -5151,6 +5152,9 @@ window.GUIDE_DATA = {
                           "response":  "Claim it straight away. The offer may not stay up.",
                           "completion":  "unknown",
                           "location":  "Prize garage in Vice City (keypad code 1010)",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5175,6 +5179,7 @@ window.GUIDE_DATA = {
                           "clue":  "A classic car",
                           "kind":  "vehicle",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5192,6 +5197,9 @@ window.GUIDE_DATA = {
                           "hint":  "The antique story has a classic car in it. Get it somewhere safe before you move on.",
                           "completion":  "unknown",
                           "location":  "Capri",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5216,6 +5224,7 @@ window.GUIDE_DATA = {
                           "clue":  "A jacket",
                           "kind":  "clothing",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -5232,6 +5241,9 @@ window.GUIDE_DATA = {
                           "hint":  "When you need a ride out, call a friend instead of stealing one, and stay out of sight.",
                           "completion":  "unknown",
                           "location":  "Andy\u0027s car, near Sunset Highway",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5256,6 +5268,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-attend-eddie-acostas-party",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5276,6 +5289,9 @@ window.GUIDE_DATA = {
                           "response":  "Go as soon as the invitation arrives, alone, before moving the story on.",
                           "completion":  "none",
                           "location":  "Heathcliff Heights",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5302,6 +5318,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-bad-driver",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5320,6 +5337,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "Andrea gets in touch: Felipe has been seen in Millport",
                           "completion":  "none",
                           "location":  "A bar in Millport",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5346,6 +5366,7 @@ window.GUIDE_DATA = {
                           "name":  "Meditate with Lucia",
                           "kind":  "activity",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -5365,6 +5386,9 @@ window.GUIDE_DATA = {
                           "response":  "Follow her to the balcony, focus on her, and accept the invitation.",
                           "completion":  "none",
                           "location":  "Balcony of Jason\u0027s house, Key Lento",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5392,6 +5416,7 @@ window.GUIDE_DATA = {
                           "name":  "Bank your cash before the finale",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5408,6 +5433,9 @@ window.GUIDE_DATA = {
                           "hint":  "Before the last stretch of the story, put spare money somewhere it can\u0027t be lost.",
                           "completion":  "none",
                           "location":  "BuckMe app, Family Savings",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5430,6 +5458,7 @@ window.GUIDE_DATA = {
                           "name":  "Bank your pocket cash",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -5446,6 +5475,9 @@ window.GUIDE_DATA = {
                           "hint":  "Don\u0027t walk into the late-chapter missions with a full wallet.",
                           "completion":  "none",
                           "location":  "Any ATM (the BuckMe app\u0027s ATM Finder shows one next to Jason\u0027s house)",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5466,6 +5498,7 @@ window.GUIDE_DATA = {
                           "name":  "Bird in the Hand: undetected bonus",
                           "kind":  "other",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5481,6 +5514,9 @@ window.GUIDE_DATA = {
                           "hint":  "Stay out of sight on the way in.",
                           "completion":  "none",
                           "location":  "The night infiltration toward the hangar",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5501,6 +5537,7 @@ window.GUIDE_DATA = {
                           "clue":  "A wristwatch",
                           "kind":  "clothing",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5517,6 +5554,9 @@ window.GUIDE_DATA = {
                           "hint":  "When someone offers you something on the spot, the offer may not come twice.",
                           "completion":  "unknown",
                           "location":  "Capri antique store",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5539,6 +5579,7 @@ window.GUIDE_DATA = {
                           "clue":  "Check by the TV",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5555,6 +5596,9 @@ window.GUIDE_DATA = {
                           "hint":  "When the program ends, look around the room you wake up in before you go.",
                           "completion":  "unknown",
                           "location":  "Next to the TV in the brainwashing room, Big Pine bunker",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5573,6 +5617,7 @@ window.GUIDE_DATA = {
                           "name":  "Red bag in the first room",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5589,6 +5634,9 @@ window.GUIDE_DATA = {
                           "hint":  "Before you bolt from the first room, check the table.",
                           "completion":  "none",
                           "location":  "Near the end of the table in the first room",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5611,6 +5659,7 @@ window.GUIDE_DATA = {
                           "name":  "Bryson Powers card",
                           "kind":  "collectible",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5627,6 +5676,9 @@ window.GUIDE_DATA = {
                           "hint":  "Laundry day at the motel is worth it.",
                           "completion":  "none",
                           "location":  "Starlet Motel laundry room, Port Gellhorn",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5649,6 +5701,7 @@ window.GUIDE_DATA = {
                           "clue":  "A phone call",
                           "kind":  "character",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5666,6 +5719,9 @@ window.GUIDE_DATA = {
                           "hint":  "If you walked away from a deal, a phone call can still reopen it, but not forever.",
                           "completion":  "unknown",
                           "location":  "Phone, then Capri",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5689,6 +5745,7 @@ window.GUIDE_DATA = {
                           "clue":  "A signed bat",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5706,6 +5763,9 @@ window.GUIDE_DATA = {
                           "hint":  "The mansion you rob for a practice safe has a souvenir worth grabbing.",
                           "completion":  "unknown",
                           "location":  "Gil Reynolds\u0027s mansion, Peacock Estates",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5727,6 +5787,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-clock-out",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -5745,6 +5806,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Before 4 p.m. in-game",
                           "completion":  "none",
                           "location":  "Key Lento Community Center",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5764,6 +5828,7 @@ window.GUIDE_DATA = {
                           "name":  "Close Surveillance: drone return bonus",
                           "kind":  "other",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -5779,6 +5844,9 @@ window.GUIDE_DATA = {
                           "hint":  "Don\u0027t abandon your gadget when the job\u0027s done.",
                           "completion":  "none",
                           "location":  "The van outside the apartment",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5799,6 +5867,7 @@ window.GUIDE_DATA = {
                           "clue":  "A rifle in a bunker",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "hard",
                           "protagonist":  "any",
                           "opens":  {
@@ -5811,6 +5880,9 @@ window.GUIDE_DATA = {
                           "hint":  "At the end of a conspiracy hunt, search the back of the last room before you leave.",
                           "completion":  "unknown",
                           "location":  "IAA black site vehicle bay, leaning on a wooden crate at the back",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5830,6 +5902,7 @@ window.GUIDE_DATA = {
                           "clue":  "A gift",
                           "kind":  "vehicle",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5848,6 +5921,9 @@ window.GUIDE_DATA = {
                           "response":  "Follow the new marker and pick up the car",
                           "completion":  "none",
                           "location":  "Lost Heaven Cemetery (single source)",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5872,6 +5948,7 @@ window.GUIDE_DATA = {
                           "clue":  "The cargo",
                           "kind":  "other",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5887,6 +5964,9 @@ window.GUIDE_DATA = {
                           "hint":  "Whatever you\u0027re hauling on this job, every piece of it matters later.",
                           "completion":  "none",
                           "location":  "The truck escape",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5911,6 +5991,7 @@ window.GUIDE_DATA = {
                           "clue":  "Check the trunk",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5927,6 +6008,9 @@ window.GUIDE_DATA = {
                           "hint":  "When you get your gear back, take everything in the trunk, not just your own stuff.",
                           "completion":  "unknown",
                           "location":  "The police car trunk where your confiscated gear is kept",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5948,6 +6032,7 @@ window.GUIDE_DATA = {
                           "clue":  "A crypto payout",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -5960,6 +6045,9 @@ window.GUIDE_DATA = {
                           "hint":  "When a party hands you a token, cash it out before you do anything reckless.",
                           "completion":  "none",
                           "location":  "Neo Paloma Apartments, Tequesta (top of the ramp)",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -5979,6 +6067,7 @@ window.GUIDE_DATA = {
                           "name":  "Clean delivery bonus",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -5993,6 +6082,9 @@ window.GUIDE_DATA = {
                                      },
                           "hint":  "Drive gently. The buyer pays extra for clean paint.",
                           "completion":  "none",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6013,6 +6105,7 @@ window.GUIDE_DATA = {
                           "clue":  "A late-night metal party",
                           "kind":  "upgrade",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "hard",
                           "protagonist":  "any",
                           "opens":  {
@@ -6032,6 +6125,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Late at night",
                           "completion":  "unknown",
                           "location":  "The \"Welcome to the Hellhole\" house in north Port Gellhorn, near the water tower and Draper Bay",
+                          "region":  [
+                                         "port-gellhorn"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6058,6 +6154,7 @@ window.GUIDE_DATA = {
                           "clue":  "A pool table",
                           "kind":  "activity",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "hard",
                           "protagonist":  "any",
                           "opens":  {
@@ -6074,6 +6171,9 @@ window.GUIDE_DATA = {
                           "hint":  "Someone at the club is looking for a game.",
                           "completion":  "unknown",
                           "location":  "Delights Cabaret, Port Gellhorn: the center pool table",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6098,6 +6198,7 @@ window.GUIDE_DATA = {
                           "name":  "Delivery Method: undetected bonus",
                           "kind":  "other",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6114,6 +6215,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Finish at the computer before staff come back",
                           "completion":  "none",
                           "location":  "Transport Security Services building, upstairs computer at the back left",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6133,6 +6237,7 @@ window.GUIDE_DATA = {
                           "name":  "Del Rio Boulevard Garage",
                           "kind":  "property",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -6150,6 +6255,9 @@ window.GUIDE_DATA = {
                           "hint":  "The last tenant of your new place left more behind than furniture. Poke around their computer.",
                           "completion":  "unknown",
                           "location":  "Clue in the Bayside apartment, garage in La Perle beside Auntie\u0027s Place",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6173,6 +6281,7 @@ window.GUIDE_DATA = {
                           "name":  "Doggie Bag: storage room cash",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -6188,6 +6297,9 @@ window.GUIDE_DATA = {
                           "hint":  "Bring a quiet way through locked doors and check side rooms on the ship.",
                           "completion":  "none",
                           "location":  "Inside the ship, behind the blue Storage door",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6208,6 +6320,7 @@ window.GUIDE_DATA = {
                           "name":  "Donnie\u0027s aviators",
                           "kind":  "clothing",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6223,6 +6336,9 @@ window.GUIDE_DATA = {
                           "hint":  "Check the bathroom before you leave the trailer.",
                           "completion":  "unknown",
                           "location":  "Bathroom shelf in Donnie\u0027s trailer",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6243,6 +6359,7 @@ window.GUIDE_DATA = {
                           "name":  "Sell to Donnie\u0027s fence",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6258,6 +6375,9 @@ window.GUIDE_DATA = {
                           "hint":  "One buyer in the Keys pays better than the other, but not for long.",
                           "completion":  "none",
                           "location":  "Donnie\u0027s trailer drop-off",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6280,6 +6400,7 @@ window.GUIDE_DATA = {
                           "name":  "Donnie\u0027s H\u0026L .38",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6296,6 +6417,9 @@ window.GUIDE_DATA = {
                           "hint":  "Look in the trunk before you get rid of a car.",
                           "completion":  "unknown",
                           "location":  "Trunk of Donnie\u0027s car, where the bag goes",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6319,6 +6443,7 @@ window.GUIDE_DATA = {
                           "clue":  "A search",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -6335,6 +6460,9 @@ window.GUIDE_DATA = {
                           "hint":  "Check everyone at the airstrip before you leave.",
                           "completion":  "none",
                           "location":  "The airstrip, during the mission",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6356,6 +6484,7 @@ window.GUIDE_DATA = {
                           "clue":  "The club\u0027s back rooms",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "hard",
                           "protagonist":  "any",
                           "opens":  {
@@ -6372,6 +6501,9 @@ window.GUIDE_DATA = {
                           "hint":  "After the fight at the club, stay a while and look around the back rooms.",
                           "completion":  "unknown",
                           "location":  "The club\u0027s storage area, left of the stairs past the DJ booth, through the next door",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6390,6 +6522,7 @@ window.GUIDE_DATA = {
                           "name":  "Dye pack jammer",
                           "kind":  "upgrade",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -6406,6 +6539,9 @@ window.GUIDE_DATA = {
                           "hint":  "Check every desk in the planning room before you head out.",
                           "completion":  "unknown",
                           "location":  "Karim\u0027s desk in the Stockyard planning room",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6426,6 +6562,7 @@ window.GUIDE_DATA = {
                           "name":  "Empty the floor stash",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6441,6 +6578,9 @@ window.GUIDE_DATA = {
                           "hint":  "Check the hiding spot at home before the chapter wraps up.",
                           "completion":  "none",
                           "location":  "Under the floorboards by the bed in Jason\u0027s Key Lento house",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6461,6 +6601,7 @@ window.GUIDE_DATA = {
                           "name":  "Fill Family Savings",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6477,6 +6618,9 @@ window.GUIDE_DATA = {
                           "hint":  "Money in the right account survives the end of the chapter. Money anywhere else doesn\u0027t.",
                           "completion":  "none",
                           "location":  "BuckMe app, Buck Yourself transfer",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6500,6 +6644,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-find-the-lost-drugs",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6517,6 +6662,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "A call after Down to Earth about drugs lost in the swamp; four search zones appear",
                           "completion":  "unknown",
                           "location":  "Four search areas in Mariana County, north of Key Lento",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6542,6 +6690,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-buy-flowers",
                           "kind":  "character",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6558,6 +6707,9 @@ window.GUIDE_DATA = {
                           "hint":  "Don\u0027t show up empty-handed.",
                           "completion":  "none",
                           "location":  "Key Lento flower shop",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6578,6 +6730,7 @@ window.GUIDE_DATA = {
                           "name":  "Francisco\u0027s LMG-6",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6593,6 +6746,9 @@ window.GUIDE_DATA = {
                           "hint":  "In the last shootout of the big job, check the ground before you climb into the getaway vehicle.",
                           "completion":  "unknown",
                           "location":  "On the ground near the van during the final defense",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6615,6 +6771,7 @@ window.GUIDE_DATA = {
                           "clue":  "A costumed man in trouble",
                           "kind":  "weapon",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -6631,6 +6788,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Seconds. If you wait or drive off, the police shoot him.",
                           "completion":  "unknown",
                           "location":  "Miramar Drive, Crosstown (also reported in Bayside, east of Jack of Hearts, and on Santiago Ave in Rockridge)",
+                          "region":  [
+                                         "vice-city"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6655,6 +6815,7 @@ window.GUIDE_DATA = {
                           "name":  "Free retro build at the auto shop",
                           "kind":  "upgrade",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6670,6 +6831,9 @@ window.GUIDE_DATA = {
                           "hint":  "When a job takes you into a garage, browse every build menu.",
                           "completion":  "none",
                           "location":  "Coastal Auto Care, Key Lento",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6689,6 +6853,7 @@ window.GUIDE_DATA = {
                           "name":  "Practice safe pistol and cash",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -6705,6 +6870,9 @@ window.GUIDE_DATA = {
                           "hint":  "If you\u0027re offered a chance to practice, take it now rather than later.",
                           "completion":  "unknown",
                           "location":  "The practice safe",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6728,6 +6896,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-steal-the-gold-blammer",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -6744,6 +6913,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "Ask Yasmani for a new tip after one of his payday loan jobs",
                           "completion":  "none",
                           "location":  "One of four Rockridge shops; Yasmani\u0027s shop in Little Cuba",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6764,6 +6936,7 @@ window.GUIDE_DATA = {
                           "clue":  "Container loot",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -6781,6 +6954,9 @@ window.GUIDE_DATA = {
                           "hint":  "When the antique story wraps up, look around before you leave.",
                           "completion":  "none",
                           "location":  "Capri, a storage container at the end of the chase",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6802,6 +6978,7 @@ window.GUIDE_DATA = {
                           "clue":  "A thank-you from a man in trouble",
                           "kind":  "clothing",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -6816,6 +6993,9 @@ window.GUIDE_DATA = {
                           "response":  "Drive him home, lose the chase, and cover for him in front of his wife. The truth gets you nothing.",
                           "completion":  "none",
                           "location":  "Ocean Beach, Vice Beach",
+                          "region":  [
+                                         "vice-city"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6840,6 +7020,7 @@ window.GUIDE_DATA = {
                           "clue":  "Every charge",
                           "kind":  "other",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -6855,6 +7036,9 @@ window.GUIDE_DATA = {
                           "hint":  "Use every charge you have. Each one buys you time later.",
                           "completion":  "none",
                           "location":  "East, south, and west towers",
+                          "region":  [
+
+                                     ],
                           "requires":  [
                                            "ms-company-property-all-crates"
                                        ],
@@ -6878,6 +7062,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-pick-up-groceries",
                           "kind":  "character",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6894,6 +7079,9 @@ window.GUIDE_DATA = {
                           "hint":  "An empty fridge makes a bad first impression.",
                           "completion":  "none",
                           "location":  "Any grocery store on the errand route",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6915,6 +7103,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-get-the-chop",
                           "kind":  "character",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6931,6 +7120,9 @@ window.GUIDE_DATA = {
                           "hint":  "Clean yourself up before a big day.",
                           "completion":  "none",
                           "location":  "Key Lento barber",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6952,6 +7144,7 @@ window.GUIDE_DATA = {
                           "name":  "Fix up Jason\u0027s house",
                           "kind":  "character",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -6967,6 +7160,9 @@ window.GUIDE_DATA = {
                           "hint":  "Make the place nice before someone moves in.",
                           "completion":  "none",
                           "location":  "Jason\u0027s house, Key Lento",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -6989,6 +7185,7 @@ window.GUIDE_DATA = {
                           "clue":  "Hunters in the marsh",
                           "kind":  "weapon",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7003,6 +7200,9 @@ window.GUIDE_DATA = {
                           "response":  "Agree to help. Fetch their pickup, drive it back, and take the injured hunter to the hospital\u0027s emergency entrance.",
                           "completion":  "unknown",
                           "location":  "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide also found it in Manifest Canyon)",
+                          "region":  [
+                                         "grassrivers"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7031,6 +7231,7 @@ window.GUIDE_DATA = {
                           "clue":  "Gunshots in the woods",
                           "kind":  "upgrade",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7046,6 +7247,9 @@ window.GUIDE_DATA = {
                           "response":  "Save, then accept the wager after the warm-up and win it. Don\u0027t shoot or throw anything near them. Losing loses the boost for good.",
                           "completion":  "none",
                           "location":  "Woods east of Port Gellhorn, Kelly County",
+                          "region":  [
+                                         "port-gellhorn"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7077,6 +7281,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-impounded-vehicle",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7095,6 +7300,9 @@ window.GUIDE_DATA = {
                           "response":  "Get the car back before you start Checking Out.",
                           "completion":  "unknown",
                           "location":  "Police impound, Port Gellhorn",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7121,6 +7329,7 @@ window.GUIDE_DATA = {
                           "clue":  "An island hunt",
                           "kind":  "weapon",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7136,6 +7345,10 @@ window.GUIDE_DATA = {
                           "response":  "Take the rifle from the man hunting you before you leave. It doesn\u0027t come back.",
                           "completion":  "unknown",
                           "location":  "Hyde Island, north Lummox County",
+                          "region":  [
+                                         "vice-city",
+                                         "mount-kalaga"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7157,6 +7370,7 @@ window.GUIDE_DATA = {
                           "clue":  "Balloons and signs",
                           "kind":  "clothing",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7172,6 +7386,9 @@ window.GUIDE_DATA = {
                           "hint":  "Follow the balloons and hand-painted signs near home.",
                           "completion":  "none",
                           "location":  "Shelley\u0027s house near Jason\u0027s place, across from Shirley\u0027s, Key Lento",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7192,6 +7409,7 @@ window.GUIDE_DATA = {
                           "clue":  "A giant berry",
                           "kind":  "upgrade",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7208,6 +7426,9 @@ window.GUIDE_DATA = {
                           "hint":  "If Kyle offers you something strange to eat, say yes.",
                           "completion":  "none",
                           "location":  "McKittrick Farm, Kelly County",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7229,6 +7450,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-get-lucias-clothes",
                           "kind":  "character",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7245,6 +7467,9 @@ window.GUIDE_DATA = {
                           "hint":  "Someone is holding a bag for her. Collect it before the pickup.",
                           "completion":  "none",
                           "location":  "The bar where Andy works; keep the bag in your trunk",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7266,6 +7491,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-buy-lucia-a-necklace",
                           "kind":  "purchase",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7282,6 +7508,9 @@ window.GUIDE_DATA = {
                           "hint":  "A small gift goes a long way. Stop by the jeweler before the big pickup.",
                           "completion":  "none",
                           "location":  "The Siren\u0027s Chest, southwest Key Lento",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7303,6 +7532,7 @@ window.GUIDE_DATA = {
                           "name":  "Mandy\u0027s cigar box",
                           "kind":  "other",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7319,6 +7549,9 @@ window.GUIDE_DATA = {
                           "hint":  "If something gets tossed into a yard, go and pick it up.",
                           "completion":  "none",
                           "location":  "Mandy\u0027s yard, Key Lento",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7343,6 +7576,7 @@ window.GUIDE_DATA = {
                           "clue":  "A plane landing at night",
                           "kind":  "weapon",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7358,6 +7592,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Night only",
                           "completion":  "unknown",
                           "location":  "An airstrip in Kelly County",
+                          "region":  [
+                                         "port-gellhorn"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7379,6 +7616,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-missing-persons",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7398,6 +7636,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "The tip line asks you to come back alone to the warehouse across from Moses\u0027 shop",
                           "completion":  "unknown",
                           "location":  "Warehouse across from Moses\u0027 shop, Port Gellhorn",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7415,6 +7656,7 @@ window.GUIDE_DATA = {
                           "name":  "Pistol on the photo room floor",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -7431,6 +7673,9 @@ window.GUIDE_DATA = {
                           "hint":  "When the shooting starts, go back into the room you just left.",
                           "completion":  "unknown",
                           "location":  "The photo room floor",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7454,6 +7699,7 @@ window.GUIDE_DATA = {
                           "clue":  "A package at a lakeside camp",
                           "kind":  "upgrade",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7466,6 +7712,9 @@ window.GUIDE_DATA = {
                           "trigger":  "pickup",
                           "completion":  "none",
                           "location":  "An unmarked camp on the east shore of Lake Tallaloko",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7492,6 +7741,7 @@ window.GUIDE_DATA = {
                           "clue":  "A talking bird",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7507,6 +7757,9 @@ window.GUIDE_DATA = {
                           "hint":  "If you hear strange noises behind a shop, find a way round the back.",
                           "completion":  "none",
                           "location":  "Fenced yard behind Three Sheets Liquor, Key Lento",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7526,6 +7779,7 @@ window.GUIDE_DATA = {
                           "name":  "Apartment reading: the bathroom book",
                           "kind":  "collectible",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7543,6 +7797,9 @@ window.GUIDE_DATA = {
                           "hint":  "Check the bathroom of your new home for something to read.",
                           "completion":  "unknown",
                           "location":  "Bayside apartment, small table to the right of the bathtub",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7563,6 +7820,7 @@ window.GUIDE_DATA = {
                           "clue":  "A perfect run",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7579,6 +7837,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "All ten stacks bagged before the alarm",
                           "completion":  "unknown",
                           "location":  "The vault",
+                          "region":  [
+
+                                     ],
                           "requires":  [
                                            "ms-company-property-all-crates",
                                            "ms-hidden-charges-all-three-towers"
@@ -7600,6 +7861,7 @@ window.GUIDE_DATA = {
                           "name":  "Pete\u0027s KZ-59",
                           "kind":  "weapon",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7616,6 +7878,9 @@ window.GUIDE_DATA = {
                           "hint":  "Search the whole hangar before you fly anywhere.",
                           "completion":  "unknown",
                           "location":  "Table in the hangar\u0027s back room, past the red door",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7639,6 +7904,7 @@ window.GUIDE_DATA = {
                           "name":  "Don\u0027t leave the pilot behind",
                           "kind":  "character",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7654,6 +7920,9 @@ window.GUIDE_DATA = {
                           "hint":  "On this job, make sure everyone who came with you leaves with you.",
                           "completion":  "unknown",
                           "location":  "The airfield escape",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7673,6 +7942,7 @@ window.GUIDE_DATA = {
                           "clue":  "Pocket cash",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "each",
                           "opens":  {
@@ -7687,6 +7957,9 @@ window.GUIDE_DATA = {
                           "hint":  "Visit an ATM with both characters before the chapter\u0027s final errand.",
                           "completion":  "none",
                           "location":  "Any ATM",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7711,6 +7984,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-race-against-yago",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7730,6 +8004,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Short and unconfirmed. The hourglass marker expires after a while.",
                           "completion":  "trophy",
                           "location":  "Race meetup in Salton",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7757,6 +8034,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-ring-the-bell",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7776,6 +8054,9 @@ window.GUIDE_DATA = {
                           "response":  "Head to the bar and finish the job before your next marina mission.",
                           "completion":  "unknown",
                           "location":  "The Rusty Anchor",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7799,6 +8080,7 @@ window.GUIDE_DATA = {
                           "name":  "Runaway pet lizard",
                           "kind":  "activity",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7814,6 +8096,9 @@ window.GUIDE_DATA = {
                           "hint":  "If someone\u0027s pet gets loose during the night out, offer to look for it.",
                           "completion":  "unknown",
                           "location":  "In a bush across the street from the bar",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7832,6 +8117,7 @@ window.GUIDE_DATA = {
                           "clue":  "An old vigilante\u0027s car",
                           "kind":  "vehicle",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7846,6 +8132,9 @@ window.GUIDE_DATA = {
                           "response":  "Help him all the way and drive him home. Save before the courtyard talk: one guide says the car may hinge on what you say.",
                           "completion":  "none",
                           "location":  "Port Gellhorn, Kelly County",
+                          "region":  [
+                                         "port-gellhorn"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7868,6 +8157,7 @@ window.GUIDE_DATA = {
                           "name":  "Collectible watch in the bedroom",
                           "kind":  "collectible",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -7884,6 +8174,9 @@ window.GUIDE_DATA = {
                           "hint":  "Before you get someone out of a room, check the room.",
                           "completion":  "unknown",
                           "location":  "The bedroom where you find your contact",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7903,6 +8196,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-get-shirleys-rum",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7922,6 +8216,9 @@ window.GUIDE_DATA = {
                           "response":  "Stop, talk to her, and agree to the errand. Finish it before the chapter\u0027s final run.",
                           "completion":  "none",
                           "location":  "Next door to Jason\u0027s house; the rum is sold at Three Sheets Liquor to the south",
+                          "region":  [
+                                         "leonida-keys"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -7946,6 +8243,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-steal-the-scooter",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -7961,6 +8259,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "Shirley calls out to Jason again about a day after the rum",
                           "completion":  "none",
                           "location":  "Peggy\u0027s driveway across the water; deliver to Shirley\u0027s porch",
+                          "region":  [
+
+                                     ],
                           "requires":  [
                                            "ms-shirleys-rum"
                                        ],
@@ -7986,6 +8287,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-this-is-a-free-call-from",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -8007,6 +8309,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Expires a while after the hourglass marker appears",
                           "completion":  "none",
                           "location":  "Near Hamlet",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8029,6 +8334,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-thrillbillies",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8047,6 +8353,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "Wyman at the motel passes on Billy\u0027s invite",
                           "completion":  "unknown",
                           "location":  "Thrillbilly Mud Club, Kelly County",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8080,6 +8389,7 @@ window.GUIDE_DATA = {
                           "clue":  "A photo",
                           "kind":  "other",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -8096,6 +8406,9 @@ window.GUIDE_DATA = {
                           "hint":  "Before you leave in a hurry, grab what matters from the shelf by the door.",
                           "completion":  "unknown",
                           "location":  "Small shelf to the left of the front door",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8116,6 +8429,7 @@ window.GUIDE_DATA = {
                           "name":  "Turn up the bass at the club",
                           "kind":  "activity",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8132,6 +8446,9 @@ window.GUIDE_DATA = {
                           "hint":  "Before you leave the club, check whether the DJ booth needs a hand.",
                           "completion":  "unknown",
                           "location":  "Downstairs VIP booth at the club",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8152,6 +8469,7 @@ window.GUIDE_DATA = {
                           "name":  "Cash in the camp trailer",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "jason",
                           "opens":  {
@@ -8167,6 +8485,9 @@ window.GUIDE_DATA = {
                           "hint":  "Poke your head into the trailers you pass on the first fishing trip.",
                           "completion":  "none",
                           "location":  "A red-and-white trailer on the way to the seaplane",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8186,6 +8507,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-twist-wrist-smash-grab",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8205,6 +8527,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "Billy texts a few in-game hours after Thrillbillies",
                           "completion":  "unknown",
                           "location":  "Near Port Gellhorn",
+                          "region":  [
+
+                                     ],
                           "requires":  [
                                            "ms-thrillbillies"
                                        ],
@@ -8227,6 +8552,7 @@ window.GUIDE_DATA = {
                           "name":  "Apartment reading: the living room publication",
                           "kind":  "collectible",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8244,6 +8570,9 @@ window.GUIDE_DATA = {
                           "hint":  "Look at the table in front of the TV in your new home.",
                           "completion":  "unknown",
                           "location":  "Bayside apartment, living room table in front of the TV",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8265,6 +8594,7 @@ window.GUIDE_DATA = {
                           "clue":  "A docked boat",
                           "kind":  "vehicle",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8280,6 +8610,9 @@ window.GUIDE_DATA = {
                           "hint":  "If you own the bigger edition, check the beach docks before the chapter wraps up.",
                           "completion":  "none",
                           "location":  "Docked at Washington Beach, near Atlantic Ave",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8301,6 +8634,7 @@ window.GUIDE_DATA = {
                           "name":  "The Valet Mix-Up",
                           "kind":  "vehicle",
                           "tracking":  "lookout",
+                          "start":  "wild",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -8322,6 +8656,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Night only",
                           "completion":  "unknown",
                           "location":  "Y Hotel entrance, Ocean Beach",
+                          "region":  [
+                                         "vice-city"
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8345,6 +8682,7 @@ window.GUIDE_DATA = {
                           "clue":  "Drive bonus",
                           "kind":  "other",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8361,6 +8699,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Just under 4 minutes for the drive",
                           "completion":  "none",
                           "location":  "The drive across Vice City to the hospital in the northeast",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8382,6 +8723,7 @@ window.GUIDE_DATA = {
                           "name":  "Vicki card (Delights Dancers)",
                           "kind":  "collectible",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8398,6 +8740,9 @@ window.GUIDE_DATA = {
                           "hint":  "Check the small rooms near the front desk of your new home.",
                           "completion":  "none",
                           "location":  "Starlet Motel office bathroom, Port Gellhorn",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8423,6 +8768,7 @@ window.GUIDE_DATA = {
                           "clue":  "A show at the club",
                           "kind":  "activity",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8440,6 +8786,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "Same in-game day as Girls\u0027 Trip, about 3 to 6 p.m. Don\u0027t sleep or start another mission first",
                           "completion":  "none",
                           "location":  "Delights Cabaret, Port Gellhorn",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8466,6 +8815,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-wymans-classic-car-collection",
                           "kind":  "vehicle",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8480,6 +8830,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "Wyman texts some time after you pick up his Dominator Buggy",
                           "completion":  "unknown",
                           "location":  "Wrecks across Leonida. Restored cars appear at Wyman\u0027s scrapyard east of Capri",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8505,6 +8858,7 @@ window.GUIDE_DATA = {
                           "name":  "Sunglasses on the yacht",
                           "kind":  "clothing",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "lucia",
                           "opens":  {
@@ -8520,6 +8874,9 @@ window.GUIDE_DATA = {
                           "hint":  "Mingle with the other guests while you\u0027re aboard.",
                           "completion":  "unknown",
                           "location":  "Middle deck, by the railing near the stairs down",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8540,6 +8897,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-yasmanis-atm-jobs",
                           "kind":  "side-mission",
                           "tracking":  "lookout",
+                          "start":  "contact",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8559,6 +8917,9 @@ window.GUIDE_DATA = {
                           "time_limit":  "One in-game day",
                           "completion":  "none",
                           "location":  "Three ATMs: the Megamart, the Casino and Xero Gas",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8580,6 +8941,7 @@ window.GUIDE_DATA = {
                           "for_mission":  "m-yasmanis-bank-jobs",
                           "kind":  "side-mission",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8598,6 +8960,9 @@ window.GUIDE_DATA = {
                           "trigger_hint":  "Pay Yasmani for a bank tip at his Little Cuba shop",
                           "completion":  "none",
                           "location":  "Yasmani\u0027s shop in Little Cuba; small banks around Vice City",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8618,6 +8983,7 @@ window.GUIDE_DATA = {
                           "clue":  "A hotel driveway",
                           "kind":  "vehicle",
                           "tracking":  "checklist",
+                          "start":  "you",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8630,6 +8996,9 @@ window.GUIDE_DATA = {
                           "hint":  "The expensive cars outside the Y Hotel won\u0027t be fair game forever.",
                           "completion":  "unknown",
                           "location":  "The Y Hotel driveway, Ocean Beach",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -8651,6 +9020,7 @@ window.GUIDE_DATA = {
                           "name":  "Clean delivery bonus for the supercar job",
                           "kind":  "economy",
                           "tracking":  "checklist",
+                          "start":  "mission",
                           "severity":  "permanent",
                           "protagonist":  "any",
                           "opens":  {
@@ -8666,6 +9036,9 @@ window.GUIDE_DATA = {
                           "hint":  "Drive like the car isn\u0027t yours to scratch.",
                           "completion":  "none",
                           "location":  "Delivery drop-off at the end of the mission",
+                          "region":  [
+
+                                     ],
                           "requires":  [
 
                                        ],
@@ -13164,6 +13537,9 @@ window.GUIDE_DATA = {
                        "recurs":  "unknown",
                        "protagonist":  "any",
                        "location":  "Haymarket building, Ocean Beach: the elevators left of reception",
+                       "region":  [
+                                      "vice-city"
+                                  ],
                        "what":  "A jump scare. After you spot a red balloon by one elevator and call the other, the lights go out once the doors close and a clown appears for a moment.",
                        "how":  "Go left from the Haymarket\u0027s reception to the elevators, note the red balloon on the left one, call the right one, step in and close the doors.",
                        "notes":  "- Also called: the Pennywise Easter egg, the killer clown, Killer Clown (elevator).\r\n- No reward.",
@@ -13185,6 +13561,9 @@ window.GUIDE_DATA = {
                        "recurs":  "unknown",
                        "protagonist":  "any",
                        "location":  "Gambit Bay (Dexerto). GTABase\u0027s list places Cool Dog on a Jet Ski in Key Lento",
+                       "region":  [
+
+                                  ],
                        "what":  "Out at sea, a dog called Cool Dog rides up on a jet ski, carries you to a beach, and drops a wallet full of cash.",
                        "how":  "Take a boat out, swim away from it, and keep clear of other boats and islands. It can take a few minutes for Cool Dog to appear. Follow him on the beach until he drops the wallet.",
                        "notes":  "- Also called: the Jet Ski Dog Easter egg, Cool Dog.\r\n- Reward: a wallet with about $1,218. No unique item.",
@@ -13216,6 +13595,9 @@ window.GUIDE_DATA = {
                        "protagonist":  "any",
                        "opens_note":  "No source gives a chapter",
                        "location":  "Dumpsters around Vice City. The Nerd Stash: behind an apartment near Uncle Jack\u0027s Liquor in Bayside, then the alley behind Casa De Empeno in Ocean Beach",
+                       "region":  [
+                                      "vice-city"
+                                  ],
                        "what":  "A recurring street character who lives in dumpsters around Vice City and offers legal advice. Give him drugs over a few meetings and he hands over a unique pistol.",
                        "how":  "Carry Zombix pills. At the first meeting give him a pill. Later he asks for weed (The Nerd Stash took two packs from an unlocked warehouse near Casa De Empeno in Ocean Beach). Give him some and he gives you the gun.",
                        "notes":  "- Also called: the dumpster guy, the homeless lawyer.\r\n- Reward: [[ms-dumpster-k17-mcd|Dumpster K17 MCD]].",
@@ -13238,6 +13620,9 @@ window.GUIDE_DATA = {
                        "recurs":  "unknown",
                        "protagonist":  "any",
                        "location":  "Top platform of a radio tower in Bluegrass, southern Vice-Dale County, just north of Hamlet",
+                       "region":  [
+
+                                  ],
                        "what":  "A hidden cutscene. Take an egg from a nest at the top of a radio tower and throw it off; when it lands, a short surprise scene plays.",
                        "how":  "Climb to the highest platform, pick up one egg, and throw it over the edge. One egg is enough.",
                        "notes":  "- Also called: the Easter egg nest Easter egg.\r\n- No reward is reported.",
@@ -13266,6 +13651,9 @@ window.GUIDE_DATA = {
                        "protagonist":  "any",
                        "opens_note":  "Neither source gives a chapter",
                        "location":  "Lawton Co. Paper Mill ruins, southern Moreau, Lummox County, north of Mount Kalaga National Park",
+                       "region":  [
+                                      "mount-kalaga"
+                                  ],
                        "what":  "A secret Easter egg: smoking a bong at the paper mill ruins reveals a floating block. Hitting it plays a jingle and drops two caps styled after Mario and Luigi.",
                        "how":  "On foot, use the bong on the purple tarp (open the lockbox beside it first: $400). Look up for the see-through cube over a brick pillar, climb to the ledge under it, and jump into it or shoot it. Pick up both caps.",
                        "notes":  "- Also called: the Mario hats, the Mario and Luigi Easter egg, the question block.\r\n- Reward: [[ms-j-and-l-baseball-caps|J and L baseball caps]], plus $400 from the lockbox.",
@@ -13298,6 +13686,9 @@ window.GUIDE_DATA = {
                        "opens_note":  "From Chapter 3 on. One guide met it in Chapter 5 as Jason alone",
                        "time_note":  "Night, roughly 9 PM to 4 AM",
                        "location":  "Miramar Drive, Crosstown, opposite the Chapter 3 apartment. Also reported in Bayside, east of Jack of Hearts",
+                       "region":  [
+                                      "vice-city"
+                                  ],
                        "fail_note":  "Wait or drive off and the police shoot Chase. The mission is then gone (GTABase, Gfinity)",
                        "what":  "A random night encounter: police have Chase, a man in a fox costume, surrounded. Offering him a ride starts the side mission [[m-no-paws-clause|No Paws Clause]]. Found in the world; nothing calls you to it.",
                        "how":  "Drive up and choose Offer Ride straight away. You get three stars; lose them in a nearby parking garage, then drive the group\u0027s van to their Starfish Island hideout. At the end, choose the gun or the cash ([[d-no-paws-clause-reward]]).",
@@ -13328,6 +13719,9 @@ window.GUIDE_DATA = {
                        "recurs":  "no",
                        "protagonist":  "any",
                        "location":  "Abandoned Pelican Valley research outpost, Gullet Marsh (easiest by boat)",
+                       "region":  [
+
+                                  ],
                        "what":  "A scripted ambush. Restore the outpost\u0027s power and read the researcher\u0027s journal, and a mutant crab grabs you. You can\u0027t kill it; you break free with button prompts.",
                        "how":  "Reach the outpost by boat, turn the power back on, read the journal on the terminal, then follow the on-screen prompts to escape.",
                        "notes":  "- Also called: the Giant Crab Easter egg, the mutant crab.\r\n- The facility also holds the [[ms-crabshack-vf5|Crabshack VF5]] SMG in the boathouse, two jet skis, and a stash of marked bills (about $10,000).",
@@ -13351,6 +13745,9 @@ window.GUIDE_DATA = {
                        "protagonist":  "any",
                        "time_note":  "Night",
                        "location":  "One of six roads shown on Dexerto\u0027s map",
+                       "region":  [
+
+                                  ],
                        "what":  "A night-time ghost encounter. A woman appears at your car and vanishes; after you call out, the radio plays ghostly sounds and the car becomes haunted. Later she can show up in the back seat or trunk, and the car eventually bursts into flames and explodes.",
                        "how":  "Drive one of the listed roads at night until fog appears. Get out and use the Call Out prompt.",
                        "notes":  "- Also called: the ghost lady, the haunted car Easter egg, the Ghost of Rockledge Rd.\r\n- No item reward. Players report that shooting the ghost before the car blows up gives positive Criminal Profile points.\r\n- Don\u0027t use a car you want to keep.",
@@ -13381,6 +13778,10 @@ window.GUIDE_DATA = {
                        "chapter":  "ch02",
                        "opens_note":  "GTABase says Chapter 2; game-checklists says players also did it in Chapter 3",
                        "location":  "Hyde Island, north Lummox County",
+                       "region":  [
+                                      "vice-city",
+                                      "mount-kalaga"
+                                  ],
                        "fail_note":  "Leave the island without taking the hunter\u0027s rifle and it\u0027s gone (GTABase, game-checklists). Dying only costs some cash; you can go back and try again",
                        "what":  "A secret Strangers encounter with no giver: you\u0027re taken to Hyde Island with an explosive collar and hunted by a man with a sniper rifle. Beat him, take his rifle and escape through the boathouse.",
                        "how":  "Get taken to the island (a boat from the docks south of it, or the couch job in Vice City). After the speech, run to the tent with the pistol, survive the hunt and take down the hunter. Pick up his rifle, then grab the duffel bag in the boathouse before you leave.",
@@ -13412,6 +13813,9 @@ window.GUIDE_DATA = {
                        "chapter":  "ch02",
                        "opens_note":  "One guide puts it in Chapter 2",
                        "location":  "Woods east of Port Gellhorn, Kelly County (one guide says southeast of the Gellhorn Roadhouse; Dexerto says it can be at any of three spots)",
+                       "region":  [
+                                      "port-gellhorn"
+                                  ],
                        "fail_note":  "Losing the bet loses the Focus boost for good (the owner, first-hand; beatcopgame calls it a one-shot run). Shooting or throwing near the ecologists can turn them hostile, ending it unpaid (NoobFeed). Declining the wager gives no boost. No guide says the contest comes back after a loss, and the owner hasn\u0027t seen it again",
                        "what":  "A random event in the woods: ecologists culling iguanas give you a rifle for a warm-up round, then bet you can\u0027t outshoot them. Win and you double your stake and permanently raise max Focus. Found in the world. Nothing calls or texts you to it.",
                        "how":  "Follow the gunshots (Focus helps find them by ear). Do the warm-up, accept the wager, and shoot more iguanas than the ecologists in the timed round. Make a manual save before you accept, so a loss can be undone by reloading.",
@@ -13443,6 +13847,9 @@ window.GUIDE_DATA = {
                        "recurs":  "unknown",
                        "protagonist":  "any",
                        "location":  "Southern Crosstown, NW 8th Street, near the Nine1Nine nightclub",
+                       "region":  [
+                                      "vice-city"
+                                  ],
                        "what":  "A horror-themed secret. Climbing the hotel stairs brings flickering lights, red symbols and whispers, and the roof looks out on a fog-covered city. A safe downstairs holds loot.",
                        "how":  "Go in by the back door and climb to the roof. Find the Old Note for the ground-floor safe\u0027s code (Dexerto gives 955214) and open it.",
                        "notes":  "- Also called: the Silent Hill Easter egg, the Marbelle.\r\n- Safe contents: cash, a watch and a comic collectible card. No unique item.",
@@ -13463,6 +13870,9 @@ window.GUIDE_DATA = {
                        "recurs":  "unknown",
                        "protagonist":  "any",
                        "location":  "A secluded island in the Shoeless Keys, northwest of Key Lento (boat or jet ski)",
+                       "region":  [
+                                      "leonida-keys"
+                                  ],
                        "what":  "A man in a merman tail on a lonely island asks you to spray water on his tail. Interrupt his shoot and he turns hostile.",
                        "how":  "Take a boat or jet ski to the island and talk to him.",
                        "notes":  "- Also called: the Merman Easter egg, Merman Encounter.\r\n- No reward: killing him gives nothing.",
@@ -13494,6 +13904,9 @@ window.GUIDE_DATA = {
                        "opens_note":  "From Chapter 2 on",
                        "time_note":  "Late at night: about 10 PM to 1 AM (GTABase) or midnight to 4 AM (Dexerto\u0027s window overlaps around midnight). Alone",
                        "location":  "The \"Welcome to the Hellhole\" corner house on Gellhorn Avenue, north Port Gellhorn, by Draper Bay",
+                       "region":  [
+                                      "port-gellhorn"
+                                  ],
                        "fail_note":  "Dying in the fight can be retried (back to the hosts after 8 PM, or the mushrooms at the bonfire), and a shotgun left behind is recovered by replaying (Beatcop). Provoking the hosts or throwing things \"ruins\" it (GTABase); no source says whether a ruined party comes back. One guide says some players couldn\u0027t start it in Chapter 3",
                        "what":  "A secret encounter: two metalheads, Dave and Beelzebub, throw a garage party late at night. Be friendly and they take you to their camp, where a vision turns into a boss fight with Satan.",
                        "how":  "Go alone at night from Chapter 2. If the garage is open and glowing red, go in, say their music is good, ride to the camp and look into the fire. Only shoot Satan while his health bar is red. Afterwards, pick up the Hellspawn Comshot 12 beside the throne.",
@@ -13531,6 +13944,9 @@ window.GUIDE_DATA = {
                        "opens_note":  "No source read gives a chapter. One guide, citing Game Rant, says it usually turns up in Chapter 3 or 4",
                        "time_note":  "Evening, per the same guide",
                        "location":  "Ocean Beach, Vice Beach",
+                       "region":  [
+                                      "vice-city"
+                                  ],
                        "fail_note":  "Telling Gene\u0027s wife the truth gives no watch. Driving past or failing the chase isn\u0027t covered by any source",
                        "what":  "A random event: Gene, robbed of his clothes by two women he spent the night with, asks for a ride home. The women chase your car. At his house his wife is waiting, and you either back his cover story or tell her the truth.",
                        "how":  "Give Gene the lift, lose the chase car, and at the house choose to cover for him. He pays you with a luxury watch.",
@@ -13565,6 +13981,9 @@ window.GUIDE_DATA = {
                        "opens_note":  "No source gives a chapter",
                        "time_note":  "Night only",
                        "location":  "An airstrip in Kelly County",
+                       "region":  [
+                                      "port-gellhorn"
+                                  ],
                        "fail_note":  "Not stated. The van holding the weapon case only appears during this event",
                        "what":  "A night-time random event: a plane lands at a Kelly County airstrip to trade with the Final Chapter bikers. A van at the scene carries a weapon case.",
                        "how":  "Go to the airstrip at night and wait for the plane. Deal with the trade and open the weapon case in the back of the van.",
@@ -13589,6 +14008,9 @@ window.GUIDE_DATA = {
                        "protagonist":  "any",
                        "time_note":  "Night only",
                        "location":  "Decor District, north Vice City, northeast of Stockyard Speedshop",
+                       "region":  [
+                                      "vice-city"
+                                  ],
                        "fail_note":  "Dexerto says to take the collectible card by the exit before leaving. Whether it stays there if you don\u0027t isn\u0027t stated",
                        "what":  "A night-only horror encounter: you\u0027re trapped in a warehouse with animatronic dolls that attack. Fight them off and escape a grab at the exit.",
                        "how":  "Go in at night. Fight with fists or the hammers and crowbars on the floor, then mash the prompt to break free at the exit. Take the card on the desk beside the exit before you leave.",
@@ -13620,6 +14042,9 @@ window.GUIDE_DATA = {
                        "protagonist":  "any",
                        "time_note":  "Between 12 PM and 1 PM (GTABoom says until 2 PM)",
                        "location":  "Sunlite Motel, Shore Drive, Ocean Beach",
+                       "region":  [
+                                      "vice-city"
+                                  ],
                        "what":  "A scene modelled on Scarface\u0027s motel moment. After it plays, the room holds a unique SMG, cash and drugs.",
                        "how":  "Between 12 PM and 1 PM, go upstairs, try the first room\u0027s door, walk along the balcony, then go back to the front of the motel to watch. Afterwards, loot the room.",
                        "notes":  "- Also called: the Scarface Easter egg.\r\n- Reward: [[ms-little-friend-w-10|Little Friend W-10]], plus cash and drugs you can sell.",
@@ -13642,6 +14067,9 @@ window.GUIDE_DATA = {
                        "recurs":  "unknown",
                        "protagonist":  "any",
                        "location":  "A house deck near Donnie\u0027s Caravan, southern Key Lento. Players report him elsewhere too",
+                       "region":  [
+                                      "leonida-keys"
+                                  ],
                        "what":  "A creepy encounter: a man on a house deck notices you, makes a throat-slitting gesture, and starts following you, seemingly to kill you.",
                        "how":  "Climb a nearby tower and scan the house decks through a sniper scope until you spot him.",
                        "notes":  "- Also called: the Immortal Man Easter egg.\r\n- No reward is reported.",
@@ -13664,6 +14092,9 @@ window.GUIDE_DATA = {
                        "opens_note":  "No source gives a chapter",
                        "time_note":  "Night, after 2 AM",
                        "location":  "West side of Ambrosia, near the liquor store: a house with a makeshift space shuttle on the roof and a UFO drawing in the garden",
+                       "region":  [
+                                      "ambrosia"
+                                  ],
                        "what":  "A secret encounter: sit on a UFO fan\u0027s roof late at night and the town\u0027s lights cut out as a UFO flies past. Separate from [[ms-ufo-abduction|UFO Abduction]].",
                        "how":  "After 2 AM, climb the ladder at the back of the house, sit in the rooftop chair, and wait a few seconds.",
                        "notes":  "- Also called: the UFO house Easter egg, the space shuttle house.\r\n- Dexerto says it gives no items or money.",
@@ -13694,6 +14125,9 @@ window.GUIDE_DATA = {
                        "opens_note":  "During the stay at the Y Hotel in Chapter 4",
                        "time_note":  "Night (Leonidex, KS Gaming Media)",
                        "location":  "Y Hotel entrance, Ocean Beach",
+                       "region":  [
+                                      "vice-city"
+                                  ],
                        "fail_note":  "No source says how it\u0027s lost. KS Gaming Media isn\u0027t sure it stays available after Chapter 4, which is when the couple leave the hotel",
                        "what":  "A hotel encounter: a wealthy guest takes Lucia for the valet and hands her the keys to his sports car. She gets a quick reaction prompt ([[d-valet-reaction]], flavor only) and keeps the car.",
                        "how":  "As Lucia, spend time around the Y Hotel entrance at night during the hotel stay, rather than heading straight up to the suite.",
@@ -13731,6 +14165,9 @@ window.GUIDE_DATA = {
                        "opens_note":  "Neither source gives a chapter",
                        "time_note":  "Reactor 2 at the power station is only open 7 PM to 6 AM",
                        "location":  "Starts at the Badger R\u0026D radio tower in Key Lento. Ends at Reactor 2, LPL Turtle Head Power Station, east of Hamlet",
+                       "region":  [
+                                      "leonida-keys"
+                                  ],
                        "fail_note":  "Dying, getting caught, fast travel or switching character mid-sequence resets the switch puzzle. Start it again",
                        "what":  "A secret puzzle chain. A TV in a radio tower sets off a hunt across Leonida\u0027s power substations, ending in a portal to a recreation of the Malibu Club, where Kent Paul gives you Tommy Vercetti\u0027s shirt and bike.",
                        "how":  "In the Badger R\u0026D tower, pull the lever and press the button by the TV. Visit the 12 LPL substations in the order the guides give and set each switch. A text then points you to Reactor 2 at Turtle Head; go between 7 PM and 6 AM and walk through the portal. Leave the club by the back stairs to Kent Paul, then take the second portal home.",
@@ -13761,6 +14198,9 @@ window.GUIDE_DATA = {
                        "protagonist":  "any",
                        "opens_note":  "No source gives a chapter. Grassrivers is on the map from Chapter 1",
                        "location":  "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide also found it in Manifest Canyon)",
+                       "region":  [
+                                      "grassrivers"
+                                  ],
                        "fail_note":  "Refuse to help and the injured hunter bleeds out (holdtoreset). Two guides say the rifle can still be taken by killing or subduing his friend, but that doesn\u0027t complete the rescue. Driving past is probably safe: events you only pass come back after a short cooldown (general rule, three sites). No source says a refused or failed rescue returns",
                        "what":  "A random roadside event: one of two hunters (Todd) has been shot by his friend (Paul), who mistook him for a deer. You get them to the hospital. Found in the world. Nothing calls or texts you to it.",
                        "how":  "Agree to help, fetch the hunters\u0027 pickup, drive it back so Todd can get in, and take him to the hospital\u0027s emergency entrance. The pair argue on the way. Todd hands over his rifle at the hospital.",

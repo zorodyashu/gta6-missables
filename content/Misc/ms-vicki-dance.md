@@ -7,6 +7,7 @@ clue: "A show at the club"
 missable: true
 kind: activity
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-girls-trip

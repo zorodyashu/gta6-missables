@@ -6,6 +6,7 @@ name: "Pete's KZ-59"
 missable: true
 kind: weapon
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-the-last-mile-passing-the-torch

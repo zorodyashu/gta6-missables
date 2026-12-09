@@ -6,6 +6,7 @@ name: "Mandy's cigar box"
 missable: true
 kind: other
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-pipework

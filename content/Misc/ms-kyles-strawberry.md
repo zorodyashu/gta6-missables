@@ -7,6 +7,7 @@ clue: "A giant berry"
 missable: true
 kind: upgrade
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-collect-chemicals-for-kyle

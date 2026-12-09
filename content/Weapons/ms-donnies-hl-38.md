@@ -6,6 +6,7 @@ name: "Donnie's H&L .38"
 missable: true
 kind: weapon
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-don-gone

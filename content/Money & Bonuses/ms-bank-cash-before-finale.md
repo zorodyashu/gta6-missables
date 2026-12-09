@@ -6,6 +6,7 @@ name: "Bank your cash before the finale"
 missable: true
 kind: economy
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-unfinished-business

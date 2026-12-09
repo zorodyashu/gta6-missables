@@ -7,6 +7,7 @@ for_mission: m-get-shirleys-rum
 missable: true
 kind: side-mission
 tracking: lookout
+start: wild
 severity: permanent
 protagonist: jason
 opens_mission: m-unwanted-attention
@@ -24,6 +25,7 @@ response: "Stop, talk to her, and agree to the errand. Finish it before the chap
 time_limit:
 completion: none
 location: "Next door to Jason's house; the rum is sold at Three Sheets Liquor to the south"
+region: [leonida-keys]
 requires: []
 reward: "Focus increase and a Professional criminal rating bump"
 spoiler: minimal

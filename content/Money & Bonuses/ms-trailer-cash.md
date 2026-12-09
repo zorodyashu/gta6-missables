@@ -6,6 +6,7 @@ name: "Cash in the camp trailer"
 missable: true
 kind: economy
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-gone-fishing

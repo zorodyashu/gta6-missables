@@ -16,6 +16,7 @@ opens_chapter:
 opens_note:
 time_note: "Night only"
 location: "Decor District, north Vice City, northeast of Stockyard Speedshop"
+region: [vice-city]
 fail_note: "Dexerto says to take the collectible card by the exit before leaving. Whether it stays there if you don't isn't stated"
 spoiler: minimal
 verified: true

@@ -16,6 +16,7 @@ opens_chapter: ch04
 opens_note: "During the stay at the Y Hotel in Chapter 4"
 time_note: "Night (Leonidex, KS Gaming Media)"
 location: "Y Hotel entrance, Ocean Beach"
+region: [vice-city]
 fail_note: "No source says how it's lost. KS Gaming Media isn't sure it stays available after Chapter 4, which is when the couple leave the hotel"
 spoiler: minimal
 verified: false

@@ -7,6 +7,7 @@ clue: "A late-night metal party"
 missable: true
 kind: upgrade
 tracking: lookout
+start: wild
 severity: hard
 protagonist: any
 opens_mission:
@@ -26,6 +27,7 @@ response: "Go in alone and be friendly about the music. After the fight, pick up
 time_limit: "Late at night"
 completion: unknown
 location: "The \"Welcome to the Hellhole\" house in north Port Gellhorn, near the water tower and Draper Bay"
+region: [port-gellhorn]
 requires: []
 from_event: ev-defeat-satan
 reward: "A permanent max Health boost, the Hellspawn Comshot 12 (unique shotgun), the Circles of Hell top, and a tattoo design"

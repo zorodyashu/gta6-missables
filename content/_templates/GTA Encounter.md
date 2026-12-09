@@ -16,6 +16,7 @@ opens_chapter:
 opens_note:
 time_note:
 location:
+region: []
 fail_note:
 spoiler: minimal
 verified: false

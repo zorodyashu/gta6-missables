@@ -5,6 +5,7 @@ id: ms-impounded-vehicle
 name: "Impounded Vehicle"
 kind: side-mission
 tracking: checklist
+start: you
 severity: permanent
 missable: true
 for_mission: m-impounded-vehicle

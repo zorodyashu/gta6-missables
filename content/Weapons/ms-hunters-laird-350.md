@@ -7,6 +7,7 @@ clue: "Hunters in the marsh"
 missable: true
 kind: weapon
 tracking: lookout
+start: wild
 severity: permanent
 protagonist: any
 opens_mission:
@@ -26,6 +27,7 @@ response: "Agree to help. Fetch their pickup, drive it back, and take the injure
 time_limit:
 completion: unknown
 location: "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide also found it in Manifest Canyon)"
+region: [grassrivers]
 requires: []
 from_event: ev-wounded-hunters
 reward: "Hunter's Laird 350, a unique sniper rifle (5 rounds, can't be customized). Two guides also report a +3% Focus boost"

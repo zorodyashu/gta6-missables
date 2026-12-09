@@ -7,6 +7,7 @@ missable: true
 for_mission: m-pick-up-groceries
 kind: character
 tracking: checklist
+start: you
 severity: permanent
 protagonist: jason
 opens_mission: m-feng-shui

@@ -6,6 +6,7 @@ name: "The Valet Mix-Up"
 missable: true
 kind: vehicle
 tracking: lookout
+start: wild
 severity: permanent
 protagonist: lucia
 opens_mission: m-ocean-beach
@@ -23,6 +24,7 @@ response: "Take the keys and keep the car he hands over"
 time_limit: "Night only"
 completion: unknown
 location: "Y Hotel entrance, Ocean Beach"
+region: [vice-city]
 requires: []
 from_event: ev-valet-mix-up
 reward: "Piccia Dragon Gate Furia"

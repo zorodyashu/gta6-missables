@@ -16,6 +16,7 @@ opens_chapter:
 opens_note: "No source gives a chapter"
 time_note:
 location: "Dumpsters around Vice City. The Nerd Stash: behind an apartment near Uncle Jack's Liquor in Bayside, then the alley behind Casa De Empeno in Ocean Beach"
+region: [vice-city]
 fail_note:
 spoiler: minimal
 verified: true

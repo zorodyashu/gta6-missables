@@ -7,6 +7,7 @@ clue: "Container loot"
 missable: true
 kind: economy
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-dubious-provenance

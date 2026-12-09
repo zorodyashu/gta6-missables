@@ -6,6 +6,7 @@ name: "Meditate with Lucia"
 missable: true
 kind: activity
 tracking: lookout
+start: contact
 severity: permanent
 protagonist: jason
 opens_mission: m-down-to-earth

@@ -16,6 +16,7 @@ opens_chapter: ch02
 opens_note: "One guide puts it in Chapter 2"
 time_note:
 location: "Woods east of Port Gellhorn, Kelly County (one guide says southeast of the Gellhorn Roadhouse; Dexerto says it can be at any of three spots)"
+region: [port-gellhorn]
 fail_note: "Losing the bet loses the Focus boost for good (the owner, first-hand; beatcopgame calls it a one-shot run). Shooting or throwing near the ecologists can turn them hostile, ending it unpaid (NoobFeed). Declining the wager gives no boost. No guide says the contest comes back after a loss, and the owner hasn't seen it again"
 spoiler: minimal
 verified: true

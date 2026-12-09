@@ -7,6 +7,7 @@ clue: "A signed bat"
 missable: true
 kind: weapon
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-safe-word

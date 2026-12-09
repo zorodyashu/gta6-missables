@@ -8,6 +8,7 @@ for_mission:
 missable: true
 kind:
 tracking: checklist
+start:
 severity:
 protagonist: any
 opens_mission:
@@ -27,6 +28,7 @@ response:
 time_limit:
 completion: unknown
 location:
+region: []
 requires: []
 from_event:
 reward:

@@ -6,6 +6,7 @@ name: "Bird in the Hand: undetected bonus"
 missable: true
 kind: other
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-bird-in-the-hand

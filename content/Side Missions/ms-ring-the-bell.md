@@ -7,6 +7,7 @@ for_mission: m-ring-the-bell
 missable: true
 kind: side-mission
 tracking: lookout
+start: contact
 severity: permanent
 protagonist: jason
 opens_mission: m-day-release

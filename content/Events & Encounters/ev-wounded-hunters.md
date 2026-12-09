@@ -16,6 +16,7 @@ opens_chapter:
 opens_note: "No source gives a chapter. Grassrivers is on the map from Chapter 1"
 time_note:
 location: "Dirt roads in the Grassrivers marsh, southwest of Hamlet (one guide also found it in Manifest Canyon)"
+region: [grassrivers]
 fail_note: "Refuse to help and the injured hunter bleeds out (holdtoreset). Two guides say the rifle can still be taken by killing or subduing his friend, but that doesn't complete the rescue. Driving past is probably safe: events you only pass come back after a short cooldown (general rule, three sites). No source says a refused or failed rescue returns"
 spoiler: minimal
 verified: false

@@ -6,6 +6,7 @@ name: "Fix up Jason's house"
 missable: true
 kind: character
 tracking: checklist
+start: you
 severity: permanent
 protagonist: jason
 opens_mission:

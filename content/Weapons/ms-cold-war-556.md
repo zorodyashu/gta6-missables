@@ -7,6 +7,7 @@ clue: "A rifle in a bunker"
 missable: true
 kind: weapon
 tracking: checklist
+start: you
 severity: hard
 protagonist: any
 opens_mission:

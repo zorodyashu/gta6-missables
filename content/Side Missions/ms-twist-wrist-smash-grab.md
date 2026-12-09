@@ -7,6 +7,7 @@ for_mission: m-twist-wrist-smash-grab
 missable: true
 kind: side-mission
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-thrillbillies

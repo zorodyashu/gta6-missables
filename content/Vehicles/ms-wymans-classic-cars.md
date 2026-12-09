@@ -8,6 +8,7 @@ clue: "Wyman's project cars"
 missable: true
 kind: vehicle
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission:

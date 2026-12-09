@@ -7,6 +7,7 @@ clue: "The club's back rooms"
 missable: true
 kind: weapon
 tracking: checklist
+start: mission
 severity: hard
 protagonist: any
 opens_mission: m-headliners

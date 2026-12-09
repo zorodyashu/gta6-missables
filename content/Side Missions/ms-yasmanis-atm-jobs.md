@@ -8,6 +8,7 @@ clue:
 missable: true
 kind: side-mission
 tracking: lookout
+start: contact
 severity: permanent
 protagonist: any
 opens_mission: m-credit-check

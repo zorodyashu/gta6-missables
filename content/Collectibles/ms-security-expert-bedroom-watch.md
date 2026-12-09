@@ -6,6 +6,7 @@ name: "Collectible watch in the bedroom"
 missable: true
 kind: collectible
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-security-expert

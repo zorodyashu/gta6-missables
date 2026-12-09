@@ -6,6 +6,7 @@ name: "Close Surveillance: drone return bonus"
 missable: true
 kind: other
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-close-surveillance

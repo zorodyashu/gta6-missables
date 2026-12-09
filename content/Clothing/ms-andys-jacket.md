@@ -7,6 +7,7 @@ clue: "A jacket"
 missable: true
 kind: clothing
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: lucia
 opens_mission: m-home-sweet-home

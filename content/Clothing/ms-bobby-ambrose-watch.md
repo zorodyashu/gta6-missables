@@ -7,6 +7,7 @@ clue: "A wristwatch"
 missable: true
 kind: clothing
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-dubious-provenance

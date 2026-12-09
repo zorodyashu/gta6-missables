@@ -6,6 +6,7 @@ name: "Francisco's LMG-6"
 missable: true
 kind: weapon
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-vcia-takedown

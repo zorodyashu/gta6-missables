@@ -7,6 +7,7 @@ clue: "Pocket cash"
 missable: true
 kind: economy
 tracking: checklist
+start: you
 severity: permanent
 protagonist: each
 opens_mission:

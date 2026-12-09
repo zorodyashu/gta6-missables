@@ -7,6 +7,7 @@ clue: "A package at a lakeside camp"
 missable: true
 kind: upgrade
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission:

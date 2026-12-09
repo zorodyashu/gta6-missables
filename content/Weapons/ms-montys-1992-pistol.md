@@ -6,6 +6,7 @@ name: "Pistol on the photo room floor"
 missable: true
 kind: weapon
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: lucia
 opens_mission: m-the-missing-link

@@ -16,6 +16,7 @@ opens_chapter:
 opens_note: "No source read gives a chapter. One guide, citing Game Rant, says it usually turns up in Chapter 3 or 4"
 time_note: "Evening, per the same guide"
 location: "Ocean Beach, Vice Beach"
+region: [vice-city]
 fail_note: "Telling Gene's wife the truth gives no watch. Driving past or failing the chase isn't covered by any source"
 spoiler: minimal
 verified: false

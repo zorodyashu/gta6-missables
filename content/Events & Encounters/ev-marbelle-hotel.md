@@ -16,6 +16,7 @@ opens_chapter:
 opens_note:
 time_note:
 location: "Southern Crosstown, NW 8th Street, near the Nine1Nine nightclub"
+region: [vice-city]
 fail_note:
 spoiler: minimal
 verified: false

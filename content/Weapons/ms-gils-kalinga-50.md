@@ -6,6 +6,7 @@ name: "Practice safe pistol and cash"
 missable: true
 kind: weapon
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: lucia
 opens_mission: m-safe-word

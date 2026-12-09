@@ -16,6 +16,7 @@ opens_chapter:
 opens_note: "Neither source gives a chapter"
 time_note:
 location: "Lawton Co. Paper Mill ruins, southern Moreau, Lummox County, north of Mount Kalaga National Park"
+region: [mount-kalaga]
 fail_note:
 spoiler: minimal
 verified: true

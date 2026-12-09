@@ -7,6 +7,7 @@ clue: "The cargo"
 missable: true
 kind: other
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-company-property

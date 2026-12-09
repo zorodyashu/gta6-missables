@@ -7,6 +7,7 @@ clue: "Check the trunk"
 missable: true
 kind: weapon
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-capri-cops

@@ -8,6 +8,7 @@ clue:
 missable: true
 kind: side-mission
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-party-hard

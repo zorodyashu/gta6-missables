@@ -8,6 +8,7 @@ clue: "A fence's tip"
 missable: true
 kind: side-mission
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission:

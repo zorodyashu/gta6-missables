@@ -6,6 +6,7 @@ name: "Apartment reading: the bathroom book"
 missable: true
 kind: collectible
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-welcome-to-vice-city

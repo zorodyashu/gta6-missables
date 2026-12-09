@@ -6,6 +6,7 @@ name: "Free retro build at the auto shop"
 missable: true
 kind: upgrade
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-just-a-scratch

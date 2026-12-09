@@ -16,6 +16,7 @@ opens_chapter: ch02
 opens_note: "GTABase says Chapter 2; game-checklists says players also did it in Chapter 3"
 time_note:
 location: "Hyde Island, north Lummox County"
+region: [vice-city, mount-kalaga]
 fail_note: "Leave the island without taking the hunter's rifle and it's gone (GTABase, game-checklists). Dying only costs some cash; you can go back and try again"
 spoiler: standard
 verified: true

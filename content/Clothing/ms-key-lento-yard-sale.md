@@ -7,6 +7,7 @@ clue: "Balloons and signs"
 missable: true
 kind: clothing
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission:

@@ -6,6 +6,7 @@ name: "Del Rio Boulevard Garage"
 missable: true
 kind: property
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-welcome-to-vice-city

@@ -7,6 +7,7 @@ clue: "An old vigilante's car"
 missable: true
 kind: vehicle
 tracking: lookout
+start: wild
 severity: permanent
 protagonist: any
 opens_mission:
@@ -24,6 +25,7 @@ response: "Help him all the way and drive him home. Save before the courtyard ta
 time_limit:
 completion: none
 location: "Port Gellhorn, Kelly County"
+region: [port-gellhorn]
 requires: []
 from_event:
 reward: "Dundreary Sal's Chino, a custom '65 Chino (Retro standout)"

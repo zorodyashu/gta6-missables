@@ -6,6 +6,7 @@ name: "Don't leave the pilot behind"
 missable: true
 kind: character
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-company-property

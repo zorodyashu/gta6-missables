@@ -6,6 +6,7 @@ name: "Clean delivery bonus for the supercar job"
 missable: true
 kind: economy
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-clonin-keys-makin-gs

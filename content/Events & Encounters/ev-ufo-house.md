@@ -16,6 +16,7 @@ opens_chapter:
 opens_note: "No source gives a chapter"
 time_note: "Night, after 2 AM"
 location: "West side of Ambrosia, near the liquor store: a house with a makeshift space shuttle on the roof and a UFO drawing in the garden"
+region: [ambrosia]
 fail_note:
 spoiler: minimal
 verified: false

@@ -6,6 +6,7 @@ name: "Doggie Bag: storage room cash"
 missable: true
 kind: economy
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-doggie-bag

@@ -7,6 +7,7 @@ for_mission: m-find-the-lost-drugs
 missable: true
 kind: side-mission
 tracking: checklist
+start: you
 severity: permanent
 protagonist: jason
 opens_mission: m-down-to-earth

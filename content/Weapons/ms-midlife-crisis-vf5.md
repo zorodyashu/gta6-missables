@@ -7,6 +7,7 @@ clue: "A plane landing at night"
 missable: true
 kind: weapon
 tracking: lookout
+start: wild
 severity: permanent
 protagonist: any
 opens_mission:
@@ -24,6 +25,7 @@ response: "Check the back of the bikers' van for a weapon case."
 time_limit: "Night only"
 completion: unknown
 location: "An airstrip in Kelly County"
+region: [port-gellhorn]
 requires: []
 from_event: ev-drug-plane-landing
 reward: "Midlife Crisis VF5, a unique SMG variant (40 rounds, can't be customised)"

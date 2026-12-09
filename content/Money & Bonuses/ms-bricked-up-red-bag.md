@@ -6,6 +6,7 @@ name: "Red bag in the first room"
 missable: true
 kind: economy
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-bricked-up

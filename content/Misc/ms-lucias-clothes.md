@@ -7,6 +7,7 @@ missable: true
 for_mission: m-get-lucias-clothes
 kind: character
 tracking: checklist
+start: you
 severity: permanent
 protagonist: jason
 opens_mission: m-feng-shui

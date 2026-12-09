@@ -7,6 +7,7 @@ clue: "A search"
 missable: true
 kind: economy
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: lucia
 opens_mission: m-slam-dunk

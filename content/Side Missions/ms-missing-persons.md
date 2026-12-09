@@ -8,6 +8,7 @@ for_mission: m-missing-persons
 missable: true
 kind: side-mission
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-gellhorns-missing-tourists

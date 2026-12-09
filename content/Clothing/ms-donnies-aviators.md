@@ -6,6 +6,7 @@ name: "Donnie's aviators"
 missable: true
 kind: clothing
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-don-gone

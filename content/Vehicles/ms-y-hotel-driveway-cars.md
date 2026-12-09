@@ -7,6 +7,7 @@ clue: "A hotel driveway"
 missable: true
 kind: vehicle
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission:

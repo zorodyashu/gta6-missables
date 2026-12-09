@@ -16,6 +16,7 @@ opens_chapter:
 opens_note:
 time_note:
 location: "A secluded island in the Shoeless Keys, northwest of Key Lento (boat or jet ski)"
+region: [leonida-keys]
 fail_note:
 spoiler: minimal
 verified: false

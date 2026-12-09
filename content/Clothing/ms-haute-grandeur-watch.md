@@ -7,6 +7,7 @@ clue: "A thank-you from a man in trouble"
 missable: true
 kind: clothing
 tracking: lookout
+start: wild
 severity: permanent
 protagonist: any
 opens_mission:
@@ -24,6 +25,7 @@ response: "Drive him home, lose the chase, and cover for him in front of his wif
 time_limit:
 completion: none
 location: "Ocean Beach, Vice Beach"
+region: [vice-city]
 requires: []
 from_event: ev-naked-gene
 reward: "Novak Laurent Haute Grandeur, a luxury watch (one of the 34 watch Styles)"

@@ -6,6 +6,7 @@ name: "Runaway pet lizard"
 missable: true
 kind: activity
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-coming-home

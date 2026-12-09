@@ -7,6 +7,7 @@ clue: "A phone post"
 missable: true
 kind: vehicle
 tracking: lookout
+start: contact
 severity: hard
 protagonist: any
 opens_mission:

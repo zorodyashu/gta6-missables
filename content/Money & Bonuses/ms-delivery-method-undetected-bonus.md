@@ -6,6 +6,7 @@ name: "Delivery Method: undetected bonus"
 missable: true
 kind: other
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: jason
 opens_mission: m-delivery-method

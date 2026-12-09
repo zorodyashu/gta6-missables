@@ -6,6 +6,7 @@ name: "Turn up the bass at the club"
 missable: true
 kind: activity
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: any
 opens_mission: m-top-billing

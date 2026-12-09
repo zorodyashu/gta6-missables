@@ -16,6 +16,7 @@ opens_chapter:
 opens_note:
 time_note:
 location: "A house deck near Donnie's Caravan, southern Key Lento. Players report him elsewhere too"
+region: [leonida-keys]
 fail_note:
 spoiler: minimal
 verified: false

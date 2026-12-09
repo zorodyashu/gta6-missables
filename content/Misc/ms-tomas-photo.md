@@ -7,6 +7,7 @@ clue: "A photo"
 missable: true
 kind: other
 tracking: checklist
+start: mission
 severity: permanent
 protagonist: lucia
 opens_mission: m-home-sweet-home

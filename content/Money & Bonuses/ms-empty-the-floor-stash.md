@@ -6,6 +6,7 @@ name: "Empty the floor stash"
 missable: true
 kind: economy
 tracking: checklist
+start: you
 severity: permanent
 protagonist: jason
 opens_mission:

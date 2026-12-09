@@ -16,6 +16,7 @@ opens_chapter: ch02
 opens_note: "From Chapter 2 on"
 time_note: "Late at night: about 10 PM to 1 AM (GTABase) or midnight to 4 AM (Dexerto's window overlaps around midnight). Alone"
 location: "The \"Welcome to the Hellhole\" corner house on Gellhorn Avenue, north Port Gellhorn, by Draper Bay"
+region: [port-gellhorn]
 fail_note: "Dying in the fight can be retried (back to the hosts after 8 PM, or the mushrooms at the bonfire), and a shotgun left behind is recovered by replaying (Beatcop). Provoking the hosts or throwing things \"ruins\" it (GTABase); no source says whether a ruined party comes back. One guide says some players couldn't start it in Chapter 3"
 spoiler: standard
 verified: false

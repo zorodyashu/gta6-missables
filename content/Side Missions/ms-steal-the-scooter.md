@@ -7,6 +7,7 @@ for_mission: m-steal-the-scooter
 missable: true
 kind: side-mission
 tracking: checklist
+start: you
 severity: permanent
 protagonist: jason
 opens_mission:

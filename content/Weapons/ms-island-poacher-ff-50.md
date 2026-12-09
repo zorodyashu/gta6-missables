@@ -7,6 +7,7 @@ clue: "An island hunt"
 missable: true
 kind: weapon
 tracking: lookout
+start: wild
 severity: permanent
 protagonist: any
 opens_mission:
@@ -24,6 +25,7 @@ response: "Take the rifle from the man hunting you before you leave. It doesn't 
 time_limit:
 completion: unknown
 location: "Hyde Island, north Lummox County"
+region: [vice-city, mount-kalaga]
 requires: []
 from_event: ev-manhunt-hyde-island
 reward: "Island Poacher FF-50 (unique sniper rifle), plus a duffel bag of cash in the boathouse (about $15,000)"

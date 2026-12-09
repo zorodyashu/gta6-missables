@@ -6,6 +6,7 @@ name: "Vicki card (Delights Dancers)"
 missable: true
 kind: collectible
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-whats-in-the-bag

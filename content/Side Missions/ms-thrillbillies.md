@@ -7,6 +7,7 @@ for_mission: m-thrillbillies
 missable: true
 kind: side-mission
 tracking: checklist
+start: you
 severity: permanent
 protagonist: any
 opens_mission: m-coffee-break

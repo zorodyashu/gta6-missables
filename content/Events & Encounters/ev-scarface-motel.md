@@ -16,6 +16,7 @@ opens_chapter:
 opens_note:
 time_note: "Between 12 PM and 1 PM (GTABoom says until 2 PM)"
 location: "Sunlite Motel, Shore Drive, Ocean Beach"
+region: [vice-city]
 fail_note:
 spoiler: minimal
 verified: true

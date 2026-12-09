@@ -7,6 +7,7 @@ clue: "A gift"
 missable: true
 kind: vehicle
 tracking: lookout
+start: contact
 severity: permanent
 protagonist: any
 opens_mission: m-bad-driver

@@ -134,6 +134,7 @@ When the condition isn't stated, start with `not stated` and end the statement w
 | --- | --- | --- | --- |
 | `kind` | enum | ✅ | See Kinds below |
 | `tracking` | enum | ✅ | `checklist`: a known thing to do before its deadline. `lookout`: something that may come up, such as a random event or a timed encounter, that the player should keep an eye out for. |
+| `start` | enum | missable items | How you come to it, which decides where the site lists it. `wild`: you stumble on it while free-roaming (an encounter or world event); it goes under **Out in the world**. `contact`: a call, text, invite or prompt comes to you and you have to answer; under **Calls, texts and invites**. `you`: you go and start it yourself (a side mission, a pickup, a purchase); under **Closing soon** or **Do eventually**. `mission`: it happens inside a mission, so the mission starts it; must match an in-mission window. Lookouts are `wild` or `contact`, and the export check warns when `tracking` and `start` disagree. Added 2026-12-09 |
 | `severity` | enum | ✅ | `permanent`: gone for this save. `hard`: comes back, but only through a long or costly path. `soft`: can be done after the story. |
 | `protagonist` | enum | ✅ | See Protagonist below |
 | `opens` | window | ✅ | |
@@ -145,6 +146,7 @@ When the condition isn't stated, start with `not stated` and end the statement w
 | `time_limit` | text | | An in-game time limit once triggered, such as "before 4 p.m. in-game" |
 | `completion` | enum | | What missing it costs: `trophy`, `100-percent`, `none`, `unknown` |
 | `location` | text | | Where to find it, spoiler-light |
+| `region` | region[] | `wild` items | Which of the map's six regions it can happen in: `vice-city`, `leonida-keys`, `grassrivers`, `port-gellhorn` (with Kelly County), `ambrosia`, `mount-kalaga` (with Lummox County). More than one when it can turn up in several. The site's region picker hides `wild` items from other regions. Leave it empty when sources don't place it; an empty region shows everywhere. Also on encounters. Added 2026-12-09 |
 | `requires` | missable id[] | | Missables that must be done first, such as owning a garage before keeping a vehicle |
 | `reward` | text | | What you get |
 | `garage` | enum | vehicles | For a reward vehicle you keep: does it come with its own garage space? `included`: yes, the reward is a garage with the car in it. `needs-slot`: no, so have a free garage spot before you start (the app should say so). `unknown`: sources don't say. Leave it empty when no vehicle is kept. Added 2026-12-04 |
@@ -289,6 +291,7 @@ Exported to `events` in the site data (2026-12-05, per the owner: a one-time eve
 | `opens_chapter` / `opens_note` | | | When it can first appear |
 | `time_note` | text | | Time-of-day or weather conditions |
 | `location` | text | | |
+| `region` | region[] | | Same as on missables. The Events tab filters by it. Added 2026-12-09 |
 | `fail_note` | text | | How it's lost |
 
 Sections: `## What`, `## How`, `## Notes`, `## Research`. Template: `GTA Encounter`.
@@ -501,6 +504,8 @@ The export script (`tools/export-vault.ps1` in the repo) parses these notes. It 
 ## Changelog
 
 This is the schema's changelog. Changes to the guide's content go in [[GTA 6 Changelog]]. The newest date here is the model date (see **Reviewing Records**).
+
+- 2026-12-09 — Missables gain `start` (`wild` / `contact` / `you` / `mission`) and missables and encounters gain `region` (the map's six regions), per the owner: To Do splits Keep an eye out into things you stumble on in the world (filtered by the region you're in) and calls, texts and invites, while things you start yourself stay under Closing soon and Do eventually. Filled on every shown missable from its trigger and window; regions only where the notes place it (towns whose region no source gives are left empty). The exporter warns on a missing `start`, a `wild` item with no region, or `start` that disagrees with `tracking` or the window. No version bump (optional fields). No review needed.
 
 - 2026-12-09 — Missables gain an optional `lost_on` (`fail` / `pass`), per the owner: for items that hang on winning or losing an attempt, such as the iguana bet, the app shows a Passed / Failed selector so the result is on record, and the losing result counts as missed. The exporter validates and exports it, and fails the check if it's used with `for_mission`. No version bump (optional field). No review needed.
 

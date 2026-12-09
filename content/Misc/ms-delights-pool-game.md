@@ -7,6 +7,7 @@ clue: "A pool table"
 missable: true
 kind: activity
 tracking: checklist
+start: you
 severity: hard
 protagonist: any
 opens_mission: m-afternoon-delight

@@ -16,6 +16,7 @@ opens_chapter:
 opens_note: "No source gives a chapter"
 time_note: "Night only"
 location: "An airstrip in Kelly County"
+region: [port-gellhorn]
 fail_note: "Not stated. The van holding the weapon case only appears during this event"
 spoiler: minimal
 verified: true

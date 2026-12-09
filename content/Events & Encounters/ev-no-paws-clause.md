@@ -16,6 +16,7 @@ opens_chapter: ch03
 opens_note: "From Chapter 3 on. One guide met it in Chapter 5 as Jason alone"
 time_note: "Night, roughly 9 PM to 4 AM"
 location: "Miramar Drive, Crosstown, opposite the Chapter 3 apartment. Also reported in Bayside, east of Jack of Hearts"
+region: [vice-city]
 fail_note: "Wait or drive off and the police shoot Chase. The mission is then gone (GTABase, Gfinity)"
 spoiler: minimal
 verified: true
