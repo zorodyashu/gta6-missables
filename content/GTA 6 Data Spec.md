@@ -277,7 +277,7 @@ The site lists missed items in their own tab, with the reason. The player can st
 
 ## Encounter
 
-Exported to `events` in the site data (2026-12-05, per the owner: a one-time event is an experience worth not missing, even with nothing to collect). The app lists each on the Events tab with a "seen it" tick, and lists every item in `rewards` by name, hidden (`missable: false`) items included. An item that can be lost still needs its own `ms-`, which keeps its warning in To Do; link the two both ways (`rewards` here, `from_event` on the item).
+Exported to `events` in the site data (2026-12-05, per the owner: a one-time event is an experience worth not missing, even with nothing to collect). The app lists each on the Events tab with a "seen it" tick, and lists every item in `rewards` by name, hidden (`missable: false`) items included. Each exported reward also carries the item's `kind`, so the card can tag vehicles, weapons and upgrades. An item that can be lost still needs its own `ms-`, which keeps its warning in To Do; link the two both ways (`rewards` here, `from_event` on the item).
 
 | Field | Type | Required | Notes |
 | --- | --- | --- | --- |

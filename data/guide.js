@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-11T09:01:29",
+    "generated":  "2026-12-11T14:57:43",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -13618,6 +13618,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-dumpster-k17-mcd",
                                            "name":  "Dumpster K17 MCD",
+                                           "kind":  "weapon",
                                            "tracked":  false
                                        }
                                    ],
@@ -13674,6 +13675,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-j-and-l-baseball-caps",
                                            "name":  "J and L baseball caps (Mario hats)",
+                                           "kind":  "clothing",
                                            "tracked":  false
                                        }
                                    ],
@@ -13707,6 +13709,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-furry-dw-9",
                                            "name":  "Furry DW-9",
+                                           "kind":  "weapon",
                                            "tracked":  true
                                        }
                                    ],
@@ -13743,6 +13746,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-crabshack-vf5",
                                            "name":  "Crabshack VF5",
+                                           "kind":  "weapon",
                                            "tracked":  false
                                        }
                                    ],
@@ -13800,6 +13804,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-island-poacher-ff-50",
                                            "name":  "Island Poacher FF-50",
+                                           "kind":  "weapon",
                                            "tracked":  true
                                        }
                                    ],
@@ -13835,6 +13840,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-iguana-bet-focus",
                                            "name":  "Iguana bet Focus boost",
+                                           "kind":  "upgrade",
                                            "tracked":  true
                                        }
                                    ],
@@ -13925,6 +13931,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-defeat-satan",
                                            "name":  "Defeat Satan (Circles of Hell)",
+                                           "kind":  "upgrade",
                                            "tracked":  true
                                        }
                                    ],
@@ -13966,6 +13973,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-haute-grandeur-watch",
                                            "name":  "Novak Laurent Haute Grandeur watch",
+                                           "kind":  "clothing",
                                            "tracked":  true
                                        }
                                    ],
@@ -14003,6 +14011,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-midlife-crisis-vf5",
                                            "name":  "Midlife Crisis VF5",
+                                           "kind":  "weapon",
                                            "tracked":  true
                                        }
                                    ],
@@ -14065,6 +14074,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-little-friend-w-10",
                                            "name":  "Little Friend W-10",
+                                           "kind":  "weapon",
                                            "tracked":  false
                                        }
                                    ],
@@ -14146,6 +14156,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-valet-dragon-gate-furia",
                                            "name":  "The Valet Mix-Up",
+                                           "kind":  "vehicle",
                                            "tracked":  true
                                        }
                                    ],
@@ -14182,11 +14193,13 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-tommy-vercetti-shirt",
                                            "name":  "Tommy Vercetti\u0027s shirt",
+                                           "kind":  "clothing",
                                            "tracked":  false
                                        },
                                        {
                                            "id":  "ms-vice-city-portal-bike",
                                            "name":  "Tommy Vercetti\u0027s bike (Vice City portal)",
+                                           "kind":  "vehicle",
                                            "tracked":  false
                                        }
                                    ],
@@ -14221,6 +14234,7 @@ window.GUIDE_DATA = {
                                        {
                                            "id":  "ms-hunters-laird-350",
                                            "name":  "Hunter\u0027s Laird 350",
+                                           "kind":  "weapon",
                                            "tracked":  true
                                        }
                                    ],
