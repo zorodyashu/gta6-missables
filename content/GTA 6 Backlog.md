@@ -36,6 +36,7 @@ The 2026-12-07 session ran items 1–6 of the old list with eight parallel agent
    - Bad Driver!: what exactly decides whether it's offered (a messy getaway, or not taking the full $10,000,000)? Read Dexerto's and Insider Gaming's Felipe pages.
    - GamesRadar's Wyman's cars page (seen only in search results) reports a possible bug: leaving the Dominator Buggy too long may stop Wyman's quest. Read it against `ms-wymans-classic-cars`.
    - Monty's pistol: 1922 or 1992? Sites split three and three.
+   - The club bass/DJ scene (`ms-top-billing-club-set`, hidden 2026-12-11): which mission has it (Headliners per gta.wiki and the owner, Top Billing per KS Gaming), is it optional, and is anything lost by skipping it? Read a Headliners walkthrough (PowerPyx and GTABase failed). If it is in Headliners, link it to `ms-dwnplys-k17`'s club notes.
 
 ## Not research
 

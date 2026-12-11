@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "generated":  "2026-12-11T08:45:54",
+    "generated":  "2026-12-11T09:01:29",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -8487,47 +8487,6 @@
                                           "https://ksgamingmedia.com/gta6/chapters/1/",
                                           "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-home-sweet-home-mission-walkthrough/",
                                           "https://www.videogameschronicle.com/guide/gta-6-home-sweet-home-mission-walkthrough/"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-top-billing-club-set",
-                          "name":  "Turn up the bass at the club",
-                          "kind":  "activity",
-                          "tracking":  "checklist",
-                          "start":  "mission",
-                          "severity":  "permanent",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-top-billing",
-                                        "when":  "start",
-                                        "chapter":  "ch03"
-                                    },
-                          "closes":  {
-                                         "mission":  "m-top-billing",
-                                         "when":  "complete",
-                                         "chapter":  "ch03",
-                                         "note":  "Before you head outside for the meeting"
-                                     },
-                          "hint":  "Before you head out to the parking lot, look for a bass dial on the dance floor, then stop by the VIP booth on the ground floor.",
-                          "completion":  "unknown",
-                          "location":  "Jack of Hearts: the bass dial on the dance floor, and the ground-floor VIP booth",
-                          "region":  [
-
-                                     ],
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Not reported",
-                          "what":  "An optional moment in the club, before you meet Real Dimez: boost the bass during the headliner\u0027s set, and have the conversation at the VIP booth.",
-                          "how":  "On the dance floor, turn up the bass dial to start Dwnfly\u0027s performance. Then listen in at the ground-floor VIP booth. Do both before you go out to the parking lot to meet Real Dimez. Nothing is upstairs.",
-                          "notes":  "The mission moves on once you go outside, so do this first.\r\n\r\n- Also called: the club scene before you meet Dimez.",
-                          "spoiler":  "minimal",
-                          "verified":  true,
-                          "sources":  [
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-3/",
-                                          "https://beebom.com/gta-6-chapter-3-missables-items/",
-                                          "https://www.ofzenandcomputing.com/gta-6-chapter-3-missables-and-items-to-get-before-it-ends/",
-                                          "https://gameriv.com/gta-6-chapter-3-all-missables/"
                                       ]
                       },
                       {
