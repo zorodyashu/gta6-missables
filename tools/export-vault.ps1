@@ -233,8 +233,8 @@ foreach ($n in $notes) {
   if ("$($n.Fm['type'])" -eq "gta-missable" -and -not (Get-Bool $n.Fm["retired"]) -and ("$($n.Fm['missable'])" -eq "false" -or "$($n.Fm['tracker'])" -eq "false")) { $hid = Get-Id $n.Fm["id"]; if ($hid) { $hiddenIds[$hid] = $true } }
 }
 # Every item's name, hidden ones included, so an event can list everything it gives (owner's call, 2026-12-05).
-$itemNames = @{}
-foreach ($n in $notes) { if ("$($n.Fm['type'])" -eq "gta-missable" -and -not (Get-Bool $n.Fm["retired"])) { $iid = Get-Id $n.Fm["id"]; if ($iid) { $itemNames[$iid] = $(if ($n.Fm["name"]) { Get-Text $n.Fm["name"] } else { Get-Text $n.H1 }) } } }
+$itemNames = @{}; $itemKinds = @{}
+foreach ($n in $notes) { if ("$($n.Fm['type'])" -eq "gta-missable" -and -not (Get-Bool $n.Fm["retired"])) { $iid = Get-Id $n.Fm["id"]; if ($iid) { $itemNames[$iid] = $(if ($n.Fm["name"]) { Get-Text $n.Fm["name"] } else { Get-Text $n.H1 }); $itemKinds[$iid] = Get-Text $n.Fm["kind"] } } }
 function Remove-Hidden($list) {
   $out = New-Object System.Collections.ArrayList
   foreach ($x in $list) { if (-not $hiddenIds.ContainsKey($x)) { [void]$out.Add($x) } }
@@ -327,7 +327,7 @@ foreach ($n in $notes) {
       $rw = New-Object System.Collections.ArrayList
       foreach ($r in (Get-IdList $fm["rewards"])) {
         if (-not $itemNames.ContainsKey($r)) { Add-Err "$rel`: rewards '$r' isn't an item record"; continue }
-        [void]$rw.Add([ordered]@{ id = $r; name = $itemNames[$r]; tracked = (-not $hiddenIds.ContainsKey($r)) })
+        [void]$rw.Add([ordered]@{ id = $r; name = $itemNames[$r]; kind = $itemKinds[$r]; tracked = (-not $hiddenIds.ContainsKey($r)) })
       }
       $rec = [ordered]@{ id = $id; name = $name; clue = (Get-Text $fm["clue"]); kind = (Get-Text $fm["kind"]); missable = (Get-Bool $fm["missable"])
         trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"]); leads_to = (Get-Id $fm["leads_to"]); rewards = $rw

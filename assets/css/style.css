@@ -235,7 +235,13 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .flag-note { color: var(--text); background: #3a3f4b; }
 .flag-action { color: #2a2002; background: var(--warn); }
 .flag-first { color: #2a1702; background: var(--hard); }
-.chip-time { color: var(--warn); background: rgba(243, 202, 98, 0.12); }
+/* Time of day and time limits stay plain (owner's call, 2026-12-11). */
+.chip-time { color: var(--text); }
+.chip-missable { color: #ff8a8f; background: rgba(199, 56, 61, 0.18); font-weight: 600; }
+.chip-decisions { color: #c4b5ff; background: rgba(160, 140, 255, 0.15); }
+.chip-kind.kind-vehicle { color: var(--ok); background: rgba(85, 207, 138, 0.14); }
+.chip-kind.kind-weapon { color: #ffa07a; background: rgba(255, 160, 122, 0.14); }
+.chip-kind.kind-upgrade { color: #f79ad6; background: rgba(247, 154, 214, 0.14); }
 .chip-completion { color: #ffe08a; background: rgba(255, 224, 138, 0.12); }
 .chip-hard { color: var(--hard); background: rgba(242, 170, 69, 0.12); }
 .chip-unverified { color: var(--warn); background: transparent; border: 1px dashed rgba(243, 202, 98, 0.6); }

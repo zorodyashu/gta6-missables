@@ -140,6 +140,10 @@
     return el;
   }
   const chip = (text, cls) => h("span", { class: "chip " + (cls || "") }, text);
+  // Vehicles, weapons and upgrades get their own colour on every card, so they stand out (owner's call, 2026-12-11).
+  const KIND_TAG = { vehicle: "🚗 Vehicle", weapon: "🔫 Weapon", upgrade: "⬆ Upgrade" };
+  const kindChip = (k) => KIND_TAG[k] ? chip(KIND_TAG[k], "chip-kind kind-" + k) : chip(KIND_LABEL[k] || k);
+  const kindTags = (kinds) => [...new Set(kinds)].filter((k) => KIND_TAG[k]).map(kindChip);
 
   // Line icons (24x24, stroked in currentColor).
   const ICONS = {
@@ -405,6 +409,23 @@
     return chip(`⚠ Missable · ${when}`, "flag flag-must");
   }
 
+  // Tags on a mission card: missables you get from it (picked up during it, or opened by it), their
+  // standout kinds, and its decisions. Side-mission warning cards aren't counted; missableChip covers those.
+  function decisionsTag(m) {
+    const n = m ? decisions.filter((d) => d.mission === m.id && decisionState(d) !== "hidden").length : 0;
+    return n ? chip(n === 1 ? "🔀 Decision" : `🔀 ${n} decisions`, "chip-decisions") : null;
+  }
+  function missionTags(m) {
+    const list = missables.filter((i) => !i.for_mission && i.opens && i.opens.mission === m.id && passesBaseFilters(i) && !itemDone(i));
+    const names = list.map(itemTitle);
+    return [
+      list.length ? h("span", { class: "chip chip-missable", title: names.join(", ") },
+        list.length <= 2 ? "⚠ Missable: " + names.join(", ") : `⚠ ${list.length} missables`) : null,
+      ...kindTags(list.map((i) => i.kind)),
+      decisionsTag(m)
+    ];
+  }
+
   // ---------- Decision rules ----------
   function decisionState(d) {
     if (d.verified === false && !state.showUnverified) return "hidden";
@@ -550,7 +571,8 @@
       item.severity === "hard" ? chip("Hard to get later", "chip-hard") : null,
       inMission(item) ? chip("During a mission", "") : START_LABEL[item.start] ? chip(START_LABEL[item.start], "chip-start") : null,
       regionChip(item),
-      chip(KIND_LABEL[item.kind] || item.kind),
+      kindChip(item.kind),
+      item.for_mission ? decisionsTag(missionById.get(item.for_mission)) : null,
       PROTAGONIST_LABEL[item.protagonist] ? chip(PROTAGONIST_LABEL[item.protagonist]) : null,
       item.verified === false ? chip("Unverified", "chip-unverified") : null
     ];
@@ -704,7 +726,9 @@
       h("div", { class: "card-body" },
         h("div", { class: "card-title" }, h("span", { class: "name" }, eventTitle(e)), red ? revealBtn(e.id) : null),
         h("div", { class: "chips" },
-          e.missable ? chip("CAN BE MISSED", "flag flag-lookout") : null,
+          e.missable ? chip("⚠ Missable", "chip-missable") : null,
+          ...kindTags(rewards.map((r) => r.kind || (itemById.get(r.id) || {}).kind)),
+          decisionsTag(e.leads_to && missionById.get(e.leads_to)),
           chip(EVENT_KIND_LABEL[e.kind] || e.kind),
           regionChip(e),
           e.recurs === "no" ? chip("One time only", "chip-hard") : e.recurs === "yes" ? chip("Comes back") : null,
@@ -855,6 +879,7 @@
       h("span", { class: "chips" },
         m.kind === "side" ? chip("Side") : chip("Story"),
         missableChip(m),
+        ...missionTags(m),
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
         cf.chip,
         PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null,
@@ -880,6 +905,7 @@
           h("div", { class: "chips" },
             m.kind === "side" ? chip("Side") : chip("Story"),
             m.point_of_no_return ? chip("⛔ Point of no return", "flag flag-must") : null,
+            ...missionTags(m),
             cf.chip,
             PROTAGONIST_LABEL[m.protagonist] ? chip(PROTAGONIST_LABEL[m.protagonist]) : null),
           cf.panel),
@@ -938,7 +964,6 @@
     const done = mDone(m.id) || doneAnc.has(m.id);
     const avail = missionAvailable(m);
     const closesHere = missables.filter((i) => i.closes && i.closes.mission === m.id && passesBaseFilters(i)).length;
-    const decs = decisions.filter((d) => d.mission === m.id).length;
     const risk = avail && tracked ? atRisk(m) : { first: [], locks: [] };
     const cf = avail && tracked ? closesFlag(m, "mi-") : { chip: null, panel: null };
     const own = (arr) => arr.filter((i) => !i.for_mission).length;
@@ -957,12 +982,12 @@
         m.kind === "side" ? chip("Side") : null,
         avail && tracked && !missionMissed(m) ? chip("Available", "chip-next") : null,
         missableChip(m),
+        ...missionTags(m),
         !done && missionMissed(m) ? chip("Missed") : null,
         m.point_of_no_return ? chip("⛔ PNR", "flag flag-must") : null,
         cf.chip,
         ...riskChips({ first: own(risk.first), locks: own(risk.locks) }),
-        closesHere ? chip(`${closesHere} close here`) : null,
-        decs ? chip(`${decs} decision${decs === 1 ? "" : "s"}`) : null),
+        closesHere ? chip(`${closesHere} close here`) : null),
       cf.panel
     );
   }
