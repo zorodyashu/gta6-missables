@@ -49,6 +49,7 @@ Also on 2026-12-09, per the owner: every shown missable now says how it starts (
 - Bad Driver! (2026-12-11): ConquestCapped and games.gg say it's only offered if the Cartel Heist getaway didn't go perfectly. The tracker can't express that, so it's in the card's opening note and the warning still shows for everyone. If you never got Andrea's Felipe request, this is why; tell me and I can mark it.
 - KD's SFB 1000 (2026-12-11): now shown, closing at Sunset (Beatcop, gta6pocket, games.gg); u7buy says no cutoff is confirmed. If you see the bike in the alley after Sunset, it can go back to hidden. (The audit flags it because nothing states that Sunset needs Photo/Shoot; same gating question as above.)
 - Monty's pistol: is it the 1922 or the 1992? Sites split three and three.
+- Club scene in Top Billing (2026-12-11): all four guides put it on the ground floor (a bass dial on the dance floor, then the VIP booth), not upstairs; the old hint wrongly said DJ booth. Did you see the dial before going out to the parking lot? If the scene really isn't in Top Billing, tell me which mission it was in.
 - Donnie's Lost Drugs: Beatcop says it's lost at Tourist Trap, only Brian's drop-off completes it (Rosenberry), and Brian's Lockup is gone after Chapter 1 (Beebom, PowerPyx). Beatcop, Rosenberry and Of Zen look like one network, so that's one direct source. Make it a missable (closes at Tourist Trap, unverified, with a warning)? Buddy?: one commenter says dying while carrying Kyle's body lost the mission and the $5,000. Both unconfirmed.
 
 ## My Tasks

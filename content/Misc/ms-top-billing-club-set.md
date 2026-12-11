@@ -17,13 +17,13 @@ closes_mission: m-top-billing
 closes_when: complete
 closes_chapter: ch03
 closes_note: "Before you head outside for the meeting"
-hint: "Before you leave the club, check whether the DJ booth needs a hand."
+hint: "Before you head out to the parking lot, look for a bass dial on the dance floor, then stop by the VIP booth on the ground floor."
 trigger:
 trigger_hint:
 response:
 time_limit:
 completion: unknown
-location: "Downstairs VIP booth at the club"
+location: "Jack of Hearts: the bass dial on the dance floor, and the ground-floor VIP booth"
 requires: []
 reward: "Not reported"
 spoiler: minimal
@@ -33,6 +33,7 @@ sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
   - "https://beebom.com/gta-6-chapter-3-missables-items/"
   - "https://www.ofzenandcomputing.com/gta-6-chapter-3-missables-and-items-to-get-before-it-ends/"
+  - "https://gameriv.com/gta-6-chapter-3-all-missables/"
 tags: [gta6, gta6/item, gta6/activity, gta6/missable]
 ---
 
@@ -44,7 +45,7 @@ An optional moment in the club, before you meet Real Dimez: boost the bass durin
 
 ## How
 
-At the downstairs VIP booth, turn up the bass for Dwnfly before you go outside to meet Real Dimez.
+On the dance floor, turn up the bass dial to start Dwnfly's performance. Then listen in at the ground-floor VIP booth. Do both before you go out to the parking lot to meet Real Dimez. Nothing is upstairs.
 
 ## Notes
 
@@ -59,3 +60,4 @@ The mission moves on once you go outside, so do this first.
 - 2026-12-02: Beebom and Ofzen & Computing (Chapter 3 missables) both list the club performance (the bass dial during Dwnfly's set) and the VIP booth conversation as missable before you meet Dimez. Three sources now agree, so it's verified. None of them names a reward.
 - The owner's "before you meet the Dymas" is this item.
 - Recorded as an in-mission item that closes when the mission completes, as the spec's in-mission rule says.
+- 2026-12-11: The owner reports that in Top Billing the club's upstairs was blocked, and wondered whether the scene is in this mission at all. Re-read KS Gaming Media, Beebom, Of Zen and Computing and Gameriv (https://gameriv.com/gta-6-chapter-3-all-missables/): all four put it on the ground floor, as a bass dial on the dance floor plus the VIP booth, before the parking-lot meeting with the Dimez. KS names Top Billing; the others describe the same scene without naming the mission. No source mentions a DJ booth or upstairs, so the old hint ("check whether the DJ booth needs a hand") was misleading. Hint, location and How rewritten; window unchanged. Open Question: did the owner see the dial on the dance floor?
