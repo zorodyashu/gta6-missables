@@ -14,7 +14,7 @@ protagonist: any
 opens_mission: m-party-hard
 opens_when: complete
 opens_chapter: ch04
-opens_note: "Andrea gets in touch after Party Hard and points you to a bar in Millport"
+opens_note: "Andrea gets in touch after Party Hard and points you to a bar in Millport. Two guides say it only comes up after some Cartel Heist outcomes, not all"
 closes_mission: m-power-play
 closes_when: start
 closes_chapter: ch04
@@ -42,6 +42,8 @@ sources:
   - "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
   - "https://www.gtabase.com/gta-6/missions/bad-driver"
   - "https://egamers.io/gta-6-bad-driver-guide-tracking-down-felipe-and-deciding-his-fate/"
+  - "https://conquestcapped.com/guides/gta-6/missables/"
+  - "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
 ---
 
@@ -66,3 +68,4 @@ Play Bad Driver! (Andrea's job about Felipe) any time after Party Hard, before y
 - Trigger: the mission note says Andrea gets in touch. Recorded as `phone-call`. Unconfirmed whether it's a call or a text.
 - 2026-12-05 audit: the window opened at Party Hard, but nothing in the data put Party Hard before Power Play, so the app could close it before it opened. `m-childs-play` now requires Party Hard (GTABase). MMOSO's Chapter 4 list and FinalBoss's chapter checklist agree it's lost once Power Play starts.
 - 2026-12-07 (call or text?): still only The Droid Guy names a call. eGamers says Andrea "will get in touch" after Party Hard; MagicGameWorld says her message opens it; xboxplay and Dexerto's Felipe page don't say. None says text either, so `trigger: phone-call` stays, unconfirmed. eGamers agrees on the window (after Party Hard, gone once Power Play is played), so it's added as a source. xboxplay.games (https://xboxplay.games/gta-6/gta-6-should-you-shoot-or-spare-felipe-choice-77630) claims Bad Driver! only appears if the Cartel Heist fell short of $10,000,000. No other site says so (MagicGameWorld, eGamers, PowerPyx and GTABase tie it only to Party Hard), so it's not recorded as a condition; flagged for a check.
+- 2026-12-11: Missables audit: ConquestCapped and games.gg (Chapter 4) both say Bad Driver! is only offered if the Cartel Heist getaway didn't go perfectly (Felipe let the crew down). If the getaway went cleanly the mission never appears, so there's nothing to miss. Two sites agree, but the data can't express a condition on another mission's outcome, so it's in `opens_note` and Open Questions. A search result says another guide ties it to not taking the full $10,000,000; not read, so not cited.

@@ -76,4 +76,5 @@ Either protagonist can take it. It isn't needed for 100% completion, but both of
 - The decision inside it is d-felipes-fate.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Lead-in (2026-12-04, Backlog item 9): The Droid Guy says Andrea calls you after Party Hard. GTABase only says she "tells you", PowerPyx that she will "contact you", and MagicGameWorld that her message opens the mission. One source names a call and none contradicts it, so `trigger: phone-call` stays. A second source naming the call would settle it.
+- 2026-12-11: ConquestCapped (https://conquestcapped.com/guides/gta-6/missables/) and games.gg's Chapter 4 list (https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/) say it's only offered when the Cartel Heist getaway went wrong. `requires` unchanged: the condition is an outcome, not a mission. See `ms-bad-driver`.
 - Unlock: Party Hard: Andrea asks about Felipe (GTABase). Checked 2026-12-03.

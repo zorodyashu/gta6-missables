@@ -16,7 +16,9 @@ opens_note:
 closes_mission: m-safe-word
 closes_when: complete
 closes_chapter: ch03
-closes_note: "One source says you can come back to it before the heist. Treat the mission's end as the deadline."
+closes_note: "Treat the mission's end as the deadline. Three guides say you can tell Nicole you'll practise later and come back before the heist"
+closes_by: "KS Gaming Media, FinalBoss"
+closes_alt: "later: before The Cartel Heist, if you put off the practice (GTABase, gta6pocket, ConquestCapped)"
 hint: "If you're offered a chance to practice, take it now rather than later."
 trigger:
 trigger_hint:
@@ -34,6 +36,10 @@ sources:
   - "https://ksgamingmedia.com/gta6/chapters/3/"
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"
+  - "https://gta6pocket.com/en/missables/"
+  - "https://conquestcapped.com/guides/gta-6/missables/"
+  - "https://gameriv.com/gta-6-chapter-3-all-missables/"
+  - "https://www.u7buy.com/blog/gta-6-all-missable-content/"
 tags: [gta6, gta6/item, gta6/weapon, gta6/missable]
 ---
 
@@ -56,3 +62,4 @@ The pistol is Gil's Kalinga .50.
 - GTABase, KS Gaming Media (hub and checklist), and FinalBoss all say opening the practice safe in Safe Word gives Gil's Kalinga .50 and $1,500.
 - Window conflict: KS and FinalBoss say to collect it when you finish the drill, before the mission ends. GTABase notes you can tell Nicole you'll practice later and come back before the heist. Recorded with the stricter close point (Safe Word complete) so nobody misses it. If GTABase is right, the real close is the start of The Cartel Heist.
 - Protagonist: FinalBoss says Lucia. GTABase's choice note in the same mission is about Jason. Lucia is used for the safe.
+- 2026-12-11: Missables audit: gta6pocket and ConquestCapped agree with GTABase that the safe practice can wait until before The Cartel Heist; Gameriv and u7buy just say to do it in Safe Word. Now a recorded dispute (`closes_by`, `closes_alt`) with the stricter close kept.

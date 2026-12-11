@@ -28,7 +28,7 @@ Every entry on every catalogue in [[GTA 6 Coverage Protocol]], with what was dec
 | C12 | Random events | Yes (GTABase's random-events map, 560 locations, read to the end 2026-12-04; many are repeat sightings). Only rewarded or named events are logged so far | 5 | 0 | 2026-12-04 |
 | C13 | 100% Completion checklist | Yes (Red Bull, all 35 requirements, 2026-12-04) | 35 | 0 | 2026-12-04 |
 | C14 | Robberies, crime jobs and fences | Yes (GTABase Strangers and fence pages, PowerPyx, KeenGamer) | ~202 jobs in 6 types, plus ATM tips and 7 fences | 0 | 2026-12-04 |
-| C15 | Missables articles | 10 of 12 new articles read (2026-12-05); 2 refused | ~150 entries | 0 | 2026-12-05 |
+| C15 | Missables articles | 20 of 25 new articles read (2026-12-05, 2026-12-11); 5 refused | ~330 entries | 0 | 2026-12-11 |
 
 **Strangers & Freaks trophy** (8 strands needed). The strands that count are Kirk, Kyle, Yago, Pilot Pete, Papa Audacity, Alvan, Dr Merle and Freddie. Billy, Andy, Yasmani, Tyrone, Eddie Acosta and Shirley don't count. Strands stay open after the story once started, so the trophy itself isn't missable. Only a strand with a timed link (Yago's race) puts it at risk.
 
@@ -471,6 +471,52 @@ Entries that weren't a plain match:
 | Starlet Motel and Bayside books and magazines | in vault: the Chapter 2 motel copies (soft, copies elsewhere) and `ms-passion-bc-book`, `ms-two-pricks-in-the-bush` |
 | Criminal profile can't be lowered past "Unreformable" (Gamerch, Beatcop) | out: a running stat, not something to collect. The ending decisions cover its effect |
 | Sunset note at the Y Hotel desk (MMOSO, FinalBoss) | in vault: `m-sunset` (its trigger) |
+
+### Second pass (2026-12-11)
+
+A search for articles published since 2026-12-05 found ten unread ones. Three agents read them against the vault's id list.
+
+| Article | Read | Last entry seen | Result |
+| --- | --- | --- | --- |
+| Output Lag (https://outputlag.com/guides/gta-6-missables/) | yes | Shayna pickup | All matched. Second site for the Missing Persons and Thrillbillies placeholders |
+| gta6briefing (https://gta6briefing.com/guides/gta-6-missables) | yes (tail summarised) | Chapter 5 Family Savings | All matched or handled |
+| gtascoop (https://gtascoop.com/guides/gta-6-missables/) | yes | Bikini Girl from Trailer 1 | All matched |
+| gta6pocket (https://gta6pocket.com/en/missables/) | yes (FAQ summarised) | Dre'Quan's Gift | Led to `ms-kds-sfb-1000` being shown |
+| ConquestCapped (https://conquestcapped.com/guides/gta-6/missables/) | yes | Free car code puzzle | Bad Driver! condition; K17 and gym verified |
+| u7buy (https://www.u7buy.com/blog/gta-6-all-missable-content/) | yes (post-game summarised) | Race Against Yago (trophies) | All matched or handled |
+| GamerTweak (https://gamertweak.com/points-of-no-return-gta-6-missables/) | yes | Red Hulk choice | K17 and gym verified |
+| games.gg, Chapter 4 (https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/) | yes | Passion B.C. | KD's bike, Bad Driver! condition, K17, gym |
+| Gameriv, Chapter 3 (https://gameriv.com/gta-6-chapter-3-all-missables/) | yes | Nightclub interactions | All matched |
+| Beatcop, Chapter 4 (https://beatcopgame.com/gta-6-chapter-4-missables-and-items-to-get-before-it-ends/) | yes | Manual save before Sunset | KD's bike |
+| Game8 (https://game8.co/games/GTA-6/archives/638531) | 403 | — | Not read |
+| GTABase, Chapter 3 checklist | 403 | — | Not read |
+| thegameswiki | 429 again | — | Not read |
+
+Entries that weren't a plain match:
+
+| Entry | Disposition |
+| --- | --- |
+| KD's (Dre'Quan's) SFB 1000 lost when Chapter 4 ends (Beatcop, gta6pocket, games.gg; u7buy: no confirmed cutoff) | in vault: `ms-kds-sfb-1000`, now shown and verified |
+| DWNPLY's K17: stay in the club (GamerTweak, games.gg, ConquestCapped) | in vault: `ms-dwnplys-k17`, now verified |
+| Three Plate Club (Kordell's area, Ajax Gym) closes at VCIA Takedown (ConquestCapped, GamerTweak, games.gg) | in vault: `ms-ajax-gym-closes`, closure verified, still vault only: nothing unique named |
+| Bad Driver! only offered if the Cartel Heist getaway went wrong (ConquestCapped, games.gg) | in vault: `ms-bad-driver` opening note; Open Question |
+| Gil's Kalinga can wait until before The Cartel Heist (gta6pocket, ConquestCapped) | in vault: `ms-gils-kalinga-50`, now a recorded dispute |
+| Donnie's fence until Swamped; lost drugs until Tourist Trap; Vicki's dance right after Girls' Trip | in vault: sources added to the existing disputes |
+| Missing Persons and Thrillbillies before Checking Out (Output Lag) | in vault: added to the placeholder side |
+| Starlet Motel cards and magazines (several) | in vault: Victor Maravilla card and both magazines are vault only; the same articles say other copies exist |
+| Lucia's necklace via Linda's $900 bill | in vault: `d-necklace-collateral` |
+| Gutterball Moreland 850 on the motel bed in Checking Out (gta6briefing, u7buy) | not matched: the vault's Moreland 850 is the Capri Cops trunk gun. Backlog lead |
+| Wyman's revving scene pays +3% Focus and $50 (gta6pocket only) | ledger row above says nothing is lost; a stat boost would change that. Backlog lead |
+| Monty's pistol spelled 1922 (ConquestCapped, GamerTweak, gta6briefing) | Research line on `ms-montys-1992-pistol`; owner's check |
+| Pilot Pete's hangar safe (code 3718) | in vault: `ms-petes-kz-59` |
+| Status Auto Imports cars, Pete's delivery jobs, Randy's wishlist, Jack Sheepe H&L .38, Lucia's steroids, Nola outfit, Abe's $75,000 | in vault or out as before (`m-company-cars`, `m-the-last-mile-passing-the-torch`, ledger C5/C4 rows, `d-nates-offer`, `d-nola-outfit`, `m-pay-abes-fee-ch4`) |
+| Kyle's strand failing; Red Hulk choice | in vault: `m-check-out-mckittrick-farm` Notes; ledger Red Hulk row |
+| Jason's Ch1 car, house, Dinka Enduro and Crest Kayak | out as before (C10, and the car returns) |
+| Arnold's $10,000 thank-you (ConquestCapped, "unconfirmed"); Bikini Girl from Trailer 1 (gtascoop, "nobody has confirmed"); Michael's boat (easter egg) | out: the articles themselves say unconfirmed, or scenery |
+| Brian's mailbox payments before Recalibration (ConquestCapped) | not matched: no vault note names the mailbox (`ms-bank-pocket-cash` covers cash on hand at the same mission). Backlog lead |
+| Couple hangouts paused from Making Gainz to VCIA Takedown; relationship level fixed at Meet Abe | out: temporary, or covered by the finale decisions |
+
+**Title updates.** Three patches so far: Nov 23 (1.002.002), Nov 30 and Dec 8 (version labels differ between sites; all cite Rockstar's note for title update 930.087.001). Read through NiaDB's patch-notes page, Kursiv and Playday. Fixes that touch tracked content: calls that never arrived (Nov 23), story missions that didn't appear, Lucia's clothes bag, It's a Date's marker, stores staying shut after a robbery, Ultimate Edition items missing from shops, stunt-jump reward not counting (Nov 30), and Fully Catered, Power Play and The Cartel Heist's explosive bags (Dec 8). None removes or adds a missable. Notes added to the affected missions.
 
 **Prerequisite gating check (same session).** The audit found story missions that no later story mission requires: in Chapter 1 Pipework, Gear Up, Lab Fees, Just a Scratch, Unwanted Attention and Island Dreams; in Chapter 2 Moses, Daily Driver, New Look, How Do I Look?, Ambulance Chaser and Behind on Payments; in Chapter 4 Party Hard, Photo Shoot and Company Cars. GTABase and VGC were read: Child's Play comes after every other mission before Power Play (so Party Hard was added), and nothing states whether the Chapter 1 and 2 missions gate their chapter's finale. Those stay as Open Questions.
 

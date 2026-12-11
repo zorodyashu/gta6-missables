@@ -67,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - PowerPyx and FinalBoss then list a Heist Plans in Place step, which has no record.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- 2026-12-11: Title updates: the Nov 30 notes say to restart the game if it shows twice in the mission list; the Dec 8 notes fix the duplicate and the crash on completion (NiaDB patch notes, https://meowdb.com/gta6/patch-notes; Kursiv; Playday). Sources disagree on which update carries the fix.
 - Unlock: Power Play: Raul calls. It usually shows up a little after Close Surveillance and Delivery Method (GTABase). Checked 2026-12-03. `requires` was [m-team-building], which came from list order.

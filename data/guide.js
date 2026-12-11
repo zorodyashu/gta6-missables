@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-09T16:14:43",
+    "generated":  "2026-12-11T08:37:13",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -5325,7 +5325,7 @@ window.GUIDE_DATA = {
                                         "mission":  "m-party-hard",
                                         "when":  "complete",
                                         "chapter":  "ch04",
-                                        "note":  "Andrea gets in touch after Party Hard and points you to a bar in Millport"
+                                        "note":  "Andrea gets in touch after Party Hard and points you to a bar in Millport. Two guides say it only comes up after some Cartel Heist outcomes, not all"
                                     },
                           "closes":  {
                                          "mission":  "m-power-play",
@@ -5358,7 +5358,9 @@ window.GUIDE_DATA = {
                                           "https://www.mmoso.com/news/gta-6-chapter-4-missables-guide",
                                           "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5",
                                           "https://www.gtabase.com/gta-6/missions/bad-driver",
-                                          "https://egamers.io/gta-6-bad-driver-guide-tracking-down-felipe-and-deciding-his-fate/"
+                                          "https://egamers.io/gta-6-bad-driver-guide-tracking-down-felipe-and-deciding-his-fate/",
+                                          "https://conquestcapped.com/guides/gta-6/missables/",
+                                          "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
                                       ]
                       },
                       {
@@ -6392,7 +6394,11 @@ window.GUIDE_DATA = {
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
                                           "https://game-checklists.com/gta6/guides/missables/",
-                                          "https://beatcopgame.com/?p=76634"
+                                          "https://beatcopgame.com/?p=76634",
+                                          "https://gta6briefing.com/guides/gta-6-missables",
+                                          "https://www.u7buy.com/blog/gta-6-all-missable-content/",
+                                          "https://conquestcapped.com/guides/gta-6/missables/",
+                                          "https://gamertweak.com/points-of-no-return-gta-6-missables/"
                                       ]
                       },
                       {
@@ -6512,9 +6518,12 @@ window.GUIDE_DATA = {
                           "how":  "After the fight, say yes when you\u0027re asked to stay. Go past the DJ booth into the storage room to the left of the stairs, then through the next door. The pistol is on the floor. Pick it up before you leave the club.",
                           "notes":  "- Also called: the Headliners pistol.\r\n- If you miss it, replaying Headliners is reported to bring it back.",
                           "spoiler":  "minimal",
-                          "verified":  false,
+                          "verified":  true,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/weapons/dwnplys-k17"
+                                          "https://www.gtabase.com/gta-6/weapons/dwnplys-k17",
+                                          "https://gamertweak.com/points-of-no-return-gta-6-missables/",
+                                          "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/",
+                                          "https://conquestcapped.com/guides/gta-6/missables/"
                                       ]
                       },
                       {
@@ -6681,7 +6690,11 @@ window.GUIDE_DATA = {
                                           "https://game-checklists.com/gta6/guides/missables/",
                                           "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/",
                                           "https://beatcopgame.com/?p=76634",
-                                          "https://skycoach.gg/blog/gta-6/articles/all-missables"
+                                          "https://skycoach.gg/blog/gta-6/articles/all-missables",
+                                          "https://gta6pocket.com/en/missables/",
+                                          "https://conquestcapped.com/guides/gta-6/missables/",
+                                          "https://www.u7buy.com/blog/gta-6-all-missable-content/",
+                                          "https://gta6briefing.com/guides/gta-6-missables"
                                       ]
                       },
                       {
@@ -6865,7 +6878,7 @@ window.GUIDE_DATA = {
                                          "mission":  "m-safe-word",
                                          "when":  "complete",
                                          "chapter":  "ch03",
-                                         "note":  "One source says you can come back to it before the heist. Treat the mission\u0027s end as the deadline."
+                                         "note":  "Treat the mission\u0027s end as the deadline. Three guides say you can tell Nicole you\u0027ll practise later and come back before the heist"
                                      },
                           "hint":  "If you\u0027re offered a chance to practice, take it now rather than later.",
                           "completion":  "unknown",
@@ -6886,7 +6899,11 @@ window.GUIDE_DATA = {
                                           "https://www.gtabase.com/gta-6/missions/safe-word",
                                           "https://ksgamingmedia.com/gta6/chapters/3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
-                                          "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                          "https://finalboss.io/gta-6-chapter-3-walkthrough",
+                                          "https://gta6pocket.com/en/missables/",
+                                          "https://conquestcapped.com/guides/gta-6/missables/",
+                                          "https://gameriv.com/gta-6-chapter-3-all-missables/",
+                                          "https://www.u7buy.com/blog/gta-6-all-missable-content/"
                                       ]
                       },
                       {
@@ -7365,6 +7382,54 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-kds-sfb-1000",
+                          "name":  "KD\u0027s SFB 1000",
+                          "clue":  "A bike in an alley",
+                          "kind":  "vehicle",
+                          "tracking":  "lookout",
+                          "start":  "contact",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-photo-shoot",
+                                        "when":  "complete",
+                                        "chapter":  "ch04",
+                                        "note":  "A few in-game days after Photo/Shoot, when Dre\u0027Quan\u0027s Gift opens"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-sunset",
+                                         "when":  "start",
+                                         "chapter":  "ch04",
+                                         "note":  "Three guides say it\u0027s gone once the Y Hotel front desk note starts Sunset. One says no cutoff is confirmed"
+                                     },
+                          "hint":  "After the photo shoot chase, someone leaves you a bike.",
+                          "trigger":  "text",
+                          "trigger_hint":  "If someone from the photo shoot texts that he left you a gift...",
+                          "response":  "Follow the marker to the La Perle body shop and take the bike",
+                          "completion":  "none",
+                          "location":  "Alley behind the Pay \u0027n\u0027 Spray, La Perle",
+                          "region":  [
+
+                                     ],
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Nagasaki KD\u0027s SFB 1000, a standout motorbike",
+                          "garage":  "needs-slot",
+                          "what":  "KD\u0027s motorbike, left for you in an alley after the Photo/Shoot chase. A standout with no spawn point.",
+                          "how":  "Play Dre\u0027Quan\u0027s Gift when it opens a few in-game days after Photo/Shoot. Take the bike from the alley behind the La Perle Pay \u0027n\u0027 Spray, then register it in a free garage spot or sell it.",
+                          "notes":  "Also called: Dre\u0027Quan\u0027s Gift, KD\u0027s bike. The keep-or-sell choice is d-keep-or-sell-the-bike.",
+                          "spoiler":  "standard",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+                                          "https://beatcopgame.com/gta-6-chapter-4-missables-and-items-to-get-before-it-ends/",
+                                          "https://gta6pocket.com/en/missables/",
+                                          "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/",
+                                          "https://www.u7buy.com/blog/gta-6-all-missable-content/"
+                                      ]
+                      },
+                      {
                           "id":  "ms-key-lento-yard-sale",
                           "name":  "Key Lento yard sale (Gator Howling Moon T-shirt)",
                           "clue":  "Balloons and signs",
@@ -7648,7 +7713,8 @@ window.GUIDE_DATA = {
                           "spoiler":  "standard",
                           "verified":  false,
                           "sources":  [
-                                          "https://gamerch.com/gta6/1034369"
+                                          "https://gamerch.com/gta6/1034369",
+                                          "https://outputlag.com/guides/gta-6-missables/"
                                       ]
                       },
                       {
@@ -8380,7 +8446,8 @@ window.GUIDE_DATA = {
                                           "https://techwiser.com/gta-6-chapter-2-before-you-finish/",
                                           "https://game-checklists.com/gta6/guides/missables/",
                                           "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
-                                          "https://gamerch.com/gta6/1034369"
+                                          "https://gamerch.com/gta6/1034369",
+                                          "https://outputlag.com/guides/gta-6-missables/"
                                       ]
                       },
                       {
@@ -8805,7 +8872,10 @@ window.GUIDE_DATA = {
                                           "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
                                           "https://criticalhits.com.br/dicas/gta-6-guia-de-como-ver-a-danca-da-vicki-no-cabaret-delights",
                                           "https://gamewave.fr/gta-6/gta-6-comment-assister-au-spectacle-secret-de-vicki-au-club-de-strip-tease/",
-                                          "https://meowdb.com/gta6/missables"
+                                          "https://meowdb.com/gta6/missables",
+                                          "https://gta6briefing.com/guides/gta-6-missables",
+                                          "https://gamertweak.com/points-of-no-return-gta-6-missables/",
+                                          "https://conquestcapped.com/guides/gta-6/missables/"
                                       ]
                       },
                       {

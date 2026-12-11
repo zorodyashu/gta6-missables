@@ -4,23 +4,26 @@ type: gta-missable
 id: ms-kds-sfb-1000
 name: "KD's SFB 1000"
 clue: "A bike in an alley"
-missable: false
+missable: true
 kind: vehicle
-tracking: checklist
-severity: soft
+tracking: lookout
+start: contact
+severity: permanent
 protagonist: any
 opens_mission: m-photo-shoot
 opens_when: complete
 opens_chapter: ch04
 opens_note: "A few in-game days after Photo/Shoot, when Dre'Quan's Gift opens"
-closes_mission:
-closes_when:
-closes_chapter:
-closes_note:
+closes_mission: m-sunset
+closes_when: start
+closes_chapter: ch04
+closes_note: "Three guides say it's gone once the Y Hotel front desk note starts Sunset. One says no cutoff is confirmed"
+closes_by: "Beatcop, gta6pocket, games.gg"
+closes_alt: "may not be lost: u7buy says no permanent cutoff is confirmed"
 hint: "After the photo shoot chase, someone leaves you a bike."
-trigger:
-trigger_hint:
-response:
+trigger: text
+trigger_hint: "If someone from the photo shoot texts that he left you a gift..."
+response: "Follow the marker to the La Perle body shop and take the bike"
 time_limit:
 completion: none
 location: "Alley behind the Pay 'n' Spray, La Perle"
@@ -29,11 +32,15 @@ from_event:
 reward: "Nagasaki KD's SFB 1000, a standout motorbike"
 garage: needs-slot
 spoiler: standard
-verified: false
+verified: true
 reviewed: 2026-12-04
 sources:
   - "https://game-checklists.com/gta6/standout-vehicles-checklist/"
-tags: [gta6, gta6/item, gta6/vehicle]
+  - "https://beatcopgame.com/gta-6-chapter-4-missables-and-items-to-get-before-it-ends/"
+  - "https://gta6pocket.com/en/missables/"
+  - "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+  - "https://www.u7buy.com/blog/gta-6-all-missable-content/"
+tags: [gta6, gta6/item, gta6/vehicle, gta6/missable]
 ---
 
 # KD's SFB 1000
@@ -54,4 +61,6 @@ Also called: Dre'Quan's Gift, KD's bike. The keep-or-sell choice is d-keep-or-se
 
 - game-checklists (standout #86): left in an alley behind a Pay 'n' Spray in La Perle a few in-game days after the Chapter 4 Photo/Shoot chase, once Dre'Quan's Gift unlocks.
 - The vault's m-drequans-gift (PowerPyx) gives the same bike and place, so the facts agree, but only one source was opened for this note.
-- No source says it can be missed, so `missable: false`. `garage: needs-slot` because a registered standout needs a free slot (KeenGamer, game-checklists).
+- No source said it can be missed, so it was `missable: false` until 2026-12-11. `garage: needs-slot` because a registered standout needs a free slot (KeenGamer, game-checklists).
+- 2026-12-11: Missables audit: Beatcop's Chapter 4 list, gta6pocket and games.gg (Chapter 4) all list Dre'Quan's gift as missable, lost when free roam ends at the Y Hotel note (Sunset). u7buy lists it but says no permanent cutoff is confirmed. Three sites agree, so it's now shown: `missable: true`, closing at Sunset, `verified: true`, with u7buy's claim in `closes_alt`. Modelled on `ms-collect-felipes-gift`. `m-drequans-gift` stays `missable: false`: no source says the mission itself closes.
+- 2026-12-11: The audit's window-order check flags this record: it opens after Photo/Shoot, and no source says Sunset needs Photo/Shoot (Photo/Shoot is one of the Chapter 4 story missions no later mission is known to require; ledger, C15 gating check). Left as is: Photo/Shoot is a story mission, so in practice it comes before Sunset. Open Question.

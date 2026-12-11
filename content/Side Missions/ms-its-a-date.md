@@ -57,3 +57,4 @@ If the marker doesn't show up, KS Gaming Media says a title update fixes it.
 - PowerPyx's Making Gainz page says the couple can't be together in public from that mission until VCIA Takedown.
 - No source says it closes for good, so it's `severity: soft` with no close. `verified: false` because the window after Making Gainz is unconfirmed.
 - 2026-12-05: retired, per the owner. A warning for a side mission with no deadline; it was `missable: false` and never reached the site. The mission itself stays on the site as a side mission.
+- 2026-12-11: Title update (Nov 30): the disappearing map marker for It's a Date is listed as fixed (NiaDB patch notes, https://meowdb.com/gta6/patch-notes; Kursiv, https://uz.kursiv.media/en/2026-12-01/gta-6-november-30-patch-notes/). Agrees with KS Gaming Media's note.

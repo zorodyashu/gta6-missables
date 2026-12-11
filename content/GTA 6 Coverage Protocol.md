@@ -123,7 +123,7 @@ Last full audit: 2026-12-03. All 130 missions have an Unlock line, 55 `requires`
 
 ## 7. Missables audit
 
-A cheaper, repeatable check on the tracker itself. It asks: does every missables article's entry have a record, and does every tracked record hold up (window, sources, linked missions)? Run it **when a new missables article appears, after a research session adds or moves missables, and before calling a chapter done.** Last run: 2026-12-05.
+A cheaper, repeatable check on the tracker itself. It asks: does every missables article's entry have a record, and does every tracked record hold up (window, sources, linked missions)? Run it **when a new missables article appears, after a research session adds or moves missables, and before calling a chapter done.** Last run: 2026-12-11.
 
 **1. Run the audit script** (read-only, a few seconds):
 
@@ -155,4 +155,6 @@ It prints five lists. Each is a work queue, and none needs the notes opened to b
 
 **5. Record it.** Add the articles to the C15 list with what each produced, a changelog row for each field change, and rerun steps 1 and 7 of §3 (`export-vault.ps1 -CheckOnly`).
 
-**Sites that refuse fetches** (don't retry them): MetaForge (403), exitlag (403), thegameswiki (429, try later), KeenGamer Chapter 4 (404), Beebom Chapter 5 (404).
+**Sites that refuse fetches** (don't retry them): MetaForge (403), exitlag (403), Game8 (403), thegameswiki (429, try later), KeenGamer Chapter 4 (404), Beebom Chapter 5 (404). GTABase returned 403 on 2026-12-07 and 2026-12-11.
+
+**Game updates.** When patch notes come out, read them (NiaDB keeps a list: https://meowdb.com/gta6/patch-notes) for fixes to calls, missions that don't appear, or items that don't spawn. Note the fix on the affected record, and list the patch in the ledger's C15 section.

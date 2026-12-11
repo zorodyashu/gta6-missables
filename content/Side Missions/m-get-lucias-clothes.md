@@ -67,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Added 2026-12-05, per the owner: each Coming Home errand gets its own mission note, since each can be missed on its own. GTABase lists it as an optional side mission (Chapter 1, giver Lucia), and PowerPyx has its own walkthrough.
 - Take the bag to the prison pickup in Coming Home and Lucia changes into the clothes (GTABase and PowerPyx Coming Home pages, gta.wiki). Both sites advise driving carefully so the bag isn't lost, and neither says what happens if it is.
 - Neither GTABase nor PowerPyx says when it closes or how it can fail. The close at the start of Coming Home comes from `ms-lucias-clothes`, whose sources say the errands must be done before Lucia is picked up.
+- 2026-12-11: Title update (Nov 30): fixes Jason sometimes losing the bag with Lucia's clothes in it (NiaDB patch notes, https://meowdb.com/gta6/patch-notes; Kursiv, https://uz.kursiv.media/en/2026-12-01/gta-6-november-30-patch-notes/).
 - Unlock: Feng Shui (PowerPyx gives "Finished Feng Shui" as the requirement; GTABase's Coming Home page puts the errands in the wait before Lucia's release call). Checked 2026-12-05.

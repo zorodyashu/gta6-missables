@@ -19,7 +19,7 @@ closes_when: complete
 closes_chapter: ch01
 closes_note: "Sources disagree. One guide says the payout is gone once Swamped is done; others say the drops last until Tourist Trap. Sell before Clear Skies for Donnie's better price"
 closes_by: "Of Zen and Computing (player reports)"
-closes_alt: "later: Tourist Trap, after which the drops can't be collected (game-checklists player reports, Beatcop, KeenGamer)"
+closes_alt: "later: Tourist Trap, after which the drops can't be collected (game-checklists player reports, Beatcop, KeenGamer, gta6pocket, ConquestCapped, u7buy; gta6briefing says the chapter's end)"
 hint: "Some packages went missing north of town. Search the marked areas."
 trigger:
 trigger_hint: "A call after Down to Earth about drugs lost in the swamp; four search zones appear"
@@ -40,6 +40,10 @@ sources:
   - "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/"
   - "https://beatcopgame.com/?p=76634"
   - "https://skycoach.gg/blog/gta-6/articles/all-missables"
+  - "https://gta6pocket.com/en/missables/"
+  - "https://conquestcapped.com/guides/gta-6/missables/"
+  - "https://www.u7buy.com/blog/gta-6-all-missable-content/"
+  - "https://gta6briefing.com/guides/gta-6-missables"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
 ---
 
@@ -65,3 +69,4 @@ See ms-donnies-fence for the better-paying buyer, who has an earlier deadline.
 - 2026-12-03 game-checklists sweep: game-checklists.com: clear all four zones and sell before Clear Skies (Donnie stops paying after it); Brian's Lockup also buys the bag for $1,200; players report the drops can't be collected once Chapter 1 ends. Close moved from chapter-only to the start of Tourist Trap on that report. The same page calls it Donnie's lost drugs, so PowerPyx's Donnie's Lost Drugs is this job, not a separate one.
 - 2026-12-05 article sweep: Of Zen and Computing reports the payout is lost once Swamped is done; Beatcop says before Tourist Trap; Skycoach names no closer. Unchanged: the closes_note already says to sell before Clear Skies.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check. The close moved from Tourist Trap to the end of Swamped.
+- 2026-12-11: Missables audit: gta6pocket, ConquestCapped and u7buy put the deadline at Tourist Trap, and gta6briefing at the chapter's end. gta6pocket also says to sell before Swamped, which fits the Donnie's-price advice. The package count differs (ConquestCapped: four, gta6pocket: nine). Placeholder unchanged.
