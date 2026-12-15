@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-15T11:26:14",
+    "generated":  "2026-12-15T11:40:32",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -840,7 +840,8 @@ window.GUIDE_DATA = {
                                          "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-1/",
                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
-                                         "https://game-checklists.com/gta6/guides/missables/"
+                                         "https://game-checklists.com/gta6/guides/missables/",
+                                         "https://gamesfuze.com/locations/gta-6-find-the-lost-drugs-all-package-locations/"
                                      ]
                      },
                      {
@@ -1054,7 +1055,8 @@ window.GUIDE_DATA = {
                                          "https://www.rosenberryrooms.com/gta-6-donnies-lost-drugs-side-mission/",
                                          "https://beebom.com/gta-6-fence-locations/",
                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
-                                         "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/"
+                                         "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
+                                         "https://www.ofzenandcomputing.com/gta-6-tourist-trap-mission-guide-chapter-1-point/"
                                      ]
                      },
                      {
@@ -3438,7 +3440,8 @@ window.GUIDE_DATA = {
                                          "https://ksgamingmedia.com/gta6/chapters/3/",
                                          "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                          "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions",
-                                         "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+                                         "https://www.gtabase.com/gta-6/strangers/brother-to-brother",
+                                         "https://gameriv.com/gta-6-how-to-unlock-yagos-secret-race/"
                                      ]
                      },
                      {
@@ -4289,7 +4292,8 @@ window.GUIDE_DATA = {
                                          "https://ksgamingmedia.com/gta6/guides/chapter-4/",
                                          "https://www.gtabase.com/gta-6/missions/bad-driver",
                                          "https://thedroidguy.com/gta-6-bad-driver-mission-1294329",
-                                         "https://www.magicgameworld.com/?p=151502"
+                                         "https://www.magicgameworld.com/?p=151502",
+                                         "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/"
                                      ]
                      },
                      {
@@ -5259,7 +5263,9 @@ window.GUIDE_DATA = {
                                           "https://beebom.com/gta-6-chapter-1-missable-items-activities/",
                                           "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-home-sweet-home-mission-walkthrough/",
                                           "https://www.videogameschronicle.com/guide/gta-6-home-sweet-home-mission-walkthrough/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://gta.wiki/wiki/Home_Sweet_Home",
+                                          "https://gamesfuze.com/guides/gta-6-things-youll-lose-after-chapter-1-and-what-to-do-before/"
                                       ]
                       },
                       {
@@ -5360,7 +5366,9 @@ window.GUIDE_DATA = {
                                           "https://www.gtabase.com/gta-6/missions/bad-driver",
                                           "https://egamers.io/gta-6-bad-driver-guide-tracking-down-felipe-and-deciding-his-fate/",
                                           "https://conquestcapped.com/guides/gta-6/missables/",
-                                          "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/"
+                                          "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/",
+                                          "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
+                                          "https://beatcopgame.com/gta-6-chapter-4-missables-and-items-to-get-before-it-ends/"
                                       ]
                       },
                       {
@@ -5492,7 +5500,11 @@ window.GUIDE_DATA = {
                                           "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
                                           "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606",
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
-                                          "https://finalboss.io/gta-6-chapter-1-walkthrough"
+                                          "https://finalboss.io/gta-6-chapter-1-walkthrough",
+                                          "https://conquestcapped.com/guides/gta-6/missables/",
+                                          "https://egamers.io/gta-6-tourist-trap-what-you-lose-for-good-once-the-mission-begins/",
+                                          "https://www.ofzenandcomputing.com/gta-6-tourist-trap-mission-guide-chapter-1-point/",
+                                          "https://techwiser.com/gta-6-chapter-1-before-you-finish/"
                                       ]
                       },
                       {
@@ -5615,6 +5627,44 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-brians-mailbox-payments",
+                          "name":  "Collect the payments in the mailbox",
+                          "kind":  "economy",
+                          "tracking":  "checklist",
+                          "start":  "you",
+                          "severity":  "permanent",
+                          "protagonist":  "jason",
+                          "opens":  {
+                                        "chapter":  "ch01",
+                                        "note":  "Job payments arrive in the mailbox at Jason\u0027s house during Chapter 1"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-recalibration",
+                                         "when":  "start",
+                                         "chapter":  "ch01",
+                                         "note":  "Sources disagree: one says before Recalibration, another before the end of Chapter 1. Recalibration is the earlier claim"
+                                     },
+                          "hint":  "Check the mailbox at home before the late-chapter run.",
+                          "completion":  "none",
+                          "location":  "The mailbox at Jason\u0027s house",
+                          "region":  [
+
+                                     ],
+                          "requires":  [
+
+                                       ],
+                          "reward":  "Payments for Brian\u0027s jobs that are waiting to be collected",
+                          "what":  "Payments for jobs are left in the mailbox at Jason\u0027s house. Anything still uncollected doesn\u0027t carry past Chapter 1.",
+                          "how":  "Empty the mailbox before Recalibration, then bank the cash (see Bank your pocket cash).",
+                          "notes":  "- Separate from cash already on hand ([[ms-bank-pocket-cash]]): these are payments not yet picked up.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://conquestcapped.com/guides/gta-6/missables/",
+                                          "https://techwiser.com/gta-6-chapter-1-before-you-finish/"
+                                      ]
+                      },
+                      {
                           "id":  "ms-bricked-up-red-bag",
                           "name":  "Red bag in the first room",
                           "kind":  "economy",
@@ -5694,7 +5744,9 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/chapters/2/",
                                           "https://game-checklists.com/gta6/guides/missables/",
                                           "https://gameriv.com/gta-6-all-points-of-no-return/",
-                                          "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+                                          "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/",
+                                          "https://www.pushsquare.com/guides/gta-6-vice-city-narcos-collectible-card-locations",
+                                          "https://games.gg/grand-theft-auto-vi/guides/motel-collectible-cards-grand-theft-auto-6-missable-locations/"
                                       ]
                       },
                       {
@@ -5780,7 +5832,8 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/weapons/candy-suxxx-bat",
                                           "https://www.gtaboss.gg/gta-6/weapons/candy-suxxx-bat",
-                                          "https://allthings.how/?p=375272"
+                                          "https://allthings.how/?p=375272",
+                                          "https://gta.wiki/wiki/Safe_Word"
                                       ]
                       },
                       {
@@ -6147,7 +6200,8 @@ window.GUIDE_DATA = {
                                           "https://www.pushsquare.com/guides/gta-6-satan-walkthrough",
                                           "https://beatcopgame.com/?p=79006",
                                           "https://www.noobfeed.com/articles/gta-6-satan-easter-egg",
-                                          "https://thedroidguy.com/gta-6-satan-hell-mission-1306507"
+                                          "https://thedroidguy.com/gta-6-satan-hell-mission-1306507",
+                                          "https://games.gg/grand-theft-auto-vi/guides/how-to-beat-satan-in-gta-6/"
                                       ]
                       },
                       {
@@ -6398,7 +6452,8 @@ window.GUIDE_DATA = {
                                           "https://gta6briefing.com/guides/gta-6-missables",
                                           "https://www.u7buy.com/blog/gta-6-all-missable-content/",
                                           "https://conquestcapped.com/guides/gta-6/missables/",
-                                          "https://gamertweak.com/points-of-no-return-gta-6-missables/"
+                                          "https://gamertweak.com/points-of-no-return-gta-6-missables/",
+                                          "https://gamesfuze.com/locations/gta-6-find-the-lost-drugs-all-package-locations/"
                                       ]
                       },
                       {
@@ -6563,7 +6618,8 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/credit-check",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
-                                          "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                          "https://finalboss.io/gta-6-chapter-3-walkthrough",
+                                          "https://gta.wiki/wiki/Credit_Check"
                                       ]
                       },
                       {
@@ -6694,7 +6750,8 @@ window.GUIDE_DATA = {
                                           "https://gta6pocket.com/en/missables/",
                                           "https://conquestcapped.com/guides/gta-6/missables/",
                                           "https://www.u7buy.com/blog/gta-6-all-missable-content/",
-                                          "https://gta6briefing.com/guides/gta-6-missables"
+                                          "https://gta6briefing.com/guides/gta-6-missables",
+                                          "https://gamesfuze.com/locations/gta-6-find-the-lost-drugs-all-package-locations/"
                                       ]
                       },
                       {
@@ -6825,7 +6882,7 @@ window.GUIDE_DATA = {
                       },
                       {
                           "id":  "ms-ganado-retro-build",
-                          "name":  "Free retro build at the auto shop",
+                          "name":  "Free retro build at the auto shop (Ultimate Edition)",
                           "kind":  "upgrade",
                           "tracking":  "checklist",
                           "start":  "mission",
@@ -6858,7 +6915,9 @@ window.GUIDE_DATA = {
                           "verified":  true,
                           "sources":  [
                                           "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://www.jalopnik.com/2322558/gta-6-grand-theft-auto-ultimate-edition-ganado-retro-build/",
+                                          "https://www.slashgear.com/2322507/gta-6-best-early-car-upgrade-chapter-1/"
                                       ]
                       },
                       {
@@ -6903,7 +6962,8 @@ window.GUIDE_DATA = {
                                           "https://gta6pocket.com/en/missables/",
                                           "https://conquestcapped.com/guides/gta-6/missables/",
                                           "https://gameriv.com/gta-6-chapter-3-all-missables/",
-                                          "https://www.u7buy.com/blog/gta-6-all-missable-content/"
+                                          "https://www.u7buy.com/blog/gta-6-all-missable-content/",
+                                          "https://gta.wiki/wiki/Safe_Word"
                                       ]
                       },
                       {
@@ -7239,7 +7299,8 @@ window.GUIDE_DATA = {
                                           "https://www.magicgameworld.com/gta-6-hunters-laird-350-rescue-rifle-guide/",
                                           "https://www.giga.de/games/gta-6-alle-welt-events-und-zufallsereignisse-in-leonida-uebersicht-tipps--01M844KZW20P8SS992JT95XVBY",
                                           "https://timesaver.gg/blog/gta-6-random-events",
-                                          "https://shazoo.ru/2026/11/27/194767/bolee-1000-slucainyx-vstrec-v-gta-6-podstraivaiutsia-pod-deistviia-igroka"
+                                          "https://shazoo.ru/2026/11/27/194767/bolee-1000-slucainyx-vstrec-v-gta-6-podstraivaiutsia-pod-deistviia-igroka",
+                                          "https://gtaboom.com/gta-6-hunters-laird-350-random-event-c87a"
                                       ]
                       },
                       {
@@ -7426,7 +7487,8 @@ window.GUIDE_DATA = {
                                           "https://beatcopgame.com/gta-6-chapter-4-missables-and-items-to-get-before-it-ends/",
                                           "https://gta6pocket.com/en/missables/",
                                           "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/",
-                                          "https://www.u7buy.com/blog/gta-6-all-missable-content/"
+                                          "https://www.u7buy.com/blog/gta-6-all-missable-content/",
+                                          "https://powerpyx.com/gta-6-drequans-gift-walkthrough"
                                       ]
                       },
                       {
@@ -7506,7 +7568,9 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
                                           "https://www.gtaboss.gg/gta-6/guides/gta-6-mutated-strawberries",
-                                          "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/"
+                                          "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/",
+                                          "https://allthings.how/gta-6-mckittrick-giant-strawberry/",
+                                          "https://nerdschalk.com/increase-max-stamina-mutated-strawberry-gta-6/"
                                       ]
                       },
                       {
@@ -7632,7 +7696,9 @@ window.GUIDE_DATA = {
                                           "https://finalboss.io/gta-6-missables",
                                           "https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/",
                                           "https://beatcopgame.com/?p=76634",
-                                          "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5"
+                                          "https://finalboss.io/grand-theft-auto-vi-missables-checklist-for-chapters-1-5",
+                                          "https://gamesfuze.com/guides/gta-6-things-youll-lose-after-chapter-1-and-what-to-do-before/",
+                                          "https://gta.wiki/wiki/Pipework"
                                       ]
                       },
                       {
@@ -7714,7 +7780,10 @@ window.GUIDE_DATA = {
                           "verified":  false,
                           "sources":  [
                                           "https://gamerch.com/gta6/1034369",
-                                          "https://outputlag.com/guides/gta-6-missables/"
+                                          "https://outputlag.com/guides/gta-6-missables/",
+                                          "https://www.theclick.gg/?p=131750",
+                                          "https://www.ofzenandcomputing.com/how-to-find-the-serial-killer-in-gta-6-missing-persons-quest/",
+                                          "https://www.keengamer.com/articles/news/gta-6-title-update-930-087-001-fixes-progress-blockers-and-missing-story-missions/"
                                       ]
                       },
                       {
@@ -7756,7 +7825,9 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/chapters/3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough",
-                                          "https://finalboss.io/gta-6-missables"
+                                          "https://finalboss.io/gta-6-missables",
+                                          "https://gta.wiki/wiki/The_Missing_Link",
+                                          "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-missing-link-walkthrough/"
                                       ]
                       },
                       {
@@ -7837,7 +7908,8 @@ window.GUIDE_DATA = {
                           "verified":  false,
                           "sources":  [
                                           "https://game-checklists.com/gta6/guides/missables/",
-                                          "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d"
+                                          "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d",
+                                          "https://gamesfuze.com/guides/gta-6-things-youll-lose-after-chapter-1-and-what-to-do-before/"
                                       ]
                       },
                       {
@@ -7999,7 +8071,8 @@ window.GUIDE_DATA = {
                           "spoiler":  "minimal",
                           "verified":  false,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/missions/company-property"
+                                          "https://www.gtabase.com/gta-6/missions/company-property",
+                                          "https://gta.wiki/wiki/Company_Property"
                                       ]
                       },
                       {
@@ -8091,7 +8164,8 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/chapters/3/",
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions",
-                                          "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+                                          "https://www.gtabase.com/gta-6/strangers/brother-to-brother",
+                                          "https://gameriv.com/gta-6-how-to-unlock-yagos-secret-race/"
                                       ]
                       },
                       {
@@ -8215,7 +8289,8 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://game-checklists.com/gta6/standout-vehicles-checklist/",
                                           "https://libertycity.net/map/gta6/3436-sals-chino.html",
-                                          "https://www.gtaboss.gg/gta-6/vehicles/dundreary-sals-chino"
+                                          "https://www.gtaboss.gg/gta-6/vehicles/dundreary-sals-chino",
+                                          "https://games.gg/grand-theft-auto-vi/guides/how-to-get-dundreary-65-chino-in-gta-6/"
                                       ]
                       },
                       {
@@ -8253,7 +8328,8 @@ window.GUIDE_DATA = {
                           "spoiler":  "minimal",
                           "verified":  false,
                           "sources":  [
-                                          "https://www.gtabase.com/gta-6/missions/security-expert"
+                                          "https://www.gtabase.com/gta-6/missions/security-expert",
+                                          "https://gta.wiki/wiki/Security_Expert"
                                       ]
                       },
                       {
@@ -8447,7 +8523,10 @@ window.GUIDE_DATA = {
                                           "https://game-checklists.com/gta6/guides/missables/",
                                           "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/",
                                           "https://gamerch.com/gta6/1034369",
-                                          "https://outputlag.com/guides/gta-6-missables/"
+                                          "https://outputlag.com/guides/gta-6-missables/",
+                                          "https://www.noobfeed.com/articles/gta-6-mall-rats-optional-mission",
+                                          "https://www.pushsquare.com/guides/gta-6-twist-wrist-smash-grab-billy-walkthrough",
+                                          "https://gta.wiki/w/Thrillbillies"
                                       ]
                       },
                       {
@@ -8571,7 +8650,10 @@ window.GUIDE_DATA = {
                                           "https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/",
                                           "https://finalboss.io/gta-6-billy-questline",
                                           "https://finalboss.io/gta-6-missables",
-                                          "https://www.powerpyx.com/?p=367985"
+                                          "https://www.powerpyx.com/?p=367985",
+                                          "https://www.noobfeed.com/articles/gta-6-mall-rats-optional-mission",
+                                          "https://www.pushsquare.com/guides/gta-6-twist-wrist-smash-grab-billy-walkthrough",
+                                          "https://gta.wiki/wiki/Twist_Wrist,_Smash,_Grab"
                                       ]
                       },
                       {
@@ -8612,7 +8694,8 @@ window.GUIDE_DATA = {
                           "sources":  [
                                           "https://ksgamingmedia.com/gta6/guides/chapter-3/",
                                           "https://finalboss.io/gta-6-missables",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://nerdschalk.com/two-pricks-in-the-bush-location-gta-6/"
                                       ]
                       },
                       {
@@ -8786,7 +8869,8 @@ window.GUIDE_DATA = {
                                           "https://ksgamingmedia.com/gta6/guides/chapter-2/",
                                           "https://www.magicgameworld.com/gta-6-checking-out-walkthrough-chapter-2-point-of-no-return/",
                                           "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
-                                          "https://game-checklists.com/gta6/guides/missables/"
+                                          "https://game-checklists.com/gta6/guides/missables/",
+                                          "https://games.gg/grand-theft-auto-vi/guides/motel-collectible-cards-grand-theft-auto-6-missable-locations/"
                                       ]
                       },
                       {
@@ -8836,6 +8920,51 @@ window.GUIDE_DATA = {
                                           "https://gta6briefing.com/guides/gta-6-missables",
                                           "https://gamertweak.com/points-of-no-return-gta-6-missables/",
                                           "https://conquestcapped.com/guides/gta-6/missables/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-wyman-revving-focus",
+                          "name":  "Wyman\u0027s revving Focus boost",
+                          "clue":  "Engine noise outside your motel room",
+                          "kind":  "upgrade",
+                          "tracking":  "lookout",
+                          "start":  "wild",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "chapter":  "ch02",
+                                        "note":  "During the Starlet Motel stay"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-checking-out",
+                                         "when":  "start",
+                                         "chapter":  "ch02",
+                                         "note":  "The scene can\u0027t be triggered after you leave the motel"
+                                     },
+                          "hint":  "If a neighbour at the motel won\u0027t stop revving his engine, go and see what he wants.",
+                          "trigger":  "encounter",
+                          "trigger_hint":  "If someone keeps revving a car in the Starlet Motel lot…",
+                          "response":  "Go out and help Wyman with his car before Checking Out. It permanently raises max Focus.",
+                          "completion":  "none",
+                          "location":  "Starlet Motel parking lot, Port Gellhorn",
+                          "region":  [
+                                         "port-gellhorn"
+                                     ],
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A permanent max-Focus increase (+3% per The Click and gta6pocket, +2% per Nerdschalk), and possibly $50 by BuckMe text",
+                          "what":  "A permanent max-Focus boost for helping Wyman with his revving car in the Starlet Motel lot. It can only be had during the motel stay.",
+                          "how":  "When you hear a car revving outside your motel room, go out and help Wyman. Do it before Checking Out.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://www.theclick.gg/?p=126039",
+                                          "https://nerdschalk.com/focus-buff-helping-wyman-gta-6/",
+                                          "https://gta6pocket.com/en/missables/",
+                                          "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+                                          "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
+                                          "https://gta6briefing.com/guides/gta-6-missables"
                                       ]
                       },
                       {
@@ -14262,6 +14391,45 @@ window.GUIDE_DATA = {
                                        "https://www.magicgameworld.com/gta-6-hunters-laird-350-rescue-rifle-guide/",
                                        "https://www.giga.de/games/gta-6-alle-welt-events-und-zufallsereignisse-in-leonida-uebersicht-tipps--01M844KZW20P8SS992JT95XVBY",
                                        "https://shazoo.ru/2026/11/27/194767/bolee-1000-slucainyx-vstrec-v-gta-6-podstraivaiutsia-pod-deistviia-igroka"
+                                   ]
+                   },
+                   {
+                       "id":  "ev-wyman-revving",
+                       "name":  "Wyman revving his car at the motel",
+                       "clue":  "Engine noise outside your motel room",
+                       "kind":  "random-event",
+                       "missable":  true,
+                       "trigger":  "encounter",
+                       "trigger_hint":  "During the motel stay, a neighbour keeps revving his car in the Starlet Motel lot",
+                       "rewards":  [
+                                       {
+                                           "id":  "ms-wyman-revving-focus",
+                                           "name":  "Wyman\u0027s revving Focus boost",
+                                           "kind":  "upgrade",
+                                           "tracked":  true
+                                       }
+                                   ],
+                       "recurs":  "no",
+                       "protagonist":  "any",
+                       "chapter":  "ch02",
+                       "opens_note":  "During the Starlet Motel stay in Chapter 2",
+                       "location":  "Starlet Motel parking lot, Port Gellhorn",
+                       "region":  [
+                                      "port-gellhorn"
+                                  ],
+                       "fail_note":  "Can\u0027t be triggered again once you leave the motel at Checking Out (Of Zen and Computing, KeenGamer, gta6briefing). Only a save from before Checking Out brings it back (KeenGamer)",
+                       "what":  "An optional moment at the Starlet Motel: Wyman is revving his car in the lot, and helping him with it permanently raises max Focus. It\u0027s separate from the Mud Club invite, which comes in Coffee Break.",
+                       "how":  "While you\u0027re staying at the motel, go out to the lot when you hear the engine and help Wyman with his car. Do it before Checking Out.",
+                       "notes":  "- Reward: [[ms-wyman-revving-focus|Wyman\u0027s revving Focus boost]].",
+                       "spoiler":  "minimal",
+                       "verified":  true,
+                       "sources":  [
+                                       "https://www.theclick.gg/?p=126039",
+                                       "https://nerdschalk.com/focus-buff-helping-wyman-gta-6/",
+                                       "https://gta6pocket.com/en/missables/",
+                                       "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+                                       "https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/",
+                                       "https://gta6briefing.com/guides/gta-6-missables"
                                    ]
                    }
                ]

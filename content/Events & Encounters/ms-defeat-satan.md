@@ -43,6 +43,7 @@ sources:
   - "https://beatcopgame.com/?p=79006"
   - "https://www.noobfeed.com/articles/gta-6-satan-easter-egg"
   - "https://thedroidguy.com/gta-6-satan-hell-mission-1306507"
+  - "https://games.gg/grand-theft-auto-vi/guides/how-to-beat-satan-in-gta-6/"
 tags: [gta6, gta6/item, gta6/upgrade, gta6/missable]
 ---
 
@@ -72,3 +73,4 @@ From Chapter 2, go alone to the house with "Welcome to the Hellhole" painted on 
 - 2026-12-04 (events sweep): now a `lookout` linked to its event, `ev-defeat-satan`, because the risk is in how you respond inside the encounter. Re-read GTABase and Dexerto: still nothing on whether a ruined party or a left-behind shotgun comes back. GTABase's stat-boost article adds that the house stays shut if your partner is with you. Still `hard` and `verified: false`.
 - 2026-12-07 (fail-state check): Push Square says the Satan mission "is not missable" and can be visited at any time; dying lets you retry, either by going back to the hosts after 8 PM or by eating the mushrooms at the bonfire in North Kelly County. Beatcop agrees it's never missable, says death lets you retry as often as needed, and says walking away without the Comshot means replaying the mission to get it. NoobFeed disagrees: it "may be missable", as some players couldn't start it in Chapter 3; it also confirms the retry after dying. The Droid Guy summarises Push Square and VGC and adds nothing new. Nobody says what provoking the hosts does beyond "ruin" it. Per the earliest-close rule, the close is now Checking Out (start) as a placeholder, with NoobFeed in `closes_by` and the "never" claim in `closes_alt`. `severity` left `hard`. Still `verified: false`.
 - 2026-12-09 (pass/fail sweep): `lost_on: fail`, so the app shows a Passed / Failed selector. The reward hangs on how one attempt goes, and the failure cases are the ones recorded above.
+- 2026-12-15 (deep dive): games.gg says the route starts in Chapter 2, visit alone at night; dying drops you back at the camp and you retry from the throne. It gives no deadline and doesn't say whether a left-behind Comshot can be fetched later. No new site settles the Chapter 3 dispute; `verified: false`.

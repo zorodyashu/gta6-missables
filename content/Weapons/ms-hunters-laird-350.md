@@ -45,6 +45,7 @@ sources:
   - "https://www.giga.de/games/gta-6-alle-welt-events-und-zufallsereignisse-in-leonida-uebersicht-tipps--01M844KZW20P8SS992JT95XVBY"
   - "https://timesaver.gg/blog/gta-6-random-events"
   - "https://shazoo.ru/2026/11/27/194767/bolee-1000-slucainyx-vstrec-v-gta-6-podstraivaiutsia-pod-deistviia-igroka"
+  - "https://gtaboom.com/gta-6-hunters-laird-350-random-event-c87a"
 tags: [gta6, gta6/item, gta6/weapon, gta6/missable]
 ---
 
@@ -80,3 +81,4 @@ Drive the dirt roads of the Grassrivers marsh southwest of Hamlet and listen for
 - 2026-12-07 (fail-state check): repeat. timesaver.gg, GIGA and Shazoo agree on the general rule: an event you only drive past returns after a short cooldown, one you watch and then leave takes much longer and may not return, and a finished one never repeats. None covers a started-then-failed event or names this one, so whether a refused rescue comes back is still unknown. A drive-past is probably not a loss.
 - 2026-12-07: rifle by killing. holdtoreset (re-read) says you can take the rifle from the uninjured hunter by killing or subduing him; gameriv reports the same from players. Two sites agree, so the gun itself likely isn't lost by a failed rescue, only the rescue and the reported +3% Focus. MagicGameWorld (re-read) advises against trying for a drop. Recorded in `closes_alt` as a "may not be lost" claim, with `closes_by` naming the sources behind the loss. `missable` and `severity` unchanged; `verified: false`.
 - 2026-12-09 (pass/fail sweep): `lost_on: fail`, so the app shows a Passed / Failed selector. The reward hangs on how one attempt goes, and the failure cases are the ones recorded above.
+- 2026-12-15 (deep dive): GTABoom (2026-12-09) describes the event with a Decline option and says no failure, respawn or time-of-day rule is established; it gives the rifle only after the hospital drop-off at Adams-Olson Medical Center and doesn't cover taking it from the other hunter. So a refused rescue returning is still not stated by any source. The subdue route stays at two sites (holdtoreset, gameriv). No change. Recommend: keep.

@@ -35,6 +35,7 @@ sources:
   - "https://www.gtabase.com/gta-6/missions/bad-driver"
   - "https://thedroidguy.com/gta-6-bad-driver-mission-1294329"
   - "https://www.magicgameworld.com/?p=151502"
+  - "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -78,3 +79,4 @@ Either protagonist can take it. It isn't needed for 100% completion, but both of
 - Lead-in (2026-12-04, Backlog item 9): The Droid Guy says Andrea calls you after Party Hard. GTABase only says she "tells you", PowerPyx that she will "contact you", and MagicGameWorld that her message opens the mission. One source names a call and none contradicts it, so `trigger: phone-call` stays. A second source naming the call would settle it.
 - 2026-12-11: ConquestCapped (https://conquestcapped.com/guides/gta-6/missables/) and games.gg's Chapter 4 list (https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/) say it's only offered when the Cartel Heist getaway went wrong. `requires` unchanged: the condition is an outcome, not a mission. See `ms-bad-driver`.
 - Unlock: Party Hard: Andrea asks about Felipe (GTABase). Checked 2026-12-03.
+- 2026-12-15 (deep dive): Insider Gaming, games.gg and Beatcop agree it is only offered after a poor Cartel Heist getaway; PowerPyx omits the condition. Call or text still not stated. See `ms-bad-driver`.

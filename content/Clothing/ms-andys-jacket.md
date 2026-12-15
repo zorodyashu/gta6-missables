@@ -39,6 +39,8 @@ sources:
   - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-home-sweet-home-mission-walkthrough/"
   - "https://www.videogameschronicle.com/guide/gta-6-home-sweet-home-mission-walkthrough/"
   - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://gta.wiki/wiki/Home_Sweet_Home"
+  - "https://gamesfuze.com/guides/gta-6-things-youll-lose-after-chapter-1-and-what-to-do-before/"
 tags: [gta6, gta6/item, gta6/clothing, gta6/missable]
 ---
 
@@ -62,3 +64,4 @@ Tied to the escape-route decision in the same mission. Only the call-Andy route 
 - VGC says Andy hands over the jacket at the hospital and lists no stealth condition. The stealth requirement is kept because three sources state it.
 - 2026-12-03 game-checklists sweep: **Conflict.** game-checklists.com (update of 23 November) says two players report the jacket isn't lost if you skip Andy's offer: call Andy back right after escaping the house in Home Sweet Home, and a waypoint leads to her car. That contradicts the stealth condition here. The window is still inside Home Sweet Home either way, so nothing else changes. Flagged in [[GTA 6 Coverage Ledger]].
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.
+- 2026-12-15 (deep dive): No mature source settles the call-back question. gta.wiki's Home Sweet Home page doesn't mention the jacket and only says Andy collects Lucia if she gets away unnoticed. GamesFuze's "things you'll lose" guide and KeenGamer's chapter guide mention Andy only as a pre-Tourist Trap errand, which looks like a different task and isn't clearly the jacket. Magic Game World's guide refused the fetch. `closes_alt` kept as is; the stealth route stays the safe instruction.

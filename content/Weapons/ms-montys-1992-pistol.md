@@ -35,6 +35,8 @@ sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
   - "https://finalboss.io/gta-6-chapter-3-walkthrough"
   - "https://finalboss.io/gta-6-missables"
+  - "https://gta.wiki/wiki/The_Missing_Link"
+  - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-missing-link-walkthrough/"
 tags: [gta6, gta6/item, gta6/weapon, gta6/missable]
 ---
 
@@ -58,3 +60,4 @@ It's called Monty's 1992 Pistol.
 - GTABase's image caption spells it "Monty's 1922". Its link text and the other sources say 1992.
 - FinalBoss notes you can reload an older manual save to get it back. Story missions can't be replayed.
 - 2026-12-11: Missables audit: the name is split. ConquestCapped, GamerTweak and gta6briefing write 1922; Gameriv, gta6pocket and u7buy write 1992. The id stays (ids are permanent); the in-game name needs the owner's check.
+- 2026-12-15 (deep dive): Name still split. gta.wiki (https://gta.wiki/wiki/The_Missing_Link) writes "Monty's 1922"; games.gg (https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-missing-link-walkthrough/) writes 1992; VGC and allthings.how name no year. **gta.wiki also says that if you miss it in the photo room, it spawns at the pool after the mission**, which would mean it is not missable. Single-site claim, so the close is kept; worth testing in play.

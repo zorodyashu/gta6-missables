@@ -35,6 +35,7 @@ sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
   - "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions"
   - "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+  - "https://gameriv.com/gta-6-how-to-unlock-yagos-secret-race/"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -73,3 +74,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - Summary (2026-12-04): one spoiler-light sentence describing the setup, taken from `ms-race-against-yago`.
 - Order (2026-12-04, Backlog item 8): was 134, a guess. PowerPyx's mission list puts it after Ride or Die, so 225.
 - Unlock: A few in-game days after Bumper to Bumper (PowerPyx, GTABase, FinalBoss). Checked 2026-12-04. `requires` was `[m-dealers-choice]` until Join a Street Race and Bumper to Bumper got mission notes (2026-12-04).
+- 2026-12-15 (deep dive): gameriv's player reports say Brother to Brother can still unlock after the race is missed; GTABase says it needs it. Time limit not stated anywhere. See `ms-race-against-yago`.

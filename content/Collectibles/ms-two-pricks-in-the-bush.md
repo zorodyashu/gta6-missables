@@ -34,6 +34,7 @@ sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-3/"
   - "https://finalboss.io/gta-6-missables"
   - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://nerdschalk.com/two-pricks-in-the-bush-location-gta-6/"
 tags: [gta6, gta6/item, gta6/collectible, gta6/missable]
 ---
 
@@ -58,3 +59,4 @@ It's titled Two Pricks in the Bush. See also ms-passion-bc-book.
 - `completion: unknown`, for the same reason as the book.
 - 2026-12-03 game-checklists sweep: **Conflict.** game-checklists.com says it's not missable: the apartment copy goes with the apartment, but players found a second copy on a bed in a house on the north-west road of Capri, Mariana County. KS and FinalBoss say grab it before the Cartel Heist. Kept on the tracker because sources disagree (protocol rule); if a second site confirms the Capri copy, set `tracker: false`.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.
+- 2026-12-15 (deep dive): Nerdschalk (https://nerdschalk.com/two-pricks-in-the-bush-location-gta-6/) places it on the glass coffee table between the sofa and the pole, and says nothing about missability or a Capri copy. No second site for the Capri copy; still game-checklists alone (player reports).

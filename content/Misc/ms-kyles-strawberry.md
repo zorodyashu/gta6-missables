@@ -36,6 +36,8 @@ sources:
   - "https://www.gtabase.com/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6"
   - "https://www.gtaboss.gg/gta-6/guides/gta-6-mutated-strawberries"
   - "https://www.dexerto.com/wikis/gta-6/permanent-stat-upgrades/"
+  - "https://allthings.how/gta-6-mckittrick-giant-strawberry/"
+  - "https://nerdschalk.com/increase-max-stamina-mutated-strawberry-gta-6/"
 tags: [gta6, gta6/item, gta6/upgrade, gta6/missable]
 ---
 
@@ -61,3 +63,4 @@ Also called: the mutated strawberry, Kyle's berry, Hazardous Materials. Extra be
 - The vault's m-collect-chemicals-for-kyle said the berry gave a temporary boost; these three say permanent. Only extra berries are temporary.
 - Shown because two sources warn that refusing can lose it, though neither confirms it. `verified: false` until someone refuses and checks the tray.
 - 2026-12-07: Missability still unconfirmed. XboxPlay (https://xboxplay.games/gta-6/gta-6-should-you-eat-kyle-aposs-strawberries-stamina-boost-77641) agrees the Max Stamina gain is long-term and extra berries add nothing lasting, but doesn't say what refusing does. guided.news (https://guided.news/en/guides/gta-6-red-hulk-kyle-mckittrick-mutated-strawberry/) calls it a one-time permanent reward and gives no other route to it, which implies refusing loses it, but doesn't say so; it notes Kyle's next job comes either way. Push Square's walkthrough (https://www.pushsquare.com/guides/gta-6-collect-chemicals-for-kyle-walkthrough) calls the buff temporary (disagrees with the others on permanence). No change; `verified: false`.
+- 2026-12-15 (deep dive): allthings.how says a tray of strawberries sits beside Kyle's chair in the barn, you can pick one up and eat it, and Kyle says to come back "anytime"; it doesn't say what refusing does, or whether the boost is permanent. Nerdschalk shows REFUSE as a choice, explains nothing about its effect, and says only that max stamina rises. With gtaboss's note that the tray can be empty, no site shows the boost lost for good. `verified: false`.

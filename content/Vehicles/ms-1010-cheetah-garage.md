@@ -37,6 +37,9 @@ sources:
   - "https://www.gtabase.com/gta-6/properties"
   - "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
   - "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+closes_alt: "may not be lost: itemlevel (updated 2026-12-13) reports players finding the post in Chapter 4 and later"
+  - "https://beebom.com/gta-6-1010-mural-locations/"
+  - "https://itemlevel.net/?p=275622"
 tags: [gta6, gta6/item, gta6/vehicle, gta6/missable]
 ---
 
@@ -65,3 +68,4 @@ During Chapter 3, check your phone's social posts. When the free-garage offer tu
 - Found in the 2026-12-03 game-checklists sweep. See [[GTA 6 Coverage Ledger]].
 - 2026-12-04: GTABase's properties page lists Southside Storage (Salton) as a one-spot garage unlocked by finding all five 1010 murals, with the 1010 Cheetah inside. That matches meowdb's route, so the garage and car now have two sources; the deadline still has one. `garage: included`.
 - 2026-12-04 second-source pass: FandomWire's missables checklist lists the 1010 murals as a Chapter 3 missable: open 1010's Snapmatic post about the Grotti collaboration, then photograph all five murals before the Sinfrontera bank heist (The Cartel Heist). It names no reward. That's a second site saying the offer expires in Chapter 3, so `verified: true`. XboxPlay's missables guide says the same (Snapmatic post, free garage and 1010 Cheetah, post expires, Chapter 3). **Data not changed:** the closing point is still blank and `closes_note` says no second source gives a deadline; both now point to The Cartel Heist.
+- 2026-12-15 (deep dive): Yes, it is the Snapmatic post: Beebom (2026-11-28) says the @1010 post 'New 1010 X Grotti Collab' offers the free '95 Grotti Cheetah and the Southside Storage garage, appears in Chapter 3 after Dealer's Choice, and can disappear at roughly 46% to 55% story completion, so read it before Chapter 4. Viewing it starts the five-mural hunt. itemlevel (updated 2026-12-13) says players have found the post in Chapter 4 and later, and suggests checking both Snapmatic tabs outside missions or driving past Southside Storage; reloading a Chapter 3 save is the last resort. So it is lost by the post expiring with story progress, not at a named mission, and may return. Recorded in `closes_alt`. Recommend: keep the Cartel Heist close as a safe placeholder, or tie it to story percentage; treat as soft if the owner sees the post later.

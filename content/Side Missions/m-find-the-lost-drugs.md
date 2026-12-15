@@ -31,6 +31,7 @@ sources:
   - "https://ksgamingmedia.com/gta6/guides/chapter-1/"
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
   - "https://game-checklists.com/gta6/guides/missables/"
+  - "https://gamesfuze.com/locations/gta-6-find-the-lost-drugs-all-package-locations/"
 tags: [gta6, gta6/mission, gta6/side-mission, gta6/missable]
 ---
 
@@ -70,3 +71,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - 2026-12-04 (Backlog items 8 and 9): Donnie's Lost Drugs is a separate mission (`m-donnies-lost-drugs`, the dive off Key Lento after Swamped), so PowerPyx's placement of it after Don Gone doesn't apply here. PowerPyx's list puts Find the Lost Drugs after Save for the Future, so order moved from 145 to 165.
 - 2026-12-05: close moved to the end of Swamped with `ms-find-the-lost-drugs` (earliest claimed close, as a placeholder).
 - Unlock: Down to Earth: a phone call afterwards (GTABase; Beebom and KS Gaming Media agree on Down to Earth). Checked 2026-12-04.
+- 2026-12-15 (deep dive): No new closing evidence. GamesFuze's package guide (https://gamesfuze.com/locations/gta-6-find-the-lost-drugs-all-package-locations/) confirms the Down to Earth phone-call unlock but ConquestCapped says Buck Me; the unlock stays as is. See `ms-find-the-lost-drugs` for the deadline dispute.

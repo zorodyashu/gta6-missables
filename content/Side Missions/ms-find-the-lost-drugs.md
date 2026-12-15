@@ -44,6 +44,7 @@ sources:
   - "https://conquestcapped.com/guides/gta-6/missables/"
   - "https://www.u7buy.com/blog/gta-6-all-missable-content/"
   - "https://gta6briefing.com/guides/gta-6-missables"
+  - "https://gamesfuze.com/locations/gta-6-find-the-lost-drugs-all-package-locations/"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
 ---
 
@@ -70,3 +71,4 @@ See ms-donnies-fence for the better-paying buyer, who has an earlier deadline.
 - 2026-12-05 article sweep: Of Zen and Computing reports the payout is lost once Swamped is done; Beatcop says before Tourist Trap; Skycoach names no closer. Unchanged: the closes_note already says to sell before Clear Skies.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check. The close moved from Tourist Trap to the end of Swamped.
 - 2026-12-11: Missables audit: gta6pocket, ConquestCapped and u7buy put the deadline at Tourist Trap, and gta6briefing at the chapter's end. gta6pocket also says to sell before Swamped, which fits the Donnie's-price advice. The package count differs (ConquestCapped: four, gta6pocket: nine). Placeholder unchanged.
+- 2026-12-15 (deep dive): GamesFuze's package guide (https://gamesfuze.com/locations/gta-6-find-the-lost-drugs-all-package-locations/) gives no closing mission, only that the job is optional, starts from a call after Down to Earth, and is Chapter 1. It counts seven regular packages (not four or nine), with Thorpe Adventures holding a half brick of cocaine instead, and says Donnie's better price needs delivery before Clear Skies, after which Brian is the only buyer. ConquestCapped's page says it unlocks after Buck Me, not Down to Earth. gta.wiki's Tourist Trap and Swamped pages say nothing about this job. Deadline still unsettled; no field changed.

@@ -38,6 +38,9 @@ sources:
   - "https://finalboss.io/gta-6-billy-questline"
   - "https://finalboss.io/gta-6-missables"
   - "https://www.powerpyx.com/?p=367985"
+  - "https://www.noobfeed.com/articles/gta-6-mall-rats-optional-mission"
+  - "https://www.pushsquare.com/guides/gta-6-twist-wrist-smash-grab-billy-walkthrough"
+  - "https://gta.wiki/wiki/Twist_Wrist,_Smash,_Grab"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
 ---
 
@@ -63,3 +66,4 @@ Detonating too close to the van can kill the crew and fail the job (VGC).
 - FinalBoss's Chapter 2 walkthrough ties it to The Lone Rider trophy chain. That trophy only pops at the strand's end.
 - 2026-12-04 second-source pass: same as ms-thrillbillies: XboxPlay (https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710) says to finish Billy's Port Gellhorn jobs before Checking Out; still conflicts with sources saying the strand continues in Chapter 3.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.
+- 2026-12-15 (deep dive): Push Square: unlocked by finishing the Mud Club race, Billy texts about a day later, you meet in Port Gellhorn; next job is Mall Rats; no missable warning. NoobFeed (Mall Rats guide, Dec 12): do Thrillbillies and this job in Chapter 2 before Billy contacts you in Chapter 3. gta.wiki: says this job unlocks Mall Rats; chapter and deadline fields blank. KeenGamer says Billy's jobs do not block Checking Out. Nobody says whether it can be done after Checking Out. `verified: false`.

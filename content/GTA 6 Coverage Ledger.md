@@ -545,6 +545,30 @@ Entries that weren't a plain match:
 - Randy's Mamba and Thrax: "before Chapter 4 ends" in Beebom's table and "locked" in Beatcop's, neither saying they're lost; GTABase and PowerPyx say otherwise. Kept not missable; hub Open Questions.
 - Already in the vault: Bad Driver!, Shayna's ride, Francisco's LMG-6, Felipe's Gift, the Squalo, KD's bike, Yasmani's jobs, Pete's jobs, Status Auto Imports cars, the Jack Sheepe gun (shop stock), the VC Baby refusal (`d-help-mattia`).
 
+### Deep dive (2026-12-15, later the same day)
+
+Per the owner: re-check the weak spots against sources that have matured since launch. Five agents read about 110 pages: the 18 unverified missables, 20 disputed deadlines, Backlog leads and the source-answerable Open Questions, plus a sweep of late guides for anything missed. **Limit:** WebFetch refuses old.reddit.com and the search tool refuses reddit.com, so no player threads were read first-hand. GameFAQs and ResetEra turned up nothing. gta.wiki has some GTA 6 mission pages but no item pages. Late guides read: patchcrazy, games.gg's cutoff guide (Dec 13), gta6fg, ComicBook, GameRant, xboxplay, FinalBoss (Dec 1), gta6briefing (Dec 14), The Click, Nerdschalk, NoobFeed, itemlevel, timesaver.gg.
+
+| Entry | Disposition |
+| --- | --- |
+| Wyman's revving scene: permanent Focus boost (The Click, Nerdschalk, gta6pocket), gone after Checking Out (Of Zen, KeenGamer, gta6briefing) | **added**: `ev-wyman-revving`, `ms-wyman-revving-focus` (verified) |
+| Brian's mailbox payments (ConquestCapped: before Recalibration; TechWiser: before Chapter 1 ends) | **added**: `ms-brians-mailbox-payments` (verified, disputed deadline) |
+| Ganado retro build is Ultimate Edition only (Jalopnik, SlashGear) | name now says so |
+| Boobie's laptop puzzle (Dexerto FR) | in vault: it's the Del Rio Boulevard garage (`ms-del-rio-boulevard-garage`; VGC, player.one, altchar) |
+| Gutterball Moreland 850 on the motel bed | out: the Gutterball is the Kingpin Bowling pool-table gun (games.gg, RankedBoost); the bed shotgun has no stated loss |
+| Peach's Cloud Manifestick | settled: Andy's (games.gg, eGamers, KeenGamer) |
+| Polar bear protest event (games.gg: running over the protesters is final) | Backlog lead: what's lost isn't clear |
+| Backyard wrestling, Tractor Revenge | Backlog: still no source on a loss coming back |
+| Golf $10,000 for three golds | dropped: not found anywhere |
+| A second missable trophy | no: every late guide names only Positive Mental Attitude, and most say even that isn't missable |
+| Criminal profile, relationship level, Making Gainz offer, Mattia's favour | in vault: finale decisions, `d-nates-offer`, `d-help-mattia` |
+| Jason's Dancer card, Lethal by Design | Backlog: one unconfirmed site each |
+| Vicki card rooftop copy (games.gg) | `closes_alt` on `ms-vicki-card`; hub Open Questions |
+| 1010 Cheetah post expires with story progress, sometimes found later (Beebom, itemlevel) | `closes_alt` on `ms-1010-cheetah-garage` |
+| Missing Persons Chapter 3 switch problem was a bug fixed Nov 30 (The Click) | `closes_alt` on `ms-missing-persons` |
+
+Per-record findings are in each note's `## Research` line dated 2026-12-15 (deep dive). No closing points moved. Recommendations that need the owner (dye pack jammer, the club scene, the Vicki card, Impounded Vehicle) are in the hub's Open Questions.
+
 ## Chapter source audit (2026-12-02)
 
 The owner asked whether every chapter got the same depth. It didn't. Chapters 1 and 3 were checked against several dedicated missables lists; Chapters 2, 4 and 5 leaned on walkthroughs plus a single list (Beebom, or meowdb for Ch5). This audit read the remaining chapter lists. Source sites cited per chapter, counted from the notes' `sources` before the audit:

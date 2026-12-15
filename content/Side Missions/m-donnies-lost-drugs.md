@@ -35,6 +35,7 @@ sources:
   - "https://beebom.com/gta-6-fence-locations/"
   - "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/"
   - "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/"
+  - "https://www.ofzenandcomputing.com/gta-6-tourist-trap-mission-guide-chapter-1-point/"
 tags: [gta6, gta6/mission, gta6/side-mission]
 ---
 
@@ -79,3 +80,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - 2026-12-07 (fail-state check): Beatcop's page for this job says outright that it's missable: it is Chapter 1 only and goes once Tourist Trap's point of no return passes. It also warns that unspent Chapter 1 cash is gone at Chapter 2. Rosenberry Rooms says only Brian's drop-off completes the job; selling the bag anywhere else doesn't. Beebom's fence guide lists Brian's Lockup under "Unavailable After Chapter 1", agreeing with PowerPyx's fence guide. Together these point the same way: the job can only be finished at a fence that shuts with Chapter 1, so it is lost at Tourist Trap. Only Beatcop states the loss directly; PowerPyx's walkthrough, Of Zen and Computing, KeenGamer's and games.gg's Chapter 1 missables lists, VGC's Chapter 1 warning and gameriv's points-of-no-return list don't mention it. No source describes a fail state inside the job. Left `missable: false` (only the owner flips it); recommended closing at the start of Tourist Trap, `verified: false` for the close.
 - 2026-12-07: even if the job were finished late, the $1,200 is paid as cash, and KeenGamer and games.gg both say pocket cash is lost at the end of Chapter 1 (only Family Savings survives). Bank it before Tourist Trap.
 - Unlock: Swamped: Brian offers the job straight after (PowerPyx, Of Zen and Computing). Checked 2026-12-04.
+- 2026-12-15 (deep dive): Of Zen and Computing's Tourist Trap guide (https://www.ofzenandcomputing.com/gta-6-tourist-trap-mission-guide-chapter-1-point/) lists Donnie's lost drugs among Chapter 1 content that most likely won't return, but it is the same network as Beatcop and Rosenberry Rooms, so it adds no independent site. gta.wiki's Tourist Trap page and ConquestCapped's missables page say nothing about this job. Loss at Tourist Trap and the Brian-only completion still rest on that one network plus inference from the fence closures; `missable` unchanged.

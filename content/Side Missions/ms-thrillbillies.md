@@ -49,6 +49,9 @@ sources:
   - "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
   - "https://gamerch.com/gta6/1034369"
   - "https://outputlag.com/guides/gta-6-missables/"
+  - "https://www.noobfeed.com/articles/gta-6-mall-rats-optional-mission"
+  - "https://www.pushsquare.com/guides/gta-6-twist-wrist-smash-grab-billy-walkthrough"
+  - "https://gta.wiki/w/Thrillbillies"
 tags: [gta6, gta6/item, gta6/side-mission, gta6/missable]
 ---
 
@@ -81,3 +84,4 @@ Finish it and its follow-up before you leave Port Gellhorn to be safe.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.
 - 2026-12-05: Gamerch's warning to finish Wyman's Mud Club request before Checking Out refers to this job (Wyman's dirt-track race at the Thrillbilly Mud Club). That makes Gamerch a fourth site for the Checking Out close. In the Ultimate Edition, Thrillbillies also leads into Wyman's Dominator Buggy pickup and his classic car collection, so missing it may cost that too.
 - 2026-12-11: Missables audit: Output Lag says Wyman's Mud Club chain may close when Chapter 2 ends and to do it before Checking Out. It hedges ("may"). Added to the placeholder side.
+- 2026-12-15 (deep dive): KeenGamer's Prepare for Vice City page says Billy's two optional jobs "do not block" Checking Out; PowerPyx's version lists them as recommended before the move. Neither says they vanish after it. NoobFeed's Mall Rats guide (Dec 12) says to finish Thrillbillies and Twist Wrist, Smash, Grab in Chapter 2 first, then wait for Billy in Chapter 3; it says nothing on what happens if you skip them. Push Square places the follow-up job in Chapter 2 and doesn't call it missable. gta.wiki's page only says Coffee Break unlocks it and gives no deadline. So the Chapter 3 follow-up needs the Chapter 2 jobs, but no site states they close at Checking Out except the earlier-listed ones. Still disputed; `verified: false`.

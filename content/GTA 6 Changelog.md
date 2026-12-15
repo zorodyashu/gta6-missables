@@ -274,3 +274,48 @@ Every change to the guide data gets one row here: something added, removed or ad
 | 2026-12-15 | ch05 | ch05 | adjusted | Intro and Transition: full free roam returns after Operation Savage Glory; after the credits the game returns you to the start of Unfinished Business, so anything open before the finale stays open; carried cash is lost at the finale | KS Gaming Media, NiaDB, PowerPyx, games.gg, Beebom, FinalBoss | ✅ 2026-12-15 3ed1bf6 |
 | 2026-12-15 | ch04–05 | m-starting-from-zero, m-operation-savage-glory, m-unfinished-business | adjusted | Research notes from the endgame check (frozen accounts, free-roam return, post-credits return point) | Beebom, NiaDB, VGC, KS Gaming Media, PowerPyx | ✅ 2026-12-15 3ed1bf6 |
 | 2026-12-15 | ch03–04 | m-dale-mamba, m-mansion-thrax, m-delivery-day | adjusted | Research note: two guides list Randy's cars as due before Chapter 4 ends without saying they're lost; kept not missable | Beebom, Beatcop, GTABase, PowerPyx | ✅ 2026-12-15 3ed1bf6 |
+| 2026-12-15 | ch01 | ms-donnies-fence | adjusted | Added GamesFuze as a third site for the Clear Skies cutoff; still disputed | GamesFuze, KeenGamer | pending |
+| 2026-12-15 | ch01 | ms-find-the-lost-drugs | adjusted | Research only: seven packages per GamesFuze, no closing mission named | GamesFuze, ConquestCapped | pending |
+| 2026-12-15 | ch01 | m-find-the-lost-drugs | adjusted | Research only: unlock mention (Buck Me per ConquestCapped) | GamesFuze, ConquestCapped | pending |
+| 2026-12-15 | ch01 | ms-parrot-stash | adjusted | Research only: no second source for the Chapter 1 close | GamesFuze | pending |
+| 2026-12-15 | ch01 | ms-andys-jacket | adjusted | Research only: call-back dispute not settled by mature sources | gta.wiki, GamesFuze | pending |
+| 2026-12-15 | ch01 | ms-bank-pocket-cash | adjusted | Added five sites naming Tourist Trap as the wipe point to closes_alt | ConquestCapped, eGamers, Of Zen and Computing, GamesFuze, TechWiser | pending |
+| 2026-12-15 | ch01 | ms-mandys-cigar-box | adjusted | GamesFuze backs the in-mission window | GamesFuze, gta.wiki | pending |
+| 2026-12-15 | ch01 | ms-ganado-retro-build | adjusted | Edition answered: Ultimate Edition only, Chapter 1 only | Jalopnik, SlashGear | pending |
+| 2026-12-15 | ch01 | m-donnies-lost-drugs | adjusted | Research only: Tourist Trap loss still single-network | Of Zen and Computing, gta.wiki | pending |
+| 2026-12-15 | ch03 | ms-pilot-pete-escape | adjusted | Deep dive: noted no extra lockout evidence (gta.wiki); source added, no flags changed | gta.wiki | pending |
+| 2026-12-15 | ch03 | ms-security-expert-bedroom-watch | adjusted | Deep dive: no watch on gta.wiki; source added, no flags changed | gta.wiki | pending |
+| 2026-12-15 | ch03 | ms-dye-pack-jammer | adjusted | Deep dive: gta.wiki lists it as a mission objective, like NiaDB; source added, no flags changed | gta.wiki | pending |
+| 2026-12-15 | ch03 | ms-gils-kalinga-50 | adjusted | Deep dive: Gameriv and gta.wiki read, postponement still unclear; source added, no flags changed | Gameriv, gta.wiki | pending |
+| 2026-12-15 | ch03 | ms-candy-suxxx-bat | adjusted | Deep dive: re-entry still unstated; source added, no flags changed | gta.wiki, GTABoss | pending |
+| 2026-12-15 | ch03 | ms-two-pricks-in-the-bush | adjusted | Deep dive: no second site for Capri copy; source added, no flags changed | Nerdschalk | pending |
+| 2026-12-15 | ch03 | ms-montys-1992-pistol | adjusted | Deep dive: name split gta.wiki 1922 vs games.gg 1992; gta.wiki says pistol respawns at the pool; source added, no flags changed | gta.wiki, games.gg | pending |
+| 2026-12-15 | ch04 | ms-valet-dragon-gate-furia | checked | Research line only; no deadline found, still unverified | games.gg | pending |
+| 2026-12-15 | ch04 | ms-kds-sfb-1000 | checked | Research line and PowerPyx source; no source says it is available after Sunset | PowerPyx, games.gg, Beatcop | pending |
+| 2026-12-15 | ch04 | ms-sals-chino | adjusted | Added games.gg job walkthrough; dialogue lock not corroborated | games.gg | pending |
+| 2026-12-15 | ch01 | ms-hunters-laird-350 | checked | Added GTABoom source; refused-rescue return still not stated | GTABoom | pending |
+| 2026-12-15 | ch04 | ms-bad-driver | adjusted | Heist-outcome condition now on four sites; call or text still unknown; sources added | games.gg, Insider Gaming, Beatcop, PowerPyx | pending |
+| 2026-12-15 | ch04 | m-bad-driver | adjusted | Research line and source for the heist condition | Insider Gaming, games.gg, Beatcop | pending |
+| 2026-12-15 | ch02 | ms-wymans-classic-cars | checked | PowerPyx re-read: Chapter 4 start bug, Deviant fee $1,000 | PowerPyx | pending |
+| 2026-12-15 | ch02 | m-wymans-classic-car-collection | checked | Research line only | PowerPyx | pending |
+| 2026-12-15 | ch03 | ms-race-against-yago | adjusted | Added gameriv: player reports say Brother to Brother still unlocks if the race is missed; disputed | gameriv, FinalBoss, PowerPyx | pending |
+| 2026-12-15 | ch03 | m-race-against-yago | adjusted | Added gameriv source and research line | gameriv | pending |
+| 2026-12-15 | ch03 | ms-1010-cheetah-garage | adjusted | Confirmed Snapmatic post; added closes_alt from itemlevel (post still found in Chapter 4+); sources added | Beebom, itemlevel | pending |
+| 2026-12-15 | ch03 | ms-top-billing-club-set | checked | DJ light-show scene sits in Headliners, not Top Billing; stays hidden | games.gg, gta.wiki | pending |
+| 2026-12-15 | ch04 | m-dale-mamba | checked | Randy chain after Sunset: no site says the cars are lost; unchanged | gta.wiki, PowerPyx, Beatcop, Beebom | pending |
+| 2026-12-15 | ch04 | m-mansion-thrax | checked | Randy chain after Sunset: no site says the cars are lost; unchanged | gta.wiki, PowerPyx, Beatcop, Beebom | pending |
+| 2026-12-15 | ch04 | m-delivery-day | checked | Randy chain after Sunset: no site says the cars are lost; unchanged | gta.wiki, PowerPyx, Beatcop, Beebom | pending |
+| 2026-12-15 | ch04 | m-collect-the-tempesta | checked | Randy chain after Sunset: no site says the cars are lost; unchanged | gta.wiki, PowerPyx, Beatcop, Beebom | pending |
+| 2026-12-15 | ch02 | ms-missing-persons | adjusted | Research + sources: The Click (no cutoff at Checking Out), Of Zen and Computing, KeenGamer patch note; closes_alt gains the never claim | The Click, Of Zen and Computing, KeenGamer | pending |
+| 2026-12-15 | ch02 | ms-impounded-vehicle | adjusted | Research only: KeenGamer and PowerPyx gating pages re-read (Checking Out locked until Story-list jobs done) | KeenGamer, PowerPyx | pending |
+| 2026-12-15 | ch02 | ms-thrillbillies | adjusted | Research + sources: NoobFeed, Push Square, gta.wiki, KeenGamer/PowerPyx gating notes | NoobFeed, Push Square, gta.wiki | pending |
+| 2026-12-15 | ch02 | ms-twist-wrist-smash-grab | adjusted | Research + sources: NoobFeed, Push Square, gta.wiki (Mall Rats follows this job; no deadline stated) | NoobFeed, Push Square, gta.wiki | pending |
+| 2026-12-15 | ch02 | ms-defeat-satan | adjusted | Research + source: games.gg (retry after death; no deadline stated) | games.gg | pending |
+| 2026-12-15 | ch02 | ms-delights-pool-game | adjusted | Research only: KeenGamer re-read, games.gg has nothing | KeenGamer, games.gg | pending |
+| 2026-12-15 | ch02 | ms-kyles-strawberry | adjusted | Research + sources: allthings.how (barn tray, Kyle invites return), Nerdschalk | allthings.how, Nerdschalk | pending |
+| 2026-12-15 | ch02 | ms-bryson-powers-card | adjusted | Research + sources: Push Square (single copy, missable), games.gg (unconfirmed, no alternate) | Push Square, games.gg | pending |
+| 2026-12-15 | ch02 | ms-vicki-card | adjusted | Research + source: games.gg (alternate copy on a Southside rooftop); closes_alt updated | games.gg | pending |
+| 2026-12-15 | ch02 | ms-wyman-revving-focus, ev-wyman-revving | added | New lookout: helping Wyman with his revving car at the Starlet Motel gives a permanent Focus boost, lost at Checking Out | The Click, Nerdschalk, gta6pocket, KeenGamer, Of Zen and Computing, gta6briefing | pending |
+| 2026-12-15 | ch01 | ms-brians-mailbox-payments | added | New checklist item: collect job payments from the mailbox before Recalibration (or the end of Chapter 1) | ConquestCapped, TechWiser | pending |
+| 2026-12-15 | ch01 | ms-ganado-retro-build | adjusted | Name now says Ultimate Edition | Jalopnik, SlashGear, GTABase | pending |
+| 2026-12-15 | ch03 | m-peach, d-trust-halifax, m-the-missing-link | adjusted | Research notes: Cloud Manifestick goes to Andy (settled); Trust Halifax still split; Monty codes claim single-site | games.gg, eGamers, KeenGamer, gta.wiki, Dexerto FR, VGC | pending |
