@@ -321,6 +321,6 @@ Every change to the guide data gets one row here: something added, removed or ad
 | 2026-12-15 | ch03 | m-peach, d-trust-halifax, m-the-missing-link | adjusted | Research notes: Cloud Manifestick goes to Andy (settled); Trust Halifax still split; Monty codes claim single-site | games.gg, eGamers, KeenGamer, gta.wiki, Dexerto FR, VGC | ✅ 2026-12-15 f0634e0 |
 | 2026-12-15 | ch03 | ms-dye-pack-jammer | adjusted | Not missable (hidden): the pickup is a required objective of Credit Check | NiaDB, gta.wiki | ✅ 2026-12-15 7511cf5 |
 | 2026-12-15 | ch03 | ms-top-billing-club-set | retired | The DJ scene is an ordinary step in Headliners with nothing lost; Top Billing has no club scene | games.gg, gta.wiki | ✅ 2026-12-15 7511cf5 |
-| 2026-12-15 | ch02 | ms-victor-maravilla-card | adjusted | Shown as an easy grab during the motel stay (grab: true); still not missable | (owner rule) | pending |
-| 2026-12-15 | ch02 | ms-harley-card | added | Easy grab (not missable): Harley card in Delights during Afternoon Delight | gta6.house, games.gg | pending |
-| 2026-12-15 | ch01 | ms-brianna-blue-card | added | Easy grab (not missable): Brianna Blue card in the Skunk Ape Shack during Help Kirk Find Mr. Mangrove | gta.wiki, gtaboom | pending |
+| 2026-12-15 | ch02 | ms-victor-maravilla-card | adjusted | Shown as an easy grab during the motel stay (grab: true); still not missable | (owner rule) | ✅ 2026-12-15 913d44d |
+| 2026-12-15 | ch02 | ms-harley-card | added | Easy grab (not missable): Harley card in Delights during Afternoon Delight | gta6.house, games.gg | ✅ 2026-12-15 913d44d |
+| 2026-12-15 | ch01 | ms-brianna-blue-card | added | Easy grab (not missable): Brianna Blue card in the Skunk Ape Shack during Help Kirk Find Mr. Mangrove | gta.wiki, gtaboom | ✅ 2026-12-15 913d44d |
