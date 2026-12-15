@@ -32,7 +32,7 @@ It opens with a move into a suite at the Y Hotel in Ocean Beach. BuckMe Premium 
 
 ## Transition
 
-**Sunset is the point of no return.** Collecting the message at the Y Hotel front desk starts the run to the end of the chapter, and free roam pauses until Chapter 5. Finish suite extras and any time-limited pickups before you collect it. One source reports that access to your money changes during the final mission, but that isn't confirmed yet.
+**Sunset is the point of no return.** Collecting the message at the Y Hotel front desk starts the run to the end of the chapter, and free roam stays off until after Operation Savage Glory, partway into Chapter 5. Finish suite extras and any time-limited pickups before you collect it. Bank money can't be reached from Sunset until after Operation Savage Glory, so carry the cash you'll want.
 
 The last safe point is a separate manual save before collecting the front desk message.
 
@@ -108,3 +108,4 @@ SORT mission ASC
     - the BuckMe Black account
   - **Restriction:** PowerPyx says the couple can't be together in public from Making Gainz until VCIA Takedown.
   - **Unrecorded lead:** games.gg says sparing Arnold in Chapter 1 brings a message from Brian and $10,000 in Chapter 4. VGC and eGamers report no reward, so there's no record. It's for the Chapter 1 decision to settle.
+- 2026-12-15 (endgame check): free roam doesn't come back between Sunset and Chapter 5. VGC's Sunset walkthrough (https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough/) says Sunset leads straight into Starting from Zero, and KS Gaming Media's Chapter 5 guide (https://ksgamingmedia.com/gta6/guides/chapter-5/) and NiaDB (https://meowdb.com/gta6/missables) put the return of free roam after Operation Savage Glory. Beebom (https://beebom.com/gta-6-chapter-4-missables-items/) and NiaDB say the checking account is frozen from Sunset (Beebom also says "when you enter Chapter 5"); NiaDB says it reopens after Operation Savage Glory. Beebom's checklist table gives Randy's Mamba and Thrax "before Chapter 4 ends" without saying they're lost (it lists a shop gun the same way); hub Open Questions.

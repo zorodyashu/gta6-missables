@@ -38,6 +38,12 @@ The 2026-12-07 session ran items 1–6 of the old list with eight parallel agent
    - Monty's pistol: 1922 or 1992? Sites split three and three.
    - The club bass/DJ scene (`ms-top-billing-club-set`, hidden 2026-12-11): which mission has it (Headliners per gta.wiki and the owner, Top Billing per KS Gaming), is it optional, and is anything lost by skipping it? Read a Headliners walkthrough (PowerPyx and GTABase failed). If it is in Headliners, link it to `ms-dwnplys-k17`'s club notes.
 
+9. **Leads from the 2026-12-15 update check** (details in the ledger's C15 third pass):
+   - Hidden Charges: Dexerto France says to collect the hidden rewards in the apartment Boobie provides, including a laptop puzzle, before the mission ends. No vault note. Find a second site and what the puzzle gives.
+   - Randy's Mamba and Thrax after Sunset: Beebom's table says "before Chapter 4 ends", Beatcop says locked (and contradicts itself). Retry GTABase's Dale Mamba and Mansion Thrax pages, or settle in game.
+   - Identify the Chapter 4 mission Dexerto France calls "Trafic Aérien" (a long run with no free roam). Probably the Sunset run.
+   - Retry mobalytics' points-of-no-return page and FandomWire's "things before finishing Chapter 5" page (both 403 on 2026-12-15).
+
 ## Not research
 
 - **Place the random-event rule** (2026-12-07, three sites): an event you drive past comes back after a cooldown, one you watch then leave may not, and a finished one never repeats. Decide whether it belongs in the Data Spec's Encounter `recurs` guidance or the Coverage Protocol.

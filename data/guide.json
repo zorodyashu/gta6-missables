@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "generated":  "2026-12-11T14:57:43",
+    "generated":  "2026-12-15T11:26:14",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -73,7 +73,7 @@
                          "order":  4,
                          "summary":  "Jason and Lucia run their own operation out of Ocean Beach. They hire a lawyer, juggle work for several crews, and prepare the chapter\u0027s airport heist through a long run of setup missions that alternate between the two of them.",
                          "intro":  "It opens with a move into a suite at the Y Hotel in Ocean Beach. BuckMe Premium is reportedly granted at the start of the chapter. Areas in play include Ocean Beach, the airport, and Vice City Bay. Abe\u0027s legal fee is a cash step early in the chapter, so it helps to arrive with money.",
-                         "transition":  "**Sunset is the point of no return.** Collecting the message at the Y Hotel front desk starts the run to the end of the chapter, and free roam pauses until Chapter 5. Finish suite extras and any time-limited pickups before you collect it. One source reports that access to your money changes during the final mission, but that isn\u0027t confirmed yet.\r\n\r\nThe last safe point is a separate manual save before collecting the front desk message.",
+                         "transition":  "**Sunset is the point of no return.** Collecting the message at the Y Hotel front desk starts the run to the end of the chapter, and free roam stays off until after Operation Savage Glory, partway into Chapter 5. Finish suite extras and any time-limited pickups before you collect it. Bank money can\u0027t be reached from Sunset until after Operation Savage Glory, so carry the cash you\u0027ll want.\r\n\r\nThe last safe point is a separate manual save before collecting the front desk message.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [
@@ -93,8 +93,8 @@
                          "name":  "Top of the World, Ma",
                          "order":  5,
                          "summary":  "The final and shortest chapter. Jason and Lucia work together through a last stretch of jobs, settle their business with their lawyer, and head into the ending.",
-                         "intro":  "It begins when Bird in the Hand appears, once control returns after the end of Chapter 4. Locations include a penthouse, the Coast Guard and air station sites, and the port. Abe\u0027s second fee comes up late in the chapter, so bring cash.",
-                         "transition":  "**Unfinished Business is the point of no return.** After it, the ending is shaped by choices in the last two missions. The finale reportedly lets you postpone it for more free roam, and free roam returns after the credits.\r\n\r\nThere are two last safe points: a separate manual save before Unfinished Business, and another before confirming the finale, if you want to see other ending choices.",
+                         "intro":  "It carries straight on from the end of Chapter 4. The opening missions run one after another, and full free roam returns only after Operation Savage Glory, once you leave Abe\u0027s office. Locations include a penthouse, the Coast Guard and air station sites, and the port. Abe\u0027s second fee comes up late in the chapter, so bring cash.",
+                         "transition":  "**Unfinished Business is the point of no return.** After it, the ending is shaped by choices in the last two missions. Proceed at Abe\u0027s office starts the finale, and Postpone keeps free roam open. After the credits the game puts you back at the start of Unfinished Business on the same save, so anything still open before the finale stays open after it. Cash you carry is lost when the finale starts; Family Savings is kept.\r\n\r\nThere are two last safe points: a separate manual save before Unfinished Business, and another before confirming the finale, if you want to see other ending choices.",
                          "spoiler":  "minimal",
                          "verified":  true,
                          "sources":  [

@@ -67,3 +67,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - Chapter 5 pass (2026-12-02): PowerPyx lists the rewards as $50,000, the Pegassi Residences penthouse, returned weapons, gear and outfits, and the Snow Storm trophy (bronze, story, not missable). GTABase confirms $50,000 and that your pre-Chapter 5 gear is returned. Leaving the penthouse by elevator starts Honest Abe right away (both sources). No choices.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Unlock: Doggie Bag and VC Baby, both (GTABase). Checked 2026-12-03. `requires` was [m-vc-baby], which came from list order.
+- 2026-12-15: full free roam first returns after this mission, once you leave Abe's office (KS Gaming Media's Chapter 5 guide, NiaDB). The missions from Sunset up to here run one after another.

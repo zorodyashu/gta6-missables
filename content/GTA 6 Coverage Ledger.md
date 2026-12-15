@@ -28,7 +28,7 @@ Every entry on every catalogue in [[GTA 6 Coverage Protocol]], with what was dec
 | C12 | Random events | Yes (GTABase's random-events map, 560 locations, read to the end 2026-12-04; many are repeat sightings). Only rewarded or named events are logged so far | 5 | 0 | 2026-12-04 |
 | C13 | 100% Completion checklist | Yes (Red Bull, all 35 requirements, 2026-12-04) | 35 | 0 | 2026-12-04 |
 | C14 | Robberies, crime jobs and fences | Yes (GTABase Strangers and fence pages, PowerPyx, KeenGamer) | ~202 jobs in 6 types, plus ATM tips and 7 fences | 0 | 2026-12-04 |
-| C15 | Missables articles | 20 of 25 new articles read (2026-12-05, 2026-12-11); 5 refused | ~330 entries | 0 | 2026-12-11 |
+| C15 | Missables articles | 23 of 30 new articles read (2026-12-05, 2026-12-11, 2026-12-15); 7 refused | ~330 entries | 0 | 2026-12-15 |
 
 **Strangers & Freaks trophy** (8 strands needed). The strands that count are Kirk, Kyle, Yago, Pilot Pete, Papa Audacity, Alvan, Dr Merle and Freddie. Billy, Andy, Yasmani, Tyrone, Eddie Acosta and Shirley don't count. Strands stay open after the story once started, so the trophy itself isn't missable. Only a strand with a timed link (Yago's race) puts it at risk.
 
@@ -521,6 +521,29 @@ Entries that weren't a plain match:
 **Prerequisite gating check (same session).** The audit found story missions that no later story mission requires: in Chapter 1 Pipework, Gear Up, Lab Fees, Just a Scratch, Unwanted Attention and Island Dreams; in Chapter 2 Moses, Daily Driver, New Look, How Do I Look?, Ambulance Chaser and Behind on Payments; in Chapter 4 Party Hard, Photo Shoot and Company Cars. GTABase and VGC were read: Child's Play comes after every other mission before Power Play (so Party Hard was added), and nothing states whether the Chapter 1 and 2 missions gate their chapter's finale. Those stay as Open Questions.
 
 ---
+
+### Third pass and endgame check (2026-12-15)
+
+**Title updates.** None since Dec 8 (NiaDB's patch-notes page, Push Square's patch-notes guide, news searches to Dec 15). Dec 8 is 1.003.001 on PS5 (1.0.3.1 on Xbox). Insider Gaming and Vice report it also quietly removed a money glitch; nothing tracked depends on it.
+
+**New articles.** Dexerto France's points-of-no-return page (https://www.dexerto.fr/gta/points-non-retour-gta-6-quelles-missions-ne-pas-faire-immediatement-1665306/), stack-archive's trophy guide and xboxplay's trophy guide (77403) were read; Vice's Chapter 5 list (already cited) was re-read for gaps. Both trophy guides name only Positive Mental Attitude as missable (`ms-balcony-meditation`). Refused: mobalytics' points-of-no-return page (403), FandomWire (403).
+
+| Entry | Disposition |
+| --- | --- |
+| Recalibration closes Shirley's errands (Dexerto FR) | in vault: `ms-shirleys-rum`, `ms-steal-the-scooter` (Tourist Trap, earlier) |
+| Self-Defense: nothing lost, Kyle's jobs stay open (Dexerto FR) | out: says nothing is lost |
+| Laptop puzzle in the apartment Boobie provides, before Hidden Charges ends (Dexerto FR only) | not matched: no vault note. Backlog lead |
+| Photo/Shoot pauses couple activities for a while (Dexerto FR) | out: temporary (same as the 12-11 hangouts row) |
+| A French-named Chapter 4 mission ("Trafic Aérien") starts a long run with no free roam (Dexerto FR) | likely the Sunset run (see endgame below); name not matched. Backlog lead |
+| Relationship level fixed for good at the end (Dexerto FR, FandomWire snippet) | out: covered by the finale decisions |
+| Pegassi Toros outside Pegassi Residences, before moving in (Vice) | out: the same page says another is on the Vice Beach strip |
+| Carried cash lost at the finale (Vice) | in vault: `ms-bank-cash-before-finale` |
+
+**Endgame check (per the owner: what must be done before the last story run, and what waits until after the credits).** Read VGC's Sunset walkthrough and Chapter 5 list, KS Gaming Media's Chapter 5 page and guide, PowerPyx's Unfinished Business page, Beebom's Chapter 4 missables and free-roam-after-ending pages, games.gg's continue-playing page, FinalBoss's ending/post-game page, NiaDB's missables page, Beatcop's Chapter 4 page and gamertagmythras' after-the-story page. Findings, recorded on the Chapter 4 and 5 notes:
+- Sunset ends free roam, which doesn't return until after Operation Savage Glory (VGC, KS guide, NiaDB). The checking account is frozen over the same stretch (Beebom, NiaDB). Every tracked Chapter 4 missable already closes at or before Sunset.
+- After the credits you're returned to the start of Unfinished Business, before the finale, on the same save (PowerPyx; games.gg, NiaDB, Beebom). Only carried cash is lost to the finale itself (PowerPyx). Side content, collectibles, robberies and the 100% checklist stay open (FinalBoss, games.gg). No source names a giver, property or vehicle lost at the finale.
+- Randy's Mamba and Thrax: "before Chapter 4 ends" in Beebom's table and "locked" in Beatcop's, neither saying they're lost; GTABase and PowerPyx say otherwise. Kept not missable; hub Open Questions.
+- Already in the vault: Bad Driver!, Shayna's ride, Francisco's LMG-6, Felipe's Gift, the Squalo, KD's bike, Yasmani's jobs, Pete's jobs, Status Auto Imports cars, the Jack Sheepe gun (shop stock), the VC Baby refusal (`d-help-mattia`).
 
 ## Chapter source audit (2026-12-02)
 

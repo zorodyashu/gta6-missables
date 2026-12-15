@@ -68,3 +68,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - Red Bull hides this name as a spoiler, so it's set to standard. Gfinity says the couple's bank accounts are frozen during this mission. No second source confirms it.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
 - Unlock: Sunset: starts as soon as it ends (GTABase). Checked 2026-12-03.
+- 2026-12-15: second and third sources for the frozen accounts: Beebom's Chapter 4 missables page (from picking up the Sunset note) and NiaDB (until after Operation Savage Glory). VGC says Sunset leads straight into this mission.

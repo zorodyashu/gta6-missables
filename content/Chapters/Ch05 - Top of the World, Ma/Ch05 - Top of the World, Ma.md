@@ -28,11 +28,11 @@ The final and shortest chapter. Jason and Lucia work together through a last str
 
 ## Intro
 
-It begins when Bird in the Hand appears, once control returns after the end of Chapter 4. Locations include a penthouse, the Coast Guard and air station sites, and the port. Abe's second fee comes up late in the chapter, so bring cash.
+It carries straight on from the end of Chapter 4. The opening missions run one after another, and full free roam returns only after Operation Savage Glory, once you leave Abe's office. Locations include a penthouse, the Coast Guard and air station sites, and the port. Abe's second fee comes up late in the chapter, so bring cash.
 
 ## Transition
 
-**Unfinished Business is the point of no return.** After it, the ending is shaped by choices in the last two missions. The finale reportedly lets you postpone it for more free roam, and free roam returns after the credits.
+**Unfinished Business is the point of no return.** After it, the ending is shaped by choices in the last two missions. Proceed at Abe's office starts the finale, and Postpone keeps free roam open. After the credits the game puts you back at the start of Unfinished Business on the same save, so anything still open before the finale stays open after it. Cash you carry is lost when the finale starts; Family Savings is kept.
 
 There are two last safe points: a separate manual save before Unfinished Business, and another before confirming the finale, if you want to see other ending choices.
 
@@ -83,3 +83,4 @@ SORT mission ASC
 - **Order:** Red Bull and Gfinity put VC Baby before Doggie Bag. GTABase, PowerPyx, and Tech Nerdiness put Doggie Bag first, and these records follow them.
 - **Protagonist:** GTABase shows both characters for every Chapter 5 mission.
 - **Locations:** Gfinity lists a penthouse, Coast Guard HQ, the air station, and the port.
+- 2026-12-15 (endgame check): **free roam.** KS Gaming Media's Chapter 5 guide (https://ksgamingmedia.com/gta6/guides/chapter-5/) says full free roam returns after Operation Savage Glory, once you leave Abe's office; NiaDB (https://meowdb.com/gta6/missables) agrees. KS's chapter page still labels it "after the credits" in one note. **After the credits:** PowerPyx's Unfinished Business page (https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/) says you're returned to that mission's start to free roam; games.gg (https://games.gg/grand-theft-auto-vi/guides/can-you-continue-playing-gta-6-after-completing-the-main-story/), NiaDB and Beebom (https://beebom.com/gta-6-free-roam-after-ending/) also put the return point before the finale. So the only things the finale itself takes are carried cash (PowerPyx) and whatever its own missions hold. FinalBoss (https://finalboss.io/gta-6-ending-post-game) and games.gg: side content, collectibles, robberies and the 100% checklist stay open after the credits, and there's no mission replay or New Game Plus. No source names a giver, property or vehicle lost at the finale.

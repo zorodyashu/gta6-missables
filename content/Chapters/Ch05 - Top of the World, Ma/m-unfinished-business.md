@@ -74,3 +74,4 @@ WHERE type = "gta-decision" AND mission = this.id
 - 2026-12-05: Pay Abe's Fee ($150,000) is part of this mission. The separate record `m-pay-abes-fee-ch5` was retired, per the owner.
 - 2026-12-07: PowerPyx's mission page (https://www.powerpyx.com/?p=369863) agrees: it needs Honest Abe and joins the story list automatically afterwards. Its only objective is sending Abe's firm $150,000 through BuckMe, which matches GTABase putting the fee inside this mission. PowerPyx also calls it the last free roam before the ending.
 - Unlock: Honest Abe: starts right after (GTABase, PowerPyx). Checked 2026-12-07.
+- 2026-12-15: PowerPyx's page says that after the ending you're returned to this mission's start to free roam, and that carried money is lost when the ending starts (Family Savings is kept and returned). games.gg, NiaDB and Beebom also put the post-credits return before the finale.
