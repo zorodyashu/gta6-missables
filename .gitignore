@@ -5,3 +5,4 @@ Thumbs.db
 
 # Obsidian config for content/ (local to this machine)
 content/.obsidian/
+*.stackdump
