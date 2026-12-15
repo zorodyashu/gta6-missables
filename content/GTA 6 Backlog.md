@@ -32,6 +32,9 @@ The 2026-12-07 session ran items 1–6 of the old list with eight parallel agent
 8. **Randy's Mamba and Thrax after Sunset:** Beebom's table says "before Chapter 4 ends"; Beatcop says the wish-list entry locks but the Mamba itself can be claimed later. gta.wiki's Wish List page and PowerPyx give no deadline. Settle with GTABase or in game.
 9. Identify the Chapter 4 mission Dexerto France calls "Trafic Aérien" (a long run with no free roam). Probably the Sunset run.
 
+10. **Cards that come up in missions** (per the owner, 2026-12-15: flag them as easy grabs, `grab: true`). One site each so far: Tracy (Delights Dancers) in the Water Department rooftop room during Power Play (TheClick; it says Chapter 2, but the vault has Power Play in Chapter 4), Marquise Bernard on the Island Dreams Boat Charters porch (gtaboom), Remy Herbert Silver during the Steal the Acid robbery (gtaboom), Ichiro Yamada in the Terminal E baggage room in Doggie Bag (search snippet only), and Amie in the Rusty Anchor (gta.wiki; found before and after the mission, so probably open world). No source names a card in the Bayside apartment or the Y Hotel suite. Read the rest of gta.wiki's Collectible Card Sets page (cut off at 100k) and PowerPyx's set pages.
+
+
 ## Not research
 
 - **Place the random-event rule** (2026-12-07, three sites): an event you drive past comes back after a cooldown, one you watch then leave may not, and a finished one never repeats. Decide whether it belongs in the Data Spec's Encounter `recurs` guidance or the Coverage Protocol.

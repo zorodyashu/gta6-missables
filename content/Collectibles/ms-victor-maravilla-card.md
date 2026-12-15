@@ -5,16 +5,18 @@ id: ms-victor-maravilla-card
 name: "Victor Maravilla card (Los Santos Corkers)"
 kind: collectible
 tracking: checklist
+start: you
 severity: soft
 missable: false
+grab: true
 protagonist: any
 opens_mission: m-whats-in-the-bag
 opens_when: start
 opens_chapter: ch02
 opens_note:
-closes_mission:
-closes_when:
-closes_chapter:
+closes_mission: m-checking-out
+closes_when: start
+closes_chapter: ch02
 closes_note: "The motel copy is lost at Checking Out, but a second copy is reported at a bench in Ambrosia."
 hint: "Look in the motel's shared kitchen before you move out."
 trigger:
@@ -60,3 +62,4 @@ The motel copy is the easy one. Grab it while you're home.
 - Two sources give a fallback: FinalBoss's missables page says to check the dugout bench at the baseball field west of Ambrosia, and PowerPyx's Los Santos Corkers page now lists Victor Maravilla (card 2) at Ambrosia, on a bench outside the bathrooms. A search snippet of the same PowerPyx page described the motel fridge copy as missable, so that page appears to have been updated.
 - Because two sources agree on a second copy, severity is `soft`. If the Ambrosia copy turns out to be a different variant, raise this to `permanent` and set `closes_mission: m-checking-out`, `closes_when: start`, `closes_chapter: ch02`.
 - 2026-12-05: Beatcop, PowerUp and Gamerch say the motel copy is lost at Checking Out. PowerUp and Gamerch also give a second copy near Ambrosia, which fits `missable: false`.
+- 2026-12-15: flagged as an easy grab (`grab: true`), per the owner: not missable (a second copy is reported in Ambrosia), but it's right there during the motel stay and cards sell. Window set to the motel stay (closes at Checking Out) so the site drops it afterwards.

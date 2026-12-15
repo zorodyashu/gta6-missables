@@ -2,7 +2,7 @@
 // Schema v1, see the vault note "GTA 6 Data Spec".
 window.GUIDE_DATA = {
     "schema_version":  1,
-    "generated":  "2026-12-15T11:54:37",
+    "generated":  "2026-12-15T11:59:41",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -5627,6 +5627,46 @@ window.GUIDE_DATA = {
                                       ]
                       },
                       {
+                          "id":  "ms-brianna-blue-card",
+                          "name":  "Brianna Blue card (Jack of Hearts)",
+                          "kind":  "collectible",
+                          "tracking":  "checklist",
+                          "start":  "mission",
+                          "severity":  "soft",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-help-kirk-find-mr-mangrove",
+                                        "when":  "start",
+                                        "chapter":  "ch01"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-help-kirk-find-mr-mangrove",
+                                         "when":  "complete",
+                                         "chapter":  "ch01",
+                                         "note":  "Not missable as far as sources say, but it\u0027s on the way during the mission"
+                                     },
+                          "hint":  "Look over the shelves in the shack.",
+                          "completion":  "none",
+                          "location":  "Skunk Ape Shack, Pelican Valley: wire shelf beside the workbench",
+                          "region":  [
+
+                                     ],
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A Deep Red collectible card; sells at a pawn shop",
+                          "grab":  true,
+                          "what":  "A rare-colour collectible card in the Skunk Ape Shack, where Help Kirk Find Mr. Mangrove takes you.",
+                          "how":  "Take it from the wire shelf by the workbench while you\u0027re in the shack.",
+                          "notes":  "- Cards sell at any pawn shop, and selling one keeps its credit in Progress \u003e Collections (KeenGamer, PowerPyx, outputlag).",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://gta.wiki/w/Collectible_Card_Sets",
+                                          "https://www.gtaboom.com/gta-6-collectible-card-locations-bbf1"
+                                      ]
+                      },
+                      {
                           "id":  "ms-brians-mailbox-payments",
                           "name":  "Collect the payments in the mailbox",
                           "kind":  "economy",
@@ -7006,6 +7046,46 @@ window.GUIDE_DATA = {
                                           "https://www.gtabase.com/gta-6/missions/dubious-provenance",
                                           "https://www.powerpyx.com/?p=369784",
                                           "https://finalboss.io/gta-6-chapter-3-walkthrough"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-harley-card",
+                          "name":  "Harley card (Delights Dancers)",
+                          "kind":  "collectible",
+                          "tracking":  "checklist",
+                          "start":  "mission",
+                          "severity":  "soft",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-afternoon-delight",
+                                        "when":  "start",
+                                        "chapter":  "ch02"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-afternoon-delight",
+                                         "when":  "complete",
+                                         "chapter":  "ch02",
+                                         "note":  "Not missable as far as sources say, but it\u0027s on the way during the mission"
+                                     },
+                          "hint":  "Check the club\u0027s booths while you\u0027re there.",
+                          "completion":  "none",
+                          "location":  "Delights Cabaret, Port Gellhorn: on a booth seat against the east wall",
+                          "region":  [
+
+                                     ],
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A collectible card; sells at a pawn shop",
+                          "grab":  true,
+                          "what":  "A collectible card in Delights Cabaret, which you\u0027re in during Afternoon Delight.",
+                          "how":  "Grab it from the booth seat by the east wall while you\u0027re in the club.",
+                          "notes":  "- Cards sell at any pawn shop, and selling one keeps its credit in Progress \u003e Collections (KeenGamer, PowerPyx, outputlag).",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://gta6.house/library/items/harley-collectible-card",
+                                          "https://games.gg/grand-theft-auto-vi/guides/motel-collectible-cards-grand-theft-auto-6-missable-locations/"
                                       ]
                       },
                       {
@@ -8879,6 +8959,52 @@ window.GUIDE_DATA = {
                                           "https://gta6briefing.com/guides/gta-6-missables",
                                           "https://gamertweak.com/points-of-no-return-gta-6-missables/",
                                           "https://conquestcapped.com/guides/gta-6/missables/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-victor-maravilla-card",
+                          "name":  "Victor Maravilla card (Los Santos Corkers)",
+                          "kind":  "collectible",
+                          "tracking":  "checklist",
+                          "start":  "you",
+                          "severity":  "soft",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-whats-in-the-bag",
+                                        "when":  "start",
+                                        "chapter":  "ch02"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-checking-out",
+                                         "when":  "start",
+                                         "chapter":  "ch02",
+                                         "note":  "The motel copy is lost at Checking Out, but a second copy is reported at a bench in Ambrosia."
+                                     },
+                          "hint":  "Look in the motel\u0027s shared kitchen before you move out.",
+                          "completion":  "none",
+                          "location":  "Starlet Motel kitchen fridge, Port Gellhorn (backup: Ambrosia, Kelly County)",
+                          "region":  [
+
+                                     ],
+                          "requires":  [
+
+                                       ],
+                          "reward":  "A Los Santos Corkers set card",
+                          "grab":  true,
+                          "what":  "A Los Santos Corkers card stuck to the fridge in the Starlet Motel kitchen. Another copy is reported in Ambrosia, so losing the motel one isn\u0027t the end.",
+                          "how":  "Take the card off the fridge in the motel kitchen while you still live there. If you already left, check the bench outside the restrooms at the Ambrosia ball field.",
+                          "notes":  "The motel copy is the easy one. Grab it while you\u0027re home.",
+                          "spoiler":  "minimal",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations",
+                                          "https://finalboss.io/gta-6-missables",
+                                          "https://fandomwire.com/gta-6-important-things-before-finishing-chapter-2/",
+                                          "https://ksgamingmedia.com/gta6/guides/chapter-2/",
+                                          "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+                                          "https://beatcopgame.com/?p=76634",
+                                          "https://powerupgaming.co.uk/?p=110696",
+                                          "https://gamerch.com/gta6/1034369"
                                       ]
                       },
                       {
