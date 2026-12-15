@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "generated":  "2026-12-15T11:40:32",
+    "generated":  "2026-12-15T11:54:37",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -6577,47 +6577,6 @@
                                           "https://gamertweak.com/points-of-no-return-gta-6-missables/",
                                           "https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/",
                                           "https://conquestcapped.com/guides/gta-6/missables/"
-                                      ]
-                      },
-                      {
-                          "id":  "ms-dye-pack-jammer",
-                          "name":  "Dye pack jammer",
-                          "kind":  "upgrade",
-                          "tracking":  "checklist",
-                          "start":  "mission",
-                          "severity":  "permanent",
-                          "protagonist":  "any",
-                          "opens":  {
-                                        "mission":  "m-credit-check",
-                                        "when":  "start",
-                                        "chapter":  "ch03"
-                                    },
-                          "closes":  {
-                                         "mission":  "m-credit-check",
-                                         "when":  "complete",
-                                         "chapter":  "ch03",
-                                         "note":  "Probably can\u0027t be missed: one site lists the pickup as a printed mission objective. Kept on show until confirmed"
-                                     },
-                          "hint":  "Check every desk in the planning room before you head out.",
-                          "completion":  "unknown",
-                          "location":  "Karim\u0027s desk in the Stockyard planning room",
-                          "region":  [
-
-                                     ],
-                          "requires":  [
-
-                                       ],
-                          "reward":  "Lets you take marked bills from banks and payday loan stores and sell them on",
-                          "what":  "A tool that lets you safely take marked bills from bank and payday-loan tills, so you can sell them to a fence.",
-                          "how":  "When the crew meets in the planning room at the start of the mission, pick up the jammer from Karim\u0027s desk before you leave.",
-                          "notes":  "The same desk has optional sticky bombs, which are handy for the bank safes.",
-                          "spoiler":  "minimal",
-                          "verified":  false,
-                          "sources":  [
-                                          "https://www.gtabase.com/gta-6/missions/credit-check",
-                                          "https://ksgamingmedia.com/gta6/guides/chapter-3/",
-                                          "https://finalboss.io/gta-6-chapter-3-walkthrough",
-                                          "https://gta.wiki/wiki/Credit_Check"
                                       ]
                       },
                       {
