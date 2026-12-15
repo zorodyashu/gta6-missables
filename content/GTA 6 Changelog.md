@@ -319,5 +319,5 @@ Every change to the guide data gets one row here: something added, removed or ad
 | 2026-12-15 | ch01 | ms-brians-mailbox-payments | added | New checklist item: collect job payments from the mailbox before Recalibration (or the end of Chapter 1) | ConquestCapped, TechWiser | ✅ 2026-12-15 f0634e0 |
 | 2026-12-15 | ch01 | ms-ganado-retro-build | adjusted | Name now says Ultimate Edition | Jalopnik, SlashGear, GTABase | ✅ 2026-12-15 f0634e0 |
 | 2026-12-15 | ch03 | m-peach, d-trust-halifax, m-the-missing-link | adjusted | Research notes: Cloud Manifestick goes to Andy (settled); Trust Halifax still split; Monty codes claim single-site | games.gg, eGamers, KeenGamer, gta.wiki, Dexerto FR, VGC | ✅ 2026-12-15 f0634e0 |
-| 2026-12-15 | ch03 | ms-dye-pack-jammer | adjusted | Not missable (hidden): the pickup is a required objective of Credit Check | NiaDB, gta.wiki | pending |
-| 2026-12-15 | ch03 | ms-top-billing-club-set | retired | The DJ scene is an ordinary step in Headliners with nothing lost; Top Billing has no club scene | games.gg, gta.wiki | pending |
+| 2026-12-15 | ch03 | ms-dye-pack-jammer | adjusted | Not missable (hidden): the pickup is a required objective of Credit Check | NiaDB, gta.wiki | ✅ 2026-12-15 7511cf5 |
+| 2026-12-15 | ch03 | ms-top-billing-club-set | retired | The DJ scene is an ordinary step in Headliners with nothing lost; Top Billing has no club scene | games.gg, gta.wiki | ✅ 2026-12-15 7511cf5 |
