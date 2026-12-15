@@ -261,6 +261,7 @@
   // [{ m, how, d, c }]
   function threats(item) {
     if (status(item).s !== "open") return [];
+    if (item.grab) return []; // easy grabs never warn
     const out = [];
     const p = item.closes || {};
     if (!inMission(item)) {
@@ -337,6 +338,8 @@
   // { s: open | upcoming | done | missed | waiting, reason }
   function status(item) {
     if (itemDone(item)) return { s: "done" };
+    // An easy grab (grab: true) is never missable: once its window passes it just drops off, never "missed".
+    if (item.grab && closed(item)) return { s: "passed" };
     if (item.lost_on && state.choices[item.id] === item.lost_on) {
       return { s: "missed", reason: item.lost_on === "fail" ? "You recorded that you failed it." : "You recorded that you passed it, which loses this." };
     }
@@ -417,11 +420,14 @@
   }
   function missionTags(m) {
     const list = missables.filter((i) => !i.for_mission && i.opens && i.opens.mission === m.id && passesBaseFilters(i) && !itemDone(i));
-    const names = list.map(itemTitle);
+    const grabs = list.filter((i) => i.grab); // easy grabs get their own tag, not "Missable"
+    const must = list.filter((i) => !i.grab);
+    const names = must.map(itemTitle);
     return [
-      list.length ? h("span", { class: "chip chip-missable", title: names.join(", ") },
-        list.length <= 2 ? "⚠ Missable: " + names.join(", ") : `⚠ ${list.length} missables`) : null,
-      ...kindTags(list.map((i) => i.kind)),
+      must.length ? h("span", { class: "chip chip-missable", title: names.join(", ") },
+        must.length <= 2 ? "⚠ Missable: " + names.join(", ") : `⚠ ${must.length} missables`) : null,
+      grabs.length ? chip(grabs.length === 1 ? "🃏 Card to grab" : `🃏 ${grabs.length} cards to grab`, "chip-grab") : null,
+      ...kindTags(must.map((i) => i.kind)),
       decisionsTag(m)
     ];
   }
@@ -565,7 +571,8 @@
       doFirst ? chip("⚠ DO FIRST", "flag flag-first") : null,
       item.tracking === "lookout" ? chip("LOOK OUT", "flag flag-lookout") : null,
       expires(item) ? chip("MUST DO", "flag flag-must") : null,
-      !expires(item) && item.tracking !== "lookout" ? chip("NOTE", "flag flag-note") : null,
+      item.grab ? chip("🃏 EASY GRAB · not missable", "flag flag-grab") : null,
+      !expires(item) && item.tracking !== "lookout" && !item.grab ? chip("NOTE", "flag flag-note") : null,
       item.time_limit && !red ? chip("⏱ " + item.time_limit, "chip-time") : null,
       COMPLETION_LABEL[item.completion] ? chip(COMPLETION_LABEL[item.completion], "chip-completion") : null,
       item.severity === "hard" ? chip("Hard to get later", "chip-hard") : null,
@@ -809,7 +816,7 @@
     });
     // Side-mission warnings are counted by the "Closes N side missions" chip instead, so they aren't counted twice.
     const own = (arr) => arr.filter((i) => !i.for_mission).length;
-    const counts = new Map(groups.map((g) => [g.m.id, { first: own(g.beforeStart) + own(g.beforeEnd), locks: own(g.lockable), during: g.during.length }]));
+    const counts = new Map(groups.map((g) => [g.m.id, { first: own(g.beforeStart) + own(g.beforeEnd), locks: own(g.lockable), during: g.during.filter((i) => !i.grab).length, grab: g.during.filter((i) => i.grab).length }]));
     const itemGroups = groups.filter((g) => g.during.length + g.beforeStart.length + g.beforeEnd.length + g.lockable.length || (g.m.point_of_no_return && g.m.kind === "story"));
     const eventually = openItems.filter((i) => !isLookout(i) && !used.has(i.id)).sort(byClosing);
     const doneItems = missables.filter((i) => itemDone(i) && isShown(i)).sort(byClosing);
@@ -860,7 +867,8 @@
     return [
       n.first ? chip(`⚠ ${n.first} to do first`, "flag flag-first") : null,
       n.locks ? chip(`⚠ choice can lock ${n.locks}`, "chip-hard") : null,
-      n.during ? chip(`${n.during} during`, "chip-hard") : null
+      n.during ? chip(`${n.during} during`, "chip-hard") : null,
+      n.grab ? chip(`🃏 ${n.grab} to grab`, "chip-grab") : null
     ];
   }
 
@@ -897,7 +905,8 @@
   function missionGroup({ m, during, beforeStart, beforeEnd, lockable }) {
     const remaining = beforeStart.length + during.length + beforeEnd.length + lockable.length;
     const cf = closesFlag(m, "gr-");
-    const save1 = during.length || m.point_of_no_return;
+    const oneTime = during.filter((i) => !i.grab).length; // easy grabs don't need a save
+    const save1 = oneTime || m.point_of_no_return;
     return h("div", { class: "group" + (m.point_of_no_return ? " is-pnr" : "") },
       h("div", { class: "group-head" },
         h("div", {}, h("div", { class: "group-title" }, m.name),
@@ -911,7 +920,7 @@
           cf.panel),
         h("span", { class: "group-count" }, remaining ? `${remaining} to do` : "")),
       save1 ? h("p", { class: "advice" }, "💾 Make a manual save before you start this one",
-        during.length ? ": it has one-time pickups." : ".") : null,
+        oneTime ? ": it has one-time pickups." : ".") : null,
       m.point_of_no_return && m.pnr_note ? h("div", { class: "pad" }, panels("pnr-" + m.id, [
         { key: "pnr", icon: "warning", label: "What changes at this point of no return", content: () => h("p", {}, describe(m.pnr_note)) }])) : null,
       beforeStart.length ? [h("h3", {}, "Do before starting it"), h("ul", { class: "cards" }, beforeStart.map((i) => itemCard(i, { suffix: "-bs" })))] : null,

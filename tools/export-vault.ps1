@@ -228,9 +228,11 @@ $allIds = @{}
 # they're recorded for reference, so the tracker never shows them. `tracker: false` is the
 # older name for the same flag and is still honoured.
 # References to them from decisions and other missables are dropped quietly.
+# Exception: `grab: true` (easy grab, not missable: a card inside a mission area, per the owner 2026-12-15)
+# is exported, so the app can flag it without treating it as missable.
 $hiddenIds = @{}
 foreach ($n in $notes) {
-  if ("$($n.Fm['type'])" -eq "gta-missable" -and -not (Get-Bool $n.Fm["retired"]) -and ("$($n.Fm['missable'])" -eq "false" -or "$($n.Fm['tracker'])" -eq "false")) { $hid = Get-Id $n.Fm["id"]; if ($hid) { $hiddenIds[$hid] = $true } }
+  if ("$($n.Fm['type'])" -eq "gta-missable" -and -not (Get-Bool $n.Fm["retired"]) -and -not (Get-Bool $n.Fm["grab"]) -and ("$($n.Fm['missable'])" -eq "false" -or "$($n.Fm['tracker'])" -eq "false")) { $hid = Get-Id $n.Fm["id"]; if ($hid) { $hiddenIds[$hid] = $true } }
 }
 # Every item's name, hidden ones included, so an event can list everything it gives (owner's call, 2026-12-05).
 $itemNames = @{}; $itemKinds = @{}
@@ -286,7 +288,7 @@ foreach ($n in $notes) {
         hint = (Get-Text $fm["hint"]); trigger = (Get-Text $fm["trigger"]); trigger_hint = (Get-Text $fm["trigger_hint"])
         response = (Get-Text $fm["response"]); time_limit = (Get-Text $fm["time_limit"]); completion = (Get-Text $fm["completion"])
         location = (Get-Text $fm["location"]); region = (Get-IdList $fm["region"]); requires = (Remove-Hidden (Get-IdList $fm["requires"])); reward = (Get-Text $fm["reward"])
-        garage = (Get-Text $fm["garage"]); lost_on = (Get-Text $fm["lost_on"]); what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
+        garage = (Get-Text $fm["garage"]); lost_on = (Get-Text $fm["lost_on"]); grab = $(if (Get-Bool $fm["grab"]) { $true } else { $null }); what = (Get-Section $n "What"); how = (Get-Section $n "How"); notes = $notes_ }
       foreach ($k in $common.Keys) { $rec[$k] = $common[$k] }
       [void]$missables.Add((Compress-Record $rec))
     }
@@ -381,6 +383,9 @@ foreach ($i in $missables) {
   Test-Enum $i "spoiler" "spoiler" $w; Test-Enum $i "garage" "garage" $w; Test-Enum $i "lost_on" "lostOn" $w
   # The app's Passed/Failed selector keeps its own done state, which a for_mission record hands to its mission.
   if ($i.lost_on -and $i.for_mission) { Add-Err "$w`: lost_on can't be used with for_mission" }
+  # Easy grabs are never missable, so they never expire and carry no warning (owner's call, 2026-12-15).
+  if ($i.grab -and $i.severity -ne "soft") { Add-Warn "$w`: grab items should be severity soft (they can't be lost)" }
+  if ($i.grab -and ($i.for_mission -or $i.lost_on)) { Add-Err "$w`: grab can't be used with for_mission or lost_on" }
   # start says how it begins; the app sections To Do by it (owner's call, 2026-12-09).
   Test-Enum $i "start" "start" $w; Test-Enum $i "region" "region" $w
   if (-not $i.start) { Add-Warn "$w`: no start (wild, contact, you or mission)" }

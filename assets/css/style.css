@@ -233,6 +233,8 @@ main { padding-top: 14px; padding-bottom: 24px; }
 .flag-must { color: #fff; background: #c7383d; }
 .flag-lookout { color: #062722; background: var(--lookout); }
 .flag-note { color: var(--text); background: #3a3f4b; }
+.flag-grab { color: #1b1300; background: #e7c66b; }
+.chip-grab { color: #e7c66b; }
 .flag-action { color: #2a2002; background: var(--warn); }
 .flag-first { color: #2a1702; background: var(--hard); }
 /* Time of day and time limits stay plain (owner's call, 2026-12-11). */
