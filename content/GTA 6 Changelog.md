@@ -324,3 +324,9 @@ Every change to the guide data gets one row here: something added, removed or ad
 | 2026-12-15 | ch02 | ms-victor-maravilla-card | adjusted | Shown as an easy grab during the motel stay (grab: true); still not missable | (owner rule) | ✅ 2026-12-15 913d44d |
 | 2026-12-15 | ch02 | ms-harley-card | added | Easy grab (not missable): Harley card in Delights during Afternoon Delight | gta6.house, games.gg | ✅ 2026-12-15 913d44d |
 | 2026-12-15 | ch01 | ms-brianna-blue-card | added | Easy grab (not missable): Brianna Blue card in the Skunk Ape Shack during Help Kirk Find Mr. Mangrove | gta.wiki, gtaboom | ✅ 2026-12-15 913d44d |
+| 2026-12-20 | ch03 | ms-missing-link-full-questioning | added | Full questioning in The Missing Link, a prep condition for the perfect bank job | KeenGamer, The Tab | pending |
+| 2026-12-20 | ch03 | ms-safe-word-perfect-practice | added | Perfect safe practice in Safe Word, a prep condition for the perfect bank job (unverified: unclear if it can be redone) | KeenGamer, The Tab | pending |
+| 2026-12-20 | ch03 | ms-perfect-heist-bonus | adjusted | Requires all four prep steps; reward names the crew's survival; vault chime and trade-off noted | KeenGamer, The Tab, VGC | pending |
+| 2026-12-20 | ch03 | d-lex-takedown-timing | adjusted | Early takedown also loses a crew member's life | GTABase, VGC | pending |
+| 2026-12-20 | ch04 | d-childs-play-gustavo | added | Gustavo dies either way (cosmetic) | Gamertag Mythras, Everything Edinburgh, KeenGamer | pending |
+| 2026-12-20 | ch04 | d-sunset-raul | added | Raul dies either way (cosmetic) | Gamertag Mythras, Everything Edinburgh, KeenGamer | pending |

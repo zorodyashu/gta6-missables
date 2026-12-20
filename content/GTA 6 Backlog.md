@@ -34,6 +34,7 @@ The 2026-12-07 session ran items 1–6 of the old list with eight parallel agent
 
 10. **Cards that come up in missions** (per the owner, 2026-12-15: flag them as easy grabs, `grab: true`). One site each so far: Tracy (Delights Dancers) in the Water Department rooftop room during Power Play (TheClick; it says Chapter 2, but the vault has Power Play in Chapter 4), Marquise Bernard on the Island Dreams Boat Charters porch (gtaboom), Remy Herbert Silver during the Steal the Acid robbery (gtaboom), Ichiro Yamada in the Terminal E baggage room in Doggie Bag (search snippet only), and Amie in the Rusty Anchor (gta.wiki; found before and after the mission, so probably open world). No source names a card in the Bayside apartment or the Y Hotel suite. Read the rest of gta.wiki's Collectible Card Sets page (cut off at 100k) and PowerPyx's set pages.
 
+11. **Life-or-death leads (2026-12-20).** Gamertag Mythras says Charles can't be saved in Here, Kitty Kitty (talking him down changes nothing) and that Kirk dies in all three endings of Help Kirk Find Mr. Mangrove; only one site each, so no decision records yet. Kirk's ending choice still needs its options named before it gets a `d-` (one ending pays $10,000). Hometown Heroes has deaths but no choice reported. Safe Word: find out whether a non-perfect safe practice can be redone before The Cartel Heist (`ms-safe-word-perfect-practice` is unverified). Insider Gaming (403) and ConquestCapped (403) weren't readable.
 
 ## Not research
 

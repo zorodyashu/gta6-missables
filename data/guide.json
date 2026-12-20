@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "generated":  "2026-12-15T11:59:41",
+    "generated":  "2026-12-20T17:39:19",
     "chapters":  [
                      {
                          "id":  "ch01",
@@ -7778,6 +7778,47 @@
                                       ]
                       },
                       {
+                          "id":  "ms-missing-link-full-questioning",
+                          "name":  "Finish the questioning without dropping him",
+                          "clue":  "The full questioning",
+                          "kind":  "other",
+                          "tracking":  "checklist",
+                          "start":  "mission",
+                          "severity":  "permanent",
+                          "protagonist":  "jason",
+                          "opens":  {
+                                        "mission":  "m-the-missing-link",
+                                        "when":  "start",
+                                        "chapter":  "ch03"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-the-missing-link",
+                                         "when":  "complete",
+                                         "chapter":  "ch03"
+                                     },
+                          "hint":  "Be patient on the loader. Never lower him all the way until the questions are over.",
+                          "completion":  "none",
+                          "location":  "The alligator pool",
+                          "region":  [
+
+                                     ],
+                          "requires":  [
+
+                                       ],
+                          "reward":  "The Professional bonus, the intel for the bank job, and one of the conditions for its perfect run",
+                          "lost_on":  "fail",
+                          "what":  "The questioning in this mission is one of the prep steps for the chapter\u0027s bank job. Getting all the answers counts toward the perfect run there (see ms-perfect-heist-bonus).",
+                          "how":  "On the loader, raise and lower the prisoner as Raul asks, but don\u0027t drop him all the way into the water before the questions end. What you do once they\u0027re over doesn\u0027t matter (see d-monty-fate).",
+                          "notes":  "There\u0027s no mission replay, so this is one attempt. Save before the mission if you want a fallback.",
+                          "spoiler":  "standard",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/",
+                                          "https://thetab.com/2026/12/09/people-are-realising-gta-6s-chapter-3-has-multiple-endings-and-nicole-doesnt-have-to-die",
+                                          "https://gamertagmythras.com/blog/gta-6/gta-6-who-can-you-save"
+                                      ]
+                      },
+                      {
                           "id":  "ms-missing-persons",
                           "name":  "Missing Persons",
                           "clue":  "A tip line job",
@@ -8008,7 +8049,7 @@
                                          "when":  "complete",
                                          "chapter":  "ch03"
                                      },
-                          "hint":  "Prep thoroughly, go for the biggest stacks first, and don\u0027t set off the alarm early.",
+                          "hint":  "Do all four prep steps, go for the biggest stacks first, and don\u0027t set off the alarm early.",
                           "time_limit":  "All ten stacks bagged before the alarm",
                           "completion":  "unknown",
                           "location":  "The vault",
@@ -8017,18 +8058,22 @@
                                      ],
                           "requires":  [
                                            "ms-company-property-all-crates",
-                                           "ms-hidden-charges-all-three-towers"
+                                           "ms-hidden-charges-all-three-towers",
+                                           "ms-missing-link-full-questioning",
+                                           "ms-safe-word-perfect-practice"
                                        ],
-                          "reward":  "$150,000 instead of $100,000, and a much easier escape",
+                          "reward":  "$150,000 instead of $100,000, a much easier escape, and the whole crew gets out alive",
                           "lost_on":  "fail",
                           "what":  "A perfect run of the chapter\u0027s bank heist pays half again as much and gives you a clean getaway. A messy run means a long fight out, and a crew member doesn\u0027t survive it.",
-                          "how":  "Go in with all the prep done. In the vault, let the inside man disable security before you deal with him, and bag all ten big stacks before the alarm goes off.",
-                          "notes":  "On a perfect run, Felipe brings the truck and there\u0027s no police fight. Otherwise Felipe never shows, you shoot your way out, and Nicole is killed during the escape. Shooting the lobby guard\u0027s gun out of his hand, rather than killing him, protects your Professional rating. See d-lex-takedown-timing.",
+                          "how":  "Go in with all four prep steps done: every crate kept (ms-company-property-all-crates), every tower charge planted (ms-hidden-charges-all-three-towers), the full questioning (ms-missing-link-full-questioning) and a perfect safe practice (ms-safe-word-perfect-practice). In the vault, let the inside man disable security before you deal with him, and bag all ten big stacks before the alarm goes off.",
+                          "notes":  "On a perfect run, Felipe brings the truck and there\u0027s no police fight. Otherwise Felipe never shows, you shoot your way out, and Nicole is killed during the escape. Shooting the lobby guard\u0027s gun out of his hand, rather than killing him, protects your Professional rating. See d-lex-takedown-timing.\r\n\r\nIn the vault, a metallic chime when you hook the failsafe means you have the full window (about 55 seconds, against roughly half a minute after a flawed prep). No chime: reload the checkpoint, and if it still doesn\u0027t play, go back to an older save and fix the missed prep.\r\n\r\nTrade-off: none found. The perfect run pays more and is the easier route. Nicole surviving reportedly changes little after this mission, and the Break the Bank trophy unlocks either way. The only cost is the extra care in the four prep missions.",
                           "spoiler":  "full",
                           "verified":  true,
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/missions/the-cartel-heist",
-                                          "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
+                                          "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/",
+                                          "https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/",
+                                          "https://thetab.com/2026/12/09/people-are-realising-gta-6s-chapter-3-has-multiple-endings-and-nicole-doesnt-have-to-die"
                                       ]
                       },
                       {
@@ -8286,6 +8331,47 @@
                           "sources":  [
                                           "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/",
                                           "https://gamingpromax.com/gta-6-coming-home-walkthrough/"
+                                      ]
+                      },
+                      {
+                          "id":  "ms-safe-word-perfect-practice",
+                          "name":  "Practise the safe until it\u0027s perfect",
+                          "clue":  "Safe practice",
+                          "kind":  "other",
+                          "tracking":  "checklist",
+                          "start":  "mission",
+                          "severity":  "permanent",
+                          "protagonist":  "any",
+                          "opens":  {
+                                        "mission":  "m-safe-word",
+                                        "when":  "start",
+                                        "chapter":  "ch03"
+                                    },
+                          "closes":  {
+                                         "mission":  "m-safe-word",
+                                         "when":  "complete",
+                                         "chapter":  "ch03",
+                                         "note":  "Treat the mission\u0027s end as the deadline. One guide says the practice can be repeated, but none says whether it can be after the mission"
+                                     },
+                          "hint":  "Keep practising the safe until you\u0027re told the run was perfect.",
+                          "completion":  "none",
+                          "location":  "The practice safe",
+                          "region":  [
+
+                                     ],
+                          "requires":  [
+
+                                       ],
+                          "reward":  "One of the conditions for the bank job\u0027s perfect run",
+                          "what":  "Safe Word sets up the safecracking for the chapter\u0027s bank job. Guides say a perfect practice run is one of the prep steps for that job\u0027s perfect run (see ms-perfect-heist-bonus).",
+                          "how":  "Practise on the safe until the crew tells you the run was perfect, before you end the mission.",
+                          "notes":  "The Kalinga 50 is also picked up in this mission (ms-gils-kalinga-50).",
+                          "spoiler":  "standard",
+                          "verified":  false,
+                          "sources":  [
+                                          "https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/",
+                                          "https://thetab.com/2026/12/09/people-are-realising-gta-6s-chapter-3-has-multiple-endings-and-nicole-doesnt-have-to-die",
+                                          "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
                                       ]
                       },
                       {
@@ -9734,6 +9820,61 @@
                           "sources":  [
                                           "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
                                           "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
+                                      ]
+                      },
+                      {
+                          "id":  "d-childs-play-gustavo",
+                          "name":  "Gustavo\u0027s fate",
+                          "clue":  "Gustavo",
+                          "mission":  "m-childs-play",
+                          "chapter":  "ch04",
+                          "protagonist":  "jason",
+                          "moment":  "Near the end of the mission",
+                          "hint":  "No wrong answer here.",
+                          "kind":  "action",
+                          "timed":  false,
+                          "impact":  "cosmetic",
+                          "affects":  [
+                                          "nothing"
+                                      ],
+                          "reversible":  "no",
+                          "situation":  "Jason has Gustavo at his mercy and can shoot him or hold back.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-childs-play-gustavo.a",
+                                              "label":  "Shoot him",
+                                              "outcome":  "Jason kills Gustavo.",
+                                              "gains":  "Nothing reported",
+                                              "loses":  "Gustavo",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-childs-play-gustavo.b",
+                                              "label":  "Spare him",
+                                              "outcome":  "Andrés shoots him instead.",
+                                              "gains":  "Nothing reported",
+                                              "loses":  "Gustavo",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          }
+                                      ],
+                          "recommendation":  "Personal preference. He doesn\u0027t survive either way, and no source reports a reward or a profile effect.",
+                          "notes":  "Recorded so the tracker shows that this one can\u0027t be changed.",
+                          "spoiler":  "full",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://gamertagmythras.com/blog/gta-6/gta-6-who-can-you-save",
+                                          "https://everythingedinburgh.com/games/gaming/gta-6-who-can-you-save/",
+                                          "https://www.keengamer.com/articles/guides/gta-6-all-major-story-choices-and-their-consequences/"
                                       ]
                       },
                       {
@@ -12010,7 +12151,7 @@
                                               "id":  "d-lex-takedown-timing.b",
                                               "label":  "Knock him out or kill him early",
                                               "outcome":  "The alarm sounds and the take is smaller.",
-                                              "loses":  "The perfect run, and the money that comes with it",
+                                              "loses":  "The perfect run, the money that comes with it, and a crew member\u0027s life",
                                               "unlocks":  [
 
                                                           ],
@@ -13332,6 +13473,61 @@
                                           "https://www.gtabase.com/gta-6/missions/dealers-choice",
                                           "https://beebom.com/gta-6-choices-consequences/",
                                           "https://xboxplay.games/gta-6/gta-6-best-hook-for-drequan-in-dealer-aposs-choice-guide-77646"
+                                      ]
+                      },
+                      {
+                          "id":  "d-sunset-raul",
+                          "name":  "Raul\u0027s fate",
+                          "clue":  "A hard call",
+                          "mission":  "m-sunset",
+                          "chapter":  "ch04",
+                          "protagonist":  "jason",
+                          "moment":  "Near the end of the mission",
+                          "hint":  "No wrong answer here.",
+                          "kind":  "action",
+                          "timed":  false,
+                          "impact":  "cosmetic",
+                          "affects":  [
+                                          "nothing"
+                                      ],
+                          "reversible":  "no",
+                          "situation":  "Jason is asked to kill Raul, and can do it himself or refuse.",
+                          "choices":  [
+                                          {
+                                              "id":  "d-sunset-raul.a",
+                                              "label":  "Do it",
+                                              "outcome":  "Jason kills Raul.",
+                                              "gains":  "Nothing reported",
+                                              "loses":  "Raul",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          },
+                                          {
+                                              "id":  "d-sunset-raul.b",
+                                              "label":  "Refuse",
+                                              "outcome":  "Jason\u0027s partner does it instead.",
+                                              "gains":  "Nothing reported",
+                                              "loses":  "Raul",
+                                              "unlocks":  [
+
+                                                          ],
+                                              "locks":  [
+
+                                                        ]
+                                          }
+                                      ],
+                          "recommendation":  "Personal preference. Raul doesn\u0027t survive either way, and no source reports a reward or a profile effect.",
+                          "notes":  "Sunset is the Chapter 4 point of no return, so finish anything you want from Chapter 4 before you start it.",
+                          "spoiler":  "full",
+                          "verified":  true,
+                          "sources":  [
+                                          "https://gamertagmythras.com/blog/gta-6/gta-6-who-can-you-save",
+                                          "https://everythingedinburgh.com/games/gaming/gta-6-who-can-you-save/",
+                                          "https://www.keengamer.com/articles/guides/gta-6-all-major-story-choices-and-their-consequences/"
                                       ]
                       },
                       {

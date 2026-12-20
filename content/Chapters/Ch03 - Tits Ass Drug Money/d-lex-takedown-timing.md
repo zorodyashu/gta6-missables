@@ -39,7 +39,7 @@ On the vault floor, the bank employee Lex is the one who can disable security. Y
 | ID | Label | Outcome | Gains | Loses | Unlocks | Locks |
 | --- | --- | --- | --- | --- | --- | --- |
 | d-lex-takedown-timing.a | Wait until security is off, then knock him out | No alarm yet. You can go for the perfect run. | A shot at the full payout and the clean escape |  |  |  |
-| d-lex-takedown-timing.b | Knock him out or kill him early | The alarm sounds and the take is smaller. |  | The perfect run, and the money that comes with it |  | ms-perfect-heist-bonus |
+| d-lex-takedown-timing.b | Knock him out or kill him early | The alarm sounds and the take is smaller. |  | The perfect run, the money that comes with it, and a crew member's life |  | ms-perfect-heist-bonus |
 
 ## Recommendation
 
