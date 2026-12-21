@@ -369,19 +369,29 @@
     if (!played && isRedacted(m)) return null;
     const text = describe(m.summary);
     if (played) return h("p", { class: "mission-summary" }, text);
-    const shown = shownSummaries.has(m.id);
-    const label = (on) => on ? "Hide summary" : `Show what happens in ${m.name}`;
-    return h("button", { type: "button", class: "mission-summary summary-toggle" + (shown ? "" : " is-hidden"),
+    return spoilerTag(m.id, "mission-summary", "👁 Show summary", `Show what happens in ${m.name}`, "Hide summary", text);
+  }
+  // A spoiler tag: the content is blurred to one line until clicked or tapped, and stays shown for this
+  // session only. Used for mission summaries and, per the owner (2026-12-20), the hint line on every
+  // item, event and decision card you haven't ticked off. `key` is the record's id, so the same record
+  // shown in two places opens in both.
+  function spoilerTag(key, cls, cover, showLabel, hideLabel, ...content) {
+    const shown = shownSummaries.has(key);
+    const label = (on) => on ? hideLabel : showLabel;
+    return h("button", { type: "button", class: cls + " summary-toggle" + (shown ? "" : " is-hidden"), "data-cover": cover,
       "aria-expanded": shown ? "true" : "false", "aria-label": shown ? null : label(false), title: label(shown),
       onclick: (e) => {
         const b = e.currentTarget, on = b.classList.toggle("is-hidden") === false;
-        on ? shownSummaries.add(m.id) : shownSummaries.delete(m.id);
+        on ? shownSummaries.add(key) : shownSummaries.delete(key);
         b.setAttribute("aria-expanded", on ? "true" : "false");
         b.title = label(on);
         on ? b.removeAttribute("aria-label") : b.setAttribute("aria-label", label(false));
       } },
-      h("span", { class: "summary-text" }, text));
+      h("span", { class: "summary-text" }, content));
   }
+  // The hint line on a card: plain once the card is ticked off, a spoiler tag until then.
+  const cardLead = (key, done, ...content) => done ? h("p", { class: "lead" }, content)
+    : spoilerTag(key, "lead lead-toggle", "👁 Show hint", "Show the hint", "Hide the hint", content);
   function passesBaseFilters(item) {
     if (item.verified === false && !state.showUnverified) return false;
     return true;
@@ -587,9 +597,9 @@
     let lead = null;
     if (red) lead = h("p", { class: "lead muted" }, "Name and hint hidden at your spoiler level.");
     else if (item.tracking === "lookout" && (item.trigger_hint || item.response)) {
-      lead = h("p", { class: "lead" }, item.trigger_hint ? h("span", { class: "trigger" }, describe(item.trigger_hint) + " ") : null,
+      lead = cardLead(item.id, done, item.trigger_hint ? h("span", { class: "trigger" }, describe(item.trigger_hint) + " ") : null,
         item.response ? h("strong", {}, describe(item.response)) : null);
-    } else if (item.hint) lead = h("p", { class: "lead" }, describe(item.hint));
+    } else if (item.hint) lead = cardLead(item.id, done, describe(item.hint));
 
     const requires = (item.requires || []).map((id) => itemById.get(id)).filter(Boolean);
     const sev = ["permanent", "hard"].includes(item.severity) ? "sev-" + item.severity : "sev-soft";
@@ -680,7 +690,7 @@
           !d.mission ? chip("Free roam") : null,
           PROTAGONIST_LABEL[d.protagonist] ? chip(PROTAGONIST_LABEL[d.protagonist]) : null,
           d.verified === false ? chip("Unverified", "chip-unverified") : null),
-        h("p", { class: "lead" }, h("span", { class: "muted" }, "When: "), describe(d.moment),
+        cardLead(d.id, !!picked, h("span", { class: "muted" }, "When: "), describe(d.moment),
           d.trigger_hint && !red ? [h("br"), h("span", { class: "trigger" }, describe(d.trigger_hint))] : null),
         opts.prompt ? h("p", { class: "reason" }, opts.prompt) : null,
         picked ? h("p", { class: "picked" }, "You picked: ", h("strong", {}, pickedChoice ? pickedChoice.label : picked),
@@ -743,8 +753,10 @@
           PROTAGONIST_LABEL[e.protagonist] ? chip(PROTAGONIST_LABEL[e.protagonist]) : null,
           e.verified === false ? chip("Unverified", "chip-unverified") : null),
         red ? h("p", { class: "lead muted" }, "Name and hint hidden at your spoiler level.")
-          : e.trigger_hint ? h("p", { class: "lead" }, h("span", { class: "trigger" }, describe(e.trigger_hint))) : null,
-        rewards.length && !red ? h("p", { class: "rewards" }, h("span", { class: "muted" }, "Gives: "), rewards.map(rewardText).join(", ")) : null,
+          : e.trigger_hint || rewards.length ? cardLead(e.id, seen,
+            e.trigger_hint ? h("span", { class: "trigger" }, describe(e.trigger_hint)) : null,
+            rewards.length ? h("span", { class: "rewards" }, e.trigger_hint ? h("br") : null, h("span", { class: "muted" }, "Gives: "), rewards.map(rewardText).join(", ")) : null)
+          : null,
         panels(e.id + (opts.suffix || ""), [
           { key: "details", icon: "details", label: "Details", content: () => [
             e.what ? h("p", {}, describe(e.what)) : null,

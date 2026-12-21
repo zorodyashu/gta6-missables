@@ -372,10 +372,12 @@ main { padding-top: 14px; padding-bottom: 24px; }
   display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
 }
 .summary-toggle.is-hidden::after {
-  content: "👁 Show summary"; white-space: nowrap; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  content: attr(data-cover); white-space: nowrap; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
   color: var(--text); font-size: 0.78rem; font-weight: 600; pointer-events: none;
 }
 .mission.done .mission-summary { color: var(--faint); }
+/* The same spoiler tag on the hint line of item, event and decision cards: card-sized text, not summary-sized. */
+.summary-toggle.lead-toggle { margin: 2px 0 4px -6px; font-size: 0.95rem; color: var(--text); }
 .group-head .mission-summary { margin: 2px 0 4px; }
 .chapter-actions { display: flex; gap: 8px; flex-wrap: wrap; padding: 6px 14px 14px; }
 
