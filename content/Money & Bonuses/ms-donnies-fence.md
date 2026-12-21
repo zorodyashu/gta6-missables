@@ -18,7 +18,7 @@ closes_when: start
 closes_chapter: ch01
 closes_note: "Earliest reported cutoff; other guides say he buys until Swamped"
 closes_by: "KS Gaming Media, game-checklists, GamesFuze"
-closes_alt: "later: Swamped (PowerPyx, KeenGamer, Beebom, Beatcop, gta6briefing, u7buy, ConquestCapped, GamerTweak). Both missions open after Down to Earth; Clear Skies usually comes first"
+closes_alt: "later: Swamped (PowerPyx, KeenGamer, Beebom, Beatcop, gta6briefing, u7buy, ConquestCapped, GamerTweak, gta6heists, Duuro). Both missions open after Down to Earth; Clear Skies usually comes first"
 hint: "One buyer in the Keys pays better than the other, but not for long."
 trigger:
 trigger_hint:
@@ -69,3 +69,4 @@ Store bags in your trunk and sell everything at Donnie's drop-off while he's sti
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.
 - 2026-12-11: Missables audit: gta6briefing, u7buy, ConquestCapped and GamerTweak all say Donnie buys until Swamped. Eight sites now say Swamped against two for Clear Skies; per the owner's rule (2026-12-05) the earliest claim stays the placeholder.
 - 2026-12-15 (deep dive): GamesFuze's package guide (https://gamesfuze.com/locations/gta-6-find-the-lost-drugs-all-package-locations/) says Donnie's higher offer applies only if you deliver before Clear Skies, and that Brian is the only buyer after that. That is a third site for the Clear Skies cutoff, now alongside KS Gaming Media and game-checklists. Against it, KeenGamer's chapter guide (re-read) and GamesFuze's own "things you'll lose" guide say Swamped, and gta.wiki's Swamped page says nothing on fences. Still disputed, so `verified: false`; the Clear Skies placeholder stays.
+- 2026-12-20 (missables sweep): gta6heists (https://www.gta6heists.com/missions/points-of-no-return) and Duuro (https://duuro.net/blog/gta-6-before-chapter-ends) both say Donnie buys until Swamped. Added to the later side; placeholder unchanged.

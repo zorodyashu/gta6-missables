@@ -67,4 +67,5 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - GTABase, VGC, Dexerto, Red Bull, and Gfinity put it second in the chapter. PowerPyx and Beebom place it much later, after Painkiller Supplier. Tech Nerdiness places it fifth.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
+- 2026-12-20 (missables sweep): Spawning Point says to clear it before the checking balance reaches $15,000, and lootmapped says its objective can vanish if left. GTABase says Checking Out waits until every available main mission is done (see [[m-checking-out]]), so it isn't treated as missable. Ruled out in the ledger.
 - Unlock: What's in the Bag?: marked the first time you leave the motel room (GTABase). Checked 2026-12-03.

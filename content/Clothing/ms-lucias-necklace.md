@@ -18,6 +18,8 @@ closes_mission: m-coming-home
 closes_when: start
 closes_chapter: ch01
 closes_note: "Before the drive to collect Lucia from prison"
+closes_by: "KS Gaming Media, Beebom, KeenGamer, VGC, FinalBoss"
+closes_alt: "later: before Clear Skies (gtaculture)"
 hint: "A small gift goes a long way. Stop by the jeweler before the big pickup."
 trigger:
 trigger_hint:
@@ -56,3 +58,4 @@ After the house is set up, drive to The Siren's Chest in southwest Key Lento and
 - Opens after Feng Shui: KS Gaming Media and Beebom agree. KeenGamer and VGC list it with the homecoming errands that are due before the prison pickup.
 - FinalBoss (walkthrough) says buying it reportedly opens a collateral option at the Starlet Motel in Chapter 2. A search summary also pointed to a guide calling the related Chapter 2 scene "no difference". Not confirmed either way, so it isn't modeled as unlocking anything.
 - 2026-12-05: linked to its new mission note `m-buy-lucia-a-necklace` with `for_mission`.
+- 2026-12-20 (missables sweep): gtaculture says to buy the necklace before Clear Skies, which comes after Coming Home. lootmapped, gta6heists, Gator Map and Spawning Point agree with Coming Home. Recorded as a one-site later claim; it may only mean the necklace can still be bought for the Chapter 2 rent deal ([[d-necklace-collateral]]), not that the homecoming gift waits.

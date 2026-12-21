@@ -18,7 +18,7 @@ closes_when: start
 closes_chapter: ch01
 closes_note: "Sources disagree: some say the cash goes at Tourist Trap or at the end of the chapter. Recalibration is the earliest claim"
 closes_by: "GTABase, GuruGamer"
-closes_alt: "later: Tourist Trap (FinalBoss, eGamers, ConquestCapped, Of Zen and Computing, GamesFuze) or the end of Chapter 1 (KeenGamer, TechWiser)"
+closes_alt: "later: Tourist Trap (FinalBoss, eGamers, ConquestCapped, Of Zen and Computing, GamesFuze, lootmapped, GTA-Xtreme, Spawning Point) or the end of Chapter 1 (KeenGamer, TechWiser)"
 hint: "Don't walk into the late-chapter missions with a full wallet."
 trigger:
 trigger_hint:
@@ -62,3 +62,4 @@ Before the second-to-last free-roam mission, deposit everything at an ATM and th
 - Opening set to Buck Me complete, since that's when banking becomes possible. Spending the cash is an option from the start.
 - 2026-12-05: sources disagree on the deadline. Per the owner, the earliest claimed close is used as a placeholder, `closes_note` says it may stay open longer, and the other claim is kept in `closes_alt` with its sources so later research knows what to re-check.
 - 2026-12-15 (deep dive): Tourist Trap is now the most-cited wipe point. ConquestCapped (https://conquestcapped.com/guides/gta-6/missables/) says starting Tourist Trap wipes pocket cash and BuckMe checking; eGamers' what-you-lose page says it is gone the moment the mission starts; Of Zen and Computing's Tourist Trap guide lists cash on hand as lost; GamesFuze ties the point of no return to accepting Mattia's offer; TechWiser says move it before Chapter 1 ends. Only GTABase and GuruGamer name Recalibration, and none of the pages read this session test it. The Recalibration close stays as the safe placeholder.
+- 2026-12-20 (missables sweep): lootmapped (https://lootmapped.com/gta-6/walkthrough/missables/), GTA-Xtreme (https://www.gta-xtreme.com/en/gta-6-missables-points-of-no-return) and Spawning Point all put the loss of cash on hand at Tourist Trap. Added to the later side; placeholder unchanged.

@@ -28,7 +28,7 @@ Every entry on every catalogue in [[GTA 6 Coverage Protocol]], with what was dec
 | C12 | Random events | Yes (GTABase's random-events map, 560 locations, read to the end 2026-12-04; many are repeat sightings). Only rewarded or named events are logged so far | 5 | 0 | 2026-12-04 |
 | C13 | 100% Completion checklist | Yes (Red Bull, all 35 requirements, 2026-12-04) | 35 | 0 | 2026-12-04 |
 | C14 | Robberies, crime jobs and fences | Yes (GTABase Strangers and fence pages, PowerPyx, KeenGamer) | ~202 jobs in 6 types, plus ATM tips and 7 fences | 0 | 2026-12-04 |
-| C15 | Missables articles | 23 of 30 new articles read (2026-12-05, 2026-12-11, 2026-12-15); 7 refused | ~330 entries | 0 | 2026-12-15 |
+| C15 | Missables articles | 46 of 58 new articles read (2026-12-05, 2026-12-11, 2026-12-15, 2026-12-20); 12 refused | ~650 entries | 0 | 2026-12-20 |
 
 **Strangers & Freaks trophy** (8 strands needed). The strands that count are Kirk, Kyle, Yago, Pilot Pete, Papa Audacity, Alvan, Dr Merle and Freddie. Billy, Andy, Yasmani, Tyrone, Eddie Acosta and Shirley don't count. Strands stay open after the story once started, so the trophy itself isn't missable. Only a strand with a timed link (Yago's race) puts it at risk.
 
@@ -568,6 +568,62 @@ Per the owner: re-check the weak spots against sources that have matured since l
 | Missing Persons Chapter 3 switch problem was a bug fixed Nov 30 (The Click) | `closes_alt` on `ms-missing-persons` |
 
 Per-record findings are in each note's `## Research` line dated 2026-12-15 (deep dive). No closing points moved. Recommendations that need the owner (dye pack jammer, the club scene, the Vicki card, Impounded Vehicle) are in the hub's Open Questions.
+
+### Fourth pass (2026-12-20)
+
+A broad sweep for missables and choice guides published or updated since 2026-12-15. Searches found 28 unread pages; nine agents read 23 of them against the id lists. Refused: GTABase Chapter 3 checklist (403 again), ggwtb (403), Retrobroker Chapter 4 (403), ConquestCapped's mission-choices page (403), mobalytics' polar bear page (403).
+
+| Article | Read | Last entry seen | Result |
+| --- | --- | --- | --- |
+| gtaculture (https://gtaculture.com/guides/gta-6-missables) | yes | Pete's KZ-59 | Necklace before Clear Skies (one-site later claim, noted) |
+| lootmapped (https://lootmapped.com/gta-6/walkthrough/missables/) | yes | Bad Driver! | Later side of the pocket cash and cigar box disputes; Missing Persons tip-line warning |
+| GamingBible (https://www.gamingbible.com/news/gta-6-point-of-no-return-mission-guide-700757-20261209) | yes | Abe's door prompt | Bad Driver! until Sunset and floor stash recoverable (both one-site, noted) |
+| gta6heists (https://www.gta6heists.com/missions/points-of-no-return) | yes | Safe Word practice | Donnie's fence until Swamped |
+| Gator Map (https://gatormap.com/guides/before-chapter-end) | first half verbatim, rest summarised | Chapter 5 Family Savings | Vicki's dance right after Girls' Trip |
+| Duuro (https://duuro.net/blog/gta-6-before-chapter-ends) | yes | Criminal profile and relationship | Donnie's fence until Swamped |
+| GTA-Xtreme (https://www.gta-xtreme.com/en/gta-6-missables-points-of-no-return) | yes | Pick Up Shayna | Pocket cash at Tourist Trap. Lists the parrot cash as a Chapter 1 to-do but doesn't say it's lost, so not a second source for `ms-parrot-stash` |
+| Spawning Point (https://spawningpoint.com/article/gta-6-chapter-cutoffs-bayside-laptop-missable-rewards-2026) | yes | Raul's sunglasses and 1922 | Pocket cash, Vicki's dance |
+| GamerBlurb, Chapter 3 (https://gamerblurb.com/articles/gta-6-what-to-do-before-chapter-3-ends) | yes | Boobie's red bag | Gil's practice can wait until the heist |
+| games.gg, Chapter 2 (https://games.gg/grand-theft-auto-vi/guides/all-chapter-2-missables-in-gta-6/) | yes | Vicki's show | Vicki's dance on the Girls' Trip day |
+| Sortir à Paris, Chapter 2 (https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360457-gta-6-les-missions-et-objets-a-ne-pas-rater-avant-la-fin-du-chapitre-2) | yes (sidebar not read) | Wardrobe and registered vehicles | All matched or out |
+| Dork (https://readdork.com/features/what-do-before-gta-6s-chapter-2) | yes | Scooter Bros app | Never side of Missing Persons and Impounded Vehicle |
+| Game Rant, Chapter 1 (https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/) | yes | Scooter and Cal's fishing | All matched or out |
+| VICE, Chapter 3 (https://vice.com/en/article/gta-6-chapter-3-length-missions-missables) | yes | Vanessa's Growler | All matched |
+| u7buy, Chapter 3 (https://www.u7buy.com/blog/gta-6-chapter-3-walkthrough/) | yes | Boobie's $3,500 bag | All matched |
+| TechWiser, Chapter 3 (https://techwiser.com/gta-6-chapter-3-before-you-finish/) | yes | Unique weapons | All matched or out |
+| GamerBlurb, choices (https://gamerblurb.com/articles/gta-6-choices-and-consequences-all-decisions) | yes | Gene's roadside encounter | Kirk's helicopter options |
+| mitchcactus, choices (https://mitchcactus.co/blog/gta-6/gta-6-story-choices-and-consequences-guide/) | summary only | Irredeemable FAQ | Nothing new that a full read backs; not cited |
+| Roonby, choices (https://roonby.com/2026/11/30/gta-6-choices-and-consequences-guide-explained-with-what-they-do/) | yes | Eddie Acosta's party | Three no-effect choices; Kirk's payout |
+| TechWiser, choices (https://techwiser.com/gta-6-all-choices-consequences/) | yes (updated 2026-12-17) | Eddie Acosta's party | Polar bear, Kirk's shot, three no-effect choices, break-up talk |
+| Beatcop, choices (https://beatcopgame.com/gta-6-choices-and-consequences-guide/) | yes | Arnold FAQ | Same as TechWiser |
+| Of Zen and Computing, choices (https://www.ofzenandcomputing.com/all-choices-in-gta-6-and-how-they-impact-your-run/) | yes | Arnold FAQ | Floor stash lost at Tourist Trap |
+| games.gg, polar bear (https://games.gg/grand-theft-auto-vi/guides/gta-6-polar-bear-should-you-free-the-bear-or-run-them-over/) | yes | Criminal profile | Polar bear location, labels, Bret payout |
+
+Entries that weren't a plain match:
+
+| Entry | Disposition |
+| --- | --- |
+| Polar bear truck: running the protesters over keeps the bear caged (games.gg, TechWiser, Beatcop) | **added**: `ev-polar-bear-truck`, `d-polar-bear-truck` (verified). Payout differs ($10,000 vs up to $17,250), so no figure on a record |
+| Kirk's helicopter shot: only shooting Mr. Mangrove pays $10,000 (TechWiser, Beatcop, GamerBlurb, Roonby; GTABase and PowerPyx earlier) | **added**: `d-kirk-mangrove-shot` (verified) |
+| VCIA Takedown wine question, answering Giorgio, the Twist Wrist van guard (TechWiser, Beatcop, Roonby: no effect) | **added**: `d-vcia-wine-term`, `d-giorgio-question`, `d-twist-wrist-guard` (impact none) |
+| Break-up talk in Starting from Zero / Protective Custody as a button (TechWiser; Beatcop and gta6heists mention it) | not added: GTABase says the break-up comes from the relationship level. Research lines on both missions; hub Open Question |
+| Test of Nerve profile effects (TechWiser, Beatcop, Roonby) | in vault: `d-a-test-of-nerve`, now backed by several sites |
+| Gil's $1,500 practice-safe cash (six sites) | in vault: `ms-gils-kalinga-50` reward |
+| Mattia's drugs in Day Release; Peach! vape and defuse; Top Billing fries; Hey Arnold!'s $10,000; Gene's watch; VIP table money; Monty's fate; Yago; Gustavo; Felipe; Kyle's hug | in vault: `d-day-release-club-offer`, `m-peach` (no record by design), `d-peewees-man`, `d-spare-arnold`, `d-naked-gene-cover-story`, `d-vip-table-picks`, `d-monty-fate`, `d-save-or-leave-yago`, `d-childs-play-gustavo`, `d-felipes-fate`, `d-kyle-buddy-ending` |
+| Felipe's Impaler at Lost Heaven Cemetery (GamerBlurb) or near a Millport chapel (Roonby) | in vault: `ms-collect-felipes-gift`; likely the same place |
+| Day Release champagne bottles, Coffee Break target order, Party Hard route, Pool Day tequila, Headliners brass knuckles, Taking Care of Jason and Thrillbillies relationship actions, Top Billing stolen fries, Lucia's Initiation truths | out: no effect, a route, or a relationship nudge with no item or deadline (most on one site) |
+| Give Lorena $5,000 in Mami Knows Best (TechWiser only) | in vault: probably `m-send-money-to-lorena`; one site, no change |
+| Valentina call-back after VCIA Takedown (TechWiser only) | out: only changes how soon a call arrives |
+| Ambulance Chaser before checking reaches $15,000 (Spawning Point); objective can vanish (lootmapped) | out: GTABase says Checking Out waits for every main mission. Research line on `m-ambulance-chaser` |
+| Bret Vogel's hunting rifle and contracts (TechWiser Ch3, Sortir à Paris) | out: Bret's decks stay open after the story (C2 row) |
+| Real Dimez club performance and VIP chat (TechWiser Ch3) | out: the retired `ms-top-billing-club-set` (an ordinary Headliners step) |
+| Dolores the corn snake (Spawning Point) | out: the same page says she's found alive later |
+| Brian's 1922, Raul's 1922 and sunglasses, McClane Garage and Jason's original Ganado (Spawning Point) | out: available in Chapter 5 or after the story (C4 row) |
+| Ultimate Edition Enduro, kayak and boat; Ganado upgrades; Jason's house, cars and motel room; Starlet Motel magazines; $15,000 for the move; checking balance; relationship freeze; criminal profile; Moses' free first registration; selling cars to Moses; Brian's lockup fence | out or in vault as before (C10, `ms-typhoon-squalo`, `ms-house-books-and-magazines`, motel copies, `ms-save-15000-for-the-move`, `ms-bank-cash-in-buckme`, finale decisions, C14) |
+| Gutterball shotgun on the motel bed (GTA-Xtreme) | out as before (12-15 deep dive) |
+| Alien quest boost before the heist (gta6heists) | in vault: `ms-ufo-abduction` (not missable); one site |
+| Lucia-and-Tomas photo retrievable from the stash later (GamingBible) | in vault: `ms-tomas-photo` is a different spot (the shelf by the door in Home Sweet Home); no change |
+| Kyle's strand, McKittrick Farm, Kingpin and Avery Pawn, Halifax follow-ups, Bayside magazines, 1010 murals, Pete's KZ-59, Francisco's LMG-6, Eddie's party, KD's K17, Shayna's call | in vault, agreeing |
 
 ## Chapter source audit (2026-12-02)
 

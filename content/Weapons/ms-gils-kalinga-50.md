@@ -18,7 +18,7 @@ closes_when: complete
 closes_chapter: ch03
 closes_note: "Treat the mission's end as the deadline. Three guides say you can tell Nicole you'll practise later and come back before the heist"
 closes_by: "KS Gaming Media, FinalBoss"
-closes_alt: "later: before The Cartel Heist, if you put off the practice (GTABase, gta6pocket, ConquestCapped)"
+closes_alt: "later: before The Cartel Heist, if you put off the practice (GTABase, gta6pocket, ConquestCapped, GamerBlurb)"
 hint: "If you're offered a chance to practice, take it now rather than later."
 trigger:
 trigger_hint:
@@ -65,3 +65,4 @@ The pistol is Gil's Kalinga .50.
 - Protagonist: FinalBoss says Lucia. GTABase's choice note in the same mission is about Jason. Lucia is used for the safe.
 - 2026-12-11: Missables audit: gta6pocket and ConquestCapped agree with GTABase that the safe practice can wait until before The Cartel Heist; Gameriv and u7buy just say to do it in Safe Word. Now a recorded dispute (`closes_by`, `closes_alt`) with the stricter close kept.
 - 2026-12-15 (deep dive): Gameriv (https://gameriv.com/gta-6-how-to-get-gils-secret-kalinga-50-pistol/) says the practice is offered back at the Stockyard compound after the safe is delivered; you can delay it, but it calls the pistol permanently missable and says it is unclear whether it stays available if you postpone. gta.wiki's Safe Word page (https://gta.wiki/wiki/Safe_Word) calls the practice optional and lists the pistol, $1,500 and a teddy bear, with nothing on postponing. Dispute unresolved; stricter close kept.
+- 2026-12-20 (missables sweep): GamerBlurb's Chapter 3 page (https://gamerblurb.com/articles/gta-6-what-to-do-before-chapter-3-ends) says Nicole lets you redo the practice before the heist; gtaculture, u7buy's Chapter 3 walkthrough, TechWiser's Chapter 3 page, Spawning Point and gta6heists list the pistol and $1,500 without a later deadline. Dispute unchanged.

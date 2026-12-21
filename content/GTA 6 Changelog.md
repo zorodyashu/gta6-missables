@@ -330,3 +330,20 @@ Every change to the guide data gets one row here: something added, removed or ad
 | 2026-12-20 | ch03 | d-lex-takedown-timing | adjusted | Early takedown also loses a crew member's life | GTABase, VGC | ✅ 2026-12-20 c610650 |
 | 2026-12-20 | ch04 | d-childs-play-gustavo | added | Gustavo dies either way (cosmetic) | Gamertag Mythras, Everything Edinburgh, KeenGamer | ✅ 2026-12-20 c610650 |
 | 2026-12-20 | ch04 | d-sunset-raul | added | Raul dies either way (cosmetic) | Gamertag Mythras, Everything Edinburgh, KeenGamer | ✅ 2026-12-20 c610650 |
+| 2026-12-20 | ch03 | ev-polar-bear-truck | added | Polar bear truck event: running the protesters over keeps the bear caged for the save | games.gg, TechWiser, Beatcop | pending |
+| 2026-12-20 | ch03 | d-polar-bear-truck | added | Free the bear or run them over; freeing keeps the study and Bret's payout possible | games.gg, TechWiser, Beatcop | pending |
+| 2026-12-20 | ch01 | d-kirk-mangrove-shot | added | Kirk's helicopter shot: only shooting Mr. Mangrove pays $10,000 | GTABase, PowerPyx, TechWiser, Beatcop, GamerBlurb | pending |
+| 2026-12-20 | ch04 | d-vcia-wine-term | added | Wine question in VCIA Takedown (no effect) | TechWiser, Beatcop, Roonby | pending |
+| 2026-12-20 | ch04 | d-giorgio-question | added | Answering Giorgio in Starting from Zero (no effect) | TechWiser, Beatcop, Roonby | pending |
+| 2026-12-20 | ch02 | d-twist-wrist-guard | added | How to handle the van guard in Twist Wrist, Smash, Grab (same pay) | TechWiser, Beatcop, Roonby | pending |
+| 2026-12-20 | ch04 | d-a-test-of-nerve | adjusted | Profile effects now backed by more sites; "one source" dropped | TechWiser, Beatcop, Roonby | pending |
+| 2026-12-20 | ch04 | ms-bad-driver | adjusted | Disputed deadline recorded: one site says until Sunset | GamingBible | pending |
+| 2026-12-20 | ch01 | ms-lucias-necklace | adjusted | Disputed deadline recorded: one site says before Clear Skies | gtaculture | pending |
+| 2026-12-20 | ch01 | ms-empty-the-floor-stash | adjusted | Disputed deadline recorded: may be recoverable later, or lost at Tourist Trap | GamingBible, Of Zen and Computing | pending |
+| 2026-12-20 | ch01 | ms-donnies-fence | adjusted | Two more sites for the Swamped claim | gta6heists, Duuro | pending |
+| 2026-12-20 | ch02 | ms-vicki-dance | adjusted | Three more sites for "right after Girls' Trip" | games.gg, Gator Map, Spawning Point | pending |
+| 2026-12-20 | ch01 | ms-bank-pocket-cash | adjusted | Three more sites for the Tourist Trap claim | lootmapped, GTA-Xtreme, Spawning Point | pending |
+| 2026-12-20 | ch01 | ms-mandys-cigar-box | adjusted | One more site for the end-of-Chapter-1 claim | lootmapped | pending |
+| 2026-12-20 | ch03 | ms-gils-kalinga-50 | adjusted | One more site for the redo-before-the-heist claim | GamerBlurb | pending |
+| 2026-12-20 | ch02 | ms-impounded-vehicle | adjusted | One more site for recovery via Scooter Bros | Dork | pending |
+| 2026-12-20 | ch02 | ms-missing-persons | adjusted | One more site saying it stays open after Chapter 2 | Dork | pending |

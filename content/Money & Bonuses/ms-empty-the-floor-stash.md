@@ -17,6 +17,8 @@ closes_mission: m-recalibration
 closes_when: start
 closes_chapter: ch01
 closes_note: "Stash cash becomes pocket cash, which has to be banked before Recalibration starts"
+closes_by: "GTABase, GuruGamer, KeenGamer, KS Gaming Media"
+closes_alt: "may not be lost: GamingBible says the stash money can be recovered after Tourist Trap. later: Of Zen and Computing's choices guide says Tourist Trap removes it"
 hint: "Check the hiding spot at home before the chapter wraps up."
 trigger:
 trigger_hint:
@@ -54,3 +56,4 @@ Take everything out of the stash, deposit it at an ATM, and move it into Family 
 - GTABase, GuruGamer, KeenGamer, and KS Gaming Media all say the floor stash is lost at the end of Chapter 1.
 - The close is set to Recalibration start because the withdrawn cash becomes pocket cash, which GTABase and GuruGamer say is lost from that point. The stash itself is reportedly lost with the house at Tourist Trap.
 - GuruGamer says a $5,000 "Rainy Day Fund" lockbox can be claimed at the old stash spot once Chapter 2 starts. That opens in Chapter 2, so it isn't recorded here.
+- 2026-12-20 (missables sweep): GamingBible says the house and stash are out of reach for a while after Tourist Trap but the money can be recovered later; one site, unexplained. Of Zen and Computing's choices guide (https://www.ofzenandcomputing.com/all-choices-in-gta-6-and-how-they-impact-your-run/) says Tourist Trap removes the stash. gta6heists, Gator Map and Duuro list it with Chapter 1 cash. Placeholder unchanged.

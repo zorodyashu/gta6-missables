@@ -67,5 +67,6 @@ WHERE type = "gta-decision" AND mission = this.id
 - Replay: Beebom says Rockstar confirmed completed story missions cannot be replayed from the menu. FinalBoss and Tech Nerdiness also report no mission replay at launch. That is the basis for `replayable: no`.
 - Red Bull hides this name as a spoiler, so it's set to standard. Gfinity says the couple's bank accounts are frozen during this mission. No second source confirms it.
 - Summary (2026-12-02): one spoiler-light sentence for the mission list, from GTABase's mission-list blurbs and Gfinity's story recap. It describes the setup, not the outcome.
-- Unlock: Sunset: starts as soon as it ends (GTABase). Checked 2026-12-03.
+- 2026-12-20 (missables sweep): TechWiser lists a relationship talk in this mission (stay together or split, with splitting said to lock the couple's relationship at its lowest tier for good). One site only, and GTABase ties the break-up to the relationship level (see [[m-protective-custody]]). Hub Open Questions. TechWiser, Beatcop and Roonby also list an answer-Giorgio prompt with no effect: [[d-giorgio-question]].
 - 2026-12-15: second and third sources for the frozen accounts: Beebom's Chapter 4 missables page (from picking up the Sunset note) and NiaDB (until after Operation Savage Glory). VGC says Sunset leads straight into this mission.
+- Unlock: Sunset: starts as soon as it ends (GTABase). Checked 2026-12-03.

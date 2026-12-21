@@ -19,7 +19,7 @@ closes_when: start
 closes_chapter: ch02
 closes_note: "Sources disagree. One guide lists it among the things to finish before Checking Out; others give no deadline. Treated as closing at Checking Out to be safe; it may stay open"
 closes_by: "Gamerch"
-closes_alt: "never: no deadline given (GTABase, FinalBoss, KS Gaming Media, PowerPyx). may not be lost: KeenGamer says Checking Out stays locked until it's done, and PowerPyx and Of Zen and Computing say impounded cars can be retrieved later through the Scooter Bros app"
+closes_alt: "never: no deadline given (GTABase, FinalBoss, KS Gaming Media, PowerPyx). may not be lost: KeenGamer says Checking Out stays locked until it's done, and PowerPyx, Of Zen and Computing and Dork say impounded cars can be retrieved later through the Scooter Bros app"
 hint: "Your own car isn't where you left it. Go get it back."
 trigger:
 trigger_hint: "A car icon near the Port Gellhorn police station after Breakfast Run"
@@ -65,3 +65,4 @@ Head to the green car icon by the Port Gellhorn police station, drive through th
 - 2026-12-05: opens after Coffee Break, when the job is marked (games.gg, PowerPyx). KeenGamer's walkthrough says it's required before Checking Out, which would make it unmissable.
 - 2026-12-07 (fail-state check): re-read Gamerch: it says to recover the car before Checking Out but not that the job disappears, and it's still the only site giving a deadline. KeenGamer says Checking Out stays locked until every main job on its list, this one included, is done. PowerPyx's walkthrough and Of Zen and Computing's impound guide say impounded cars can be retrieved later through the Scooter Bros app, so the car itself is probably not lost even if the job is skipped. No source describes failing it. Both "may not be lost" claims added to `closes_alt`. Placeholder close kept; `verified: false`.
 - 2026-12-15 (deep dive): Re-read the two gating pages. KeenGamer's Prepare for Vice City page lists Impounded Vehicle among the main jobs Checking Out "stays locked" until done, and says Billy's two jobs do not block it. PowerPyx's Prepare for Vice City page says Checking Out appears once you have $15,000 and have cleared all other main missions under Map > Story; it lists Impounded Vehicle as a recommended job, not a stated requirement. If it is a Story-list mission, you cannot reach Checking Out without it, so it cannot be lost at that point. No site describes failing it. Unresolved, so `verified: false`.
+- 2026-12-20 (missables sweep): Dork (https://readdork.com/features/what-do-before-gta-6s-chapter-2) says the cars impounded at the start of Chapter 3 can be brought back through the Scooter Bros app, so nothing is lost. Added to the may-not-be-lost side.
